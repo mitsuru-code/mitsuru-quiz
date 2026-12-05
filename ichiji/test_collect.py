@@ -1,0 +1,208 @@
+"""一次情報コレクターのオフライン試験。python -m unittest ichiji/test_collect.py で実行。
+
+見出しは 2026-12-05 に各フィードで実際に配信されていたものを使用（分類の試験セットを兼ねる）。
+"""
+import json
+import shutil
+import sys
+import tempfile
+import unittest
+from argparse import Namespace
+from datetime import datetime
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import collect  # noqa: E402
+
+NOW = datetime(2026, 12, 5, 12, 0, tzinfo=collect.JST)
+
+RSS1_SJIS = """<?xml version="1.0" encoding="Shift_JIS"?>
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns="http://purl.org/rss/1.0/" xmlns:dc="http://purl.org/dc/elements/1.1/">
+<channel rdf:about="https://www.kantei.go.jp/"><title>首相官邸</title></channel>
+<item rdf:about="https://www.kantei.go.jp/jp/news/1"><title>閣議の概要について</title><link>https://www.kantei.go.jp/jp/news/1</link><dc:date>2026-12-04T18:00:00+09:00</dc:date></item>
+<item rdf:about="https://www.kantei.go.jp/jp/news/2"><title>食品表示法の一部を改正する法律案を閣議決定</title><link>https://www.kantei.go.jp/jp/news/2?utm_source=rss</link><dc:date>2026-12-04T10:00:00+09:00</dc:date></item>
+<item rdf:about="https://www.kantei.go.jp/jp/news/3"><title>一般競争入札の公告（庁舎清掃業務）</title><link>https://www.kantei.go.jp/jp/news/3</link><dc:date>2026-12-04T09:00:00+09:00</dc:date></item>
+</rdf:RDF>""".encode("cp932")
+
+RSS2 = """<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel><title>農林水産省</title>
+<item><title>宮崎県における高病原性鳥インフルエンザの疑似患畜の確認（国内7例目）</title><link>https://www.maff.go.jp/j/press/a.html</link><pubDate>Fri, 04 Dec 2026 22:00:00 GMT</pubDate><description>&lt;p&gt;防疫措置を開始&lt;/p&gt;</description></item>
+<item><title>令和8年 農業構造動態調査結果</title><link>https://www.maff.go.jp/j/press/b.html</link><pubDate>Thu, 03 Dec 2026 05:00:00 GMT</pubDate></item>
+<item><title>とても古いお知らせ</title><link>https://www.maff.go.jp/j/press/old.html</link><pubDate>Mon, 01 Jan 2024 00:00:00 GMT</pubDate></item>
+</channel></rss>""".encode("utf-8")
+
+TDNET = """<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel><title>TDnet</title>
+<item><title>サンプル食品:業績予想の修正に関するお知らせ</title><link>https://www.release.tdnet.info/inbs/140120261205000001.pdf</link><pubDate>Sat, 05 Dec 2026 15:00:00 +0900</pubDate></item>
+<item><title>サンプル製麺:新商品発売に関するお知らせ</title><link>https://www.release.tdnet.info/inbs/140120261205000002.pdf</link><pubDate>Sat, 05 Dec 2026 15:10:00 +0900</pubDate></item>
+<item><title>サンプル商事:株式会社〇〇の株式取得（子会社化）に関するお知らせ</title><link>https://www.release.tdnet.info/inbs/140120261205000003.pdf</link><pubDate>Sat, 05 Dec 2026 15:20:00 +0900</pubDate></item>
+<item><title>サンプル:Notice of something</title><link>https://www.release.tdnet.info/inbs/140120261205000004.pdf</link><pubDate>Sat, 05 Dec 2026 15:30:00 +0900</pubDate></item>
+</channel></rss>""".encode("utf-8")
+
+ATOM = """<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom"><title>経済産業省</title>
+<entry><title>令和8年度物流パートナーシップ優良事業者を募集します</title><link rel="alternate" href="https://www.meti.go.jp/press/1.html"/><updated>2026-12-01T05:00:00Z</updated><summary>持続可能な物流体系の構築に関し…</summary></entry>
+</feed>""".encode("utf-8")
+
+PRTIMES = """<?xml version="1.0" encoding="UTF-8"?>
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns="http://purl.org/rss/1.0/" xmlns:dc="http://purl.org/dc/elements/1.1/">
+<item rdf:about="https://prtimes.jp/main/html/rd/p/1.html"><title>冬季限定「濃厚味噌つけ麺」を12月10日より新発売</title><link>https://prtimes.jp/main/html/rd/p/1.html</link><dc:date>2026-12-05T10:00:00+09:00</dc:date></item>
+<item rdf:about="https://prtimes.jp/main/html/rd/p/2.html"><title>代表インタビュー記事公開のお知らせ</title><link>https://prtimes.jp/main/html/rd/p/2.html</link><dc:date>2026-12-05T09:00:00+09:00</dc:date></item>
+</rdf:RDF>""".encode("utf-8")
+
+CAA = """<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel><title>消費者庁</title>
+<item><title>消費生活用製品の重大製品事故:リチウムイオン電池内蔵の充電器（火災）</title><link>https://www.caa.go.jp/notice/1</link><pubDate>Fri, 04 Dec 2026 16:21:11 +0900</pubDate></item>
+<item><title>堀井長官記者会見要旨(12月3日)</title><link>https://www.caa.go.jp/notice/2</link><pubDate>Fri, 04 Dec 2026 16:00:00 +0900</pubDate></item>
+</channel></rss>""".encode("utf-8")
+
+FEEDS = {"caa": CAA, "kantei": RSS1_SJIS, "maff": RSS2, "tdnet": TDNET, "meti": ATOM, "prtimes": PRTIMES}
+
+
+class CollectorTest(unittest.TestCase):
+    def setUp(self):
+        self.tmp = Path(tempfile.mkdtemp())
+        cfg = json.loads(collect.CONFIG_PATH.read_text(encoding="utf-8"))
+        cfg["sources"] = [s for s in cfg["sources"] if s["key"] in FEEDS] + [
+            {"key": "broken", "name": "壊れた情報源", "kind": "政府", "url": "https://example.invalid/x.xml", "default_category": "policy"}
+        ]
+        self.urls = {s["url"]: FEEDS.get(s["key"]) for s in cfg["sources"]}
+        (self.tmp / "config.json").write_text(json.dumps(cfg, ensure_ascii=False), encoding="utf-8")
+        self.orig = {k: getattr(collect, k) for k in ("CONFIG_PATH", "DATA_DIR", "STATE_PATH", "LATEST_PATH", "DIGEST_PATH")}
+        collect.CONFIG_PATH = self.tmp / "config.json"
+        collect.DATA_DIR = self.tmp / "data"
+        collect.STATE_PATH = self.tmp / "state.json"
+        collect.LATEST_PATH = self.tmp / "latest.json"
+        collect.DIGEST_PATH = self.tmp / "digest.md"
+
+    def tearDown(self):
+        for k, v in self.orig.items():
+            setattr(collect, k, v)
+        shutil.rmtree(self.tmp)
+
+    def fetch(self, url):
+        body = self.urls.get(url)
+        if body is None:
+            raise OSError("connection refused")
+        return body
+
+    def args(self, **kw):
+        return Namespace(**{"category": None, "force": True, "dry_run": False, "llm": False, **kw})
+
+    def load(self, cat):
+        return {it["title"]: it for it in json.loads((self.tmp / "data" / f"{cat}.json").read_text(encoding="utf-8"))["items"]}
+
+    def test_parse_formats_and_sjis(self):
+        items = collect.parse_feed(RSS1_SJIS)
+        self.assertEqual(len(items), 3)
+        self.assertEqual(items[1]["title"], "食品表示法の一部を改正する法律案を閣議決定")
+        self.assertEqual(items[1]["link"], "https://www.kantei.go.jp/jp/news/2")  # utm除去
+        self.assertEqual(items[0]["published"], "2026-12-04T18:00:00+09:00")
+        atom = collect.parse_feed(ATOM)
+        self.assertEqual(atom[0]["link"], "https://www.meti.go.jp/press/1.html")
+        self.assertEqual(atom[0]["published"], "2026-12-01T14:00:00+09:00")
+        rss2 = collect.parse_feed(RSS2)
+        self.assertEqual(rss2[0]["summary"], "防疫措置を開始")
+        self.assertEqual(rss2[0]["published"], "2026-12-05T07:00:00+09:00")
+
+    def test_full_run_classification(self):
+        self.assertEqual(collect.run(self.args(), fetch=self.fetch, now=NOW), 0)
+        policy, safety, corp, prod, stats = (self.load(c) for c in ("policy", "safety", "corporate", "product", "stats"))
+
+        law = policy["食品表示法の一部を改正する法律案を閣議決定"]
+        self.assertTrue(law["important"])
+        self.assertIn("閣議決定", law["important_reasons"])
+        self.assertIn("閣議の概要について", policy)
+        self.assertNotIn("一般競争入札の公告（庁舎清掃業務）", policy)  # 除外語
+
+        self.assertTrue(safety["消費生活用製品の重大製品事故:リチウムイオン電池内蔵の充電器（火災）"]["important"])
+        self.assertIn("堀井長官記者会見要旨(12月3日)", policy | safety)
+        bird = safety["宮崎県における高病原性鳥インフルエンザの疑似患畜の確認（国内7例目）"]
+        self.assertTrue(bird["important"])
+        self.assertIn("令和8年 農業構造動態調査結果", stats)
+        self.assertNotIn("とても古いお知らせ", stats | policy)  # 保存期間外
+
+        self.assertTrue(corp["サンプル食品:業績予想の修正に関するお知らせ"]["important"])
+        self.assertIn("サンプル商事:株式会社〇〇の株式取得（子会社化）に関するお知らせ", corp)
+        self.assertIn("サンプル製麺:新商品発売に関するお知らせ", prod)  # TDnet発でも新商品へ
+        self.assertNotIn("サンプル:Notice of something", corp)  # キーワード必須の情報源
+
+        self.assertIn("冬季限定「濃厚味噌つけ麺」を12月10日より新発売", prod)
+        self.assertNotIn("代表インタビュー記事公開のお知らせ", prod)
+
+        latest = json.loads((self.tmp / "latest.json").read_text(encoding="utf-8"))
+        self.assertFalse(latest["sources"]["broken"]["ok"])  # 失敗しても他は保存
+        self.assertTrue(latest["sources"]["kantei"]["ok"])
+        self.assertEqual(sum(latest["new_counts"].values()), len(latest["new_items"]))
+        digest = (self.tmp / "digest.md").read_text(encoding="utf-8")
+        self.assertIn("⭐", digest)
+        self.assertIn("## 政策・法令", digest)
+
+    def test_second_run_no_duplicates_and_interval(self):
+        collect.run(self.args(), fetch=self.fetch, now=NOW)
+        first = {c: len(self.load(c)) for c in ("policy", "safety", "corporate", "product", "stats")}
+        # 30分後: 間隔内なので何も取りに行かない
+        calls = []
+        collect.run(self.args(force=False), fetch=lambda u: calls.append(u) or self.fetch(u),
+                    now=NOW.replace(minute=30))
+        self.assertEqual(calls, ["https://example.invalid/x.xml"])  # 失敗した情報源だけ毎回再試行
+        # 7時間後: 全分類が期限切れ。同じフィードなので新着0
+        collect.run(self.args(force=False), fetch=self.fetch, now=NOW.replace(hour=19))
+        again = {c: len(self.load(c)) for c in first}
+        self.assertEqual(first, again)
+        latest = json.loads((self.tmp / "latest.json").read_text(encoding="utf-8"))
+        self.assertEqual(latest["new_items"], [])
+
+    def test_hourly_only_fetches_due_categories(self):
+        collect.run(self.args(), fetch=self.fetch, now=NOW)
+        calls = []
+        collect.run(self.args(force=False), fetch=lambda u: calls.append(u) or self.fetch(u),
+                    now=NOW.replace(hour=13))
+        cfg = json.loads(collect.CONFIG_PATH.read_text(encoding="utf-8"))
+        cats = {s["default_category"] for s in cfg["sources"] if s["url"] in calls and s["key"] != "broken"}
+        self.assertEqual(cats, {"corporate", "safety"})  # 毎時の2分類だけ
+
+    def test_dry_run_writes_nothing(self):
+        collect.run(self.args(dry_run=True), fetch=self.fetch, now=NOW)
+        self.assertFalse((self.tmp / "data").exists())
+        self.assertFalse((self.tmp / "state.json").exists())
+
+    def test_all_fail_returns_error(self):
+        self.assertEqual(collect.run(self.args(), fetch=lambda u: (_ for _ in ()).throw(OSError("x")), now=NOW), 1)
+        self.assertFalse((self.tmp / "state.json").exists())
+
+    def test_llm_reclassifies_only_fallback_items(self):
+        """anthropic SDK を偽物に差し替え、規則で決まらなかった見出しだけが送られることを確認する。"""
+        import os
+        import types
+        sent = {}
+
+        class FakeMessages:
+            def create(self, **kw):
+                sent.update(kw)
+                prompt = kw["messages"][0]["content"]
+                lines = [l for l in prompt.splitlines() if l[:1].isdigit()]
+                results = [{"i": int(l.split(":")[0]), "category": "other", "important": False} for l in lines]
+                block = types.SimpleNamespace(type="text", text=json.dumps({"results": results}))
+                return types.SimpleNamespace(stop_reason="end_turn", content=[block])
+
+        fake = types.ModuleType("anthropic")
+        fake.Anthropic = lambda: types.SimpleNamespace(messages=FakeMessages())
+        fake.APIStatusError = type("APIStatusError", (Exception,), {})
+        fake.APIConnectionError = type("APIConnectionError", (Exception,), {})
+        sys.modules["anthropic"] = fake
+        os.environ["ANTHROPIC_API_KEY"] = "dummy"
+        try:
+            collect.run(self.args(llm=True), fetch=self.fetch, now=NOW)
+        finally:
+            del sys.modules["anthropic"]
+            del os.environ["ANTHROPIC_API_KEY"]
+        self.assertEqual(sent["model"], "claude-haiku-5-5")
+        prompt = sent["messages"][0]["content"]
+        self.assertIn("令和8年度物流パートナーシップ優良事業者を募集します", prompt)  # 規則で決まらない
+        self.assertNotIn("閣議決定", prompt.split("見出し:")[1])  # 規則で決まったものは送らない
+        self.assertNotIn("令和8年度物流パートナーシップ優良事業者を募集します", self.load("policy"))  # other→除外
+
+
+if __name__ == "__main__":
+    unittest.main()

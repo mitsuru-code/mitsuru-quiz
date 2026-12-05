@@ -1,0 +1,74 @@
+name: ichiji-collect
+
+# 一次情報コレクター（ichiji/）。政府機関・企業発表・適時開示のRSSを集め、5分類に振り分けて保存する。
+# 毎時起動し、分類ごとの更新間隔（ichiji/config.json の every_hours）が来た情報源だけ取りに行く。
+#   企業情報・安全リスク=毎時 / 政策・新商品=3時間 / 統計=6時間
+# 規則で分類できない見出しを Claude Haiku で判定させたい場合は、リポジトリの
+# Settings → Secrets and variables → Actions → Variables に ICHIJI_LLM=1 を追加する（既定はオフ）。
+
+on:
+  schedule:
+    - cron: '41 * * * *'
+  workflow_dispatch:
+    inputs:
+      category:
+        description: '1分類だけ取得（空欄なら全分類）'
+        required: false
+        default: ''
+        type: choice
+        options: ['', policy, product, corporate, stats, safety]
+      force:
+        description: '更新間隔を無視して取得'
+        required: false
+        default: true
+        type: boolean
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ichiji-collect
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Test
+        run: python -m unittest ichiji/test_collect.py
+
+      - name: Install SDK (LLM分類を使う場合のみ)
+        if: vars.ICHIJI_LLM == '1'
+        run: pip install anthropic
+
+      - name: Collect
+        env:
+          ANTHROPIC_API_KEY: ${{ vars.ICHIJI_LLM == '1' && secrets.ANTHROPIC_API_KEY || '' }}
+        run: |
+          ARGS=""
+          if [ -n "${{ inputs.category }}" ]; then ARGS="$ARGS --category ${{ inputs.category }}"; fi
+          if [ "${{ inputs.force }}" = "true" ]; then ARGS="$ARGS --force"; fi
+          if [ "${{ vars.ICHIJI_LLM }}" = "1" ]; then ARGS="$ARGS --llm"; fi
+          python ichiji/collect.py $ARGS
+
+      - name: Commit if changed
+        run: |
+          if [ -z "$(git status --porcelain ichiji/)" ]; then
+            echo "変更なし"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add ichiji/
+          git commit -m "ichiji: 一次情報を更新 [skip ci]"
+          for i in 1 2 3; do
+            git pull --rebase --autostash && git push && exit 0
+            sleep $((i * 5))
+          done
+          exit 1
