@@ -15,6 +15,7 @@ RSS取得（GitHub Actions 毎時）→ 除外語で選別 → キーワード�
 | [digest.md](digest.md) | **まずここを見る。**分類ごとの「⭐重要」と「最新15件」。スマホのGitHubアプリでそのまま読める |
 | `data/<分類>.json` | 分類ごとの蓄積（新しい順）。他のツール・クイズBotから読む用 |
 | `latest.json` | 直近1回の実行結果（情報源ごとの成否、今回の新着） |
+| [search/index.html](search/index.html) | 一次情報サーチ（Google ドライブを DB にした検索・出典付き質問のページ）の原本。claude.ai のアーティファクトとして動く。[ANTIGRAVITY.md](ANTIGRAVITY.md) §14 |
 
 ## 5つの分類
 

@@ -173,6 +173,14 @@ class CollectorTest(unittest.TestCase):
             del os.environ["ICHIJI_DRIVE_DIR"]
         copied = (drive / "ダイジェスト" / "一次情報ダイジェスト.md").read_text(encoding="utf-8")
         self.assertEqual(copied, (self.tmp / "digest.md").read_text(encoding="utf-8"))
+        # 検索UI用のデータベース（1行1記事のJSON）が分類ごとにでき、件数が data/*.json と一致する
+        for k in ("policy", "product", "corporate", "stats", "safety"):
+            lines = (drive / "データベース" / f"一次情報DB-{k}.txt").read_text(encoding="utf-8").splitlines()
+            rows = [json.loads(x) for x in lines]
+            self.assertEqual(len(rows), len(self.load(k)))
+            for r in rows:
+                self.assertEqual(r["category"], k)
+                self.assertTrue(r["title"] and r["link"].startswith("http"))
 
     def test_watch_keywords_make_important(self):
         cfg = json.loads(collect.CONFIG_PATH.read_text(encoding="utf-8"))

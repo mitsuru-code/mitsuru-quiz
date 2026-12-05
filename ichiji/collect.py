@@ -546,22 +546,34 @@ def run(args, fetch=http_get, now=None):
     })
     if new_items or not DIGEST_PATH.exists():
         DIGEST_PATH.write_text(build_digest(store, cfg, now, run_new) + "\n", encoding="utf-8")
-        copy_digest_to_drive()
+    copy_to_drive(store, cfg)
     return 0
 
 
-def copy_digest_to_drive():
-    """ICHIJI_DRIVE_DIR（Google ドライブの連携フォルダ）があればダイジェストの写しを置く。
-    Claude が Google Drive 連携から最新の一次情報を読めるようにするため。GitHub Actions では未設定なので何もしない。"""
+DB_FIELDS = ("published", "category", "important", "source", "title", "link", "matched_keywords", "important_reasons")
+
+
+def copy_to_drive(store, cfg):
+    """ICHIJI_DRIVE_DIR（Google ドライブの連携フォルダ）があれば、ダイジェストと検索用データベースの写しを置く。
+    Claude や検索UI（一次情報サーチ）が Google Drive 連携から一次情報を引けるようにするため。
+    データベースは分類ごとに 1 行 1 記事の JSON（JSON Lines）。拡張子 .txt にして、ドライブの全文検索と
+    コネクタの読み取り（text/*）に確実に乗せる。GitHub Actions では未設定なので何もしない。"""
     target = os.environ.get("ICHIJI_DRIVE_DIR", "").strip()
-    if not target or not DIGEST_PATH.exists():
+    if not target:
         return
+    base = Path(target).expanduser()
     try:
-        dest = Path(target).expanduser() / "ダイジェスト"
-        dest.mkdir(parents=True, exist_ok=True)
-        (dest / "一次情報ダイジェスト.md").write_text(DIGEST_PATH.read_text(encoding="utf-8"), encoding="utf-8")
+        if DIGEST_PATH.exists():
+            dest = base / "ダイジェスト"
+            dest.mkdir(parents=True, exist_ok=True)
+            (dest / "一次情報ダイジェスト.md").write_text(DIGEST_PATH.read_text(encoding="utf-8"), encoding="utf-8")
+        db = base / "データベース"
+        db.mkdir(parents=True, exist_ok=True)
+        for k in cfg["categories"]:
+            rows = [json.dumps({f: it.get(f) for f in DB_FIELDS}, ensure_ascii=False) for it in store.get(k, [])]
+            (db / f"一次情報DB-{k}.txt").write_text("\n".join(rows) + ("\n" if rows else ""), encoding="utf-8")
     except OSError as e:
-        print(f"[warn] Google ドライブへのダイジェスト保存に失敗: {e}", file=sys.stderr)
+        print(f"[warn] Google ドライブへの写しの保存に失敗: {e}", file=sys.stderr)
 
 
 def save_store(store, cfg, now, changed):
@@ -625,7 +637,7 @@ def apply_review(path, store, cfg, now, dry_run=False):
         return 0
     save_store(store, cfg, now, changed)
     DIGEST_PATH.write_text(build_digest(store, cfg, now, {k: 0 for k in cfg["categories"]}) + "\n", encoding="utf-8")
-    copy_digest_to_drive()
+    copy_to_drive(store, cfg)
     return 0
 
 
