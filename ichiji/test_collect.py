@@ -87,7 +87,8 @@ class CollectorTest(unittest.TestCase):
         return body
 
     def args(self, **kw):
-        return Namespace(**{"category": None, "force": True, "dry_run": False, "llm": False, **kw})
+        return Namespace(**{"category": None, "force": True, "dry_run": False, "llm": False,
+                            "import_file": None, "review": False, "apply_review": None, **kw})
 
     def load(self, cat):
         return {it["title"]: it for it in json.loads((self.tmp / "data" / f"{cat}.json").read_text(encoding="utf-8"))["items"]}
@@ -162,6 +163,38 @@ class CollectorTest(unittest.TestCase):
         cats = {s["default_category"] for s in cfg["sources"] if s["url"] in calls and s["key"] != "broken"}
         self.assertEqual(cats, {"corporate", "safety"})  # 毎時の2分類だけ
 
+    def test_digest_copied_to_drive_when_set(self):
+        import os
+        drive = self.tmp / "連携"
+        os.environ["ICHIJI_DRIVE_DIR"] = str(drive)
+        try:
+            collect.run(self.args(), fetch=self.fetch, now=NOW)
+        finally:
+            del os.environ["ICHIJI_DRIVE_DIR"]
+        copied = (drive / "ダイジェスト" / "一次情報ダイジェスト.md").read_text(encoding="utf-8")
+        self.assertEqual(copied, (self.tmp / "digest.md").read_text(encoding="utf-8"))
+
+    def test_watch_keywords_make_important(self):
+        cfg = json.loads(collect.CONFIG_PATH.read_text(encoding="utf-8"))
+        cfg["watch_keywords"] = ["農業構造動態調査"]
+        collect.CONFIG_PATH.write_text(json.dumps(cfg, ensure_ascii=False), encoding="utf-8")
+        collect.run(self.args(), fetch=self.fetch, now=NOW)
+        it = self.load("stats")["令和8年 農業構造動態調査結果"]
+        self.assertTrue(it["important"])
+        self.assertIn("注目:農業構造動態調査", it["important_reasons"])
+
+    def test_validate_real_config_and_errors(self):
+        cfg = json.loads(self.orig["CONFIG_PATH"].read_text(encoding="utf-8"))
+        self.assertEqual(collect.validate(cfg), [])  # 同梱の設定は誤りなし
+        bad = json.loads(json.dumps(cfg))
+        bad["sources"].append(dict(bad["sources"][0]))                       # key 重複
+        bad["sources"].append({"key": "x", "name": "x", "kind": "政府", "url": "ftp://x",
+                               "default_category": "sports", "type": "browser"})  # url・分類・how
+        bad["watch_keywords"] = [""]
+        errs = "\n".join(collect.validate(bad))
+        for word in ("重複", "http(s)", "sports", "how", "watch_keywords"):
+            self.assertIn(word, errs)
+
     def test_dry_run_writes_nothing(self):
         collect.run(self.args(dry_run=True), fetch=self.fetch, now=NOW)
         self.assertFalse((self.tmp / "data").exists())
@@ -202,6 +235,88 @@ class CollectorTest(unittest.TestCase):
         self.assertIn("令和8年度物流パートナーシップ優良事業者を募集します", prompt)  # 規則で決まらない
         self.assertNotIn("閣議決定", prompt.split("見出し:")[1])  # 規則で決まったものは送らない
         self.assertNotIn("令和8年度物流パートナーシップ優良事業者を募集します", self.load("policy"))  # other→除外
+
+    def test_gemini_provider_when_key_present(self):
+        """GEMINI_API_KEY があれば Gemini を使う。google-genai を偽物に差し替えて確認。"""
+        import os
+        import types
+        sent = {}
+
+        class Models:
+            def generate_content(self, **kw):
+                sent.update(kw)
+                lines = [l for l in kw["contents"].splitlines() if l[:1].isdigit()]
+                res = [{"i": int(l.split(":")[0]), "category": "policy", "important": True} for l in lines]
+                return types.SimpleNamespace(text=json.dumps({"results": res}))
+
+        genai = types.ModuleType("google.genai")
+        genai.Client = lambda: types.SimpleNamespace(models=Models())
+        gtypes = types.ModuleType("google.genai.types")
+        gtypes.GenerateContentConfig = lambda **kw: kw
+        gtypes.ThinkingConfig = lambda **kw: kw
+        genai.types = gtypes
+        google = types.ModuleType("google")
+        google.genai = genai
+        saved = {k: sys.modules.get(k) for k in ("google", "google.genai", "google.genai.types")}
+        sys.modules.update({"google": google, "google.genai": genai, "google.genai.types": gtypes})
+        os.environ["GEMINI_API_KEY"] = "dummy"
+        try:
+            collect.run(self.args(llm=True), fetch=self.fetch, now=NOW)
+        finally:
+            for k, v in saved.items():
+                if v is None:
+                    sys.modules.pop(k, None)
+                else:
+                    sys.modules[k] = v
+            del os.environ["GEMINI_API_KEY"]
+        self.assertEqual(sent["model"], "gemini-3.8-flash")
+        self.assertEqual(sent["config"]["response_mime_type"], "application/json")
+        it = self.load("policy")["令和8年度物流パートナーシップ優良事業者を募集します"]
+        self.assertEqual(it["decided_by"], "llm:gemini")
+        self.assertTrue(it["important"])
+
+    def test_browser_sources_skipped_by_rss_and_imported(self):
+        cfg = json.loads(collect.CONFIG_PATH.read_text(encoding="utf-8"))
+        cfg["sources"].append({"key": "stat", "name": "総務省統計局", "kind": "政府", "type": "browser",
+                               "url": "https://www.stat.go.jp/", "default_category": "stats"})
+        collect.CONFIG_PATH.write_text(json.dumps(cfg, ensure_ascii=False), encoding="utf-8")
+        calls = []
+        collect.run(self.args(), fetch=lambda u: calls.append(u) or self.fetch(u), now=NOW)
+        self.assertNotIn("https://www.stat.go.jp/", calls)  # RSS取得の対象外
+
+        inbox = self.tmp / "browser.json"
+        inbox.write_text(json.dumps([
+            {"source_key": "stat", "title": "2025年基準 消費者物価指数 全国 2026年（令和8年）10月分",
+             "link": "https://www.stat.go.jp/data/cpi/sokuhou/tsuki/index-z.html", "published": "2026-11-20"},
+            {"source_key": "nope", "title": "x", "link": "https://example.com"},
+            {"source_key": "stat", "title": "", "link": "https://www.stat.go.jp/a"},
+        ], ensure_ascii=False), encoding="utf-8")
+        self.assertEqual(collect.run(self.args(import_file=str(inbox)), now=NOW), 0)
+        cpi = self.load("stats")["2025年基準 消費者物価指数 全国 2026年（令和8年）10月分"]
+        self.assertEqual(cpi["published"], "2026-11-20T00:00:00+09:00")
+        self.assertEqual(cpi["decided_by"], "rule")
+        # 同じファイルをもう一度取り込んでも増えない
+        collect.run(self.args(import_file=str(inbox)), now=NOW)
+        self.assertEqual(len([t for t in self.load("stats") if "消費者物価指数" in t]), 1)
+
+    def test_agent_review_roundtrip(self):
+        import io
+        from contextlib import redirect_stdout
+        collect.run(self.args(), fetch=self.fetch, now=NOW)
+        buf = io.StringIO()
+        with redirect_stdout(buf):
+            collect.run(self.args(review=True), now=NOW)
+        rows = json.loads(buf.getvalue())
+        titles = {r["title"]: r["id"] for r in rows}
+        self.assertIn("令和8年度物流パートナーシップ優良事業者を募集します", titles)
+        self.assertNotIn("食品表示法の一部を改正する法律案を閣議決定", titles)  # 規則で決まったものは出ない
+        decisions = self.tmp / "review.json"
+        decisions.write_text(json.dumps([
+            {"id": titles["令和8年度物流パートナーシップ優良事業者を募集します"], "category": "other", "important": False},
+            {"id": "unknown", "category": "policy", "important": False},
+        ]), encoding="utf-8")
+        self.assertEqual(collect.run(self.args(apply_review=str(decisions)), now=NOW), 0)
+        self.assertNotIn("令和8年度物流パートナーシップ優良事業者を募集します", self.load("policy"))
 
 
 if __name__ == "__main__":

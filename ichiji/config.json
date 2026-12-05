@@ -1,5 +1,5 @@
 {
-  "_説明": "一次情報コレクターの設定。分類（categories）と情報源（sources）をここで管理する。編集後は python ichiji/collect.py --dry-run で動作確認できる。",
+  "_説明": "一次情報コレクターの設定（集めたい情報）。いつでも変更できる。watch_keywords に書いた語（企業名・テーマ）を含む記事は分類を問わず⭐重要になる。分類（categories）と情報源（sources）をここで管理する。type が browser の情報源はRSSが無いため、Antigravity の /browser で集めて --import で取り込む（GitHub Actionsでは取得しない）。編集後は python ichiji/collect.py --force --dry-run で動作確認できる。",
   "retention_days": 90,
   "max_items_per_category": 500,
   "categories": {
@@ -41,6 +41,7 @@
       "important_keywords": ["リコール", "自主回収", "重大製品事故", "食中毒", "措置命令", "課徴金", "業務停止", "業務改善命令", "鳥インフルエンザ", "豚熱", "疑似患畜"]
     }
   },
+  "watch_keywords": [],
   "exclude_keywords": ["入札", "調達情報", "調達仕様書", "意見招請", "採用情報", "職員募集", "職員採用", "新卒採用", "中途採用", "インターンシップ", "動画を掲載", "アクセシビリティ"],
   "sources": [
     {"key": "kantei", "name": "首相官邸", "kind": "政府", "url": "https://www.kantei.go.jp/index-jnews.rdf", "default_category": "policy"},
@@ -57,6 +58,9 @@
     {"key": "boj", "name": "日本銀行", "kind": "政府", "url": "https://www.boj.or.jp/rss/whatsnew.xml", "default_category": "stats"},
     {"key": "tdnet", "name": "TDnet適時開示", "kind": "決算・開示", "url": "https://webapi.yanoshin.jp/webapi/tdnet/list/recent.rss", "default_category": "corporate", "max_items": 100, "require_keyword_match": true, "note": "東証の適時開示（決算短信・業績修正・M&A等）を中継する非公式API。本文は各社の開示PDF＝一次情報"},
     {"key": "prtimes", "name": "PR TIMES", "kind": "企業発表", "url": "https://prtimes.jp/index.rdf", "default_category": "product", "max_items": 60, "require_keyword_match": true, "note": "企業が自ら出すプレスリリース。件数が多いので分類キーワードに当たったものだけ取り込む"},
+    {"key": "stat", "name": "総務省統計局", "kind": "政府", "type": "browser", "url": "https://www.stat.go.jp/", "default_category": "stats", "how": "トップページの「新着情報」欄。消費者物価指数・労働力調査・家計調査などの公表"},
+    {"key": "fsc", "name": "食品安全委員会", "kind": "政府", "type": "browser", "url": "https://www.fsc.go.jp/", "default_category": "safety", "how": "トップページの「主な更新情報及びお知らせ」欄。リスク評価結果・食中毒・家畜伝染病の情報"},
+    {"key": "jftc", "name": "公正取引委員会", "kind": "政府", "type": "browser", "url": "https://www.jftc.go.jp/houdou/pressrelease/index.html", "default_category": "safety", "how": "報道発表資料の各分野（独占禁止法・企業結合・取適法・景品表示法）の最新月ページ。排除措置命令・警告・企業結合審査"},
     {"key": "example_company", "name": "（例）注目企業のニュースルーム", "kind": "企業HP", "url": "https://prtimes.jp/companyrdf.php?company_id=0000", "default_category": "product", "enabled": false, "note": "競合・取引先などのRSSを追加する場合はこの行を複製してURLを差し替え、enabled を外す。PR TIMESなら company_id を差し替える"}
   ]
 }

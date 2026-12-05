@@ -13,15 +13,21 @@ GitHub Actions から毎時実行される（.github/workflows/ichiji-collect.ym
   ichiji/digest.md         スマホで読む用の要約（分類ごとの重要・新着）
   ichiji/state.json        情報源ごとの最終取得時刻
 
-分類はキーワード規則で行う。規則で決まらなかったものだけ、--llm 指定かつ ANTHROPIC_API_KEY
-がある場合に Claude Haiku で判定する（見出しのみ送信。既定はオフ）。
+分類はキーワード規則で行う。規則で決まらなかったものは次のどちらかで判定する（どちらも任意）:
+  - Antigravity のエージェントが --review で一覧を見て判定し、--apply-review で反映（API代なし）
+  - --llm 指定時に API で判定（GEMINI_API_KEY があれば Gemini Flash、無ければ Claude Haiku。見出しのみ送信）
+RSSの無いサイト（統計局など）は Antigravity の /browser で集め、--import で同じ規則に通して取り込む。
 
 使い方:
   python ichiji/collect.py                 # 期限が来た情報源だけ取得
   python ichiji/collect.py --force         # 全情報源を取得
   python ichiji/collect.py --category safety --force   # 1分類の情報源だけ取得
   python ichiji/collect.py --dry-run       # 取得・分類するが書き込まない
-  python ichiji/collect.py --llm           # 規則で決まらない見出しをHaikuで分類
+  python ichiji/collect.py --llm           # 規則で決まらない見出しをAPIで分類
+  python ichiji/collect.py --import ichiji/inbox/browser.json   # ブラウザで集めた記事を取り込む
+  python ichiji/collect.py --review        # 規則で決まらなかった記事の一覧（JSON）
+  python ichiji/collect.py --apply-review ichiji/inbox/review.json   # 見直し結果を反映
+  python ichiji/collect.py --validate      # config.json（集めたい情報の設定）の書き間違いを調べる
 """
 import argparse
 import hashlib
@@ -47,7 +53,9 @@ DIGEST_PATH = BASE / "digest.md"
 JST = timezone(timedelta(hours=9))
 UA = "Mozilla/5.0 (primary-source collector; RSS reader)"
 DROP_PARAMS = {"utm_source", "utm_medium", "utm_campaign", "utm_content", "utm_term", "source"}
-LLM_MODEL = "claude-haiku-5-5"  # 定期処理なのでモデルIDは固定。変更時は試験セットで比較してから
+# 定期処理なのでモデルIDは固定。変更時は test_collect.py の試験セットで比較してから
+CLAUDE_MODEL = "claude-haiku-5-5"
+GEMINI_MODEL = "gemini-3.8-flash"
 SEEN_LIMIT = 8000                # 既読IDの保持件数（TDnetは1日数百件出るため数日分）
 LLM_MAX_ITEMS = 60               # 1回の実行でHaikuに送る見出しの上限（費用の上限）
 
@@ -173,6 +181,8 @@ def classify(item, source, cfg):
     important = []
     for key, cat in cfg["categories"].items():
         important += hits(item["title"], cat.get("important_keywords", []))
+    # 注目キーワード（「集めたい情報」で指定した企業名・テーマ）は分類を問わず⭐にする
+    important += [f"注目:{w}" for w in hits(text, cfg.get("watch_keywords", []))]
     return best, best_hits, sorted(set(important)), decided_by
 
 
@@ -180,19 +190,77 @@ def is_excluded(item, cfg):
     return bool(hits(item["title"], cfg.get("exclude_keywords", [])))
 
 
-def llm_classify(items, cfg):
-    """規則で決まらなかった見出しを Claude Haiku で分類する。失敗しても規則の結果を残す。"""
-    if not items:
-        return 0
+def call_claude(prompt, schema):
+    """Claude Haiku で分類し、JSON文字列を返す。使えない・失敗したら None。"""
     if not os.environ.get("ANTHROPIC_API_KEY"):
         print("[info] ANTHROPIC_API_KEY が無いためLLM分類は省略", file=sys.stderr)
-        return 0
+        return None
     try:
         import anthropic
     except ImportError:
         print("[warn] anthropic パッケージが無いためLLM分類は省略（pip install anthropic）", file=sys.stderr)
-        return 0
+        return None
+    client = anthropic.Anthropic()
+    try:
+        resp = client.messages.create(
+            model=CLAUDE_MODEL,
+            max_tokens=8000,
+            output_config={"effort": "low", "format": {"type": "json_schema", "schema": schema}},
+            messages=[{"role": "user", "content": prompt}],
+        )
+    except anthropic.APIStatusError as e:
+        print(f"[warn] LLM分類に失敗（HTTP {e.status_code}）。規則の結果を使う", file=sys.stderr)
+        return None
+    except anthropic.APIConnectionError:
+        print("[warn] LLM分類に接続できず。規則の結果を使う", file=sys.stderr)
+        return None
+    if resp.stop_reason != "end_turn":
+        print(f"[warn] LLM分類が途中終了（{resp.stop_reason}）。規則の結果を使う", file=sys.stderr)
+        return None
+    return next((b.text for b in resp.content if b.type == "text"), None)
 
+
+def call_gemini(prompt, schema):
+    """Gemini Flash で分類し、JSON文字列を返す。使えない・失敗したら None。"""
+    if not (os.environ.get("GEMINI_API_KEY") or os.environ.get("GOOGLE_API_KEY")):
+        print("[info] GEMINI_API_KEY が無いためLLM分類は省略", file=sys.stderr)
+        return None
+    try:
+        from google import genai
+        from google.genai import types
+    except ImportError:
+        print("[warn] google-genai パッケージが無いためLLM分類は省略（pip install google-genai）", file=sys.stderr)
+        return None
+    try:
+        client = genai.Client()
+        resp = client.models.generate_content(
+            model=GEMINI_MODEL,
+            contents=prompt,
+            config=types.GenerateContentConfig(
+                response_mime_type="application/json",
+                response_json_schema=schema,
+                thinking_config=types.ThinkingConfig(thinking_level="LOW"),
+                max_output_tokens=8000,
+            ),
+        )
+        return resp.text
+    except Exception as e:  # SDKの例外型が版で変わるため広く受ける。規則の結果は残る
+        print(f"[warn] LLM分類に失敗（{type(e).__name__}: {str(e)[:120]}）。規則の結果を使う", file=sys.stderr)
+        return None
+
+
+def llm_provider():
+    p = os.environ.get("ICHIJI_LLM_PROVIDER", "").strip().lower()
+    if p in ("claude", "gemini"):
+        return p
+    return "gemini" if (os.environ.get("GEMINI_API_KEY") or os.environ.get("GOOGLE_API_KEY")) else "claude"
+
+
+def llm_classify(items, cfg):
+    """規則で決まらなかった見出しをLLMで分類する（Claude Haiku または Gemini Flash）。
+    失敗しても規則の結果を残す。送るのは公開済みの見出しと発表元名だけ。"""
+    if not items:
+        return 0
     cats = cfg["categories"]
     keys = list(cats)
     batch = items[:LLM_MAX_ITEMS]
@@ -225,43 +293,29 @@ def llm_classify(items, cfg):
         "required": ["results"],
         "additionalProperties": False,
     }
-    client = anthropic.Anthropic()
-    try:
-        resp = client.messages.create(
-            model=LLM_MODEL,
-            max_tokens=8000,
-            output_config={"effort": "low", "format": {"type": "json_schema", "schema": schema}},
-            messages=[{"role": "user", "content": prompt}],
-        )
-    except anthropic.APIStatusError as e:
-        print(f"[warn] LLM分類に失敗（HTTP {e.status_code}）。規則の結果を使う", file=sys.stderr)
+    provider = llm_provider()
+    text = (call_gemini if provider == "gemini" else call_claude)(prompt, schema)
+    if not text:
         return 0
-    except anthropic.APIConnectionError:
-        print("[warn] LLM分類に接続できず。規則の結果を使う", file=sys.stderr)
-        return 0
-    if resp.stop_reason != "end_turn":
-        print(f"[warn] LLM分類が途中終了（{resp.stop_reason}）。規則の結果を使う", file=sys.stderr)
-        return 0
-    text = next((b.text for b in resp.content if b.type == "text"), "")
     try:
         results = json.loads(text)["results"]
-    except (ValueError, KeyError):
+    except (ValueError, KeyError, TypeError):
         print("[warn] LLM分類の応答を解釈できず。規則の結果を使う", file=sys.stderr)
         return 0
     changed = 0
     for r in results:
         i = r.get("i")
-        if not isinstance(i, int) or not 0 <= i < len(batch):
+        if not isinstance(i, int) or not 0 <= i < len(batch) or r.get("category") not in keys + ["other"]:
             continue
         it = batch[i]
         if r["category"] == "other":
             it["_drop"] = True
         else:
             it["category"] = r["category"]
-        if r["important"] and not it["important"]:
+        if r.get("important") and not it["important"]:
             it["important"] = True
             it["important_reasons"] = ["LLM判定"]
-        it["decided_by"] = "llm"
+        it["decided_by"] = f"llm:{provider}"
         changed += 1
     return changed
 
@@ -342,8 +396,8 @@ def fmt_line(it):
 def due_sources(cfg, state, now, category=None, force=False):
     out = []
     for src in cfg["sources"]:
-        if src.get("enabled", True) is False:
-            continue
+        if src.get("enabled", True) is False or src.get("type") == "browser":
+            continue  # ブラウザ型はAntigravityのエージェントが集めて --import で渡す
         if category and src["default_category"] != category:
             continue
         if not force:
@@ -356,6 +410,27 @@ def due_sources(cfg, state, now, category=None, force=False):
     return out
 
 
+def load_import(path, cfg):
+    """ブラウザで集めた記事（JSON配列）を情報源ごとにまとめる。
+    1件の形式: {"source_key": "stat", "title": "...", "link": "https://...", "published": "2026-12-05", "summary": "..."}"""
+    raw = json.loads(Path(path).read_text(encoding="utf-8"))
+    by_key = {s["key"]: s for s in cfg["sources"]}
+    grouped, errors = {}, []
+    for n, r in enumerate(raw, 1):
+        key, title, link = r.get("source_key"), (r.get("title") or "").strip(), (r.get("link") or "").strip()
+        if key not in by_key:
+            errors.append(f"{n}件目: source_key '{key}' が config.json にありません")
+            continue
+        if not title or not link.startswith(("http://", "https://")):
+            errors.append(f"{n}件目: title か link が不正です")
+            continue
+        grouped.setdefault(key, []).append({
+            "title": clean_text(title), "link": clean_link(link),
+            "published": parse_date(r.get("published") or ""), "summary": clean_text(r.get("summary") or "", 200),
+        })
+    return [(by_key[k], v) for k, v in grouped.items()], errors
+
+
 def run(args, fetch=http_get, now=None):
     cfg = load_json(CONFIG_PATH, None)
     if cfg is None:
@@ -364,23 +439,38 @@ def run(args, fetch=http_get, now=None):
     now = now or datetime.now(JST)
     state = load_json(STATE_PATH, {"last_fetch": {}})
     store = {k: load_json(DATA_DIR / f"{k}.json", {}).get("items", []) for k in cfg["categories"]}
+
+    if getattr(args, "review", False):
+        return print_review(store, now)
+    if getattr(args, "apply_review", None):
+        return apply_review(args.apply_review, store, cfg, now, args.dry_run)
+
     # 保存から間引いた後もフィードに残っている記事を「新着」と誤認しないよう、既読IDは別に持つ
     seen_list = state.get("seen", [])
     seen = set(seen_list) | {it["id"] for items in store.values() for it in items}
 
-    sources = due_sources(cfg, state, now, args.category, args.force)
-    if not sources:
-        print("期限が来た情報源はありません（--force で全件取得）")
-        return 0
+    status, batches = {}, []
+    if getattr(args, "import_file", None):
+        batches, errors = load_import(args.import_file, cfg)
+        for e in errors:
+            print(f"[warn] 取り込み: {e}", file=sys.stderr)
+        if not batches:
+            print("[error] 取り込める記事がありません", file=sys.stderr)
+            return 1
+    else:
+        sources = due_sources(cfg, state, now, args.category, args.force)
+        if not sources:
+            print("期限が来た情報源はありません（--force で全件取得）")
+            return 0
+        for src in sources:
+            try:
+                batches.append((src, parse_feed(fetch(src["url"]))))
+            except Exception as e:  # 1つの情報源の失敗で全体を止めない
+                status[src["key"]] = {"name": src["name"], "ok": False, "error": str(e)[:200]}
+                print(f"[warn] {src['name']}: {e}", file=sys.stderr)
 
-    status, new_items = {}, []
-    for src in sources:
-        try:
-            entries = parse_feed(fetch(src["url"]))
-        except Exception as e:  # 1つの情報源の失敗で全体を止めない
-            status[src["key"]] = {"name": src["name"], "ok": False, "error": str(e)[:200]}
-            print(f"[warn] {src['name']}: {e}", file=sys.stderr)
-            continue
+    new_items = []
+    for src, entries in batches:
         entries = entries[: src.get("max_items", 40)]
         added = skipped = 0
         for e in entries:
@@ -445,11 +535,7 @@ def run(args, fetch=http_get, now=None):
         print("[error] 取得した情報源がすべて失敗。保存しない", file=sys.stderr)
         return 1 if len(status) >= 2 else 0
 
-    DATA_DIR.mkdir(exist_ok=True)
-    for k, cat in cfg["categories"].items():
-        if run_new[k] or not (DATA_DIR / f"{k}.json").exists():
-            write_json(DATA_DIR / f"{k}.json", {"category": k, "label": cat["label"],
-                                                "updated_at": now.isoformat(timespec="seconds"), "items": store[k]})
+    save_store(store, cfg, now, changed={k for k, v in run_new.items() if v})
     write_json(STATE_PATH, state)
     new_items.sort(key=sort_key, reverse=True)
     write_json(LATEST_PATH, {
@@ -460,7 +546,123 @@ def run(args, fetch=http_get, now=None):
     })
     if new_items or not DIGEST_PATH.exists():
         DIGEST_PATH.write_text(build_digest(store, cfg, now, run_new) + "\n", encoding="utf-8")
+        copy_digest_to_drive()
     return 0
+
+
+def copy_digest_to_drive():
+    """ICHIJI_DRIVE_DIR（Google ドライブの連携フォルダ）があればダイジェストの写しを置く。
+    Claude が Google Drive 連携から最新の一次情報を読めるようにするため。GitHub Actions では未設定なので何もしない。"""
+    target = os.environ.get("ICHIJI_DRIVE_DIR", "").strip()
+    if not target or not DIGEST_PATH.exists():
+        return
+    try:
+        dest = Path(target).expanduser() / "ダイジェスト"
+        dest.mkdir(parents=True, exist_ok=True)
+        (dest / "一次情報ダイジェスト.md").write_text(DIGEST_PATH.read_text(encoding="utf-8"), encoding="utf-8")
+    except OSError as e:
+        print(f"[warn] Google ドライブへのダイジェスト保存に失敗: {e}", file=sys.stderr)
+
+
+def save_store(store, cfg, now, changed):
+    DATA_DIR.mkdir(exist_ok=True)
+    for k, cat in cfg["categories"].items():
+        if k in changed or not (DATA_DIR / f"{k}.json").exists():
+            write_json(DATA_DIR / f"{k}.json", {"category": k, "label": cat["label"],
+                                                "updated_at": now.isoformat(timespec="seconds"), "items": store[k]})
+
+
+# ---------------------------------------------------------------- エージェントによる見直し
+
+REVIEW_DAYS = 14
+
+
+def print_review(store, now):
+    """規則で分類できなかった（既定分類に入った）直近の記事を JSON で出す。Antigravity のエージェントが判定する。"""
+    limit = (now - timedelta(days=REVIEW_DAYS)).isoformat(timespec="seconds")
+    rows = [
+        {"id": it["id"], "category": k, "source": it["source"], "title": it["title"], "summary": it.get("summary", "")}
+        for k, items in store.items() for it in items
+        if it.get("decided_by") == "fallback" and (it.get("collected_at") or "") >= limit
+    ]
+    print(json.dumps(rows, ensure_ascii=False, indent=1))
+    print(f"見直し対象 {len(rows)} 件", file=sys.stderr)
+    return 0
+
+
+def apply_review(path, store, cfg, now, dry_run=False):
+    """エージェントの判定（JSON配列）を反映する。
+    1件の形式: {"id": "...", "category": "policy|product|corporate|stats|safety|other", "important": true}
+    other は保存から外す。"""
+    decisions = json.loads(Path(path).read_text(encoding="utf-8"))
+    valid = set(cfg["categories"]) | {"other"}
+    where = {it["id"]: (k, it) for k, items in store.items() for it in items}
+    moved = dropped = marked = 0
+    changed = set()
+    for d in decisions:
+        cat = d.get("category")
+        if d.get("id") not in where or cat not in valid:
+            print(f"[warn] 反映できない判定: {d}", file=sys.stderr)
+            continue
+        old, it = where[d["id"]]
+        store[old].remove(it)
+        changed.add(old)
+        if cat == "other":
+            dropped += 1
+            continue
+        if d.get("important") and not it.get("important"):
+            it["important"] = True
+            it["important_reasons"] = ["エージェント判定"]
+            marked += 1
+        it["decided_by"] = "agent"
+        store[cat].append(it)
+        changed.add(cat)
+        moved += old != cat
+    for k in changed:
+        store[k] = prune(store[k], cfg, k, now)
+    print(f"判定を反映: 分類変更 {moved} 件、除外 {dropped} 件、重要に変更 {marked} 件")
+    if dry_run:
+        return 0
+    save_store(store, cfg, now, changed)
+    DIGEST_PATH.write_text(build_digest(store, cfg, now, {k: 0 for k in cfg["categories"]}) + "\n", encoding="utf-8")
+    copy_digest_to_drive()
+    return 0
+
+
+def validate(cfg):
+    """config.json の書き間違いを探す。戻り値はエラーの一覧（空なら問題なし）。"""
+    errors = []
+    cats = cfg.get("categories", {})
+    if set(cats) != {"policy", "product", "corporate", "stats", "safety"}:
+        errors.append(f"categories は policy/product/corporate/stats/safety の5つにする（今: {sorted(cats)}）")
+    for k, c in cats.items():
+        for f in ("label", "description", "keywords"):
+            if not c.get(f):
+                errors.append(f"categories.{k}.{f} が空です")
+        if not isinstance(c.get("every_hours", 0), int) or c.get("every_hours", 0) < 1:
+            errors.append(f"categories.{k}.every_hours は1以上の整数にする")
+    for f in ("watch_keywords", "exclude_keywords"):
+        v = cfg.get(f, [])
+        if not isinstance(v, list) or not all(isinstance(w, str) and w.strip() for w in v):
+            errors.append(f"{f} は空でない文字列のリストにする")
+    keys = set()
+    for n, src in enumerate(cfg.get("sources", []), 1):
+        label = src.get("key") or f"{n}番目"
+        for f in ("key", "name", "kind", "url", "default_category"):
+            if not src.get(f):
+                errors.append(f"sources[{label}].{f} が空です")
+        if src.get("key") in keys:
+            errors.append(f"sources の key '{src.get('key')}' が重複しています")
+        keys.add(src.get("key"))
+        if src.get("default_category") and src["default_category"] not in cats:
+            errors.append(f"sources[{label}].default_category '{src['default_category']}' は5分類のどれでもありません")
+        if src.get("url") and not str(src["url"]).startswith(("http://", "https://")):
+            errors.append(f"sources[{label}].url が http(s) で始まっていません")
+        if src.get("type") not in (None, "browser"):
+            errors.append(f"sources[{label}].type は browser か、書かない（RSS）のどちらか")
+        if src.get("type") == "browser" and not src.get("how"):
+            errors.append(f"sources[{label}] はブラウザ型なので how（どの欄を読むか）を書く")
+    return errors
 
 
 def main(argv=None):
@@ -468,8 +670,27 @@ def main(argv=None):
     p.add_argument("--category", choices=["policy", "product", "corporate", "stats", "safety"])
     p.add_argument("--force", action="store_true", help="更新間隔を無視して取得")
     p.add_argument("--dry-run", action="store_true", help="書き込まずに結果を表示")
-    p.add_argument("--llm", action="store_true", help="規則で決まらない見出しをClaude Haikuで分類")
-    return run(p.parse_args(argv))
+    p.add_argument("--llm", action="store_true",
+                   help="規則で決まらない見出しをAPIで分類（GEMINI_API_KEY があればGemini、無ければClaude）")
+    p.add_argument("--import", dest="import_file", metavar="FILE", help="ブラウザで集めた記事JSONを分類して取り込む")
+    p.add_argument("--review", action="store_true", help="規則で決まらなかった直近の記事をJSONで表示")
+    p.add_argument("--apply-review", metavar="FILE", help="見直し結果JSONを反映")
+    p.add_argument("--validate", action="store_true", help="config.json の書き間違いを調べる")
+    args = p.parse_args(argv)
+    if args.validate:
+        try:
+            cfg = json.loads(CONFIG_PATH.read_text(encoding="utf-8"))
+        except (OSError, ValueError) as e:
+            print(f"[error] config.json を読めません: {e}", file=sys.stderr)
+            return 1
+        errors = validate(cfg)
+        for e in errors:
+            print(f"[error] {e}", file=sys.stderr)
+        rss = sum(1 for s in cfg["sources"] if s.get("enabled", True) is not False and s.get("type") != "browser")
+        web = sum(1 for s in cfg["sources"] if s.get("enabled", True) is not False and s.get("type") == "browser")
+        print(f"config.json: {'問題なし' if not errors else f'{len(errors)}件の誤り'}（RSS {rss} / ブラウザ {web} / 注目キーワード {len(cfg.get('watch_keywords', []))}）")
+        return 1 if errors else 0
+    return run(args)
 
 
 if __name__ == "__main__":

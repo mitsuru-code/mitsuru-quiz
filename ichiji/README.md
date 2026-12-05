@@ -1,9 +1,11 @@
 # 一次情報コレクター（ichiji）
 
+> **Google Antigravity で動かす場合は [ANTIGRAVITY.md](ANTIGRAVITY.md)（移行仕様書）を Antigravity に渡してください。**ブラウザ収集・エージェントによる見直し・困ったときの Claude 相談・Google ドライブ連携もそこにまとめています。
+
 政府機関・企業発表・適時開示（決算短信など）から**発表元の情報を直接**集め、5つの分類に振り分けて定期更新するエージェントです。ニュースサイトの記事（二次情報）は対象外です。
 
 ```
-RSS取得（GitHub Actions 毎時）→ 除外語で選別 → キーワード規則で5分類＋重要判定 →（任意）Haikuで残りを判定 → 分類別に蓄積
+RSS取得（GitHub Actions 毎時）→ 除外語で選別 → キーワード規則で5分類＋重要判定 →（任意）APIまたはAntigravityが残りを判定 → 分類別に蓄積
 ```
 
 ## 見る場所
@@ -53,15 +55,16 @@ python ichiji/collect.py --force --dry-run
 ```
 
 ```bash
-python -m unittest ichiji/test_collect.py
+python -m unittest discover -s ichiji -p "test_*.py"
 ```
 
-## Claude Haiku による補助分類（任意・既定オフ）
+## API による補助分類（任意・既定オフ）
 
-キーワードで決まらなかった見出しだけを Claude Haiku（`claude-haiku-5-5` 固定）に送り、分類と重要度を判定させます。「どれにも当たらない」と判定されたものは捨てます。
+キーワードで決まらなかった見出しだけを API に送り、分類と重要度を判定させます。「どれにも当たらない」と判定されたものは捨てます。Antigravity のエージェントが毎日見直す運用なら不要です。
 
-- 有効化: リポジトリの Settings → Secrets and variables → Actions → **Variables** に `ICHIJI_LLM` = `1`（APIキーは既存の `ANTHROPIC_API_KEY` を使用）
-- 送るのは**公開されている見出しと発表元名だけ**。1回最大60件、費用は1回あたり1円未満の見込み
+- 有効化: リポジトリの Settings → Secrets and variables → Actions → **Variables** に `ICHIJI_LLM` = `1`
+- 使うAPI: `ICHIJI_LLM_PROVIDER` = `gemini`（Secrets に `GEMINI_API_KEY`、モデル `gemini-3.8-flash`）または `claude`（既存の `ANTHROPIC_API_KEY`、モデル `claude-haiku-5-5`）
+- 送るのは**公開されている見出しと発表元名だけ**。1回最大60件。費用の試算は [ANTIGRAVITY.md](ANTIGRAVITY.md) §8
 
 ## 手動実行
 

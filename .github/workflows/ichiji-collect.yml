@@ -3,8 +3,10 @@ name: ichiji-collect
 # 一次情報コレクター（ichiji/）。政府機関・企業発表・適時開示のRSSを集め、5分類に振り分けて保存する。
 # 毎時起動し、分類ごとの更新間隔（ichiji/config.json の every_hours）が来た情報源だけ取りに行く。
 #   企業情報・安全リスク=毎時 / 政策・新商品=3時間 / 統計=6時間
-# 規則で分類できない見出しを Claude Haiku で判定させたい場合は、リポジトリの
+# 規則で分類できない見出しをAPIで判定させたい場合は、リポジトリの
 # Settings → Secrets and variables → Actions → Variables に ICHIJI_LLM=1 を追加する（既定はオフ）。
+# 判定に使うAPIは ICHIJI_LLM_PROVIDER=gemini（Secrets に GEMINI_API_KEY）か claude（既存の ANTHROPIC_API_KEY）。
+# Antigravity のエージェントが毎日見直す運用なら不要（ichiji/ANTIGRAVITY.md §8）。
 
 on:
   schedule:
@@ -41,15 +43,18 @@ jobs:
           python-version: '3.12'
 
       - name: Test
-        run: python -m unittest ichiji/test_collect.py
+        run: python -m unittest discover -s ichiji -p "test_*.py"
 
       - name: Install SDK (LLM分類を使う場合のみ)
         if: vars.ICHIJI_LLM == '1'
-        run: pip install anthropic
+        run: |
+          if [ "${{ vars.ICHIJI_LLM_PROVIDER }}" = "gemini" ]; then pip install google-genai; else pip install anthropic; fi
 
       - name: Collect
         env:
-          ANTHROPIC_API_KEY: ${{ vars.ICHIJI_LLM == '1' && secrets.ANTHROPIC_API_KEY || '' }}
+          ANTHROPIC_API_KEY: ${{ vars.ICHIJI_LLM == '1' && vars.ICHIJI_LLM_PROVIDER != 'gemini' && secrets.ANTHROPIC_API_KEY || '' }}
+          GEMINI_API_KEY: ${{ vars.ICHIJI_LLM == '1' && vars.ICHIJI_LLM_PROVIDER == 'gemini' && secrets.GEMINI_API_KEY || '' }}
+          ICHIJI_LLM_PROVIDER: ${{ vars.ICHIJI_LLM_PROVIDER }}
         run: |
           ARGS=""
           if [ -n "${{ inputs.category }}" ]; then ARGS="$ARGS --category ${{ inputs.category }}"; fi
