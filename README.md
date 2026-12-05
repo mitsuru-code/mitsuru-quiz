@@ -147,3 +147,4 @@ Xアプリで投稿（共有モーダルからコピー / X起動）
 | `icon-192.png` / `icon-512.png` | ホーム画面アイコン |
 | `mitsuru-ai.html` / `mitsuru-ai-manifest.json` | 「第二の甲斐 充」— メモ・壁打ちができる分身AI（クイズBotとは独立の別PWA。データは端末内のみ）→ [docs/second-mitsuru.md](docs/second-mitsuru.md) |
 | `docs/` | 詳細ガイド（上記） |
+| `ichiji/` | 一次情報コレクター。政府機関・企業発表・適時開示のRSSを毎時集め、政策・新商品・企業情報・統計・安全の5分類で蓄積（クイズBotとは独立）→ [ichiji/README.md](ichiji/README.md) |

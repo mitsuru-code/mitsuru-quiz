@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>一次情報サーチ</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@500;800&family=Noto+Sans+JP:wght@400;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: 静かな業務道具。事実と出典が主役、飾らない
+   IDEA: 薬箱のラベルのように面を区切った「公文書の索引箱」。上が検索、左が記事カード、右が質問窓口
+   PICTURE: 検索欄そのもの。緑の帯いっぱいに大きな入力欄と分類スイッチ
+   COLOUR/TYPE: 白・エメラルド #00a86b・淡いピンク #ffd6e0・黒、夜は #04140d。Schibsted Grotesk 800 + Noto Sans JP
+   LAYOUT: 全幅の緑帯 → 2列（記事一覧 / ピンクの質問面）→ 資料一覧。900px 未満は縦積み */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#04140d);--ink:light-dark(#0b0b0b,#e8f3ee);--mute:light-dark(#555,#9fb5aa);--line:light-dark(#d9d9d9,#1d3a2d);--em:#00a86b;--emk:light-dark(#00a86b,#0c7a50);--pk:light-dark(#ffd6e0,#3a1d26);--card:light-dark(#fff,#0a1f16);--mark:light-dark(#fff1a8,#5a4d00)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Noto Sans JP","Hiragino Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,.num{font-family:"Schibsted Grotesk","Noto Sans JP",sans-serif}
+.band{padding:clamp(20px,3.5vw,48px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+header{background:var(--emk);color:#fff}
+header h1{font-size:clamp(28px,4vw,44px);line-height:1.05;margin:0 0 4px;font-weight:800;text-wrap:balance}
+header p{margin:0 0 18px;opacity:.92;font-size:15px}
+.q{display:flex;gap:8px;flex-wrap:wrap}
+.q input{flex:1 1 320px;font:inherit;font-size:20px;padding:14px 16px;border:0;border-radius:4px;background:#fff;color:#0b0b0b}
+.q button,.btn{font:inherit;font-weight:700;min-height:48px;padding:0 20px;border-radius:4px;border:2px solid #0b0b0b;background:#0b0b0b;color:#fff;cursor:pointer}
+.btn.ghost{background:transparent;color:var(--ink);border-color:var(--ink)}
+button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,a:focus-visible{outline:3px solid #ffd6e0;outline-offset:2px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px;align-items:center}
+.chip{font:inherit;font-size:14px;min-height:40px;padding:0 14px;border-radius:999px;border:1.5px solid rgba(255,255,255,.75);background:transparent;color:#fff;cursor:pointer}
+.chip[aria-pressed=true]{background:#fff;color:#0b0b0b;border-color:#fff;font-weight:700}
+.chips select{font:inherit;font-size:14px;min-height:40px;border-radius:999px;padding:0 12px;border:1.5px solid rgba(255,255,255,.75);background:transparent;color:#fff}
+.chips select option{color:#0b0b0b}
+.status{font-size:13px;margin-top:12px;opacity:.95}
+.grid{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:28px;align-items:start}
+@media(max-width:900px){.grid{grid-template-columns:minmax(0,1fr)}}
+h2{font-size:22px;margin:0 0 10px;font-weight:800}
+.meta{color:var(--mute);font-size:13px}
+.list{list-style:none;margin:0;padding:0;border-top:2px solid var(--ink)}
+.list li{padding:12px 0;border-bottom:1px solid var(--line)}
+.list a{color:var(--ink);text-decoration:none;font-weight:700}
+.list a:hover{text-decoration:underline}
+.tag{display:inline-block;font-size:12px;padding:1px 8px;border:1px solid var(--ink);border-radius:3px;margin-right:6px;white-space:nowrap}
+.star{color:#c8102e;font-weight:700;margin-right:4px}
+mark{background:var(--mark);color:inherit;padding:0 1px}
+.snip{font-size:14px;color:var(--mute);margin:4px 0 0;overflow-wrap:anywhere}
+.ask{background:var(--pk);padding:20px;border-radius:4px}
+.ask textarea{width:100%;font:inherit;font-size:16px;min-height:96px;padding:12px;border:2px solid var(--ink);border-radius:4px;background:var(--card);color:var(--ink);resize:vertical}
+.sugs{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 12px}
+.sug{font:inherit;font-size:13px;min-height:36px;padding:0 12px;border-radius:999px;border:1px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer}
+.ans{background:var(--card);border-radius:4px;padding:16px;margin-top:14px;overflow-wrap:anywhere}
+.ans h3{font-size:17px;margin:12px 0 4px}.ans ul{padding-left:1.2em;margin:4px 0}
+.cite{font-size:12px;font-weight:700;color:var(--em);text-decoration:none;vertical-align:super;margin:0 1px}
+.refs{font-size:13px;margin-top:10px;padding-top:8px;border-top:1px solid var(--line)}
+.refs a{color:var(--ink)}
+.empty{padding:22px;border:1.5px dashed var(--line);border-radius:4px;color:var(--mute)}
+.src{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:8px}
+.src label{display:flex;gap:8px;align-items:flex-start;padding:10px;border:1px solid var(--line);border-radius:4px;font-size:14px;cursor:pointer}
+.src input{width:20px;height:20px;flex:none;margin-top:2px}
+.more{margin-top:12px}
+.note{font-size:13px;color:var(--mute);margin-top:8px}
+@media (prefers-reduced-motion:no-preference){.list li{animation:in .25s ease both}@keyframes in{from{opacity:0;transform:translateY(4px)}}}
+</style>
+</head>
+<body>
+<header class="band"><div class="wrap">
+  <h1>一次情報サーチ</h1>
+  <p>Google ドライブ「一次情報コレクター（ichiji）」の記事データベースと資料を検索し、出典付きで答えます。</p>
+  <form class="q" id="qf">
+    <input id="q" type="search" placeholder="例: 食品表示 改正　／　自主回収 -医薬品" aria-label="検索語" autocomplete="off">
+    <button type="submit">検索</button>
+  </form>
+  <div class="chips" id="cats" role="group" aria-label="分類"></div>
+  <div class="chips">
+    <button type="button" class="chip" id="imp" aria-pressed="false">⭐重要だけ</button>
+    <select id="days" aria-label="期間"><option value="7">7日以内</option><option value="30" selected>30日以内</option><option value="90">90日以内</option><option value="0">全期間</option></select>
+    <select id="srcsel" aria-label="発表元"><option value="">発表元: すべて</option></select>
+  </div>
+  <div class="status" id="status" aria-live="polite">読み込み中…</div>
+</div></header>
+
+<main class="band"><div class="wrap grid">
+  <section aria-labelledby="h-res">
+    <h2 id="h-res">記事</h2>
+    <div class="meta" id="count"></div>
+    <ul class="list" id="res"></ul>
+    <button type="button" class="btn ghost more" id="more" hidden>さらに表示</button>
+    <div id="docbox" hidden>
+      <h2 style="margin-top:28px">資料の該当箇所</h2>
+      <ul class="list" id="docs"></ul>
+    </div>
+  </section>
+  <section class="ask" aria-labelledby="h-ask">
+    <h2 id="h-ask">質問する</h2>
+    <div class="meta">集めた記事と下でチェックした資料だけを根拠に、Claude が出典番号付きで答えます。出典の無い文は表示しません。</div>
+    <div class="sugs" id="sugs"></div>
+    <textarea id="qa" placeholder="例: 最近の食品表示に関する法令の動きをまとめて"></textarea>
+    <div style="display:flex;gap:8px;margin-top:8px;flex-wrap:wrap">
+      <button type="button" class="btn" id="go">聞く</button>
+      <button type="button" class="btn ghost" id="stop" hidden>止める</button>
+      <button type="button" class="btn ghost" id="copy" hidden>回答をコピー</button>
+    </div>
+    <div class="ans" id="ans" hidden></div>
+    <div class="note" id="anote"></div>
+  </section>
+</div></main>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+  <h2>資料（質問の根拠に使うもの）</h2>
+  <div class="meta" style="margin-bottom:10px">ドライブのフォルダ内のファイルです。チェックを外すと質問の根拠から外れます。</div>
+  <div class="src" id="srcs"><div class="empty">ドライブに接続すると一覧が出ます。</div></div>
+</div></section>
+
+<script>
+{
+const CATS={policy:'政策・法令',product:'新商品・サービス',corporate:'企業情報',stats:'統計・経済指標',safety:'安全・リスク'};
+const ROOT_TITLE='一次情報コレクター（ichiji）', SERVER='Google Drive', PAGE=60;
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const safeUrl=u=>/^https:\/\//.test(u||'')?u:'';
+const ymd=back=>{const t=new Date();t.setDate(t.getDate()-back);return `${t.getFullYear()}-${String(t.getMonth()+1).padStart(2,'0')}-${String(t.getDate()).padStart(2,'0')}`};
+const qq=s=>String(s).replace(/\\/g,'\\\\').replace(/'/g,"\\'");
+let mcp=null,sample=null,ROOT='',DB=[],DOCS=[],shown=PAGE,abort=null,cat='',lastAnswer='';
+const pref=(()=>{try{return JSON.parse(localStorage.getItem('ichiji-search')||'{}')}catch{return{}}})();
+const savePref=()=>{try{localStorage.setItem('ichiji-search',JSON.stringify({cat,imp:$('imp').getAttribute('aria-pressed'),days:$('days').value,off:DOCS.filter(d=>!d.on).map(d=>d.id)}))}catch{}};
+
+$('cats').innerHTML=[['','すべて'],...Object.entries(CATS)].map(([k,v])=>`<button type="button" class="chip" data-c="${k}" aria-pressed="false">${v}</button>`).join('');
+const SUG=['今週の⭐重要をまとめて','食品表示・アレルゲンに関する最近の動きは？','最近のリコール・自主回収は？','業績予想の修正をまとめて'];
+$('sugs').innerHTML=SUG.map(s=>`<button type="button" class="sug">${esc(s)}</button>`).join('');
+
+function status(t){$('status').textContent=t}
+function errText(e){
+  const c=e&&e.code||'';
+  if(c==='server_not_connected')return 'Google Drive コネクタが未接続です。claude.ai の「設定 → コネクタ」で Google Drive を接続してください。';
+  if(c==='not_granted')return 'このページに Google Drive の利用が許可されていません。表示された許可を承認してください。';
+  if(c==='rate_limited')return '混み合っています。少し待ってからもう一度お試しください。';
+  return '読み込みに失敗しました（'+(e&&e.message||c||'不明')+'）。';
+}
+async function drive(tool,input){
+  const r=await mcp.callTool(SERVER,tool,input);
+  let p=r&&r.payload!==undefined?r.payload:r;
+  if(typeof p==='string'){try{p=JSON.parse(p)}catch{}}
+  return p||{};
+}
+// コネクタは本文を Markdown として返し、記号の前に \ が付くことがある。JSON の \" と \\ は残す
+const unmd=s=>s.replace(/\s+$/,'').replace(/\\([!#$%&'()*+,\-./:;<=>?@[\]^_`{|}~])/g,'$1');
+function parseDb(text,file){
+  let ok=0,bad=0;
+  for(const raw of String(text||'').split(/\r?\n/)){
+    const line=raw.trim(); if(!line)continue;
+    let r=null; for(const s of [line,unmd(line)]){try{r=JSON.parse(s);break}catch{}}
+    if(!r||!r.title){bad++;continue}
+    DB.push({n:DB.length+1,d:(r.published||'').slice(0,10),c:r.category||'',i:!!r.important,s:r.source||'',t:r.title,u:r.link||'',k:(r.matched_keywords||[]).join(' '),why:(r.important_reasons||[]).join('・'),f:file});
+    ok++;
+  }
+  return {ok,bad};
+}
+async function load(){
+  status('ドライブを読み込み中…');
+  const root=await drive('search_files',{query:`title = '${qq(ROOT_TITLE)}' and mimeType = 'application/vnd.google-apps.folder' and trashed = false`,pageSize:5,excludeContentSnippets:true});
+  ROOT=(root.files||[])[0]?.id||'';
+  if(!ROOT){status(`ドライブに「${ROOT_TITLE}」フォルダが見つかりません。`);return}
+  const list=await drive('search_files',{query:`'${ROOT}' in ancestors and trashed = false and mimeType != 'application/vnd.google-apps.folder'`,pageSize:100,excludeContentSnippets:true,orderBy:'modifiedTime desc'});
+  const off=new Set(pref.off||[]);
+  DOCS=(list.files||[]).map(f=>({id:f.id,title:f.title||'',url:f.viewUrl||'',mod:(f.modifiedTime||'').slice(0,10),db:/^一次情報DB-/.test(f.title||''),on:!off.has(f.id)}));
+  renderDocs();
+  DB=[];let bad=0,latest='';
+  const dbs=DOCS.filter(d=>d.db);
+  for(const [i,d] of dbs.entries()){
+    status(`記事データベースを読み込み中… ${i+1}/${dbs.length}`);
+    try{const p=await drive('read_file_content',{fileId:d.id});const r=parseDb(p.fileContent??p.content??'',d);bad+=r.bad;if(d.mod>latest)latest=d.mod}
+    catch(e){bad++}
+  }
+  const srcs=[...new Set(DB.map(x=>x.s))].sort();
+  $('srcsel').innerHTML='<option value="">発表元: すべて</option>'+srcs.map(s=>`<option>${esc(s)}</option>`).join('');
+  status(DB.length?`記事 ${DB.length.toLocaleString()} 件・資料 ${DOCS.length-dbs.length} 件を読み込みました（データ更新 ${latest||'不明'}${bad?`、読めなかった行 ${bad}`:''}）`:`資料 ${DOCS.length} 件を読み込みました。記事データベースはまだありません。`);
+  render();
+}
+function filtered(){
+  const q=$('q').value.trim(), terms=q.split(/[\s　]+/).filter(Boolean);
+  const inc=terms.filter(t=>!t.startsWith('-')).map(t=>t.toLowerCase()), exc=terms.filter(t=>t.startsWith('-')&&t.length>1).map(t=>t.slice(1).toLowerCase());
+  const days=+$('days').value, imp=$('imp').getAttribute('aria-pressed')==='true', src=$('srcsel').value;
+  const since=days?ymd(days):'';
+  return {inc,rows:DB.filter(x=>{
+    if(cat&&x.c!==cat)return false; if(imp&&!x.i)return false; if(src&&x.s!==src)return false; if(since&&x.d&&x.d<since)return false;
+    const hay=(x.t+' '+x.s+' '+x.k).toLowerCase();
+    return inc.every(w=>hay.includes(w))&&!exc.some(w=>hay.includes(w));
+  }).sort((a,b)=>b.d.localeCompare(a.d))};
+}
+function hl(s,inc){
+  let h=esc(s); for(const w of inc){const e=esc(w).replace(/[.*+?^${}()|[\]\\]/g,'\\$&'); if(e)h=h.replace(new RegExp(e,'gi'),m=>`<mark>${m}</mark>`)}
+  return h;
+}
+function render(){
+  for(const b of $('cats').children)b.setAttribute('aria-pressed',String(b.dataset.c===cat));
+  if(!DB.length){$('count').textContent='';$('res').innerHTML=`<li class="empty">記事データベース（連携/データベース/一次情報DB-分類.txt）はまだありません。Antigravity の定期実行で、環境変数 ICHIJI_DRIVE_DIR を設定した状態で収集すると作られます。資料の検索と質問は今も使えます。</li>`;$('more').hidden=true;return}
+  const {inc,rows}=filtered();
+  $('count').textContent=`${rows.length.toLocaleString()} 件（新しい順）`;
+  $('res').innerHTML=rows.slice(0,shown).map(x=>{const u=safeUrl(x.u);const t=hl(x.t,inc);return `<li><div class="meta"><span class="tag">${esc(CATS[x.c]||x.c)}</span>${esc(x.d)}・${esc(x.s)}</div><div>${x.i?`<span class="star" title="${esc(x.why)}">⭐</span>`:''}${u?`<a href="${esc(u)}" target="_blank" rel="noopener">${t}</a>`:t}</div></li>`}).join('')||'<li class="empty">条件に合う記事はありません。期間や分類を広げてください。</li>';
+  $('more').hidden=rows.length<=shown;
+}
+async function searchDocs(q,limit=8){
+  const on=DOCS.filter(d=>d.on&&!d.db); if(!ROOT||!q||!on.length)return [];
+  const words=q.split(/[\s　]+/).filter(w=>w&&!w.startsWith('-')).slice(0,4);
+  if(!words.length)return [];
+  const p=await drive('search_files',{query:`'${ROOT}' in ancestors and trashed = false and `+words.map(w=>`fullText contains '${qq(w)}'`).join(' and '),pageSize:limit,snippetVerbosity:'BRIEF'});
+  const ok=new Set(on.map(d=>d.id));
+  return (p.files||[]).filter(f=>ok.has(f.id)).map(f=>({id:f.id,title:f.title||'',url:f.viewUrl||'',snip:String(f.contentSnippet||'').replace(/\s+/g,' ').slice(0,240)}));
+}
+async function runSearch(){
+  shown=PAGE;render();
+  const q=$('q').value.trim(); if(!mcp||!q){$('docbox').hidden=true;return}
+  try{const hits=await searchDocs(q);$('docbox').hidden=!hits.length;
+    $('docs').innerHTML=hits.map(h=>{const u=safeUrl(h.url);return `<li>${u?`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(h.title)}</a>`:esc(h.title)}<p class="snip">${esc(unmd(h.snip))}</p></li>`}).join('')}
+  catch(e){status(errText(e))}
+}
+function renderDocs(){
+  $('srcs').innerHTML=DOCS.length?DOCS.map((d,i)=>`<label><input type="checkbox" data-i="${i}" ${d.on?'checked':''}><span>${esc(d.title)}<br><span class="meta">${d.db?'記事データベース':'資料'}・更新 ${esc(d.mod)}</span></span></label>`).join(''):'<div class="empty">フォルダにファイルがありません。</div>';
+}
+// ---- 質問（NotebookLM 方式: 根拠の中だけで答え、文ごとに出典を付ける）
+let REFS={},sseq=0;
+const TOOLS=[
+ {name:'search_items',description:'収集した一次情報の記事データベースを検索する。見出し・発表元・キーワードに語を含む記事を新しい順に最大25件返す。各記事の ref（D番号）を出典として引用する。',
+  inputSchema:{type:'object',properties:{words:{type:'array',items:{type:'string'},description:'どれかを含む記事を探す語（日本語の短い語）。空なら最新の記事'},category:{type:'string',enum:['','policy','product','corporate','stats','safety']},days:{type:'integer',description:'何日以内か。0は全期間'},important_only:{type:'boolean'}}},
+  execute:({words=[],category='',days=0,important_only=false}={})=>{
+    const ws=(words||[]).map(w=>String(w).toLowerCase()).filter(Boolean);
+    const since=days?ymd(days):'';
+    const rows=DB.filter(x=>(!category||x.c===category)&&(!important_only||x.i)&&(!since||!x.d||x.d>=since)).map(x=>({x,h:ws.length?ws.filter(w=>(x.t+' '+x.s+' '+x.k).toLowerCase().includes(w)).length:1})).filter(r=>r.h>0).sort((a,b)=>b.h-a.h||b.x.d.localeCompare(a.x.d)).slice(0,25);
+    return rows.map(({x})=>{const ref='D'+x.n;REFS[ref]={title:x.t,url:x.u,meta:`${x.d}・${x.s}`};return {ref,date:x.d,category:CATS[x.c]||x.c,source:x.s,title:x.t,important:x.i}});
+  }},
+ {name:'search_docs',description:'ドライブの資料（仕様書・手順書・ダイジェスト等）を全文検索し、該当箇所の抜粋を返す。各資料の ref（S番号）を出典として引用する。',
+  inputSchema:{type:'object',properties:{query:{type:'string',description:'検索語（空白区切り、最大4語）'}},required:['query']},
+  execute:async({query})=>{const hits=await searchDocs(String(query||''),6);return hits.map(h=>{const ref='S'+(++sseq);REFS[ref]={title:h.title,url:h.url,meta:'資料',id:h.id};return {ref,title:h.title,excerpt:unmd(h.snip)}})}},
+ {name:'read_doc',description:'search_docs で見つけた資料の本文を読む（先頭12000字まで）。',
+  inputSchema:{type:'object',properties:{ref:{type:'string'}},required:['ref']},
+  execute:async({ref})=>{const r=REFS[ref];if(!r||!r.id)throw new Error('先に search_docs で ref を得てください');const p=await drive('read_file_content',{fileId:r.id});return {ref,text:unmd(String(p.fileContent??p.content??'')).slice(0,12000)}}}
+];
+function prompt(q){
+  const today=ymd(0);
+  return `あなたは一次情報の調査係です。今日は ${today}（日本時間）。
+次の質問に、道具（search_items, search_docs, read_doc）で得た内容だけを根拠に日本語で答えてください。
+- 最初に結論を1〜2文、続けて要点を箇条書き（「- 」）。前置きは不要
+- すべての文の句点の前に出典を [D12] や [S3] の形で付ける（道具が返した ref だけを使う）。出典を付けられない文は書かない
+- 根拠が見つからなければ「収集範囲には見当たりません。」とだけ書く。一般知識や推測で補わない
+- 日付・数値・固有名詞は根拠の表記のまま写す
+- スーパー事業とコンビニ事業の話題は混ぜない
+
+質問: ${q}`;
+}
+function keepCited(text){
+  let removed=0;const out=[];
+  for(const line of text.split('\n')){
+    const s=line.trim();
+    if(!s||/^#{1,4}\s/.test(s)){out.push(line);continue}
+    const parts=[];for(const p of s.match(/[^。！？]+[。！？]?/g)||[s]){if(/^\s*(\[[DS]\d+\]\s*)+$/.test(p)&&parts.length)parts[parts.length-1]+=p;else parts.push(p)}
+    const kept=parts.filter(p=>{if(!p.trim()||/\[[DS]\d+\]/.test(p)||/見当たりません/.test(p)||/^[-・]?\s*\S{1,14}[:：]$/.test(p.trim()))return true;removed++;return false});
+    if(kept.length)out.push(kept.join(''));
+  }
+  return {text:out.join('\n'),removed};
+}
+function renderAnswer(text){
+  const used=[];
+  const inline=s=>esc(s).replace(/\*\*(.+?)\*\*/g,'<strong>$1</strong>').replace(/\[([DS]\d+)\]/g,(m,r)=>{const x=REFS[r];if(!x)return '';if(!used.includes(r))used.push(r);const u=safeUrl(x.url);return u?`<a class="cite" href="${esc(u)}" target="_blank" rel="noopener" title="${esc(x.title)}">${r}</a>`:`<span class="cite">${r}</span>`});
+  let html='',inList=false;
+  for(const line of text.split('\n')){
+    const s=line.trim(); const li=/^[-・*]\s+/.test(s);
+    if(li&&!inList){html+='<ul>';inList=true} if(!li&&inList){html+='</ul>';inList=false}
+    if(!s)continue;
+    if(/^#{1,4}\s/.test(s))html+=`<h3>${inline(s.replace(/^#+\s*/,''))}</h3>`;
+    else if(li)html+=`<li>${inline(s.replace(/^[-・*]\s+/,''))}</li>`;
+    else html+=`<p>${inline(s)}</p>`;
+  }
+  if(inList)html+='</ul>';
+  if(used.length)html+='<div class="refs"><strong>出典</strong><br>'+used.map(r=>{const x=REFS[r],u=safeUrl(x.url);return `${r}: ${u?`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(x.title)}</a>`:esc(x.title)}（${esc(x.meta)}）`}).join('<br>')+'</div>';
+  $('ans').innerHTML=html;
+}
+async function ask(){
+  const q=$('qa').value.trim(); if(!q||!sample)return;
+  if(abort)abort.abort(); abort=new AbortController(); REFS={};sseq=0;
+  $('ans').hidden=false;$('ans').textContent='調べています…';$('anote').textContent='';$('stop').hidden=false;$('copy').hidden=true;$('go').disabled=true;
+  try{
+    const r=await sample(prompt(q),{tools:TOOLS,signal:abort.signal,cache:false,onText:({text})=>{$('ans').textContent=text||'調べています…'}});
+    const k=keepCited(r.text||'');lastAnswer=k.text;renderAnswer(k.text);
+    $('anote').textContent=`検査: 出典の無い文 ${k.removed} 件を削除${r.truncated?'・回答が途中で切れています':''}。出典リンクで原文を確認してください。`;
+    $('copy').hidden=false;
+  }catch(e){
+    if(e&&e.name==='AbortError'){$('anote').textContent='止めました。'}
+    else if(e&&e.code==='not_granted'){$('ans').textContent='このページから Claude に質問する許可がありません。';}
+    else{$('ans').textContent=e&&e.code==='rate_limited'?'混み合っています。少し待ってからもう一度お試しください。':'回答できませんでした（'+(e&&e.message||'不明')+'）。'}
+  }finally{$('stop').hidden=true;$('go').disabled=false;abort=null}
+}
+
+$('qf').addEventListener('submit',e=>{e.preventDefault();runSearch()});
+$('q').addEventListener('input',()=>{shown=PAGE;render()});
+$('cats').addEventListener('click',e=>{const b=e.target.closest('[data-c]');if(!b)return;cat=b.dataset.c;shown=PAGE;render();savePref()});
+$('imp').addEventListener('click',()=>{const b=$('imp');b.setAttribute('aria-pressed',String(b.getAttribute('aria-pressed')!=='true'));shown=PAGE;render();savePref()});
+$('days').addEventListener('change',()=>{shown=PAGE;render();savePref()});
+$('srcsel').addEventListener('change',()=>{shown=PAGE;render()});
+$('more').addEventListener('click',()=>{shown+=PAGE;render()});
+$('srcs').addEventListener('change',e=>{const i=e.target.dataset.i;if(i!==undefined){DOCS[+i].on=e.target.checked;savePref()}});
+$('sugs').addEventListener('click',e=>{const b=e.target.closest('.sug');if(b){$('qa').value=b.textContent;ask()}});
+$('go').addEventListener('click',ask);
+$('qa').addEventListener('keydown',e=>{if(e.key==='Enter'&&(e.metaKey||e.ctrlKey))ask()});
+$('stop').addEventListener('click',()=>abort&&abort.abort());
+$('copy').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(lastAnswer.replace(/\[([DS]\d+)\]/g,(m,r)=>REFS[r]&&safeUrl(REFS[r].url)?`[${r}](${REFS[r].url})`:m));$('anote').textContent='回答をコピーしました（出典リンク付き）。'}catch{$('anote').textContent='コピーできませんでした。'}});
+
+cat=pref.cat||'';if(pref.imp==='true')$('imp').setAttribute('aria-pressed','true');if(pref.days)$('days').value=pref.days;
+render();
+(async()=>{
+  if(!window.claude||!claude.use){status('このページは claude.ai で開くと Google ドライブに接続できます。');return}
+  [mcp,sample]=await Promise.all([claude.use('mcp'),claude.use('sample')]);
+  if(!sample){$('go').disabled=true;$('anote').textContent='この表示では Claude への質問が使えません。'}
+  if(!mcp){status('Google ドライブに接続できません。claude.ai でこのページを開き、Google Drive コネクタの利用を許可してください。');return}
+  try{await load()}catch(e){status(errText(e))}
+})();
+}
+</script>
+</body>
+</html>
