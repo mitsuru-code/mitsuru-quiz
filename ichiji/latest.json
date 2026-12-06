@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-06T12:32:00+09:00",
+  "fetched_at": "2026-12-06T19:51:23+09:00",
   "sources": {
     "jftc": {
       "name": "公正取引委員会",
@@ -101,14 +101,14 @@
       "name": "PR TIMES",
       "ok": true,
       "fetched": 60,
-      "new": 8,
-      "skipped": 29
+      "new": 30,
+      "skipped": 30
     },
     "stat": {
       "name": "総務省統計局",
       "ok": true,
       "fetched": 15,
-      "new": 13,
+      "new": 0,
       "skipped": 0
     },
     "fsc": {
@@ -127,56 +127,488 @@
     }
   },
   "new_counts": {
-    "policy": 2,
-    "product": 1,
-    "corporate": 5,
-    "stats": 13,
+    "policy": 3,
+    "product": 7,
+    "corporate": 20,
+    "stats": 0,
     "safety": 0
   },
   "new_items": [
     {
-      "id": "prtimes-9c74644da68bee6a",
-      "title": "日本ものづくり事業承継基金 1 号ファンドによるエイチアップ(株)との資本業務提携について【ファンド第４号案件】",
-      "link": "https://prtimes.jp/main/html/rd/p/000000162.000033982.html",
-      "published": "2026-12-06T12:10:02+09:00",
-      "summary": "[セレンディップ・ホールディングス株式会社] セレンディップ・ホールディングス株式会社（本社：愛知県名古屋市中区、代表取締役社長兼CEO 竹内 在 以下、当社）の連結子会社であるセレンディップ・フィナンシャルサービス株式会社（本社：愛知県名古屋市中...",
+      "id": "prtimes-b7559d6141405d0c",
+      "title": "SkyDrive、米国フロリダ州マイアミでの観光フライト事業に向け、現地ヘリコプター運航事業者3社と基本合意書(LOI)を締結",
+      "link": "https://prtimes.jp/main/html/rd/p/000000269.000038857.html",
+      "published": "2026-12-06T19:40:02+09:00",
+      "summary": "[株式会社SkyDrive] コンパクトな「空飛ぶクルマ」（※1）の開発・製造・販売を行う株式会社SkyDrive（本社：愛知県豊田市、代表取締役CEO 福澤知浩、以下「SkyDrive」）は、米国フロリダ州マイアミ地域のヘリコプター運航事業者で...",
       "source": "PR TIMES",
       "source_kind": "企業発表",
       "category": "corporate",
       "matched_keywords": [
-        "子会社",
-        "資本業務提携",
-        "業務提携",
         "代表取締役"
       ],
       "important": false,
       "important_reasons": [],
       "decided_by": "rule",
-      "collected_at": "2026-12-06T12:32:00+09:00"
+      "collected_at": "2026-12-06T19:51:23+09:00"
     },
     {
-      "id": "prtimes-643b044443ca6fe8",
-      "title": "【アーカイブ公開】「下水道管路の管理における自治体意識調査報告会」を開催 ― 延命保全の必要性を感じる自治体は85.3%、予算を確保できているのは9.8%",
-      "link": "https://prtimes.jp/main/html/rd/p/000000427.000132312.html",
-      "published": "2026-12-06T12:10:02+09:00",
-      "summary": "[一般社団法人自治体DX推進協議会] 一般社団法人自治体DX推進協議会（所在地：東京都港区、以下「GDX」）は、2026年11月25日（水）、無臭元工業株式会社の協力のもと、「下水道管路の管理における自治体意識調査報告会 ～老朽化が進む下水道管路、...",
+      "id": "prtimes-49a90cfe77602957",
+      "title": "オルタナティブ投資プラットフォーム「オルタナバンク」、『【毎月分配】年末大感謝ファンドpart13 ID1225』を公開",
+      "link": "https://prtimes.jp/main/html/rd/p/000000977.000013809.html",
+      "published": "2026-12-06T19:40:02+09:00",
+      "summary": "[SAMURAI証券株式会社] 個人投資家の皆様にさまざまな投資機会を提供するオルタナティブ投資プラットフォーム「オルタナバンク」を運営するSAMURAI 証券株式会社（本社：東京都港区、代表取締役社長：山口 慶一）は、新商品『【毎月分配...",
       "source": "PR TIMES",
       "source_kind": "企業発表",
-      "category": "policy",
+      "category": "product",
       "matched_keywords": [
-        "予算"
+        "新商品"
       ],
       "important": false,
       "important_reasons": [],
       "decided_by": "rule",
-      "collected_at": "2026-12-06T12:32:00+09:00"
+      "collected_at": "2026-12-06T19:51:23+09:00"
     },
     {
-      "id": "prtimes-bbe08a04f4bc0981",
-      "title": "Librus株式会社、インサイトレポート「SCS評価制度とISMS・ISO27001の違いとは？既存認証を活かす方法」を公開",
-      "link": "https://prtimes.jp/main/html/rd/p/000000102.000053960.html",
-      "published": "2026-12-06T12:10:02+09:00",
-      "summary": "[Librus株式会社] Librus株式会社（本社：東京都港区、代表取締役：鎌田光一郎、以下「当社」）は、企業経営者や経営戦略/管理に携わるご担当者様に向けて、インサイトレポート『SCS評価制度とISMS・ISO27001の違いとは？既存認証...",
+      "id": "prtimes-1ad86ad7921715bb",
+      "title": "オルタナティブ投資プラットフォーム「オルタナバンク」、『【毎月分配】年末大感謝ファンドpart12 ID1224』を公開",
+      "link": "https://prtimes.jp/main/html/rd/p/000000976.000013809.html",
+      "published": "2026-12-06T19:40:02+09:00",
+      "summary": "[SAMURAI証券株式会社] 個人投資家の皆様にさまざまな投資機会を提供するオルタナティブ投資プラットフォーム「オルタナバンク」を運営するSAMURAI 証券株式会社（本社：東京都港区、代表取締役社長：山口 慶一）は、新商品『【毎月分配...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "新商品"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-06T19:51:23+09:00"
+    },
+    {
+      "id": "prtimes-5c29871dcc23fc09",
+      "title": "【男女260人調査】趣味で出会いはある？50%が異性と出会えた経験あり、きっかけになりやすいと思う趣味は「グルメ・お酒」42%",
+      "link": "https://prtimes.jp/main/html/rd/p/000000068.000044869.html",
+      "published": "2026-12-06T19:40:02+09:00",
+      "summary": "[株式会社ワクワクコミュニケーションズ] 国内最大級のマッチングサービス「ワクワクメール」（https://550909.com(https://550909.com/prtimes)/ 運営：株式会社ワクワクコミュニケーションズ｜本社：東京都港区｜代表取締役社長：大林 正広）は、マッチ...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-06T19:51:23+09:00"
+    },
+    {
+      "id": "prtimes-9d933811a8f912a7",
+      "title": "【新商品】一旗プロデュース「動き出す浮世絵展 GIFU」で歌川国芳「金魚づくし」のクリアファイルを発売。江戸に暮らす金魚のユーモラスな戯画デザイン。浮世絵の世界に没入できるデジタルアートミュージアム。",
+      "link": "https://prtimes.jp/main/html/rd/p/000000539.000046440.html",
+      "published": "2026-12-06T19:40:02+09:00",
+      "summary": "[株式会社一旗 HITOHATA,INC.] 株式会社一旗（代表取締役：東山武明）がプロデュースする「動き出す浮世絵展 GIFU」（2026年11月6日（金）～2027年1月11日（月・祝）まで岐阜市歴史博物館 1階 特別展示室で開催中）のミュージアムショップにて...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "発売",
+        "新商品"
+      ],
+      "important": true,
+      "important_reasons": [
+        "新商品"
+      ],
+      "decided_by": "rule",
+      "collected_at": "2026-12-06T19:51:23+09:00"
+    },
+    {
+      "id": "prtimes-9fc0afae0dfeaa48",
+      "title": "ベーシック、12月17日（火）12時より「AI時代、比較検討層を逃さないのが命！～サイトのCV設計から商談に繋げる方法～」を開催",
+      "link": "https://prtimes.jp/main/html/rd/p/000000745.000006585.html",
+      "published": "2026-12-06T19:40:02+09:00",
+      "summary": "[株式会社ベーシック] BtoBマーケティングのお困りごとをまるっと解決するサービス『ferret（フェレット）』を運営する株式会社ベーシック（本社：東京都千代田区、代表取締役：秋山 勝）は、2026年12月17日（木）12時より、オンライン...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "TOB",
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-06T19:51:23+09:00"
+    },
+    {
+      "id": "prtimes-23e63754e31a5989",
+      "title": "AIインカム・トランシーバーアプリ「LINE WORKSラジャー」、導入企業数3,500社を突破 ― 発話内容を自動翻訳・テキスト表示する「テキスト翻訳」機能を新たに追加",
+      "link": "https://prtimes.jp/main/html/rd/p/000000566.000020202.html",
+      "published": "2026-12-06T19:40:02+09:00",
+      "summary": "[LINE WORKS] オールインワンビジネスチャット「LINE WORKS」や各種AI製品を提供するLINE WORKS株式会社（本社：東京都渋谷区、代表取締役社長：島岡 岳史）は、AIインカム・トランシーバーアプリ「LINE WORKSラジャー」をアッ...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-06T19:51:23+09:00"
+    },
+    {
+      "id": "prtimes-e0b0de782c67b13f",
+      "title": "KDDIアイレット、2026 Geo and Global AWS Partner Award において自動車・製造業界部門のファイナリストに選出",
+      "link": "https://prtimes.jp/main/html/rd/p/000000483.000009999.html",
+      "published": "2026-12-06T19:40:02+09:00",
+      "summary": "[KDDIアイレット株式会社] クラウド・マルチクラウド導入実績と最先端 AI 技術を統合し、AI の社会実装を加速する AI インテグレーターである KDDIアイレット株式会社（本社：東京都港区、代表取締役社長：高木 秀悟、以下 KDDIアイレット...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-06T19:51:23+09:00"
+    },
+    {
+      "id": "prtimes-d73c5b49f123bc0a",
+      "title": "【製造業の生成AI活用に関する現状と展望調査】標準AI普及率は約8割。業務は便利になるも「利益・ROIの底上げ」には至らず",
+      "link": "https://prtimes.jp/main/html/rd/p/000000436.000024407.html",
+      "published": "2026-12-06T19:40:02+09:00",
+      "summary": "[ストックマーク] 国産生成AI基盤の独自開発や生成AIサービスを提供するストックマーク株式会社(本社：東京都港区、代表取締役CEO：林達、以下：ストックマーク)は、製造業に従事し生成AIを業務で活用する役職者および実務者397...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-06T19:51:23+09:00"
+    },
+    {
+      "id": "prtimes-fde512784dcf3825",
+      "title": "スペースデータ、Wi-Fi電波と入退室記録で「記録にない人」を見つける解析機能を開発",
+      "link": "https://prtimes.jp/main/html/rd/p/000000304.000080352.html",
+      "published": "2026-12-06T19:40:02+09:00",
+      "summary": "[株式会社スペースデータ] 株式会社スペースデータ（本社：東京都港区、代表取締役社長：佐藤航陽、以下「スペースデータ」）は、ロボットの現場実装基盤「RobotBrain（ロボットブレイン）」の活用例として、無線LAN（Wi-Fi）の電波の揺ら...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-06T19:51:23+09:00"
+    },
+    {
+      "id": "prtimes-5575f0ad6e30e6c6",
+      "title": "グローバル・ブレイン7号8号F投資事業有限責任組合とKDDI Open Innovation Fund Vを引受先にシリーズAラウンドのファーストクローズにて資金調達を実施",
+      "link": "https://prtimes.jp/main/html/rd/p/000000117.000114769.html",
+      "published": "2026-12-06T19:40:02+09:00",
+      "summary": "[カサナレ株式会社] カサナレ株式会社（本社：東京都渋谷区、代表取締役：安田 喬一、以下「カサナレ」）は、グローバル・ブレイン株式会社（以下「グローバル・ブレイン」）が運営するグローバル・ブレイン7号8号F投資事業有限責...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-06T19:51:23+09:00"
+    },
+    {
+      "id": "prtimes-3122737fa676a074",
+      "title": "元富士フイルム「アスタリフト」EC統括、全社DX推進・元ACRO 「THREE」CDOの一色昭典氏が、ウィンスリーのエグゼクティブ・ディレクターに就任",
+      "link": "https://prtimes.jp/main/html/rd/p/000000045.000024731.html",
+      "published": "2026-12-06T19:40:02+09:00",
+      "summary": "[ウィンスリー] マーケティング＆AI人材のハイクラス転職・採用支援を手がける株式会社ウィンスリー（本社：東京都港区、代表取締役：黒瀬雄一郎）は、2026年12月1日付で、一色昭典（いっしき あきのり）氏をエグゼクティブ・デ...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-06T19:51:23+09:00"
+    },
+    {
+      "id": "prtimes-09de32f3fcd4a4c7",
+      "title": "PFAS分解技術：除去から分解まで広がる水処理・廃棄物処理の可能性",
+      "link": "https://prtimes.jp/main/html/rd/p/000000856.000007141.html",
+      "published": "2026-12-06T19:40:02+09:00",
+      "summary": "[アスタミューゼ株式会社] アスタミューゼ株式会社（本社:東京都千代田区、代表取締役社長 永井歩）は、PFAS除去・分解に関する技術領域において、弊社の所有するイノベーションデータベース（論文・特許・スタートアップ・グラントなどの...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-06T19:51:23+09:00"
+    },
+    {
+      "id": "prtimes-7d4fb851167ae8a7",
+      "title": "テュフ ラインランド ジャパン、国内初のPECB認定ISO/IEC 42001のトレーニングコースを開講",
+      "link": "https://prtimes.jp/main/html/rd/p/000000148.000005788.html",
+      "published": "2026-12-06T19:40:02+09:00",
+      "summary": "[テュフ ラインランド ジャパン株式会社] テュフ ラインランド ジャパン株式会社（本社：神奈川県横浜市、代表取締役社長：岡本 邦裕）は、AIマネジメントシステムの国際規格ISO/IEC 42001に対応した「PECB ISO/IEC 42001 Foundation」および「PECB ISO/I...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-06T19:51:23+09:00"
+    },
+    {
+      "id": "prtimes-a46ff583687c9257",
+      "title": "ResilireとHIPUS がパートナー契約を締結 サプライチェーンリスク管理の運用支援を強化",
+      "link": "https://prtimes.jp/main/html/rd/p/000000106.000044535.html",
+      "published": "2026-12-06T19:40:02+09:00",
+      "summary": "[株式会社Resilire] 株式会社 Resilire（本社：東京都港区、代表取締役 CEO：津田 裕大、以下「Resilire」）と、株式会社 HIPUS（本社：東京都千代田区、代表取締役：浅海 清、以下「HIPUS」）は、サプライチェーンリスク管理クラウ...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-06T19:51:23+09:00"
+    },
+    {
+      "id": "prtimes-1a5ed36061f7160f",
+      "title": "Tinder(R)、友達と一緒により気軽に出会いを楽しめる新機能「グループおでかけモード」を日本で提供開始",
+      "link": "https://prtimes.jp/main/html/rd/p/000000100.000081848.html",
+      "published": "2026-12-06T19:40:02+09:00",
+      "summary": "[Tinder Japan] [画像1: https://prcdn.freetls.fastly.net/release_image/81848/100/81848-100-428fb314086bff71459440f7c330c9ee-1624x1077.png?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "提供開始"
+      ],
+      "important": true,
+      "important_reasons": [
+        "提供開始"
+      ],
+      "decided_by": "rule",
+      "collected_at": "2026-12-06T19:51:23+09:00"
+    },
+    {
+      "id": "prtimes-42408d1d615a3a26",
+      "title": "【当社調べ】Yahoo!ショッピング運営代行の費用、月額1万円台から165万円まで150倍の差 公式マーケットプレイス掲載37サービスを調査、最も多いのは月10万円台",
+      "link": "https://prtimes.jp/main/html/rd/p/000000027.000106836.html",
+      "published": "2026-12-06T19:40:02+09:00",
+      "summary": "[EC-Consulting Japan株式会社] EC-Consulting Japan株式会社（本社：大阪府箕面市、代表取締役社長：松下直人）は、LINEヤフー株式会社の「Yahoo! JAPAN コマースパートナー マーケットプレイス」に掲載されている運営代行のサービス37件の料金...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-06T19:51:23+09:00"
+    },
+    {
+      "id": "prtimes-89ad0193c5194472",
+      "title": "福岡で活躍するキャスター・今村敦子さんが50代が主役のマッチングアプリ「ラス恋」福岡支部長に就任！",
+      "link": "https://prtimes.jp/main/html/rd/p/000000220.000017594.html",
+      "published": "2026-12-06T19:40:02+09:00",
+      "summary": "[アイザック株式会社] 50代が主役のマッチングアプリ「ラス恋」を運営する株式会社ラス恋(アイザックグループ／本社：東京都渋谷区／代表取締役CEO：山口昂星)は、2026年12月3日付で、福岡を拠点に活躍するキャスターの今村敦子さんが...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-06T19:51:23+09:00"
+    },
+    {
+      "id": "prtimes-a62afaca9dda8a47",
+      "title": "【12/4より】「【値引きせずに売上アップ！？】補助金で商談が動く！営業担当者・経営者のための自社商材拡販セミナー」の無料配信を開始します！【助成金なう】",
+      "link": "https://prtimes.jp/main/html/rd/p/000002294.000080271.html",
+      "published": "2026-12-06T19:40:02+09:00",
+      "summary": "[株式会社ナビット] [画像: https://prcdn.freetls.fastly.net/release_image/80271/2294/80271-2294-3cf67c57cad16abc51c3e061beea66e5-1280x720.png?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "policy",
+      "matched_keywords": [
+        "補助金"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-06T19:51:23+09:00"
+    },
+    {
+      "id": "prtimes-eec2142255808ca6",
+      "title": "【導入事例】株式会社サーバーワークス、BoostDraft導入で、少人数法務が契約書の内容検討に集中できる体制を構築",
+      "link": "https://prtimes.jp/main/html/rd/p/000000058.000093627.html",
+      "published": "2026-12-06T19:40:02+09:00",
+      "summary": "[株式会社BoostDraft] 株式会社BoostDraft（本社：東京都千代田区、代表取締役CEO：Sean Yu）は、株式会社サーバーワークス（本社：東京都新宿区、代表取締役社長：大石 良）様に提供した法務向け総合文書エディタ「BoostDraft（ブース...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-06T19:51:23+09:00"
+    },
+    {
+      "id": "prtimes-d6ee690af506dab9",
+      "title": "【男女300人調査】自然な出会いを望む？アプリ以外での出会いを望む人は71%、出会えた方法は「職場・仕事関係」が39%",
+      "link": "https://prtimes.jp/main/html/rd/p/000000069.000044869.html",
+      "published": "2026-12-06T19:40:02+09:00",
+      "summary": "[株式会社ワクワクコミュニケーションズ] 国内最大級の恋愛マッチングサービス「ワクワクメール」（https://550909.com(https://550909.com/prtimes)/ 運営：株式会社ワクワクコミュニケーションズ｜本社：東京都港区｜代表取締役社長：大林 正広）は、20...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-06T19:51:23+09:00"
+    },
+    {
+      "id": "prtimes-76014794d2d1b789",
+      "title": "東京流通センター／「TRC祭り2026」を開催",
+      "link": "https://prtimes.jp/main/html/rd/p/000000067.000091164.html",
+      "published": "2026-12-06T19:10:02+09:00",
+      "summary": "[株式会社東京流通センター] 株式会社東京流通センター（本社：東京都大田区、代表取締役社長：有森鉄治、以下「TRC」）は、創立記念日である2026年11月13日（金）、テナント企業、協力会社をはじめとするステークホルダーを対象とした「TR...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-06T19:51:23+09:00"
+    },
+    {
+      "id": "prtimes-d23eed15d8fef2cd",
+      "title": "シリーズ42万部突破「書いて覚える」英語本、第2弾『100日後に英語がものになる１日１０分 ネイティブ英語書き写し２.』12/16発売",
+      "link": "https://prtimes.jp/main/html/rd/p/000000041.000045477.html",
+      "published": "2026-12-06T19:10:02+09:00",
+      "summary": "[株式会社サンマーク出版] 株式会社サンマーク出版（東京都新宿区、代表取締役社長：黒川精一）は、『100日後に英語がものになる1日10分 ネイティブ英語書き写し２.』（ブレット・リンゼイ著、芝瑞紀訳）を2026年12月16日に発売します。現...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "発売"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-06T19:51:23+09:00"
+    },
+    {
+      "id": "prtimes-3531c83f49e72f4f",
+      "title": "オルタナティブ投資プラットフォーム「オルタナバンク」、『【元利金一括返済】投資デビュー応援・昇ファンドID1220』を公開",
+      "link": "https://prtimes.jp/main/html/rd/p/000000975.000013809.html",
+      "published": "2026-12-06T19:10:02+09:00",
+      "summary": "[SAMURAI証券株式会社] 個人投資家の皆様にさまざまな投資機会を提供するオルタナティブ投資プラットフォーム「オルタナバンク」を運営するSAMURAI 証券株式会社（本社：東京都港区、代表取締役社長：山口 慶一）は、新商品『【元利金一...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "新商品"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-06T19:51:23+09:00"
+    },
+    {
+      "id": "prtimes-b0658b3d4b54db03",
+      "title": "オルタナバンク「年末大感謝祭」第三弾を12月2日より開催！投資額に応じて、最大200万円の現金プレゼント！",
+      "link": "https://prtimes.jp/main/html/rd/p/000000973.000013809.html",
+      "published": "2026-12-06T19:10:02+09:00",
+      "summary": "[SAMURAI証券株式会社] 累計ファンド申込額837億円（※1）を超える実績を持つオルタナティブ投資プラットフォーム「オルタナバンク（ALTERNA BANK）」を運営するSAMURAI証券株式会社（本社：東京都港区、代表取締役社長：山口慶一、以下...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-06T19:51:23+09:00"
+    },
+    {
+      "id": "prtimes-0896088b3e98e82f",
+      "title": "改正公益通報者保護法施行を受け、対面の会話から企業のリスクを早期発見するAI「Realogueコンプライアンス＆リスクマネジメント」を展開開始",
+      "link": "https://prtimes.jp/main/html/rd/p/000000127.000044789.html",
+      "published": "2026-12-06T19:10:02+09:00",
+      "summary": "[株式会社bajji] [画像1: https://prcdn.freetls.fastly.net/release_image/44789/127/44789-127-6bfe2e6512b968b3927cb1c2069cbfdf-2460x1350.png?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "policy",
+      "matched_keywords": [
+        "改正",
+        "施行"
+      ],
+      "important": true,
+      "important_reasons": [
+        "施行"
+      ],
+      "decided_by": "rule",
+      "collected_at": "2026-12-06T19:51:23+09:00"
+    },
+    {
+      "id": "prtimes-5d5129b3a5446201",
+      "title": "サイバーセキュリティ総研、個人事業主・フリーランス向け「ひとり事業のセキュリティきほんガイド」を無料公開",
+      "link": "https://prtimes.jp/main/html/rd/p/000000026.000152742.html",
+      "published": "2026-12-06T19:10:02+09:00",
+      "summary": "[CSRI] 株式会社サイバーセキュリティ総研（本社：福岡県福岡市中央区、代表取締役：山口啓、以下「サイバーセキュリティ総研」）は、個人事業主・フリーランス向けの「ひとり事業のセキュリティきほんガイド」を作成し...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役",
+        "人事"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-06T19:51:23+09:00"
+    },
+    {
+      "id": "prtimes-c01feee1c6700846",
+      "title": "Librus株式会社、インサイトレポート「製造業がSCS評価制度に対応するには？サプライチェーン管理と取引先要求への備え」を公開",
+      "link": "https://prtimes.jp/main/html/rd/p/000000101.000053960.html",
+      "published": "2026-12-06T19:10:02+09:00",
+      "summary": "[Librus株式会社] Librus株式会社（本社：東京都港区、代表取締役：鎌田光一郎、以下「当社」）は、企業経営者や経営戦略/管理に携わるご担当者様に向けて、インサイトレポート『製造業がSCS評価制度に対応するには？サプライチェ...",
       "source": "PR TIMES",
       "source_kind": "企業発表",
       "category": "policy",
@@ -186,322 +618,41 @@
       "important": false,
       "important_reasons": [],
       "decided_by": "rule",
-      "collected_at": "2026-12-06T12:32:00+09:00"
+      "collected_at": "2026-12-06T19:51:23+09:00"
     },
     {
-      "id": "prtimes-dfa32b284edc6388",
-      "title": "クリスマスプレゼント トレンド＆オススメおもちゃご紹介",
-      "link": "https://prtimes.jp/main/html/rd/p/000000928.000005808.html",
-      "published": "2026-12-06T12:10:02+09:00",
-      "summary": "[メガハウス] 株式会社メガハウス （バンダイナムコグループ、代表取締役社長：佐藤明宏／東京都千代田区)の投資番付は、11月30日に発表された『クリスマスに買いたい！贈りたい！おもちゃ2026 （発表：一般社団法人日本玩具...",
+      "id": "prtimes-2c6859b4257b06e9",
+      "title": "FINX JCryptoとASIAN STARが業務提携、日本初・世界初※ 株主優待での暗号資産BNB配布をサポート",
+      "link": "https://prtimes.jp/main/html/rd/p/000000027.000154726.html",
+      "published": "2026-12-06T19:10:02+09:00",
+      "summary": "[FINX JCrypto株式会社] [画像1: https://prcdn.freetls.fastly.net/release_image/154726/27/154726-27-3366bc60cf3ede22144de00de7cd25dd-1200x628.png?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&a..…",
       "source": "PR TIMES",
       "source_kind": "企業発表",
       "category": "corporate",
       "matched_keywords": [
-        "代表取締役"
+        "業務提携"
       ],
       "important": false,
       "important_reasons": [],
       "decided_by": "rule",
-      "collected_at": "2026-12-06T12:32:00+09:00"
+      "collected_at": "2026-12-06T19:51:23+09:00"
     },
     {
-      "id": "prtimes-133771ab690cf325",
-      "title": "【新発売】ふたりで作れる「月アート制作キット」。原宿ポップアップで好評の“月づくり体験”をおうちで。名入れギフトブランド「Warm Luv」が12月4日より販売開始",
-      "link": "https://prtimes.jp/main/html/rd/p/000000025.000167249.html",
-      "published": "2026-12-06T12:10:02+09:00",
-      "summary": "[Ninevation株式会社] [画像1: https://prcdn.freetls.fastly.net/release_image/167249/25/167249-25-256c76b85b09676c2aa31f5634f62345-1226x1283.jpg?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&...",
+      "id": "prtimes-6b8840c5772c4292",
+      "title": "【溜まった雪や積もった雪山を溶かすサービス】電話でもアプリでもいつでも除雪が頼める新サービス『除雪のジョージ』が溜まった雪や積もった雪山を溶かす『融雪サービス』の開始を発表",
+      "link": "https://prtimes.jp/main/html/rd/p/000000007.000189115.html",
+      "published": "2026-12-06T17:15:18+09:00",
+      "summary": "[テラアセンダントAI株式会社] ２０２６年１２月１日より、地域生活インフラ創造事業に参入したばかりのテラアセンダントAI株式会社（北海道札幌市中央区）は、札幌市で溜まった雪や雪山を溶かす『融雪サービス（ゆうせつサービス）』を開始す...",
       "source": "PR TIMES",
       "source_kind": "企業発表",
       "category": "product",
       "matched_keywords": [
-        "新発売",
-        "発売",
-        "販売開始"
-      ],
-      "important": true,
-      "important_reasons": [
-        "新発売",
-        "販売開始"
-      ],
-      "decided_by": "rule",
-      "collected_at": "2026-12-06T12:32:00+09:00"
-    },
-    {
-      "id": "prtimes-ae32acad2c9467b7",
-      "title": "「工務店のおすすめは？」とChatGPT・Geminiに144回質問、最も多く挙がったのはアイフルホーム（言及率27.8%）【2026年11月調査】",
-      "link": "https://prtimes.jp/main/html/rd/p/000000067.000155520.html",
-      "published": "2026-12-06T12:00:00+09:00",
-      "summary": "[株式会社ブランディングワークス] 株式会社ブランディングワークス（本社: 千葉県柏市、代表取締役: 根谷泰順、以下「当社」）は、生成AIが「工務店のおすすめは？」という質問にどの企業の名前を挙げるかを継続的に記録する定点調査を実施し、202...",
-      "source": "PR TIMES",
-      "source_kind": "企業発表",
-      "category": "corporate",
-      "matched_keywords": [
-        "代表取締役"
+        "新サービス"
       ],
       "important": false,
       "important_reasons": [],
       "decided_by": "rule",
-      "collected_at": "2026-12-06T12:32:00+09:00"
-    },
-    {
-      "id": "prtimes-28d56bc6f16f616d",
-      "title": "生成AIに「弁護士事務所のおすすめは？」を144回質問、言及率30%超は2社【2026年11月調査】",
-      "link": "https://prtimes.jp/main/html/rd/p/000000066.000155520.html",
-      "published": "2026-12-06T12:00:00+09:00",
-      "summary": "[株式会社ブランディングワークス] 株式会社ブランディングワークス（本社: 千葉県柏市、代表取締役: 根谷泰順、以下「当社」）は、生成AIが「弁護士事務所のおすすめは？」という質問にどの企業の名前を挙げるかを継続的に記録する定点調査を実施...",
-      "source": "PR TIMES",
-      "source_kind": "企業発表",
-      "category": "corporate",
-      "matched_keywords": [
-        "代表取締役"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-06T12:32:00+09:00"
-    },
-    {
-      "id": "prtimes-a788d2e5accfb8f7",
-      "title": "保護犬・保護猫に加え保護うさぎ支援をスタートコロナ禍後のペット飼育放棄問題、学校うさぎ飼えなくなった問題",
-      "link": "https://prtimes.jp/main/html/rd/p/000000400.000024989.html",
-      "published": "2026-12-06T12:00:00+09:00",
-      "summary": "[株式会社TOYO EVERYDAY HOLDINGS] 「笑顔創造業」が経営理念の株式会社南洋、（埼玉県桶川市/代表取締役、中村秀夫）が運営するリユースショップ「エブリデイゴールドラッシュ（以下、略称GR）」は、12月12日（土）、GR宮原店にて、保護うさぎ譲渡...",
-      "source": "PR TIMES",
-      "source_kind": "企業発表",
-      "category": "corporate",
-      "matched_keywords": [
-        "代表取締役"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-06T12:32:00+09:00"
-    },
-    {
-      "id": "stat-5720cc68cdb79807",
-      "title": "令和7年国勢調査 小地域集計（人口等基本集計に関する集計）結果",
-      "link": "https://www.stat.go.jp/data/kokusei/2025/kekka.html",
-      "published": "2026-12-01T00:00:00+09:00",
-      "summary": "",
-      "source": "総務省統計局",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-06T12:32:00+09:00"
-    },
-    {
-      "id": "stat-682a3d6aa5bd15c7",
-      "title": "労働力調査（基本集計）2026年（令和8年）10月分",
-      "link": "https://www.stat.go.jp/data/roudou/sokuhou/tsuki/index.html",
-      "published": "2026-12-01T00:00:00+09:00",
-      "summary": "",
-      "source": "総務省統計局",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-06T12:32:00+09:00"
-    },
-    {
-      "id": "stat-e4099d6b3f0cdc82",
-      "title": "消費者物価指数（東京都区部－2026年（令和8年）11月分中旬速報値）（2025年基準）",
-      "link": "https://www.stat.go.jp/data/cpi/sokuhou/tsuki/index-t.html",
-      "published": "2026-11-27T00:00:00+09:00",
-      "summary": "",
-      "source": "総務省統計局",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [
-        "指数",
-        "物価",
-        "消費者物価",
-        "速報"
-      ],
-      "important": true,
-      "important_reasons": [
-        "消費者物価指数"
-      ],
-      "decided_by": "rule",
-      "collected_at": "2026-12-06T12:32:00+09:00"
-    },
-    {
-      "id": "stat-42fdc8615b3e9eec",
-      "title": "小売物価統計調査 主要品目の東京都区部小売価格及び全国統一価格品目の価格（2026年11月分）",
-      "link": "https://www.stat.go.jp/data/kouri/doukou/3.html",
-      "published": "2026-11-27T00:00:00+09:00",
-      "summary": "",
-      "source": "総務省統計局",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [
-        "統計",
-        "物価"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-06T12:32:00+09:00"
-    },
-    {
-      "id": "stat-676ef500d0b9460f",
-      "title": "住民基本台帳人口移動報告 2026年（令和8年）10月分",
-      "link": "https://www.stat.go.jp/data/idou/sokuhou/tsuki/index.html",
-      "published": "2026-11-26T00:00:00+09:00",
-      "summary": "",
-      "source": "総務省統計局",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-06T12:32:00+09:00"
-    },
-    {
-      "id": "stat-54360fc7682afc91",
-      "title": "サービス産業動態統計調査（2026年（令和8年）9月分速報、2026年（令和8年）6月分確報）",
-      "link": "https://www.stat.go.jp/data/mbss/kekka.html",
-      "published": "2026-11-24T00:00:00+09:00",
-      "summary": "",
-      "source": "総務省統計局",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [
-        "統計",
-        "速報",
-        "確報"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-06T12:32:00+09:00"
-    },
-    {
-      "id": "stat-386bc9eda4e31761",
-      "title": "第76回日本統計年鑑",
-      "link": "https://www.stat.go.jp/data/nenkan/index1.html",
-      "published": "2026-11-20T00:00:00+09:00",
-      "summary": "",
-      "source": "総務省統計局",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [
-        "統計"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-06T12:32:00+09:00"
-    },
-    {
-      "id": "stat-f4df4c1f947d1cfc",
-      "title": "「統計調査ニュース」（統計局発行の広報紙）令和8年11月号",
-      "link": "https://www.stat.go.jp/info/t-news/index.html",
-      "published": "2026-11-20T00:00:00+09:00",
-      "summary": "",
-      "source": "総務省統計局",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [
-        "統計"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-06T12:32:00+09:00"
-    },
-    {
-      "id": "stat-116c1905c8c67c45",
-      "title": "統計Today No.211 売上高から見えてくる地域産業～ 2025年経済構造実態調査三次集計結果から ～（PDF：588KB）",
-      "link": "https://www.stat.go.jp/info/today/pdf/211.pdf",
-      "published": "2026-11-20T00:00:00+09:00",
-      "summary": "",
-      "source": "総務省統計局",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [
-        "統計"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-06T12:32:00+09:00"
-    },
-    {
-      "id": "stat-f7458fa9eed580a2",
-      "title": "統計Today No.212 サービス産業動態統計調査のこれまでとこれから～サービス産業の変化を、より早く、より的確に捉えるために～（PDF：812KB）",
-      "link": "https://www.stat.go.jp/info/today/pdf/212.pdf",
-      "published": "2026-11-20T00:00:00+09:00",
-      "summary": "",
-      "source": "総務省統計局",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [
-        "統計"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-06T12:32:00+09:00"
-    },
-    {
-      "id": "stat-fbc8f36b0333d6d3",
-      "title": "消費者物価指数（全国－2026年（令和8年）10月分）（2025年基準）",
-      "link": "https://www.stat.go.jp/data/cpi/sokuhou/tsuki/index-z.html",
-      "published": "2026-11-20T00:00:00+09:00",
-      "summary": "",
-      "source": "総務省統計局",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [
-        "指数",
-        "物価",
-        "消費者物価"
-      ],
-      "important": true,
-      "important_reasons": [
-        "消費者物価指数"
-      ],
-      "decided_by": "rule",
-      "collected_at": "2026-12-06T12:32:00+09:00"
-    },
-    {
-      "id": "stat-71fb0dd8175c36b0",
-      "title": "労働力調査（詳細集計）2026年（令和8年）7～9月期平均",
-      "link": "https://www.stat.go.jp/data/roudou/2.html",
-      "published": "2026-11-10T00:00:00+09:00",
-      "summary": "",
-      "source": "総務省統計局",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-06T12:32:00+09:00"
-    },
-    {
-      "id": "stat-10c1fdb7d2aa5689",
-      "title": "データサイエンス・オンライン講座 「“わかる・使える”統計解析プログラミング」の受講者募集開始 ―令和9年1月12日新規開講―（PDF:725KB）",
-      "link": "https://www.stat.go.jp/info/guide/public/houdou/pdf/ho261110.pdf",
-      "published": "2026-11-10T00:00:00+09:00",
-      "summary": "",
-      "source": "総務省統計局",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [
-        "統計"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-06T12:32:00+09:00"
+      "collected_at": "2026-12-06T19:51:23+09:00"
     }
   ]
 }
