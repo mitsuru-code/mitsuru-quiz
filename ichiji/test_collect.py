@@ -347,6 +347,16 @@ class CollectorTest(unittest.TestCase):
         jan = collect.parse_html_list(HTML_TABLE, "https://www.jftc.go.jp/", NOW.replace(month=1, day=10))
         self.assertTrue(jan[0]["published"].startswith("2025-12-05"))  # 年の無い日付は前年として読む
         self.assertEqual(collect.parse_html_list(b"<html><body><a href='/a'>top page</a></body></html>", "https://x.jp/", NOW), [])
+        future = ("<ul><li>12月20日（金）締切 <a href='/monitor'>食品安全モニターを募集しています</a></li>"
+                  "<li>2027年1月29日 <a href='/meeting'>専門調査会の開催について</a></li>"
+                  "<li>2026年12月4日 <a href='/news1'>鳥インフルエンザに関する情報を更新しました</a></li></ul>")
+        self.assertEqual([x["link"] for x in collect.parse_html_list(future, "https://www.fsc.go.jp/", NOW)],
+                         ["https://www.fsc.go.jp/news1"])  # 締切日など発表日でない未来の日付は記事にしない
+
+    def test_prune_drops_future_dates(self):
+        cfg = json.loads(collect.CONFIG_PATH.read_text(encoding="utf-8"))
+        items = [{"published": "2027-01-29T00:00:00+09:00"}, {"published": NOW.isoformat(timespec="seconds")}]
+        self.assertEqual(collect.prune(items, cfg, "safety", NOW), [items[1]])  # 以前に拾った締切日の記事も消える
 
     def test_html_sources_fetched_and_failure_reported(self):
         cfg = json.loads(collect.CONFIG_PATH.read_text(encoding="utf-8"))
@@ -354,16 +364,21 @@ class CollectorTest(unittest.TestCase):
             {"key": "stat", "name": "総務省統計局", "kind": "政府", "type": "html", "url": "https://www.stat.go.jp/",
              "default_category": "stats", "how": "新着情報"},
             {"key": "jftc", "name": "公正取引委員会", "kind": "政府", "type": "html", "url": "https://www.jftc.go.jp/x",
-             "default_category": "safety", "how": "報道発表"}]
+             "default_category": "safety", "how": "報道発表"},
+            {"key": "few", "name": "件数が少ない例", "kind": "政府", "type": "html", "url": "https://few.example.jp/",
+             "default_category": "stats", "how": "新着", "min_items": 5}]
         collect.CONFIG_PATH.write_text(json.dumps(cfg, ensure_ascii=False), encoding="utf-8")
         self.urls["https://www.stat.go.jp/"] = HTML_LI
         self.urls["https://www.jftc.go.jp/x"] = b"<html><body><p>moved</p></body></html>"
+        self.urls["https://few.example.jp/"] = HTML_LI  # 3件しか取れない
         collect.run(self.args(), fetch=self.fetch, now=NOW)
         self.assertIn("消費者物価指数（全国）2026年10月分", self.load("stats"))
         st = json.loads(collect.LATEST_PATH.read_text(encoding="utf-8"))["sources"]
         self.assertTrue(st["stat"]["ok"])
         self.assertFalse(st["jftc"]["ok"])  # 拾えないときは失敗として残す（ブラウザ収集で補う合図）
         self.assertIn("日付付きのリンク", st["jftc"]["error"])
+        self.assertFalse(st["few"]["ok"])  # min_items に届かなければ失敗扱い（見出し以外を1件だけ拾った場合など）
+        self.assertIn("3件しか", st["few"]["error"])
 
     def test_export_writes_drive_layout(self):
         collect.run(self.args(), fetch=self.fetch, now=NOW)
