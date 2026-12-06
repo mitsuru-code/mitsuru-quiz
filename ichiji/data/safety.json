@@ -1,85 +1,8 @@
 {
   "category": "safety",
   "label": "安全・リスク・行政処分",
-  "updated_at": "2026-12-06T11:26:02+09:00",
+  "updated_at": "2026-12-06T11:35:40+09:00",
   "items": [
-    {
-      "id": "fsc-4ade0bc5a37651c7",
-      "title": "食品安全モニター募集中【（金）締切】",
-      "link": "https://www.fsc.go.jp/monitor/bosyu/2027monitor-bosyu.html",
-      "published": "2027-01-29T00:00:00+09:00",
-      "summary": "",
-      "source": "食品安全委員会",
-      "source_kind": "政府",
-      "category": "safety",
-      "matched_keywords": [
-        "食品安全"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-06T11:26:02+09:00"
-    },
-    {
-      "id": "fsc-86d0525b2d182361",
-      "title": "1件掲載中【（金）締切】",
-      "link": "https://www.fsc.go.jp/saiyo/",
-      "published": "2026-12-11T00:00:00+09:00",
-      "summary": "",
-      "source": "食品安全委員会",
-      "source_kind": "政府",
-      "category": "safety",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-06T11:26:02+09:00"
-    },
-    {
-      "id": "fsc-b81ee5da10ad5b43",
-      "title": "農薬第三専門調査会（第46回）の開催について（非公開）【開催】",
-      "link": "https://www.fsc.go.jp/senmon/nouyaku/annai/nouyaku_annai_dai3_senmon_46.html",
-      "published": "2026-12-10T00:00:00+09:00",
-      "summary": "",
-      "source": "食品安全委員会",
-      "source_kind": "政府",
-      "category": "safety",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-06T11:26:02+09:00"
-    },
-    {
-      "id": "fsc-558871260332c5ab",
-      "title": "肥料・飼料等専門調査会（第218回）の開催について（非公開）【開催】",
-      "link": "https://www.fsc.go.jp/senmon/hisiryou/annai/hisiryou_annai_218.html",
-      "published": "2026-12-10T00:00:00+09:00",
-      "summary": "",
-      "source": "食品安全委員会",
-      "source_kind": "政府",
-      "category": "safety",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-06T11:26:02+09:00"
-    },
-    {
-      "id": "fsc-a31de0e500f64b69",
-      "title": "添加物専門調査会（第213回）の開催について【開催】",
-      "link": "https://www.fsc.go.jp/senmon/tenkabutu/annai/te_annai_213.html",
-      "published": "2026-12-09T00:00:00+09:00",
-      "summary": "",
-      "source": "食品安全委員会",
-      "source_kind": "政府",
-      "category": "safety",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-06T11:26:02+09:00"
-    },
     {
       "id": "maff-3bc33ce5c95cc824",
       "title": "宮崎県における高病原性鳥インフルエンザの疑似患畜の確認（国内7例目）及び「農林水産省鳥インフルエンザ防疫対策本部」の持ち回り開催について",
@@ -724,6 +647,23 @@
       "important_reasons": [],
       "decided_by": "fallback",
       "collected_at": "2026-12-06T11:26:02+09:00"
+    },
+    {
+      "id": "fsc-262b591ab5be55c3",
+      "title": "食品安全関係情報に令和8年9月4日までに収集した情報を収載しました",
+      "link": "https://www.fsc.go.jp/fsciis/foodSafetyMaterial/search?syu=on&query=&search=%E6%A4%9C%E7%B4%A2&_Exact=on&_Fuzzy=on&Logic=AND&year=&from=struct&fromYear=2026&fromMonth=8&fromDay=15&to=struct&toYear=2026&toMonth=9&toDay=4&areaId=00&countryId=&informationSourceId=&classification1=--%E6%9C%AA%E9%81%B8%E6%8A%9E--&classification2=--%E6%9C%AA%E9%81%B8%E6%8A%9E--&pagesize=100&sort=date.desc",
+      "published": "2026-11-11T00:00:00+09:00",
+      "summary": "",
+      "source": "食品安全委員会",
+      "source_kind": "政府",
+      "category": "safety",
+      "matched_keywords": [
+        "食品安全"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-06T11:35:40+09:00"
     },
     {
       "id": "fsc-d0b8a80bc5594043",
