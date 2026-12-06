@@ -5,7 +5,7 @@
 政府機関・企業発表・適時開示（決算短信など）から**発表元の情報を直接**集め、5つの分類に振り分けて定期更新するエージェントです。ニュースサイトの記事（二次情報）は対象外です。
 
 ```
-RSS取得（GitHub Actions 毎時）→ 除外語で選別 → キーワード規則で5分類＋重要判定 →（任意）APIまたはAntigravityが残りを判定 → 分類別に蓄積
+RSS・HTML取得（GitHub Actions 毎時）→ 除外語で選別 → キーワード規則で5分類＋重要判定 →（任意）APIまたはAntigravityが残りを判定 → 分類別に蓄積
 ```
 
 ## 見る場所
@@ -15,7 +15,8 @@ RSS取得（GitHub Actions 毎時）→ 除外語で選別 → キーワード�
 | [digest.md](digest.md) | **まずここを見る。**分類ごとの「⭐重要」と「最新15件」。スマホのGitHubアプリでそのまま読める |
 | `data/<分類>.json` | 分類ごとの蓄積（新しい順）。他のツール・クイズBotから読む用 |
 | `latest.json` | 直近1回の実行結果（情報源ごとの成否、今回の新着） |
-| [search/index.html](search/index.html) | 一次情報サーチ（Google ドライブを DB にした検索・出典付き質問のページ）の原本。claude.ai のアーティファクトとして動く。[ANTIGRAVITY.md](ANTIGRAVITY.md) §14 |
+| [search/index.html](search/index.html) | 一次情報センター（検索・出典付き質問・Antigravity への指示・相談の回答・状態確認。アプリとしてインストール可）の原本。[ANTIGRAVITY.md](ANTIGRAVITY.md) §14 |
+| [CLOUD_WORKER.md](CLOUD_WORKER.md) | PC が寝ていても動く部分（GitHub Actions とクラウド連携係）と、PC を自動で起こす設定 |
 
 ## 5つの分類
 
@@ -39,7 +40,7 @@ RSS取得（GitHub Actions 毎時）→ 除外語で選別 → キーワード�
 | 決算・開示 | TDnet適時開示（東証。非公式の中継APIを利用、リンク先は各社の開示PDF） |
 | 企業発表 | PR TIMES（件数が多いため分類キーワードに当たったものだけ） |
 
-総務省統計局・食品安全委員会・公正取引委員会はRSSの配信先が見つからず未登録です。
+総務省統計局・食品安全委員会・公正取引委員会は RSS が無いため、一覧ページから日付付きのリンクを拾います（`"type": "html"`。拾えないときは Antigravity がブラウザで補います）。
 
 ## 変更のしかた（すべて `config.json`）
 

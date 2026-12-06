@@ -16,7 +16,8 @@ GitHub Actions から毎時実行される（.github/workflows/ichiji-collect.ym
 分類はキーワード規則で行う。規則で決まらなかったものは次のどちらかで判定する（どちらも任意）:
   - Antigravity のエージェントが --review で一覧を見て判定し、--apply-review で反映（API代なし）
   - --llm 指定時に API で判定（GEMINI_API_KEY があれば Gemini Flash、無ければ Claude Haiku。見出しのみ送信）
-RSSの無いサイト（統計局など）は Antigravity の /browser で集め、--import で同じ規則に通して取り込む。
+RSSの無いサイト（統計局など）は type "html" として一覧ページのHTMLから「日付の付いたリンク」を拾う（PC不要）。
+拾えなかったときは Antigravity の /browser で集め、--import で同じ規則に通して取り込む（予備）。
 
 使い方:
   python ichiji/collect.py                 # 期限が来た情報源だけ取得
@@ -28,6 +29,7 @@ RSSの無いサイト（統計局など）は Antigravity の /browser で集め
   python ichiji/collect.py --review        # 規則で決まらなかった記事の一覧（JSON）
   python ichiji/collect.py --apply-review ichiji/inbox/review.json   # 見直し結果を反映
   python ichiji/collect.py --validate      # config.json（集めたい情報の設定）の書き間違いを調べる
+  python ichiji/collect.py --export DIR    # ダイジェストと検索用データベースを DIR に書き出す（クラウドからドライブへ送る用）
 """
 import argparse
 import hashlib
@@ -41,6 +43,7 @@ import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
+from html.parser import HTMLParser
 from pathlib import Path
 
 BASE = Path(__file__).resolve().parent
@@ -152,6 +155,148 @@ def parse_feed(raw):
             link = about
         if title and link:
             out.append({"title": title, "link": clean_link(link), "published": date, "summary": summary or ""})
+    return out
+
+
+# ---- RSSの無いサイト（type: "html"）: 一覧ページから「日付の付いたリンク」を拾う
+
+ERA = {"令和": 2018, "平成": 1988}
+DATE_RES = [
+    (re.compile(r"(令和|平成)\s*(\d{1,2}|元)\s*年\s*(\d{1,2})\s*月\s*(\d{1,2})\s*日"), "era"),
+    (re.compile(r"(20\d{2})\s*年\s*(\d{1,2})\s*月\s*(\d{1,2})\s*日"), "ymd"),
+    (re.compile(r"(20\d{2})[./\-](\d{1,2})[./\-](\d{1,2})"), "ymd"),
+    (re.compile(r"\b[RＲ](\d{1,2})[.．](\d{1,2})[.．](\d{1,2})\b"), "r"),
+    (re.compile(r"(?<![\d年])(\d{1,2})\s*月\s*(\d{1,2})\s*日"), "md"),
+]
+BLOCK_TAGS = {"li", "tr", "td", "dt", "dd", "p", "div", "section", "article", "h2", "h3", "h4", "h5", "table", "ul", "ol", "dl"}
+SKIP_TAGS = {"script", "style", "noscript", "head", "nav", "header", "footer"}
+
+
+def find_jdate(text, now):
+    """日本語の日付表記（令和8年12月5日・2026年12月5日・2026.12.05・R8.12.5・12月5日）を探して ISO 形式で返す。"""
+    for rx, kind in DATE_RES:
+        m = rx.search(text or "")
+        if not m:
+            continue
+        try:
+            if kind == "era":
+                y = ERA[m.group(1)] + (1 if m.group(2) == "元" else int(m.group(2)))
+                mo, d = int(m.group(3)), int(m.group(4))
+            elif kind == "r":
+                y, mo, d = 2018 + int(m.group(1)), int(m.group(2)), int(m.group(3))
+            elif kind == "md":
+                y, mo, d = now.year, int(m.group(1)), int(m.group(2))
+                if datetime(y, mo, d, tzinfo=JST) > now + timedelta(days=7):
+                    y -= 1  # 年の無い「12月28日」を1月に読んだ場合は前年
+            else:
+                y, mo, d = int(m.group(1)), int(m.group(2)), int(m.group(3))
+            return datetime(y, mo, d, tzinfo=JST).isoformat(timespec="seconds"), m.group(0)
+        except (ValueError, KeyError):
+            continue
+    return None, ""
+
+
+class _ListParser(HTMLParser):
+    """ブロック要素ごとに「中の文字」と「直下のリンク」を集める。日付はブロックの文字から探す。"""
+
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.stack, self.blocks, self.skip, self.anchor = [], [], 0, None
+
+    def handle_starttag(self, tag, attrs):
+        if tag in SKIP_TAGS:
+            self.skip += 1
+        elif tag in BLOCK_TAGS:
+            self.stack.append({"tag": tag, "text": [], "anchors": []})
+        elif tag == "a" and not self.skip:
+            href = dict(attrs).get("href") or ""
+            self.anchor = {"href": href.strip(), "text": []}
+
+    def handle_endtag(self, tag):
+        if tag in SKIP_TAGS:
+            self.skip = max(0, self.skip - 1)
+        elif tag == "a" and self.anchor is not None:
+            if self.stack:
+                self.stack[-1]["anchors"].append(self.anchor)
+            else:
+                self.blocks.append({"text": "".join(self.anchor["text"]), "anchors": [self.anchor]})
+            self.anchor = None
+        elif tag in BLOCK_TAGS and any(f["tag"] == tag for f in self.stack):
+            while self.stack:
+                f = self.stack.pop()
+                self.blocks.append({"text": "".join(f["text"]), "anchors": f["anchors"]})
+                if f["tag"] == tag:
+                    break
+
+    def handle_data(self, data):
+        if self.skip:
+            return
+        for f in self.stack:
+            f["text"].append(data)
+        if self.anchor is not None:
+            self.anchor["text"].append(data)
+
+    def close(self):
+        super().close()
+        while self.stack:
+            f = self.stack.pop()
+            self.blocks.append({"text": "".join(f["text"]), "anchors": f["anchors"]})
+
+
+def decode_html(raw):
+    head = raw[:3000].decode("ascii", errors="ignore")
+    m = re.search(r'charset=["\']?([A-Za-z0-9_\-]+)', head)
+    enc = (m.group(1) if m else "utf-8").lower()
+    if enc in ("shift_jis", "shift-jis", "sjis", "x-sjis"):
+        enc = "cp932"
+    try:
+        return raw.decode(enc)
+    except (LookupError, UnicodeDecodeError):
+        return raw.decode("utf-8", errors="replace")
+
+
+def parse_html_list(raw, base_url, now, include=None):
+    """新着一覧のHTMLから [{title, link, published, summary}] を作る。
+    日付が「リンクと同じブロック」か「直前のブロック（dt→dd 等）」にあるリンクだけを記事とみなす（メニュー等を除くため）。"""
+    p = _ListParser()
+    p.feed(decode_html(raw) if isinstance(raw, bytes) else raw)
+    p.close()
+    inc = re.compile(include) if include else None
+    out, seen, prev_date = [], set(), None
+    for b in p.blocks:
+        text = clean_text(b["text"])
+        bdate, btext = find_jdate(text, now)
+        if not b["anchors"]:
+            # 日付だけのブロック（dt や日付のセル）は次のリンクの日付にする。行全体など見出しを含むブロックは引き継がない
+            date_only = bdate and len(text.replace(btext, "").strip(" 　()（）[]［］")) <= 4
+            prev_date = bdate if date_only else (prev_date if not text else None)
+            continue
+        for a in b["anchors"]:
+            href = a["href"]
+            if not href or href.startswith(("#", "javascript:", "mailto:", "tel:")):
+                continue
+            link = clean_link(urllib.parse.urljoin(base_url, href))
+            if not link.startswith(("http://", "https://")) or link in seen or (inc and not inc.search(link)):
+                continue
+            atext = clean_text("".join(a["text"]))
+            adate, dtext = find_jdate(atext, now)
+            date = adate or bdate or prev_date
+            if not date:
+                continue
+            title = atext.replace(dtext, "").strip(" 　:：-－|｜") if adate else atext
+            if len(title) < 6:  # 「詳細」「PDF」などはブロックの文字（日付と短いリンク文字を除く）を見出しにする
+                title = text.replace(find_jdate(text, now)[1], "")
+                for o in b["anchors"]:
+                    ot = clean_text("".join(o["text"]))
+                    if ot and len(ot) < 6:
+                        title = title.replace(ot, "")
+                title = clean_text(title).strip(" 　:：-－|｜")
+            title = re.sub(r"\s*[（(]\s*(PDF|pdf)[^）)]*[）)]\s*$", "", title)
+            if len(title) < 6:
+                continue
+            seen.add(link)
+            out.append({"title": title[:200], "link": link, "published": date, "summary": ""})
+        prev_date = None
     return out
 
 
@@ -397,7 +542,7 @@ def due_sources(cfg, state, now, category=None, force=False):
     out = []
     for src in cfg["sources"]:
         if src.get("enabled", True) is False or src.get("type") == "browser":
-            continue  # ブラウザ型はAntigravityのエージェントが集めて --import で渡す
+            continue  # ブラウザ型はAntigravityのエージェントが集めて --import で渡す（html 型はここで取得する）
         if category and src["default_category"] != category:
             continue
         if not force:
@@ -464,7 +609,13 @@ def run(args, fetch=http_get, now=None):
             return 0
         for src in sources:
             try:
-                batches.append((src, parse_feed(fetch(src["url"]))))
+                if src.get("type") == "html":
+                    entries = parse_html_list(fetch(src["url"]), src["url"], now, src.get("link_include"))
+                    if not entries:
+                        raise ValueError("日付付きのリンクが見つからない（ページ構成が変わった可能性。Antigravity のブラウザ収集で補う）")
+                else:
+                    entries = parse_feed(fetch(src["url"]))
+                batches.append((src, entries))
             except Exception as e:  # 1つの情報源の失敗で全体を止めない
                 status[src["key"]] = {"name": src["name"], "ok": False, "error": str(e)[:200]}
                 print(f"[warn] {src['name']}: {e}", file=sys.stderr)
@@ -553,12 +704,12 @@ def run(args, fetch=http_get, now=None):
 DB_FIELDS = ("published", "category", "important", "source", "title", "link", "matched_keywords", "important_reasons")
 
 
-def copy_to_drive(store, cfg):
+def copy_to_drive(store, cfg, target=None):
     """ICHIJI_DRIVE_DIR（Google ドライブの連携フォルダ）があれば、ダイジェストと検索用データベースの写しを置く。
-    Claude や検索UI（一次情報サーチ）が Google Drive 連携から一次情報を引けるようにするため。
+    Claude や操作画面（一次情報センター）が Google Drive 連携から一次情報を引けるようにするため。
     データベースは分類ごとに 1 行 1 記事の JSON（JSON Lines）。拡張子 .txt にして、ドライブの全文検索と
     コネクタの読み取り（text/*）に確実に乗せる。GitHub Actions では未設定なので何もしない。"""
-    target = os.environ.get("ICHIJI_DRIVE_DIR", "").strip()
+    target = target or os.environ.get("ICHIJI_DRIVE_DIR", "").strip()
     if not target:
         return
     base = Path(target).expanduser()
@@ -670,10 +821,15 @@ def validate(cfg):
             errors.append(f"sources[{label}].default_category '{src['default_category']}' は5分類のどれでもありません")
         if src.get("url") and not str(src["url"]).startswith(("http://", "https://")):
             errors.append(f"sources[{label}].url が http(s) で始まっていません")
-        if src.get("type") not in (None, "browser"):
-            errors.append(f"sources[{label}].type は browser か、書かない（RSS）のどちらか")
-        if src.get("type") == "browser" and not src.get("how"):
-            errors.append(f"sources[{label}] はブラウザ型なので how（どの欄を読むか）を書く")
+        if src.get("type") not in (None, "browser", "html"):
+            errors.append(f"sources[{label}].type は html・browser か、書かない（RSS）のどれか")
+        if src.get("type") in ("browser", "html") and not src.get("how"):
+            errors.append(f"sources[{label}] はRSSが無いので how（どの欄を読むか。ブラウザ収集の手がかり）を書く")
+        if src.get("link_include"):
+            try:
+                re.compile(src["link_include"])
+            except re.error:
+                errors.append(f"sources[{label}].link_include が正規表現として正しくありません")
     return errors
 
 
@@ -688,7 +844,15 @@ def main(argv=None):
     p.add_argument("--review", action="store_true", help="規則で決まらなかった直近の記事をJSONで表示")
     p.add_argument("--apply-review", metavar="FILE", help="見直し結果JSONを反映")
     p.add_argument("--validate", action="store_true", help="config.json の書き間違いを調べる")
+    p.add_argument("--export", metavar="DIR", help="ダイジェストと検索用データベースを DIR に書き出す（連携フォルダと同じ構成）")
     args = p.parse_args(argv)
+    if args.export:
+        cfg = load_json(CONFIG_PATH, None)
+        store = {k: load_json(DATA_DIR / f"{k}.json", {}).get("items", []) for k in cfg["categories"]}
+        copy_to_drive(store, cfg, args.export)
+        n = sum(len(v) for v in store.values())
+        print(f"書き出し: {args.export}（記事 {n} 件、ダイジェスト {'あり' if DIGEST_PATH.exists() else 'なし'}）")
+        return 0
     if args.validate:
         try:
             cfg = json.loads(CONFIG_PATH.read_text(encoding="utf-8"))
@@ -698,9 +862,11 @@ def main(argv=None):
         errors = validate(cfg)
         for e in errors:
             print(f"[error] {e}", file=sys.stderr)
-        rss = sum(1 for s in cfg["sources"] if s.get("enabled", True) is not False and s.get("type") != "browser")
-        web = sum(1 for s in cfg["sources"] if s.get("enabled", True) is not False and s.get("type") == "browser")
-        print(f"config.json: {'問題なし' if not errors else f'{len(errors)}件の誤り'}（RSS {rss} / ブラウザ {web} / 注目キーワード {len(cfg.get('watch_keywords', []))}）")
+        on = [s for s in cfg["sources"] if s.get("enabled", True) is not False]
+        rss = sum(1 for s in on if not s.get("type"))
+        htm = sum(1 for s in on if s.get("type") == "html")
+        web = sum(1 for s in on if s.get("type") == "browser")
+        print(f"config.json: {'問題なし' if not errors else f'{len(errors)}件の誤り'}（RSS {rss} / HTML {htm} / ブラウザ {web} / 注目キーワード {len(cfg.get('watch_keywords', []))}）")
         return 1 if errors else 0
     return run(args)
 

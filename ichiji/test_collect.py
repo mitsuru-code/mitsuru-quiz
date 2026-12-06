@@ -59,6 +59,30 @@ CAA = """<?xml version="1.0" encoding="UTF-8"?>
 FEEDS = {"caa": CAA, "kantei": RSS1_SJIS, "maff": RSS2, "tdnet": TDNET, "meti": ATOM, "prtimes": PRTIMES}
 
 
+# RSSの無いサイトの一覧ページ（構成の違う3種。実際のページ構成は未確認のため、よくある形を網羅）
+HTML_LI = """<html><head><meta charset="utf-8"></head><body>
+<nav><a href="/index.html">トップ</a><a href="/data/index.html">統計データ</a></nav>
+<div class="news"><ul>
+<li><span class="date">2026年12月5日</span><a href="/data/cpi/sokuhou/tsuki/index-z.html">消費者物価指数（全国）2026年10月分</a></li>
+<li><span>令和8年12月2日</span> <a href="data/roudou/sokuhou/tsuki/index.html">労働力調査（基本集計）2026年10月分</a></li>
+<li>2026.11.28 <a href="https://www.stat.go.jp/data/kakei/sokuhou/tsuki/index.html">家計調査報告（二人以上の世帯）</a></li>
+</ul></div>
+<footer><a href="/privacy.html">プライバシーポリシー（2026年4月1日改定）</a></footer>
+</body></html>""".encode("utf-8")
+
+HTML_DL = """<html><head><meta http-equiv="Content-Type" content="text/html; charset=Shift_JIS"></head><body>
+<dl class="info">
+<dt>2026年12月4日</dt><dd><a href="/fsc/1204.html">鳥インフルエンザに関する情報を更新しました</a></dd>
+<dt>R8.12.3</dt><dd>食品健康影響評価の結果の通知について <a href="/fsc/1203.pdf">PDF</a></dd>
+</dl></body></html>""".encode("cp932")
+
+HTML_TABLE = """<html><body><table>
+<tr><td>12月5日</td><td><a href="/houdou/pressrelease/2026/dec/261205.html">株式会社○○に対する排除措置命令について</a></td></tr>
+<tr><td>12月1日</td><td><a href="/houdou/pressrelease/2026/dec/261201.html">企業結合審査の結果について（令和8年度事例）</a></td></tr>
+<tr><td colspan="2"><a href="/houdou/pressrelease/2026/nov/index.html">11月の報道発表</a></td></tr>
+</table></body></html>""".encode("utf-8")
+
+
 class CollectorTest(unittest.TestCase):
     def setUp(self):
         self.tmp = Path(tempfile.mkdtemp())
@@ -306,6 +330,48 @@ class CollectorTest(unittest.TestCase):
         # 同じファイルをもう一度取り込んでも増えない
         collect.run(self.args(import_file=str(inbox)), now=NOW)
         self.assertEqual(len([t for t in self.load("stats") if "消費者物価指数" in t]), 1)
+
+    def test_html_list_pages(self):
+        li = collect.parse_html_list(HTML_LI, "https://www.stat.go.jp/", NOW)
+        self.assertEqual([x["title"] for x in li], ["消費者物価指数（全国）2026年10月分", "労働力調査（基本集計）2026年10月分",
+                                                  "家計調査報告（二人以上の世帯）"])  # メニュー・フッターは拾わない
+        self.assertEqual([x["published"][:10] for x in li], ["2026-12-05", "2026-12-02", "2026-11-28"])
+        self.assertEqual(li[1]["link"], "https://www.stat.go.jp/data/roudou/sokuhou/tsuki/index.html")
+        dl = collect.parse_html_list(HTML_DL, "https://www.fsc.go.jp/", NOW)
+        self.assertEqual([(x["title"], x["published"][:10]) for x in dl],
+                         [("鳥インフルエンザに関する情報を更新しました", "2026-12-04"),
+                          ("食品健康影響評価の結果の通知について", "2026-12-03")])  # Shift_JIS・dt→dd・「PDF」リンク
+        tb = collect.parse_html_list(HTML_TABLE, "https://www.jftc.go.jp/houdou/pressrelease/index.html", NOW)
+        self.assertEqual(len(tb), 2)
+        self.assertEqual(tb[0]["published"][:10], "2026-12-05")
+        jan = collect.parse_html_list(HTML_TABLE, "https://www.jftc.go.jp/", NOW.replace(month=1, day=10))
+        self.assertTrue(jan[0]["published"].startswith("2025-12-05"))  # 年の無い日付は前年として読む
+        self.assertEqual(collect.parse_html_list(b"<html><body><a href='/a'>top page</a></body></html>", "https://x.jp/", NOW), [])
+
+    def test_html_sources_fetched_and_failure_reported(self):
+        cfg = json.loads(collect.CONFIG_PATH.read_text(encoding="utf-8"))
+        cfg["sources"] += [
+            {"key": "stat", "name": "総務省統計局", "kind": "政府", "type": "html", "url": "https://www.stat.go.jp/",
+             "default_category": "stats", "how": "新着情報"},
+            {"key": "jftc", "name": "公正取引委員会", "kind": "政府", "type": "html", "url": "https://www.jftc.go.jp/x",
+             "default_category": "safety", "how": "報道発表"}]
+        collect.CONFIG_PATH.write_text(json.dumps(cfg, ensure_ascii=False), encoding="utf-8")
+        self.urls["https://www.stat.go.jp/"] = HTML_LI
+        self.urls["https://www.jftc.go.jp/x"] = b"<html><body><p>moved</p></body></html>"
+        collect.run(self.args(), fetch=self.fetch, now=NOW)
+        self.assertIn("消費者物価指数（全国）2026年10月分", self.load("stats"))
+        st = json.loads(collect.LATEST_PATH.read_text(encoding="utf-8"))["sources"]
+        self.assertTrue(st["stat"]["ok"])
+        self.assertFalse(st["jftc"]["ok"])  # 拾えないときは失敗として残す（ブラウザ収集で補う合図）
+        self.assertIn("日付付きのリンク", st["jftc"]["error"])
+
+    def test_export_writes_drive_layout(self):
+        collect.run(self.args(), fetch=self.fetch, now=NOW)
+        out = self.tmp / "export"
+        self.assertEqual(collect.main(["--export", str(out)]), 0)
+        self.assertTrue((out / "ダイジェスト" / "一次情報ダイジェスト.md").exists())
+        self.assertEqual(sorted(p.name for p in (out / "データベース").iterdir()),
+                         sorted(f"一次情報DB-{k}.txt" for k in ("policy", "product", "corporate", "stats", "safety")))
 
     def test_agent_review_roundtrip(self):
         import io
