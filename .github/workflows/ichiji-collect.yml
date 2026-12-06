@@ -10,7 +10,9 @@ name: ichiji-collect
 
 on:
   schedule:
-    - cron: '41 * * * *'
+    # GitHub は混雑時に定時起動を間引くため、毎時2回起動して取りこぼしを減らす。
+    # 取得は分類ごとの更新間隔（every_hours）が来た情報源だけなので、2回目は通常すぐ終わる。
+    - cron: '11,41 * * * *'
   workflow_dispatch:
     inputs:
       category:
