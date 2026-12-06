@@ -60,7 +60,9 @@ python ichiji/collect.py --force --dry-run
 python -m unittest discover -s ichiji -p "test_*.py"
 ```
 
-## API による補助分類（任意・既定オフ）
+## API による補助分類（使わない・既定オフ）
+
+Claude Pro・Google AI Pro の範囲に収めるため、この運用では有効にしません（API は従量課金で別請求）。仕組みだけ残しています。
 
 キーワードで決まらなかった見出しだけを API に送り、分類と重要度を判定させます。「どれにも当たらない」と判定されたものは捨てます。Antigravity のエージェントが毎日見直す運用なら不要です。
 
