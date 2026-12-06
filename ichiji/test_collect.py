@@ -354,6 +354,39 @@ class CollectorTest(unittest.TestCase):
         self.assertEqual([x["link"] for x in collect.parse_html_list(future, "https://www.fsc.go.jp/", NOW)],
                          ["https://www.fsc.go.jp/news1"])  # 締切日など発表日でない未来の日付は記事にしない
 
+    def test_time_datetime_inherited_by_nested_links(self):
+        # 統計局トップの形（2026-12-06 の実ページの写しから）: li > time[datetime] + div > div > a
+        html = ("<ul><li class='box'><time datetime='2026-12-01'>12月1日</time><div class='desc'>"
+                "<div><a href='/data/kokusei/2025/kekka.html'><span>令和7年国勢調査 小地域集計 結果</span></a></div>"
+                "<div><a href='/data/roudou/sokuhou/tsuki/index.html'><span>労働力調査（基本集計）2026年（令和8年）10月分</span></a></div>"
+                "</div></li><li class='box'><time datetime='2026-11-27'>11月27日</time><div class='desc'>"
+                "<div><a href='/data/cpi/sokuhou/tsuki/index-t.html'><span>消費者物価指数（東京都区部）11月分中旬速報値</span></a></div>"
+                "</div></li></ul><p><a href='/menu.html'>統計データを探すメニュー</a></p>")
+        xs = collect.parse_html_list(html, "https://www.stat.go.jp/", NOW)
+        self.assertEqual([(x["published"][:10], x["link"]) for x in xs],
+                         [("2026-12-01", "https://www.stat.go.jp/data/kokusei/2025/kekka.html"),
+                          ("2026-12-01", "https://www.stat.go.jp/data/roudou/sokuhou/tsuki/index.html"),
+                          ("2026-11-27", "https://www.stat.go.jp/data/cpi/sokuhou/tsuki/index-t.html")])  # メニューは拾わない
+
+    def test_link_include_cleans_stored_items(self):
+        cfg = json.loads(collect.CONFIG_PATH.read_text(encoding="utf-8"))
+        cfg["sources"].append({"key": "estat", "name": "e-Stat 新着統計", "kind": "政府", "type": "html",
+                               "url": "https://www.e-stat.go.jp/whats-new", "link_include": "e-stat\\.go\\.jp/stat-search",
+                               "default_category": "stats", "how": "新着"})
+        collect.CONFIG_PATH.write_text(json.dumps(cfg, ensure_ascii=False), encoding="utf-8")
+        self.urls["https://www.e-stat.go.jp/whats-new"] = (
+            "<table><tr><td>2026年12月4日</td><td><a href='https://www.e-stat.go.jp/stat-search/files?toukei=1'>農林水産物輸出入統計</a></td>"
+            "<td><a href='http://www.maff.go.jp/j/tokei/'>新着 農林水産省 農林水産物輸出入統計</a></td></tr></table>")
+        collect.DATA_DIR.mkdir(parents=True, exist_ok=True)
+        old = {"id": "estat-old", "title": "新着 農林水産省 古い統計", "link": "http://www.maff.go.jp/old",
+               "published": NOW.isoformat(timespec="seconds"), "category": "stats"}
+        (collect.DATA_DIR / "stats.json").write_text(json.dumps({"items": [old]}, ensure_ascii=False), encoding="utf-8")
+        collect.run(self.args(), fetch=self.fetch, now=NOW)
+        links = [x["link"] for x in json.loads((collect.DATA_DIR / "stats.json").read_text(encoding="utf-8"))["items"]]
+        self.assertIn("https://www.e-stat.go.jp/stat-search/files?toukei=1", links)
+        self.assertNotIn("http://www.maff.go.jp/j/tokei/", links)  # 条件に合わない2つ目のリンクは拾わない
+        self.assertNotIn("http://www.maff.go.jp/old", links)  # 保存済みの合わない記事も外れる
+
     def test_prune_drops_future_dates(self):
         cfg = json.loads(collect.CONFIG_PATH.read_text(encoding="utf-8"))
         items = [{"published": "2027-01-29T00:00:00+09:00"}, {"published": NOW.isoformat(timespec="seconds")}]
