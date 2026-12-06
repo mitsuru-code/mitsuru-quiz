@@ -1,11 +1,6 @@
 {
-  "fetched_at": "2026-12-06T11:59:24+09:00",
+  "fetched_at": "2026-12-06T12:32:00+09:00",
   "sources": {
-    "stat": {
-      "name": "総務省統計局",
-      "ok": false,
-      "error": "日付付きのリンクが3件に届かない（https://www.stat.go.jp/whatsnew/index.html → 0件 / https://www.stat.go.jp/whatsnew/index.htm → 0件 / https://www.stat.go.jp/whatsnew/ → 0件 / https://www.stat.go.jp/ → 1件）。Antigravity のブ"
-    },
     "jftc": {
       "name": "公正取引委員会",
       "ok": false,
@@ -106,8 +101,15 @@
       "name": "PR TIMES",
       "ok": true,
       "fetched": 60,
-      "new": 10,
-      "skipped": 31
+      "new": 8,
+      "skipped": 29
+    },
+    "stat": {
+      "name": "総務省統計局",
+      "ok": true,
+      "fetched": 15,
+      "new": 13,
+      "skipped": 0
     },
     "fsc": {
       "name": "食品安全委員会",
@@ -119,810 +121,222 @@
     "estat": {
       "name": "e-Stat 新着統計",
       "ok": true,
-      "fetched": 40,
-      "new": 40,
+      "fetched": 20,
+      "new": 0,
       "skipped": 0
     }
   },
   "new_counts": {
-    "policy": 0,
-    "product": 5,
-    "corporate": 4,
-    "stats": 40,
-    "safety": 1
+    "policy": 2,
+    "product": 1,
+    "corporate": 5,
+    "stats": 13,
+    "safety": 0
   },
   "new_items": [
     {
-      "id": "prtimes-fa72f0d037efd10a",
-      "title": "年末の大掃除・帰省で急増する「実家の動かないバイク」整理に対応｜バイク廃車110番、特大リアゲート回収車を増台し年末年始の「不動車・重量車 無料回収強化月間」を実施",
-      "link": "https://prtimes.jp/main/html/rd/p/000000010.000182468.html",
-      "published": "2026-12-06T11:41:56+09:00",
-      "summary": "[株式会社アリーモ] バイクの無料回収・廃車手続き代行およびリユース事業を展開する「バイク廃車110番」（運営：株式会社アリーモ）は、年末の大掃除・帰省シーズンに向けて急増する「自宅・実家の乗らなくなったバイク（眠れるバイ...",
-      "source": "PR TIMES",
-      "source_kind": "企業発表",
-      "category": "safety",
-      "matched_keywords": [
-        "回収"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-06T11:59:24+09:00"
-    },
-    {
-      "id": "prtimes-981a61d7ce4d4bc9",
-      "title": "患者説明DXを、もっと始めやすく、もっと広げやすく。導入医療機関の声に応え、患者説明DXシステム「ポケさぽ」をリニューアル",
-      "link": "https://prtimes.jp/main/html/rd/p/000000023.000118047.html",
-      "published": "2026-12-06T11:40:35+09:00",
-      "summary": "[株式会社OPERe] [画像1: https://prcdn.freetls.fastly.net/release_image/118047/23/118047-23-39d0133044c0bd0dabd44ce8832bc224-2401x1261.png?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&...",
-      "source": "PR TIMES",
-      "source_kind": "企業発表",
-      "category": "product",
-      "matched_keywords": [
-        "リニューアル"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-06T11:59:24+09:00"
-    },
-    {
-      "id": "prtimes-06069fcd3379050c",
-      "title": "結婚式写真共有「ブライダルシェア」初の大型アップデート リアルタイムスライドショーが2,480円のプランに 保存期間は100日間に延長",
-      "link": "https://prtimes.jp/main/html/rd/p/000000004.000195264.html",
-      "published": "2026-12-06T11:40:35+09:00",
-      "summary": "[株式会社2PP] 株式会社2PP（本社：東京都千代田区）は、結婚式の写真共有サービス「ブライダルシェア(https://bridalshare.jp/)（Bridal Share）」の提供開始後初めてとなる大型アップデートを2026年12月6日に実施しました。 ...",
-      "source": "PR TIMES",
-      "source_kind": "企業発表",
-      "category": "product",
-      "matched_keywords": [
-        "提供開始"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-06T11:59:24+09:00"
-    },
-    {
-      "id": "prtimes-f64fe6968e42ca90",
-      "title": "なぜ、その人は「上位5%のエース社員」と呼ばれるようになったのか？｜新刊の著者が成長の過程を全6枚で紹介",
-      "link": "https://prtimes.jp/main/html/rd/p/000000386.000068315.html",
-      "published": "2026-12-06T11:40:35+09:00",
-      "summary": "[組織行動科学(R)︎] 980社・33.8万人の行動データを研究・教育開発の基盤に、組織行動科学(R)の研究と実践に取り組むリクエスト株式会社（本社 東京都新宿区、代表取締役 甲畑智康）は、各社で上位5％と評価されたエース社員に見られ...",
-      "source": "PR TIMES",
-      "source_kind": "企業発表",
-      "category": "corporate",
-      "matched_keywords": [
-        "代表取締役"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-06T11:59:24+09:00"
-    },
-    {
-      "id": "prtimes-5cec169b4042c274",
-      "title": "SkyDrive、タイ・サムイ島で空港とリゾートエリアを結ぶ「空飛ぶクルマ」のエアシャトル構想を推進",
-      "link": "https://prtimes.jp/main/html/rd/p/000000268.000038857.html",
-      "published": "2026-12-06T11:40:02+09:00",
-      "summary": "[株式会社SkyDrive] コンパクトな「空飛ぶクルマ」（※1）の開発・製造・販売を行う株式会社SkyDrive（本社：愛知県豊田市、代表取締役CEO 福澤知浩、以下「SkyDrive」）は、タイ・バンコクで開催中の国際民間航空機関（ICAO）主催...",
-      "source": "PR TIMES",
-      "source_kind": "企業発表",
-      "category": "corporate",
-      "matched_keywords": [
-        "代表取締役"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-06T11:59:24+09:00"
-    },
-    {
-      "id": "prtimes-f6ee2b1f061ea8d2",
-      "title": "少数株ドットコム代表 山中 裕、やまもといちろう氏（山本一郎氏）に対する名誉毀損訴訟で勝訴判決が確定、警視庁が刑事告訴を受理――経緯を語るウェビナーを12月18日に開催",
-      "link": "https://prtimes.jp/main/html/rd/p/000000625.000158730.html",
-      "published": "2026-12-06T11:40:02+09:00",
-      "summary": "[少数株ドットコム株式会社] 非上場企業の株式流動化プラットフォームを運営する少数株ドットコム株式会社（本社：東京都練馬区、代表取締役会長：山中 裕、以下「当社」）は、当社代表の山中 裕が山本一郎氏（筆名：やまもといちろう）に対...",
-      "source": "PR TIMES",
-      "source_kind": "企業発表",
-      "category": "corporate",
-      "matched_keywords": [
-        "代表取締役",
-        "上場"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-06T11:59:24+09:00"
-    },
-    {
-      "id": "prtimes-07109ff758b4914c",
-      "title": "【無料提供開始】社内のAI利用状況が見えるダッシュボード。AI推進のキーマン探しから、ツールの棚卸、研修テーマの策定まで",
-      "link": "https://prtimes.jp/main/html/rd/p/000000011.000176631.html",
-      "published": "2026-12-06T11:40:02+09:00",
-      "summary": "[AI Portalize株式会社] AI Portalize株式会社（本社：東京都港区、代表取締役CEO：寺田昇平）は、組織向けのAIポータル「AI Portalize」の機能のうち、社内のAI利用状況をクロス分析するダッシュボードを、2026年12月2日から無料で提供...",
-      "source": "PR TIMES",
-      "source_kind": "企業発表",
-      "category": "product",
-      "matched_keywords": [
-        "提供開始"
-      ],
-      "important": true,
-      "important_reasons": [
-        "提供開始"
-      ],
-      "decided_by": "rule",
-      "collected_at": "2026-12-06T11:59:24+09:00"
-    },
-    {
-      "id": "prtimes-416b40e1f669242c",
-      "title": "株式資産の比率が過去最大級となる積極的な配分に",
-      "link": "https://prtimes.jp/main/html/rd/p/000000169.000022761.html",
-      "published": "2026-12-06T11:40:02+09:00",
-      "summary": "[株式会社FOLIO] SBIグループで革新的な金融ソリューションを提供する株式会社FOLIOホールディングスの子会社である株式会社FOLIO（本社：東京都千代田区、代表取締役社長：四元 盛文）は、2026年11月30日、AI投資「ROBOPRO(R)...",
+      "id": "prtimes-9c74644da68bee6a",
+      "title": "日本ものづくり事業承継基金 1 号ファンドによるエイチアップ(株)との資本業務提携について【ファンド第４号案件】",
+      "link": "https://prtimes.jp/main/html/rd/p/000000162.000033982.html",
+      "published": "2026-12-06T12:10:02+09:00",
+      "summary": "[セレンディップ・ホールディングス株式会社] セレンディップ・ホールディングス株式会社（本社：愛知県名古屋市中区、代表取締役社長兼CEO 竹内 在 以下、当社）の連結子会社であるセレンディップ・フィナンシャルサービス株式会社（本社：愛知県名古屋市中...",
       "source": "PR TIMES",
       "source_kind": "企業発表",
       "category": "corporate",
       "matched_keywords": [
         "子会社",
+        "資本業務提携",
+        "業務提携",
         "代表取締役"
       ],
       "important": false,
       "important_reasons": [],
       "decided_by": "rule",
-      "collected_at": "2026-12-06T11:59:24+09:00"
+      "collected_at": "2026-12-06T12:32:00+09:00"
     },
     {
-      "id": "prtimes-dd7b53789c67000e",
-      "title": "中小不動産会社の経営者向け「1時間無料AI講習」を12月4日より期間限定で受付開始。Cotocoto Works、標準AIで業務を見直す段階的なAI業務改革支援を本格展開",
-      "link": "https://prtimes.jp/main/html/rd/p/000000009.000189160.html",
-      "published": "2026-12-06T11:40:02+09:00",
-      "summary": "[Cotocoto Works] 株式会社Cotocoto Works（本社：東京都新宿区、代表取締役：高木宏徳）は、中小不動産会社の経営者・経営幹部を対象に、自社の業務でAIに任せられる作業を一緒に洗い出す「1時間無料AI講習」を、2026年12月4日か...",
+      "id": "prtimes-643b044443ca6fe8",
+      "title": "【アーカイブ公開】「下水道管路の管理における自治体意識調査報告会」を開催 ― 延命保全の必要性を感じる自治体は85.3%、予算を確保できているのは9.8%",
+      "link": "https://prtimes.jp/main/html/rd/p/000000427.000132312.html",
+      "published": "2026-12-06T12:10:02+09:00",
+      "summary": "[一般社団法人自治体DX推進協議会] 一般社団法人自治体DX推進協議会（所在地：東京都港区、以下「GDX」）は、2026年11月25日（水）、無臭元工業株式会社の協力のもと、「下水道管路の管理における自治体意識調査報告会 ～老朽化が進む下水道管路、...",
       "source": "PR TIMES",
       "source_kind": "企業発表",
-      "category": "product",
+      "category": "policy",
       "matched_keywords": [
-        "期間限定"
+        "予算"
       ],
       "important": false,
       "important_reasons": [],
       "decided_by": "rule",
-      "collected_at": "2026-12-06T11:59:24+09:00"
+      "collected_at": "2026-12-06T12:32:00+09:00"
     },
     {
-      "id": "prtimes-b5d46f6c14dbb080",
-      "title": "話すだけで、絵コンテが完成。声・テキスト・動画からAIで絵コンテを作るアプリ「MetAI Ekonte」を提供開始",
-      "link": "https://prtimes.jp/main/html/rd/p/000000033.000126494.html",
-      "published": "2026-12-06T11:40:00+09:00",
-      "summary": "[MetAI] 合同会社MetAI（本社：東京都板橋区、代表社員：ロザノデビット）は、声・テキスト・動画から、AIを使って絵コンテを作成するパソコン用アプリ（Windows・Mac・Linux対応）「MetAI Ekonte」の提供を、2026年12月6...",
+      "id": "prtimes-bbe08a04f4bc0981",
+      "title": "Librus株式会社、インサイトレポート「SCS評価制度とISMS・ISO27001の違いとは？既存認証を活かす方法」を公開",
+      "link": "https://prtimes.jp/main/html/rd/p/000000102.000053960.html",
+      "published": "2026-12-06T12:10:02+09:00",
+      "summary": "[Librus株式会社] Librus株式会社（本社：東京都港区、代表取締役：鎌田光一郎、以下「当社」）は、企業経営者や経営戦略/管理に携わるご担当者様に向けて、インサイトレポート『SCS評価制度とISMS・ISO27001の違いとは？既存認証...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "policy",
+      "matched_keywords": [
+        "制度"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-06T12:32:00+09:00"
+    },
+    {
+      "id": "prtimes-dfa32b284edc6388",
+      "title": "クリスマスプレゼント トレンド＆オススメおもちゃご紹介",
+      "link": "https://prtimes.jp/main/html/rd/p/000000928.000005808.html",
+      "published": "2026-12-06T12:10:02+09:00",
+      "summary": "[メガハウス] 株式会社メガハウス （バンダイナムコグループ、代表取締役社長：佐藤明宏／東京都千代田区)の投資番付は、11月30日に発表された『クリスマスに買いたい！贈りたい！おもちゃ2026 （発表：一般社団法人日本玩具...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-06T12:32:00+09:00"
+    },
+    {
+      "id": "prtimes-133771ab690cf325",
+      "title": "【新発売】ふたりで作れる「月アート制作キット」。原宿ポップアップで好評の“月づくり体験”をおうちで。名入れギフトブランド「Warm Luv」が12月4日より販売開始",
+      "link": "https://prtimes.jp/main/html/rd/p/000000025.000167249.html",
+      "published": "2026-12-06T12:10:02+09:00",
+      "summary": "[Ninevation株式会社] [画像1: https://prcdn.freetls.fastly.net/release_image/167249/25/167249-25-256c76b85b09676c2aa31f5634f62345-1226x1283.jpg?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&...",
       "source": "PR TIMES",
       "source_kind": "企業発表",
       "category": "product",
       "matched_keywords": [
-        "提供開始"
+        "新発売",
+        "発売",
+        "販売開始"
       ],
       "important": true,
       "important_reasons": [
-        "提供開始"
+        "新発売",
+        "販売開始"
       ],
       "decided_by": "rule",
-      "collected_at": "2026-12-06T11:59:24+09:00"
+      "collected_at": "2026-12-06T12:32:00+09:00"
     },
     {
-      "id": "estat-2811b2ce6b3dc398",
-      "title": "農林水産物輸出入統計",
-      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00500100",
-      "published": "2026-12-04T00:00:00+09:00",
-      "summary": "",
-      "source": "e-Stat 新着統計",
-      "source_kind": "政府",
-      "category": "stats",
+      "id": "prtimes-ae32acad2c9467b7",
+      "title": "「工務店のおすすめは？」とChatGPT・Geminiに144回質問、最も多く挙がったのはアイフルホーム（言及率27.8%）【2026年11月調査】",
+      "link": "https://prtimes.jp/main/html/rd/p/000000067.000155520.html",
+      "published": "2026-12-06T12:00:00+09:00",
+      "summary": "[株式会社ブランディングワークス] 株式会社ブランディングワークス（本社: 千葉県柏市、代表取締役: 根谷泰順、以下「当社」）は、生成AIが「工務店のおすすめは？」という質問にどの企業の名前を挙げるかを継続的に記録する定点調査を実施し、202...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
       "matched_keywords": [
-        "統計"
+        "代表取締役"
       ],
       "important": false,
       "important_reasons": [],
       "decided_by": "rule",
-      "collected_at": "2026-12-06T11:59:24+09:00"
+      "collected_at": "2026-12-06T12:32:00+09:00"
     },
     {
-      "id": "estat-39305aca71caf86d",
-      "title": "新着 農林水産省 農林水産物輸出入統計",
-      "link": "http://www.maff.go.jp/j/tokei/kouhyou/kokusai/index.html",
-      "published": "2026-12-04T00:00:00+09:00",
-      "summary": "",
-      "source": "e-Stat 新着統計",
-      "source_kind": "政府",
-      "category": "stats",
+      "id": "prtimes-28d56bc6f16f616d",
+      "title": "生成AIに「弁護士事務所のおすすめは？」を144回質問、言及率30%超は2社【2026年11月調査】",
+      "link": "https://prtimes.jp/main/html/rd/p/000000066.000155520.html",
+      "published": "2026-12-06T12:00:00+09:00",
+      "summary": "[株式会社ブランディングワークス] 株式会社ブランディングワークス（本社: 千葉県柏市、代表取締役: 根谷泰順、以下「当社」）は、生成AIが「弁護士事務所のおすすめは？」という質問にどの企業の名前を挙げるかを継続的に記録する定点調査を実施...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
       "matched_keywords": [
-        "統計"
+        "代表取締役"
       ],
       "important": false,
       "important_reasons": [],
       "decided_by": "rule",
-      "collected_at": "2026-12-06T11:59:24+09:00"
+      "collected_at": "2026-12-06T12:32:00+09:00"
     },
     {
-      "id": "estat-6aac4cd8e7407f90",
-      "title": "看護師等学校養成所入学状況及び卒業生就業状況調査",
-      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00450141",
-      "published": "2026-12-04T00:00:00+09:00",
-      "summary": "",
-      "source": "e-Stat 新着統計",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-06T11:59:24+09:00"
-    },
-    {
-      "id": "estat-4909c29b1e02f286",
-      "title": "新着 厚生労働省 看護師等学校養成所入学状況及び卒業生就業状況調査",
-      "link": "http://www.mhlw.go.jp/toukei/list/100-1.html",
-      "published": "2026-12-04T00:00:00+09:00",
-      "summary": "",
-      "source": "e-Stat 新着統計",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-06T11:59:24+09:00"
-    },
-    {
-      "id": "estat-c4a7c137339691ba",
-      "title": "幹線旅客実態調査（幹線バス旅客流動実態調査）",
-      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00600461",
-      "published": "2026-12-04T00:00:00+09:00",
-      "summary": "",
-      "source": "e-Stat 新着統計",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-06T11:59:24+09:00"
-    },
-    {
-      "id": "estat-36496e0e94d7b984",
-      "title": "新着 国土交通省 幹線旅客実態調査（幹線バス旅客流動実態調査）",
-      "link": "http://www.mlit.go.jp/statistics/kansenbasu.html",
-      "published": "2026-12-04T00:00:00+09:00",
-      "summary": "",
-      "source": "e-Stat 新着統計",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-06T11:59:24+09:00"
-    },
-    {
-      "id": "estat-a80cd11763681e82",
-      "title": "幹線旅客流動実態調査（幹線フェリー・旅客船旅客流動実態調査）",
-      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00600462",
-      "published": "2026-12-04T00:00:00+09:00",
-      "summary": "",
-      "source": "e-Stat 新着統計",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-06T11:59:24+09:00"
-    },
-    {
-      "id": "estat-e089009451e6dc61",
-      "title": "新着 国土交通省 幹線旅客流動実態調査（幹線フェリー・旅客船旅客流動実態調査）",
-      "link": "http://www.mlit.go.jp/statistics/kansenferi.html",
-      "published": "2026-12-04T00:00:00+09:00",
-      "summary": "",
-      "source": "e-Stat 新着統計",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-06T11:59:24+09:00"
-    },
-    {
-      "id": "estat-0efcbca17d3c89d8",
-      "title": "国庫の状況報告書",
-      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00350461",
-      "published": "2026-12-04T00:00:00+09:00",
-      "summary": "",
-      "source": "e-Stat 新着統計",
-      "source_kind": "政府",
-      "category": "stats",
+      "id": "prtimes-a788d2e5accfb8f7",
+      "title": "保護犬・保護猫に加え保護うさぎ支援をスタートコロナ禍後のペット飼育放棄問題、学校うさぎ飼えなくなった問題",
+      "link": "https://prtimes.jp/main/html/rd/p/000000400.000024989.html",
+      "published": "2026-12-06T12:00:00+09:00",
+      "summary": "[株式会社TOYO EVERYDAY HOLDINGS] 「笑顔創造業」が経営理念の株式会社南洋、（埼玉県桶川市/代表取締役、中村秀夫）が運営するリユースショップ「エブリデイゴールドラッシュ（以下、略称GR）」は、12月12日（土）、GR宮原店にて、保護うさぎ譲渡...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
       "matched_keywords": [
-        "国庫"
+        "代表取締役"
       ],
       "important": false,
       "important_reasons": [],
       "decided_by": "rule",
-      "collected_at": "2026-12-06T11:59:24+09:00"
+      "collected_at": "2026-12-06T12:32:00+09:00"
     },
     {
-      "id": "estat-280d16d02b2ab17e",
-      "title": "新着 財務省 国庫の状況報告書",
-      "link": "https://www.mof.go.jp/policy/exchequer/reference/exchequer_report/index.htm",
-      "published": "2026-12-04T00:00:00+09:00",
-      "summary": "",
-      "source": "e-Stat 新着統計",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [
-        "国庫"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-06T11:59:24+09:00"
-    },
-    {
-      "id": "estat-738534130036ad95",
-      "title": "人口動態調査",
-      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00450011",
-      "published": "2026-12-04T00:00:00+09:00",
-      "summary": "",
-      "source": "e-Stat 新着統計",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-06T11:59:24+09:00"
-    },
-    {
-      "id": "estat-7349d43b924e35aa",
-      "title": "新着 厚生労働省 人口動態調査",
-      "link": "http://www.mhlw.go.jp/toukei/list/81-1.html",
-      "published": "2026-12-04T00:00:00+09:00",
-      "summary": "",
-      "source": "e-Stat 新着統計",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-06T11:59:24+09:00"
-    },
-    {
-      "id": "estat-b6097eb4e91dfeeb",
-      "title": "後期高齢者医療事業状況報告",
-      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00450390",
-      "published": "2026-12-04T00:00:00+09:00",
-      "summary": "",
-      "source": "e-Stat 新着統計",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-06T11:59:24+09:00"
-    },
-    {
-      "id": "estat-813c6e6f47c790f4",
-      "title": "新着 厚生労働省 後期高齢者医療事業状況報告",
-      "link": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/iryouhoken/database/seido/kouki_houkoku.html",
-      "published": "2026-12-04T00:00:00+09:00",
-      "summary": "",
-      "source": "e-Stat 新着統計",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-06T11:59:24+09:00"
-    },
-    {
-      "id": "estat-0d9b989832a8239d",
-      "title": "鉄道輸送統計調査",
-      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00600350",
-      "published": "2026-12-04T00:00:00+09:00",
-      "summary": "",
-      "source": "e-Stat 新着統計",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [
-        "統計"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-06T11:59:24+09:00"
-    },
-    {
-      "id": "estat-5d846adcae2af467",
-      "title": "新着 国土交通省 鉄道輸送統計調査",
-      "link": "https://www.mlit.go.jp/k-toukei/tetudouyusou.html",
-      "published": "2026-12-04T00:00:00+09:00",
-      "summary": "",
-      "source": "e-Stat 新着統計",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [
-        "統計"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-06T11:59:24+09:00"
-    },
-    {
-      "id": "estat-801be6c0e5e52417",
-      "title": "畜産物流通調査",
-      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00500227",
-      "published": "2026-12-02T00:00:00+09:00",
-      "summary": "",
-      "source": "e-Stat 新着統計",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-06T11:59:24+09:00"
-    },
-    {
-      "id": "estat-a2220bdec6dfcdb8",
-      "title": "新着 農林水産省 畜産物流通調査",
-      "link": "http://www.maff.go.jp/j/tokei/kouhyou/tikusan_ryutu/index.html",
-      "published": "2026-12-02T00:00:00+09:00",
-      "summary": "",
-      "source": "e-Stat 新着統計",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-06T11:59:24+09:00"
-    },
-    {
-      "id": "estat-92a2e3d66f51ef8c",
-      "title": "消費動向調査",
-      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00100405",
-      "published": "2026-12-02T00:00:00+09:00",
-      "summary": "",
-      "source": "e-Stat 新着統計",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [
-        "消費動向",
-        "動向調査"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-06T11:59:24+09:00"
-    },
-    {
-      "id": "estat-368c3db9641fecd6",
-      "title": "新着 内閣府 消費動向調査",
-      "link": "https://www.esri.cao.go.jp/jp/stat/shouhi/menu_shouhi.html",
-      "published": "2026-12-02T00:00:00+09:00",
-      "summary": "",
-      "source": "e-Stat 新着統計",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [
-        "消費動向",
-        "動向調査"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-06T11:59:24+09:00"
-    },
-    {
-      "id": "estat-69ca89a2d6615659",
-      "title": "医療経済実態調査（医療機関等調査）",
-      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00450381",
-      "published": "2026-12-02T00:00:00+09:00",
-      "summary": "",
-      "source": "e-Stat 新着統計",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-06T11:59:24+09:00"
-    },
-    {
-      "id": "estat-f76ec3f0f8217f3a",
-      "title": "新着 厚生労働省 医療経済実態調査（医療機関等調査）",
-      "link": "http://www.mhlw.go.jp/bunya/iryouhoken/database/zenpan/iryoukikan01.html",
-      "published": "2026-12-02T00:00:00+09:00",
-      "summary": "",
-      "source": "e-Stat 新着統計",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-06T11:59:24+09:00"
-    },
-    {
-      "id": "estat-6dd88aba1f8a9f62",
-      "title": "被保護者調査",
-      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00450312",
-      "published": "2026-12-02T00:00:00+09:00",
-      "summary": "",
-      "source": "e-Stat 新着統計",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-06T11:59:24+09:00"
-    },
-    {
-      "id": "estat-1405921119330ef9",
-      "title": "新着 厚生労働省 被保護者調査",
-      "link": "http://www.mhlw.go.jp/toukei/list/74-16.html",
-      "published": "2026-12-02T00:00:00+09:00",
-      "summary": "",
-      "source": "e-Stat 新着統計",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-06T11:59:24+09:00"
-    },
-    {
-      "id": "estat-ee4f5c07a6655d98",
-      "title": "新着 総務省",
-      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00200521",
+      "id": "stat-5720cc68cdb79807",
+      "title": "令和7年国勢調査 小地域集計（人口等基本集計に関する集計）結果",
+      "link": "https://www.stat.go.jp/data/kokusei/2025/kekka.html",
       "published": "2026-12-01T00:00:00+09:00",
       "summary": "",
-      "source": "e-Stat 新着統計",
+      "source": "総務省統計局",
       "source_kind": "政府",
       "category": "stats",
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
       "decided_by": "fallback",
-      "collected_at": "2026-12-06T11:59:24+09:00"
+      "collected_at": "2026-12-06T12:32:00+09:00"
     },
     {
-      "id": "estat-38fb921bb9158b78",
-      "title": "新着 総務省",
-      "link": "https://www.stat.go.jp",
+      "id": "stat-682a3d6aa5bd15c7",
+      "title": "労働力調査（基本集計）2026年（令和8年）10月分",
+      "link": "https://www.stat.go.jp/data/roudou/sokuhou/tsuki/index.html",
       "published": "2026-12-01T00:00:00+09:00",
       "summary": "",
-      "source": "e-Stat 新着統計",
+      "source": "総務省統計局",
       "source_kind": "政府",
       "category": "stats",
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
       "decided_by": "fallback",
-      "collected_at": "2026-12-06T11:59:24+09:00"
+      "collected_at": "2026-12-06T12:32:00+09:00"
     },
     {
-      "id": "estat-e3187aa92ea3c823",
-      "title": "衛生行政報告例",
-      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00450027",
-      "published": "2026-12-01T00:00:00+09:00",
+      "id": "stat-e4099d6b3f0cdc82",
+      "title": "消費者物価指数（東京都区部－2026年（令和8年）11月分中旬速報値）（2025年基準）",
+      "link": "https://www.stat.go.jp/data/cpi/sokuhou/tsuki/index-t.html",
+      "published": "2026-11-27T00:00:00+09:00",
       "summary": "",
-      "source": "e-Stat 新着統計",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-06T11:59:24+09:00"
-    },
-    {
-      "id": "estat-71c82ca7aaf1af72",
-      "title": "新着 厚生労働省 衛生行政報告例",
-      "link": "https://www.mhlw.go.jp/toukei/list/36-19.html",
-      "published": "2026-12-01T00:00:00+09:00",
-      "summary": "",
-      "source": "e-Stat 新着統計",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-06T11:59:24+09:00"
-    },
-    {
-      "id": "estat-6f32b6ade2d7b7cd",
-      "title": "法人企業統計調査",
-      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00350600",
-      "published": "2026-12-01T00:00:00+09:00",
-      "summary": "",
-      "source": "e-Stat 新着統計",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [
-        "統計"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-06T11:59:24+09:00"
-    },
-    {
-      "id": "estat-295176a7600f071b",
-      "title": "新着 財務省 法人企業統計調査",
-      "link": "https://www.mof.go.jp/pri/reference/ssc/index.htm",
-      "published": "2026-12-01T00:00:00+09:00",
-      "summary": "",
-      "source": "e-Stat 新着統計",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [
-        "統計"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-06T11:59:24+09:00"
-    },
-    {
-      "id": "estat-63312ef261c26a74",
-      "title": "新着 総務省",
-      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00200531",
-      "published": "2026-12-01T00:00:00+09:00",
-      "summary": "",
-      "source": "e-Stat 新着統計",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-06T11:59:24+09:00"
-    },
-    {
-      "id": "estat-9e155e8a8bcee26e",
-      "title": "新着 総務省",
-      "link": "http://www.stat.go.jp/data/roudou/index.htm",
-      "published": "2026-12-01T00:00:00+09:00",
-      "summary": "",
-      "source": "e-Stat 新着統計",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-06T11:59:24+09:00"
-    },
-    {
-      "id": "estat-55661e0a35dd8d13",
-      "title": "一般職業紹介状況（職業安定業務統計）",
-      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00450222",
-      "published": "2026-12-01T00:00:00+09:00",
-      "summary": "",
-      "source": "e-Stat 新着統計",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [
-        "統計"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-06T11:59:24+09:00"
-    },
-    {
-      "id": "estat-1a552fe4eec9e4e4",
-      "title": "新着 厚生労働省 一般職業紹介状況（職業安定業務統計）",
-      "link": "https://www.mhlw.go.jp/toukei/list/114-1.html",
-      "published": "2026-12-01T00:00:00+09:00",
-      "summary": "",
-      "source": "e-Stat 新着統計",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [
-        "統計"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-06T11:59:24+09:00"
-    },
-    {
-      "id": "estat-7c890fd71e3fe375",
-      "title": "雇用保険事業統計",
-      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00450223",
-      "published": "2026-12-01T00:00:00+09:00",
-      "summary": "",
-      "source": "e-Stat 新着統計",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [
-        "統計",
-        "雇用"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-06T11:59:24+09:00"
-    },
-    {
-      "id": "estat-1ca92d51ade98932",
-      "title": "新着 厚生労働省 雇用保険事業統計",
-      "link": "http://www.mhlw.go.jp/toukei/list/150-1.html",
-      "published": "2026-12-01T00:00:00+09:00",
-      "summary": "",
-      "source": "e-Stat 新着統計",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [
-        "統計",
-        "雇用"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-06T11:59:24+09:00"
-    },
-    {
-      "id": "estat-280fe78c6ca027b7",
-      "title": "消費動向指数",
-      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00200567",
-      "published": "2026-11-30T00:00:00+09:00",
-      "summary": "",
-      "source": "e-Stat 新着統計",
+      "source": "総務省統計局",
       "source_kind": "政府",
       "category": "stats",
       "matched_keywords": [
         "指数",
-        "消費動向"
+        "物価",
+        "消費者物価",
+        "速報"
       ],
-      "important": false,
-      "important_reasons": [],
+      "important": true,
+      "important_reasons": [
+        "消費者物価指数"
+      ],
       "decided_by": "rule",
-      "collected_at": "2026-12-06T11:59:24+09:00"
+      "collected_at": "2026-12-06T12:32:00+09:00"
     },
     {
-      "id": "estat-a21b57aeb18473da",
-      "title": "更新 総務省 消費動向指数",
-      "link": "http://www.stat.go.jp/data/cti/index.htm",
-      "published": "2026-11-30T00:00:00+09:00",
+      "id": "stat-42fdc8615b3e9eec",
+      "title": "小売物価統計調査 主要品目の東京都区部小売価格及び全国統一価格品目の価格（2026年11月分）",
+      "link": "https://www.stat.go.jp/data/kouri/doukou/3.html",
+      "published": "2026-11-27T00:00:00+09:00",
       "summary": "",
-      "source": "e-Stat 新着統計",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [
-        "指数",
-        "消費動向"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-06T11:59:24+09:00"
-    },
-    {
-      "id": "estat-1c3f7db233a6d362",
-      "title": "農業物価統計調査",
-      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00500204",
-      "published": "2026-11-30T00:00:00+09:00",
-      "summary": "",
-      "source": "e-Stat 新着統計",
+      "source": "総務省統計局",
       "source_kind": "政府",
       "category": "stats",
       "matched_keywords": [
@@ -932,25 +346,162 @@
       "important": false,
       "important_reasons": [],
       "decided_by": "rule",
-      "collected_at": "2026-12-06T11:59:24+09:00"
+      "collected_at": "2026-12-06T12:32:00+09:00"
     },
     {
-      "id": "estat-5b9728920415d6f2",
-      "title": "更新 農林水産省 農業物価統計調査",
-      "link": "http://www.maff.go.jp/j/tokei/kouhyou/noubukka/index.html",
-      "published": "2026-11-30T00:00:00+09:00",
+      "id": "stat-676ef500d0b9460f",
+      "title": "住民基本台帳人口移動報告 2026年（令和8年）10月分",
+      "link": "https://www.stat.go.jp/data/idou/sokuhou/tsuki/index.html",
+      "published": "2026-11-26T00:00:00+09:00",
       "summary": "",
-      "source": "e-Stat 新着統計",
+      "source": "総務省統計局",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-06T12:32:00+09:00"
+    },
+    {
+      "id": "stat-54360fc7682afc91",
+      "title": "サービス産業動態統計調査（2026年（令和8年）9月分速報、2026年（令和8年）6月分確報）",
+      "link": "https://www.stat.go.jp/data/mbss/kekka.html",
+      "published": "2026-11-24T00:00:00+09:00",
+      "summary": "",
+      "source": "総務省統計局",
       "source_kind": "政府",
       "category": "stats",
       "matched_keywords": [
         "統計",
-        "物価"
+        "速報",
+        "確報"
       ],
       "important": false,
       "important_reasons": [],
       "decided_by": "rule",
-      "collected_at": "2026-12-06T11:59:24+09:00"
+      "collected_at": "2026-12-06T12:32:00+09:00"
+    },
+    {
+      "id": "stat-386bc9eda4e31761",
+      "title": "第76回日本統計年鑑",
+      "link": "https://www.stat.go.jp/data/nenkan/index1.html",
+      "published": "2026-11-20T00:00:00+09:00",
+      "summary": "",
+      "source": "総務省統計局",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "統計"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-06T12:32:00+09:00"
+    },
+    {
+      "id": "stat-f4df4c1f947d1cfc",
+      "title": "「統計調査ニュース」（統計局発行の広報紙）令和8年11月号",
+      "link": "https://www.stat.go.jp/info/t-news/index.html",
+      "published": "2026-11-20T00:00:00+09:00",
+      "summary": "",
+      "source": "総務省統計局",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "統計"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-06T12:32:00+09:00"
+    },
+    {
+      "id": "stat-116c1905c8c67c45",
+      "title": "統計Today No.211 売上高から見えてくる地域産業～ 2025年経済構造実態調査三次集計結果から ～（PDF：588KB）",
+      "link": "https://www.stat.go.jp/info/today/pdf/211.pdf",
+      "published": "2026-11-20T00:00:00+09:00",
+      "summary": "",
+      "source": "総務省統計局",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "統計"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-06T12:32:00+09:00"
+    },
+    {
+      "id": "stat-f7458fa9eed580a2",
+      "title": "統計Today No.212 サービス産業動態統計調査のこれまでとこれから～サービス産業の変化を、より早く、より的確に捉えるために～（PDF：812KB）",
+      "link": "https://www.stat.go.jp/info/today/pdf/212.pdf",
+      "published": "2026-11-20T00:00:00+09:00",
+      "summary": "",
+      "source": "総務省統計局",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "統計"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-06T12:32:00+09:00"
+    },
+    {
+      "id": "stat-fbc8f36b0333d6d3",
+      "title": "消費者物価指数（全国－2026年（令和8年）10月分）（2025年基準）",
+      "link": "https://www.stat.go.jp/data/cpi/sokuhou/tsuki/index-z.html",
+      "published": "2026-11-20T00:00:00+09:00",
+      "summary": "",
+      "source": "総務省統計局",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "指数",
+        "物価",
+        "消費者物価"
+      ],
+      "important": true,
+      "important_reasons": [
+        "消費者物価指数"
+      ],
+      "decided_by": "rule",
+      "collected_at": "2026-12-06T12:32:00+09:00"
+    },
+    {
+      "id": "stat-71fb0dd8175c36b0",
+      "title": "労働力調査（詳細集計）2026年（令和8年）7～9月期平均",
+      "link": "https://www.stat.go.jp/data/roudou/2.html",
+      "published": "2026-11-10T00:00:00+09:00",
+      "summary": "",
+      "source": "総務省統計局",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-06T12:32:00+09:00"
+    },
+    {
+      "id": "stat-10c1fdb7d2aa5689",
+      "title": "データサイエンス・オンライン講座 「“わかる・使える”統計解析プログラミング」の受講者募集開始 ―令和9年1月12日新規開講―（PDF:725KB）",
+      "link": "https://www.stat.go.jp/info/guide/public/houdou/pdf/ho261110.pdf",
+      "published": "2026-11-10T00:00:00+09:00",
+      "summary": "",
+      "source": "総務省統計局",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "統計"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-06T12:32:00+09:00"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "category": "stats",
   "label": "統計・経済指標",
-  "updated_at": "2026-12-06T11:59:24+09:00",
+  "updated_at": "2026-12-06T12:32:00+09:00",
   "items": [
     {
       "id": "prtimes-d471441481612df9",
@@ -322,41 +322,9 @@
       "collected_at": "2026-12-06T11:59:24+09:00"
     },
     {
-      "id": "estat-39305aca71caf86d",
-      "title": "新着 農林水産省 農林水産物輸出入統計",
-      "link": "http://www.maff.go.jp/j/tokei/kouhyou/kokusai/index.html",
-      "published": "2026-12-04T00:00:00+09:00",
-      "summary": "",
-      "source": "e-Stat 新着統計",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [
-        "統計"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-06T11:59:24+09:00"
-    },
-    {
       "id": "estat-6aac4cd8e7407f90",
       "title": "看護師等学校養成所入学状況及び卒業生就業状況調査",
       "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00450141",
-      "published": "2026-12-04T00:00:00+09:00",
-      "summary": "",
-      "source": "e-Stat 新着統計",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-06T11:59:24+09:00"
-    },
-    {
-      "id": "estat-4909c29b1e02f286",
-      "title": "新着 厚生労働省 看護師等学校養成所入学状況及び卒業生就業状況調査",
-      "link": "http://www.mhlw.go.jp/toukei/list/100-1.html",
       "published": "2026-12-04T00:00:00+09:00",
       "summary": "",
       "source": "e-Stat 新着統計",
@@ -384,39 +352,9 @@
       "collected_at": "2026-12-06T11:59:24+09:00"
     },
     {
-      "id": "estat-36496e0e94d7b984",
-      "title": "新着 国土交通省 幹線旅客実態調査（幹線バス旅客流動実態調査）",
-      "link": "http://www.mlit.go.jp/statistics/kansenbasu.html",
-      "published": "2026-12-04T00:00:00+09:00",
-      "summary": "",
-      "source": "e-Stat 新着統計",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-06T11:59:24+09:00"
-    },
-    {
       "id": "estat-a80cd11763681e82",
       "title": "幹線旅客流動実態調査（幹線フェリー・旅客船旅客流動実態調査）",
       "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00600462",
-      "published": "2026-12-04T00:00:00+09:00",
-      "summary": "",
-      "source": "e-Stat 新着統計",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-06T11:59:24+09:00"
-    },
-    {
-      "id": "estat-e089009451e6dc61",
-      "title": "新着 国土交通省 幹線旅客流動実態調査（幹線フェリー・旅客船旅客流動実態調査）",
-      "link": "http://www.mlit.go.jp/statistics/kansenferi.html",
       "published": "2026-12-04T00:00:00+09:00",
       "summary": "",
       "source": "e-Stat 新着統計",
@@ -446,41 +384,9 @@
       "collected_at": "2026-12-06T11:59:24+09:00"
     },
     {
-      "id": "estat-280d16d02b2ab17e",
-      "title": "新着 財務省 国庫の状況報告書",
-      "link": "https://www.mof.go.jp/policy/exchequer/reference/exchequer_report/index.htm",
-      "published": "2026-12-04T00:00:00+09:00",
-      "summary": "",
-      "source": "e-Stat 新着統計",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [
-        "国庫"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-06T11:59:24+09:00"
-    },
-    {
       "id": "estat-738534130036ad95",
       "title": "人口動態調査",
       "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00450011",
-      "published": "2026-12-04T00:00:00+09:00",
-      "summary": "",
-      "source": "e-Stat 新着統計",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-06T11:59:24+09:00"
-    },
-    {
-      "id": "estat-7349d43b924e35aa",
-      "title": "新着 厚生労働省 人口動態調査",
-      "link": "http://www.mhlw.go.jp/toukei/list/81-1.html",
       "published": "2026-12-04T00:00:00+09:00",
       "summary": "",
       "source": "e-Stat 新着統計",
@@ -508,41 +414,9 @@
       "collected_at": "2026-12-06T11:59:24+09:00"
     },
     {
-      "id": "estat-813c6e6f47c790f4",
-      "title": "新着 厚生労働省 後期高齢者医療事業状況報告",
-      "link": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/iryouhoken/database/seido/kouki_houkoku.html",
-      "published": "2026-12-04T00:00:00+09:00",
-      "summary": "",
-      "source": "e-Stat 新着統計",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-06T11:59:24+09:00"
-    },
-    {
       "id": "estat-0d9b989832a8239d",
       "title": "鉄道輸送統計調査",
       "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00600350",
-      "published": "2026-12-04T00:00:00+09:00",
-      "summary": "",
-      "source": "e-Stat 新着統計",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [
-        "統計"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-06T11:59:24+09:00"
-    },
-    {
-      "id": "estat-5d846adcae2af467",
-      "title": "新着 国土交通省 鉄道輸送統計調査",
-      "link": "https://www.mlit.go.jp/k-toukei/tetudouyusou.html",
       "published": "2026-12-04T00:00:00+09:00",
       "summary": "",
       "source": "e-Stat 新着統計",
@@ -810,42 +684,9 @@
       "collected_at": "2026-12-06T11:59:24+09:00"
     },
     {
-      "id": "estat-a2220bdec6dfcdb8",
-      "title": "新着 農林水産省 畜産物流通調査",
-      "link": "http://www.maff.go.jp/j/tokei/kouhyou/tikusan_ryutu/index.html",
-      "published": "2026-12-02T00:00:00+09:00",
-      "summary": "",
-      "source": "e-Stat 新着統計",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-06T11:59:24+09:00"
-    },
-    {
       "id": "estat-92a2e3d66f51ef8c",
       "title": "消費動向調査",
       "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00100405",
-      "published": "2026-12-02T00:00:00+09:00",
-      "summary": "",
-      "source": "e-Stat 新着統計",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [
-        "消費動向",
-        "動向調査"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-06T11:59:24+09:00"
-    },
-    {
-      "id": "estat-368c3db9641fecd6",
-      "title": "新着 内閣府 消費動向調査",
-      "link": "https://www.esri.cao.go.jp/jp/stat/shouhi/menu_shouhi.html",
       "published": "2026-12-02T00:00:00+09:00",
       "summary": "",
       "source": "e-Stat 新着統計",
@@ -876,39 +717,9 @@
       "collected_at": "2026-12-06T11:59:24+09:00"
     },
     {
-      "id": "estat-f76ec3f0f8217f3a",
-      "title": "新着 厚生労働省 医療経済実態調査（医療機関等調査）",
-      "link": "http://www.mhlw.go.jp/bunya/iryouhoken/database/zenpan/iryoukikan01.html",
-      "published": "2026-12-02T00:00:00+09:00",
-      "summary": "",
-      "source": "e-Stat 新着統計",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-06T11:59:24+09:00"
-    },
-    {
       "id": "estat-6dd88aba1f8a9f62",
       "title": "被保護者調査",
       "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00450312",
-      "published": "2026-12-02T00:00:00+09:00",
-      "summary": "",
-      "source": "e-Stat 新着統計",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-06T11:59:24+09:00"
-    },
-    {
-      "id": "estat-1405921119330ef9",
-      "title": "新着 厚生労働省 被保護者調査",
-      "link": "http://www.mhlw.go.jp/toukei/list/74-16.html",
       "published": "2026-12-02T00:00:00+09:00",
       "summary": "",
       "source": "e-Stat 新着統計",
@@ -1056,39 +867,9 @@
       "collected_at": "2026-12-06T11:59:24+09:00"
     },
     {
-      "id": "estat-38fb921bb9158b78",
-      "title": "新着 総務省",
-      "link": "https://www.stat.go.jp",
-      "published": "2026-12-01T00:00:00+09:00",
-      "summary": "",
-      "source": "e-Stat 新着統計",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-06T11:59:24+09:00"
-    },
-    {
       "id": "estat-e3187aa92ea3c823",
       "title": "衛生行政報告例",
       "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00450027",
-      "published": "2026-12-01T00:00:00+09:00",
-      "summary": "",
-      "source": "e-Stat 新着統計",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-06T11:59:24+09:00"
-    },
-    {
-      "id": "estat-71c82ca7aaf1af72",
-      "title": "新着 厚生労働省 衛生行政報告例",
-      "link": "https://www.mhlw.go.jp/toukei/list/36-19.html",
       "published": "2026-12-01T00:00:00+09:00",
       "summary": "",
       "source": "e-Stat 新着統計",
@@ -1118,23 +899,6 @@
       "collected_at": "2026-12-06T11:59:24+09:00"
     },
     {
-      "id": "estat-295176a7600f071b",
-      "title": "新着 財務省 法人企業統計調査",
-      "link": "https://www.mof.go.jp/pri/reference/ssc/index.htm",
-      "published": "2026-12-01T00:00:00+09:00",
-      "summary": "",
-      "source": "e-Stat 新着統計",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [
-        "統計"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-06T11:59:24+09:00"
-    },
-    {
       "id": "estat-63312ef261c26a74",
       "title": "新着 総務省",
       "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00200531",
@@ -1150,41 +914,9 @@
       "collected_at": "2026-12-06T11:59:24+09:00"
     },
     {
-      "id": "estat-9e155e8a8bcee26e",
-      "title": "新着 総務省",
-      "link": "http://www.stat.go.jp/data/roudou/index.htm",
-      "published": "2026-12-01T00:00:00+09:00",
-      "summary": "",
-      "source": "e-Stat 新着統計",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-06T11:59:24+09:00"
-    },
-    {
       "id": "estat-55661e0a35dd8d13",
       "title": "一般職業紹介状況（職業安定業務統計）",
       "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00450222",
-      "published": "2026-12-01T00:00:00+09:00",
-      "summary": "",
-      "source": "e-Stat 新着統計",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [
-        "統計"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-06T11:59:24+09:00"
-    },
-    {
-      "id": "estat-1a552fe4eec9e4e4",
-      "title": "新着 厚生労働省 一般職業紹介状況（職業安定業務統計）",
-      "link": "https://www.mhlw.go.jp/toukei/list/114-1.html",
       "published": "2026-12-01T00:00:00+09:00",
       "summary": "",
       "source": "e-Stat 新着統計",
@@ -1217,22 +949,34 @@
       "collected_at": "2026-12-06T11:59:24+09:00"
     },
     {
-      "id": "estat-1ca92d51ade98932",
-      "title": "新着 厚生労働省 雇用保険事業統計",
-      "link": "http://www.mhlw.go.jp/toukei/list/150-1.html",
+      "id": "stat-5720cc68cdb79807",
+      "title": "令和7年国勢調査 小地域集計（人口等基本集計に関する集計）結果",
+      "link": "https://www.stat.go.jp/data/kokusei/2025/kekka.html",
       "published": "2026-12-01T00:00:00+09:00",
       "summary": "",
-      "source": "e-Stat 新着統計",
+      "source": "総務省統計局",
       "source_kind": "政府",
       "category": "stats",
-      "matched_keywords": [
-        "統計",
-        "雇用"
-      ],
+      "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-06T11:59:24+09:00"
+      "decided_by": "fallback",
+      "collected_at": "2026-12-06T12:32:00+09:00"
+    },
+    {
+      "id": "stat-682a3d6aa5bd15c7",
+      "title": "労働力調査（基本集計）2026年（令和8年）10月分",
+      "link": "https://www.stat.go.jp/data/roudou/sokuhou/tsuki/index.html",
+      "published": "2026-12-01T00:00:00+09:00",
+      "summary": "",
+      "source": "総務省統計局",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-06T12:32:00+09:00"
     },
     {
       "id": "boj-932046b1922f8046",
@@ -1283,24 +1027,6 @@
       "collected_at": "2026-12-06T11:59:24+09:00"
     },
     {
-      "id": "estat-a21b57aeb18473da",
-      "title": "更新 総務省 消費動向指数",
-      "link": "http://www.stat.go.jp/data/cti/index.htm",
-      "published": "2026-11-30T00:00:00+09:00",
-      "summary": "",
-      "source": "e-Stat 新着統計",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [
-        "指数",
-        "消費動向"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-06T11:59:24+09:00"
-    },
-    {
       "id": "estat-1c3f7db233a6d362",
       "title": "農業物価統計調査",
       "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00500204",
@@ -1319,12 +1045,34 @@
       "collected_at": "2026-12-06T11:59:24+09:00"
     },
     {
-      "id": "estat-5b9728920415d6f2",
-      "title": "更新 農林水産省 農業物価統計調査",
-      "link": "http://www.maff.go.jp/j/tokei/kouhyou/noubukka/index.html",
-      "published": "2026-11-30T00:00:00+09:00",
+      "id": "stat-e4099d6b3f0cdc82",
+      "title": "消費者物価指数（東京都区部－2026年（令和8年）11月分中旬速報値）（2025年基準）",
+      "link": "https://www.stat.go.jp/data/cpi/sokuhou/tsuki/index-t.html",
+      "published": "2026-11-27T00:00:00+09:00",
       "summary": "",
-      "source": "e-Stat 新着統計",
+      "source": "総務省統計局",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "指数",
+        "物価",
+        "消費者物価",
+        "速報"
+      ],
+      "important": true,
+      "important_reasons": [
+        "消費者物価指数"
+      ],
+      "decided_by": "rule",
+      "collected_at": "2026-12-06T12:32:00+09:00"
+    },
+    {
+      "id": "stat-42fdc8615b3e9eec",
+      "title": "小売物価統計調査 主要品目の東京都区部小売価格及び全国統一価格品目の価格（2026年11月分）",
+      "link": "https://www.stat.go.jp/data/kouri/doukou/3.html",
+      "published": "2026-11-27T00:00:00+09:00",
+      "summary": "",
+      "source": "総務省統計局",
       "source_kind": "政府",
       "category": "stats",
       "matched_keywords": [
@@ -1334,7 +1082,7 @@
       "important": false,
       "important_reasons": [],
       "decided_by": "rule",
-      "collected_at": "2026-12-06T11:59:24+09:00"
+      "collected_at": "2026-12-06T12:32:00+09:00"
     },
     {
       "id": "boj-66b5586e571b3dd7",
@@ -1383,6 +1131,21 @@
       "important_reasons": [],
       "decided_by": "rule",
       "collected_at": "2026-12-06T11:26:02+09:00"
+    },
+    {
+      "id": "stat-676ef500d0b9460f",
+      "title": "住民基本台帳人口移動報告 2026年（令和8年）10月分",
+      "link": "https://www.stat.go.jp/data/idou/sokuhou/tsuki/index.html",
+      "published": "2026-11-26T00:00:00+09:00",
+      "summary": "",
+      "source": "総務省統計局",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-06T12:32:00+09:00"
     },
     {
       "id": "boj-b8eca9083b033818",
@@ -1531,6 +1294,25 @@
       "collected_at": "2026-12-06T11:26:02+09:00"
     },
     {
+      "id": "stat-54360fc7682afc91",
+      "title": "サービス産業動態統計調査（2026年（令和8年）9月分速報、2026年（令和8年）6月分確報）",
+      "link": "https://www.stat.go.jp/data/mbss/kekka.html",
+      "published": "2026-11-24T00:00:00+09:00",
+      "summary": "",
+      "source": "総務省統計局",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "統計",
+        "速報",
+        "確報"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-06T12:32:00+09:00"
+    },
+    {
       "id": "boj-6c1a5ab001497e37",
       "title": "情報セキュリティ・セミナー「モノをどう見分け、どう認証するか」開催のお知らせ",
       "link": "http://www.boj.or.jp/about/release_2026/rel261120a.htm",
@@ -1574,6 +1356,95 @@
       "important_reasons": [],
       "decided_by": "fallback",
       "collected_at": "2026-12-06T11:26:02+09:00"
+    },
+    {
+      "id": "stat-386bc9eda4e31761",
+      "title": "第76回日本統計年鑑",
+      "link": "https://www.stat.go.jp/data/nenkan/index1.html",
+      "published": "2026-11-20T00:00:00+09:00",
+      "summary": "",
+      "source": "総務省統計局",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "統計"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-06T12:32:00+09:00"
+    },
+    {
+      "id": "stat-f4df4c1f947d1cfc",
+      "title": "「統計調査ニュース」（統計局発行の広報紙）令和8年11月号",
+      "link": "https://www.stat.go.jp/info/t-news/index.html",
+      "published": "2026-11-20T00:00:00+09:00",
+      "summary": "",
+      "source": "総務省統計局",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "統計"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-06T12:32:00+09:00"
+    },
+    {
+      "id": "stat-116c1905c8c67c45",
+      "title": "統計Today No.211 売上高から見えてくる地域産業～ 2025年経済構造実態調査三次集計結果から ～（PDF：588KB）",
+      "link": "https://www.stat.go.jp/info/today/pdf/211.pdf",
+      "published": "2026-11-20T00:00:00+09:00",
+      "summary": "",
+      "source": "総務省統計局",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "統計"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-06T12:32:00+09:00"
+    },
+    {
+      "id": "stat-f7458fa9eed580a2",
+      "title": "統計Today No.212 サービス産業動態統計調査のこれまでとこれから～サービス産業の変化を、より早く、より的確に捉えるために～（PDF：812KB）",
+      "link": "https://www.stat.go.jp/info/today/pdf/212.pdf",
+      "published": "2026-11-20T00:00:00+09:00",
+      "summary": "",
+      "source": "総務省統計局",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "統計"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-06T12:32:00+09:00"
+    },
+    {
+      "id": "stat-fbc8f36b0333d6d3",
+      "title": "消費者物価指数（全国－2026年（令和8年）10月分）（2025年基準）",
+      "link": "https://www.stat.go.jp/data/cpi/sokuhou/tsuki/index-z.html",
+      "published": "2026-11-20T00:00:00+09:00",
+      "summary": "",
+      "source": "総務省統計局",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "指数",
+        "物価",
+        "消費者物価"
+      ],
+      "important": true,
+      "important_reasons": [
+        "消費者物価指数"
+      ],
+      "decided_by": "rule",
+      "collected_at": "2026-12-06T12:32:00+09:00"
     },
     {
       "id": "boj-598dd967764c2780",
@@ -1694,6 +1565,38 @@
       "important_reasons": [],
       "decided_by": "fallback",
       "collected_at": "2026-12-06T11:26:02+09:00"
+    },
+    {
+      "id": "stat-71fb0dd8175c36b0",
+      "title": "労働力調査（詳細集計）2026年（令和8年）7～9月期平均",
+      "link": "https://www.stat.go.jp/data/roudou/2.html",
+      "published": "2026-11-10T00:00:00+09:00",
+      "summary": "",
+      "source": "総務省統計局",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-06T12:32:00+09:00"
+    },
+    {
+      "id": "stat-10c1fdb7d2aa5689",
+      "title": "データサイエンス・オンライン講座 「“わかる・使える”統計解析プログラミング」の受講者募集開始 ―令和9年1月12日新規開講―（PDF:725KB）",
+      "link": "https://www.stat.go.jp/info/guide/public/houdou/pdf/ho261110.pdf",
+      "published": "2026-11-10T00:00:00+09:00",
+      "summary": "",
+      "source": "総務省統計局",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "統計"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-06T12:32:00+09:00"
     },
     {
       "id": "stat-a9e6efc729480b63",
