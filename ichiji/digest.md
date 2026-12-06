@@ -1,0 +1,134 @@
+# 一次情報ダイジェスト
+
+最終更新: 2026-12-06 11:26 JST　／　今回の新着 389 件
+
+政府機関・企業の発表元から直接集めた情報です。⭐は重要（法律の成立・施行、業績修正、M&A、リコール等）。
+
+## 政策・法令（新着 174 件／保存 174 件）
+
+**重要**
+
+- ⭐ 2026-12-05 [通訳案内士法施行規則の一部を改正する省令案に関する意見募集について](https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=665261201&Mode=0)（e-Gov パブリックコメント）
+
+**最新**
+
+- 2026-12-06 [Librus株式会社、インサイトレポート「SCS評価制度の★3と★4の違いとは？要求事項・評価方法・取得難易度を比較」を公開](https://prtimes.jp/main/html/rd/p/000000104.000053960.html)（PR TIMES）
+- ⭐ 2026-12-05 [通訳案内士法施行規則の一部を改正する省令案に関する意見募集について](https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=665261201&Mode=0)（e-Gov パブリックコメント）
+- 2026-12-05 [結核医療の基準の一部を改正する件（案）について](https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260284&Mode=0)（e-Gov パブリックコメント）
+- 2026-12-04 [閣議の概要について](https://www.kantei.go.jp/jp/tyoukanpress/202612/4_a.html)（首相官邸）
+- 2026-12-04 [片山財務大臣兼内閣府特命担当大臣閣議後記者会見の概要(令和8年12月4日(金曜日))](https://www.mof.go.jp/public_relations/conference/my20261204.html)（財務省）
+- 2026-12-04 [高市総理は第６回行政改革推進会議を開催しました](https://www.kantei.go.jp/jp/105/actions/202612/04gyoukaku.html)（首相官邸）
+- 2026-12-04 [企業会計審議会第３回サステナビリティ情報保証部会議事録について掲載しました。](https://www.fsa.go.jp/singi/singi_kigyou/gijiroku/hoshou/20261029.html)（金融庁）
+- 2026-12-04 [企業会計審議会総会の開催について掲載しました。](https://www.fsa.go.jp/news/r8/singi/20261211.html)（金融庁）
+- 2026-12-04 [監査法人及び公認会計士の懲戒処分等について公表しました。](https://www.fsa.go.jp/news/r8/sonota/20261204-1/20261204.html)（金融庁）
+- 2026-12-04 [後見制度支援預貯金・後見制度支援信託の導入状況調査の結果について公表しました。](https://www.fsa.go.jp/news/r8/ginkou/20261204/20261204.html)（金融庁）
+- 2026-12-04 [金融審議会「保険制度ワーキング・グループ」（第２回）議事録について公表しました。](https://www.fsa.go.jp/singi/singi_kinyu/hokenseido_wg/gijiroku/20261030.html)（金融庁）
+- 2026-12-04 [ＵＮＩＶＡ・Ｏａｋ:新株予約権（税制適格ストックオプション）の発行内容確定に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261204592008.pdf=)（TDnet適時開示）
+- 2026-12-04 [京王:株式報酬制度における株式取得に係る事項の決定に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261203591550.pdf=)（TDnet適時開示）
+- 2026-12-04 [堀井長官記者会見要旨(12月3日)](https://www.caa.go.jp/notice/entry/048407/)（消費者庁）
+- 2026-12-04 [中央最低賃金審議会 (検討小委員会)](https://www.mhlw.go.jp/stf/shingi/shingi-tingin_127941_00015.html)（厚生労働省）
+
+## 新商品・サービス（新着 8 件／保存 8 件）
+
+**重要**
+
+- ⭐ 2026-12-06 [ログラフ、成果報酬型広告を「初回の成果」から「顧客LTV」で評価する時代へ。ライフタイムコミッション型ASP『LTVアフィリエイト』を提供開始](https://prtimes.jp/main/html/rd/p/000000032.000051404.html)（PR TIMES）
+- ⭐ 2026-12-06 [【札幌・定山渓温泉 章月グランドホテル】冬のスタンダード会席「銀の月膳」12月より提供開始のお知らせ](https://prtimes.jp/main/html/rd/p/000002212.000019483.html)（PR TIMES）
+
+**最新**
+
+- 2026-12-06 [「オリコン年間“本”ランキング 2026」の本棚が神保町に登場上半期に続き、シェア型書店「ほんまる」に期間限定で出店](https://prtimes.jp/main/html/rd/p/000000851.000034467.html)（PR TIMES）
+- ⭐ 2026-12-06 [ログラフ、成果報酬型広告を「初回の成果」から「顧客LTV」で評価する時代へ。ライフタイムコミッション型ASP『LTVアフィリエイト』を提供開始](https://prtimes.jp/main/html/rd/p/000000032.000051404.html)（PR TIMES）
+- 2026-12-06 [YOSHIKI 、カーネギーホールに再び登場 国際人道支援賞「Humanitarian of the Year」受賞へ](https://prtimes.jp/main/html/rd/p/000000664.000021123.html)（PR TIMES）
+- 2026-12-06 [地元・加西市の銘酒「富久錦」のオリジナル日本酒が登場！『創作おばんざい酒菜 九番』が仕掛ける新たな酒席体験](https://prtimes.jp/main/html/rd/p/000000020.000146269.html)（PR TIMES）
+- 2026-12-06 [PROJECT R.E.D. 2作品のキャラソンを集めたキャラソンCDの発売が2027年1月20日(水)に決定!!](https://prtimes.jp/main/html/rd/p/000005231.000019470.html)（PR TIMES）
+- ⭐ 2026-12-06 [【札幌・定山渓温泉 章月グランドホテル】冬のスタンダード会席「銀の月膳」12月より提供開始のお知らせ](https://prtimes.jp/main/html/rd/p/000002212.000019483.html)（PR TIMES）
+- 2026-12-06 [【最強特定小型ENNE ZERO 18万円から】クリスマスセール期間中は最大40%割引！平日最短当日出荷でスピード発送！今すぐ狙える大チャンス！専用配線カバー発売開始](https://prtimes.jp/main/html/rd/p/000000282.000078121.html)（PR TIMES）
+- 2026-12-06 [稲田の同期・ビスケットブラザーズをゲストに“つまみは紅しょうが的忘年会”開催！『つまみは紅しょうが男子～!宅飲みするからウチ来ぃや～!』12月5日（土）23:00～放送](https://prtimes.jp/main/html/rd/p/000005538.000029501.html)（PR TIMES）
+
+## 企業情報（決算・IR）（新着 92 件／保存 92 件）
+
+**重要**
+
+- ⭐ 2026-12-04 [クルーズ:不正アクセスによる個人情報漏洩に関するお詫びとお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261204592040.pdf=)（TDnet適時開示）
+- ⭐ 2026-12-04 [ＴＰＲ:連結子会社(特定子会社)の異動(株式譲渡)及び特別損失の計上に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261204592073.pdf=)（TDnet適時開示）
+- ⭐ 2026-12-04 [ＴＰＲ:業績予想の修正に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261204592063.pdf=)（TDnet適時開示）
+- ⭐ 2026-12-04 [ファルテック:2027年３月期通期連結業績予想の修正に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261203591195.pdf=)（TDnet適時開示）
+- ⭐ 2026-12-04 [ファルテック:連結子会社（特定子会社）の異動（株式譲渡）並びに 連結決算及び個別決算における特別損失の計上に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261123584571.pdf=)（TDnet適時開示）
+- ⭐ 2026-12-04 [Ｇ－ペイクラウドＨＤ:当社連結子会社が提供する「アララメッセージ」への不正アクセスに関する調査結果および再発防止策について](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261204592173.pdf=)（TDnet適時開示）
+- ⭐ 2026-12-04 [Ｐ－孫の手:特別利益（受取保険金）の計上および2027年3月期 通期業績予想の修正に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261204592095.pdf=)（TDnet適時開示）
+- ⭐ 2026-12-04 [楽天銀行:当社子会社（楽天証券株式会社）における不正アクセスによる情報漏えいに関する経緯と今後の対応について](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261204592091.pdf=)（TDnet適時開示）
+- ⭐ 2026-12-04 [ＹＥ ＤＩＧＩＴＡＬ:2027年２月期通期連結業績予想の修正に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261202590707.pdf=)（TDnet適時開示）
+- ⭐ 2026-12-04 [東武住販:株式会社カチタスによる当社株券に対する公開買付けの結果並びに親会社、主要株主である筆頭株主及び主要株主の異動に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261204592121.pdf=)（TDnet適時開示）
+
+**最新**
+
+- 2026-12-06 [【2月5日(金)】ダイブグループ（東証GRT151A）庄子社長を囲む経営者交流会を開催](https://prtimes.jp/main/html/rd/p/000000357.000054393.html)（PR TIMES）
+- 2026-12-06 [【既婚男女160人調査】結婚して幸せと感じる？48%が「どちらでもない」、「とても幸せ」「幸せ」は男性46%・女性18%](https://prtimes.jp/main/html/rd/p/000000070.000044869.html)（PR TIMES）
+- 2026-12-06 [【開催レポート】売上6,000万円から150億円超へ。ビタブリッドジャパン大塚社長が語る親子上場の舞台裏](https://prtimes.jp/main/html/rd/p/000000351.000054393.html)（PR TIMES）
+- 2026-12-06 [UA日本記録、奈良の墨の老舗・古梅園を「製墨の店の創業の古さ日本一」として日本一データベースに登録](https://prtimes.jp/main/html/rd/p/000000027.000189798.html)（PR TIMES）
+- 2026-12-06 [AIタスク管理・プロジェクト管理ツール「スーツアップ」、中小企業（社歴20年以上50年以内）経営者応援キャンペーン](https://prtimes.jp/main/html/rd/p/000000743.000018795.html)（PR TIMES）
+- 2026-12-06 [『大学パワーランキング』が「国立大学の寄附金ランキング」を発表 国立大学85校を対象にした2026年調査レポート](https://prtimes.jp/main/html/rd/p/000000173.000033900.html)（PR TIMES）
+- 2026-12-06 [【Faber Company】Eight EXPO 2026 冬 出展のお知らせ ＋ ブース訪問予約で特典あり](https://prtimes.jp/main/html/rd/p/000000355.000031263.html)（PR TIMES）
+- 2026-12-06 [クラシック音楽の体験をアップデートする。生演奏とメディアアートが溶け合う新体験 TacticartPlayful MUSIC SERIES at TOKYO NODE を開催](https://prtimes.jp/main/html/rd/p/000000236.000094653.html)（PR TIMES）
+- 2026-12-06 [【不動産営業に聞いておいてよかった質問ランキング】経験者419人アンケート調査](https://prtimes.jp/main/html/rd/p/000000008.000193646.html)（PR TIMES）
+- 2026-12-06 [広島県広島市に新店舗オープン！「ワッツウィズ 観音ウォンツ店」でお得な生活を。](https://prtimes.jp/main/html/rd/p/000000454.000084599.html)（PR TIMES）
+- 2026-12-06 [冬休みから「英語で英語の教え方を学ぶ」。QQEnglish、小・中・高校教員を対象とした6か月間の無償研修の参加者募集開始](https://prtimes.jp/main/html/rd/p/000000388.000016874.html)（PR TIMES）
+- 2026-12-06 [壱角家ファンの皆様へ1年間の感謝を込めて「驚異のアプリスタンプ4倍キャンペーン」を開催！壱角家アプリ会員様限定企画、貯めたスタンプでお得に年越しラーメンを楽しめる！](https://prtimes.jp/main/html/rd/p/000000397.000027681.html)（PR TIMES）
+- 2026-12-06 [クレーンゲームでみかん狩り気分！？ インパクト抜群の「毎日みかんぬいぐるみ」をエブリデイ限定で展開！](https://prtimes.jp/main/html/rd/p/000000407.000024989.html)（PR TIMES）
+- 2026-12-06 [3日間限定！生ビール付き2時間飲み放題が330円（税込）に。「博多大衆あいらしか 渋谷センター街店」12月7日（月）オープン](https://prtimes.jp/main/html/rd/p/000000270.000035671.html)（PR TIMES）
+- 2026-12-06 [【海外進出】いーふらん、マカオに子会社「澳門伊夫蘭一人有限公司 （英名: MACAU SOLE SHAREHOLDER LIMITED）」を設立｜「高価買取おたからや」を中心に世界進出を加速！](https://prtimes.jp/main/html/rd/p/000000526.000080252.html)（PR TIMES）
+
+## 統計・経済指標（新着 67 件／保存 67 件）
+
+**最新**
+
+- 2026-12-06 [本日、管理業務主任者試験【解答速報】を実施します！さらに総評動画&合格ライン・合格点予想動画のYouTubeLIVE配信も決定いたしました！](https://prtimes.jp/main/html/rd/p/000001058.000017546.html)（PR TIMES）
+- 2026-12-04 [Ｇ－アクセルスペース:（開示事項の経過）AxelGlobe事業の小型衛星「GRUS-3」の不具合に関する調査結果及び「GRUS-3不具合検証アドバイザリーボード」の提言に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261204591987.pdf=)（TDnet適時開示）
+- 2026-12-04 [Ｇ－アクセルスペース:小型衛星「GRUS-3」の不具合の調査結果及び「GRUS-3不具合検証アドバイザリーボード」の提言に関する補足説明資料](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261204591989.pdf=)（TDnet適時開示）
+- 2026-12-04 [国債投資家懇談会（第101回）議事要旨](https://www.mof.go.jp/about_mof/councils/meeting_of_jgbi/proceedings/261127.html)（財務省）
+- 2026-12-04 [令和8年度第2・四半期国庫の状況報告書（財務省調査）](https://www.mof.go.jp/policy/exchequer/reference/exchequer_report/fy2026_2nd_quarter/index.html)（財務省）
+- 2026-12-04 [令和8年度第2・四半期国庫の状況の概要](https://www.mof.go.jp/policy/exchequer/reference/exchequer_report/fy2026_2nd_quarter/r082gai.html)（財務省）
+- 2026-12-04 [個人向け国債の応募額（令和8年11月）](https://www.mof.go.jp/jgbs/individual/kojinmuke/houdouhappyou/p20261204.htm)（財務省）
+- 2026-12-04 [ＪＩＮＳＨＤ:2026年11月度（2027年８月期）月次売上状況（速報）等について](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261204591948.pdf=)（TDnet適時開示）
+- 2026-12-04 [インターメスティック:2026年11月度(2026年12月期)国内月次売上速報](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261204591754.pdf=)（TDnet適時開示）
+- 2026-12-04 [カルラ:(第55期） 2026年11月の売上推移速報に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261204591757.pdf=)（TDnet適時開示）
+- 2026-12-04 [「人口動態統計月報（概数）」令和８（2026）年７月分](https://www.mhlw.go.jp/toukei/saikin/hw/jinkou/geppo/m2026/07.html)（厚生労働省）
+- 2026-12-04 [第58回住宅金融支援機構債券（グリーンボンド）に対する政府保証の付与](https://www.mof.go.jp/jgbs/topics/gov_guaranteed_bonds/hu2041.htm)（財務省）
+- 2026-12-04 [第556回日本高速道路保有・債務返済機構債券（ソーシャルボンド）に対する政府保証の付与](https://www.mof.go.jp/jgbs/topics/gov_guaranteed_bonds/hu2040.htm)（財務省）
+- 2026-12-04 [国庫短期証券（第1425回）の発行予定額等](https://www.mof.go.jp/jgbs/auction/calendar/tbill/tbill_auct/auct20261204.htm)（財務省）
+- 2026-12-04 [国債金利情報(令和8年12月3日)](https://www.mof.go.jp/jgbs/reference/interest_rate/jgbcm.csv)（財務省）
+
+## 安全・リスク・行政処分（新着 48 件／保存 48 件）
+
+**重要**
+
+- ⭐ 2026-12-05 [宮崎県における高病原性鳥インフルエンザの疑似患畜の確認（国内7例目）及び「農林水産省鳥インフルエンザ防疫対策本部」の持ち回り開催について](https://www.maff.go.jp/j/press/syouan/douei/261205.html)（農林水産省）
+- ⭐ 2026-12-04 [監査法人やまぶきに対する課徴金納付命令に係る審判手続開始の決定について公表しました。](https://www.fsa.go.jp/news/r8/sonota/20261204-2/20261204.html)（金融庁）
+- ⭐ 2026-12-04 [消費生活用製品の重大製品事故:リコール製品で火災等(電気シェーバー、ポータブル液晶テレビ)(12月4日)](https://www.caa.go.jp/notice/entry/048399/)（消費者庁）
+- ⭐ 2026-12-01 [消費生活用製品の重大製品事故:電気温水ボイラで火災等(12月1日)](https://www.caa.go.jp/notice/entry/048353/)（消費者庁）
+- ⭐ 2026-12-01 [鳥インフルエンザに関する情報(2026年12月1日更新)](https://www.caa.go.jp/notice/entry/048354/)（消費者庁）
+- ⭐ 2026-12-01 [埼玉県における高病原性鳥インフルエンザの疑似患畜の確認（国内6例目）及び「農林水産省鳥インフルエンザ防疫対策本部」の持ち回り開催について](https://www.maff.go.jp/j/press/syouan/douei/261201.html)（農林水産省）
+- ⭐ 2026-12-01 [新潟県における高病原性鳥インフルエンザの疑似患畜の確認（国内5例目）及び「農林水産省鳥インフルエンザ防疫対策本部」の持ち回り開催について](https://www.maff.go.jp/j/press/syouan/douei/261201_1.html)（農林水産省）
+- ⭐ 2026-12-01 [高病原性鳥インフルエンザに関するお知らせ【更新】](https://www.fsc.go.jp/sonota/tori/tori_infl_ah7n9.html)（食品安全委員会）
+- ⭐ 2026-11-30 [鳥インフルエンザに関する情報(2026年11月30日更新)](https://www.caa.go.jp/notice/entry/048333/)（消費者庁）
+- ⭐ 2026-11-30 [愛知県における高病原性鳥インフルエンザの疑似患畜の確認（国内4例目）及び「農林水産省鳥インフルエンザ防疫対策本部」の持ち回り開催について](https://www.maff.go.jp/j/press/syouan/douei/261130.html)（農林水産省）
+
+**最新**
+
+- 2027-01-29 [食品安全モニター募集中【（金）締切】](https://www.fsc.go.jp/monitor/bosyu/2027monitor-bosyu.html)（食品安全委員会）
+- 2026-12-11 [1件掲載中【（金）締切】](https://www.fsc.go.jp/saiyo/)（食品安全委員会）
+- 2026-12-10 [農薬第三専門調査会（第46回）の開催について（非公開）【開催】](https://www.fsc.go.jp/senmon/nouyaku/annai/nouyaku_annai_dai3_senmon_46.html)（食品安全委員会）
+- 2026-12-10 [肥料・飼料等専門調査会（第218回）の開催について（非公開）【開催】](https://www.fsc.go.jp/senmon/hisiryou/annai/hisiryou_annai_218.html)（食品安全委員会）
+- 2026-12-09 [添加物専門調査会（第213回）の開催について【開催】](https://www.fsc.go.jp/senmon/tenkabutu/annai/te_annai_213.html)（食品安全委員会）
+- ⭐ 2026-12-05 [宮崎県における高病原性鳥インフルエンザの疑似患畜の確認（国内7例目）及び「農林水産省鳥インフルエンザ防疫対策本部」の持ち回り開催について](https://www.maff.go.jp/j/press/syouan/douei/261205.html)（農林水産省）
+- ⭐ 2026-12-04 [監査法人やまぶきに対する課徴金納付命令に係る審判手続開始の決定について公表しました。](https://www.fsa.go.jp/news/r8/sonota/20261204-2/20261204.html)（金融庁）
+- ⭐ 2026-12-04 [消費生活用製品の重大製品事故:リコール製品で火災等(電気シェーバー、ポータブル液晶テレビ)(12月4日)](https://www.caa.go.jp/notice/entry/048399/)（消費者庁）
+- 2026-12-04 [インターネットにおける健康食品等の虚偽・誇大表示に対する改善指導について(令和8年7月～9月)](https://www.caa.go.jp/notice/entry/048375/)（消費者庁）
+- 2026-12-04 [新型コロナウイルス感染症に関する報道発表資料を更新しました](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000121431_00485.html)（厚生労働省）
+- 2026-12-04 [インフルエンザ・新型コロナウイルス感染症の定点当たり報告数の推移を更新しました](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/houkokusuunosuii_00007.html)（厚生労働省）
+- 2026-12-04 [消費者支援機構関西と合同会社ユー・エス・ジェイとの間の訴訟に関する最高裁決定について](https://www.caa.go.jp/notice/entry/048320/)（消費者庁）
+- 2026-12-03 [消費者安全法の重大事故等に係る公表について(12月3日)](https://www.caa.go.jp/notice/entry/048385/)（消費者庁）
+- 2026-12-03 [「消費者庁 昭和100年シンポジウム」～消費生活の100年を振り返り、これからを考える～の参加申込期限を延長しました【12月8日(火...](https://www.caa.go.jp/notice/entry/048386/)（消費者庁）
+- 2026-12-03 [特別用途食品の表示許可について(12月3日)](https://www.caa.go.jp/notice/entry/048343/)（消費者庁）
+
