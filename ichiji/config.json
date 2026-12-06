@@ -58,7 +58,7 @@
     {"key": "boj", "name": "日本銀行", "kind": "政府", "url": "https://www.boj.or.jp/rss/whatsnew.xml", "default_category": "stats"},
     {"key": "tdnet", "name": "TDnet適時開示", "kind": "決算・開示", "url": "https://webapi.yanoshin.jp/webapi/tdnet/list/recent.rss", "default_category": "corporate", "max_items": 100, "require_keyword_match": true, "note": "東証の適時開示（決算短信・業績修正・M&A等）を中継する非公式API。本文は各社の開示PDF＝一次情報"},
     {"key": "prtimes", "name": "PR TIMES", "kind": "企業発表", "url": "https://prtimes.jp/index.rdf", "default_category": "product", "max_items": 60, "require_keyword_match": true, "note": "企業が自ら出すプレスリリース。件数が多いので分類キーワードに当たったものだけ取り込む"},
-    {"key": "stat", "name": "総務省統計局", "kind": "政府", "type": "html", "url": "https://www.stat.go.jp/", "default_category": "stats", "how": "トップページの「新着情報」欄。消費者物価指数・労働力調査・家計調査などの公表"},
+    {"key": "stat", "name": "総務省統計局", "kind": "政府", "type": "html", "url": "https://www.stat.go.jp/", "default_category": "stats", "min_items": 3, "how": "トップページの「新着情報」欄。消費者物価指数・労働力調査・家計調査などの公表"},
     {"key": "fsc", "name": "食品安全委員会", "kind": "政府", "type": "html", "url": "https://www.fsc.go.jp/", "default_category": "safety", "how": "トップページの「主な更新情報及びお知らせ」欄。リスク評価結果・食中毒・家畜伝染病の情報"},
     {"key": "jftc", "name": "公正取引委員会", "kind": "政府", "type": "html", "url": "https://www.jftc.go.jp/houdou/pressrelease/index.html", "default_category": "safety", "how": "報道発表資料の各分野（独占禁止法・企業結合・取適法・景品表示法）の最新月ページ。排除措置命令・警告・企業結合審査"},
     {"key": "example_company", "name": "（例）注目企業のニュースルーム", "kind": "企業HP", "url": "https://prtimes.jp/companyrdf.php?company_id=0000", "default_category": "product", "enabled": false, "note": "競合・取引先などのRSSを追加する場合はこの行を複製してURLを差し替え、enabled を外す。PR TIMESなら company_id を差し替える"}

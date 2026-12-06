@@ -255,6 +255,17 @@ def decode_html(raw):
         return raw.decode("utf-8", errors="replace")
 
 
+DEADLINE_RE = re.compile(r"^[\s　]*(?:[（(][^）)]{1,3}[）)])?[\s　]*(?:締切|締め切り|〆切|まで)")
+
+
+def _pub_date(text, now):
+    """text の中の発表日（ISO）と一致した文字列。「12月20日（金）締切」のような締切日は発表日にしない"""
+    d, dtext = find_jdate(text, now)
+    if d and DEADLINE_RE.match(text[text.find(dtext) + len(dtext):]):
+        return None, dtext
+    return d, dtext
+
+
 def parse_html_list(raw, base_url, now, include=None):
     """新着一覧のHTMLから [{title, link, published, summary}] を作る。
     日付が「リンクと同じブロック」か「直前のブロック（dt→dd 等）」にあるリンクだけを記事とみなす（メニュー等を除くため）。"""
@@ -263,9 +274,10 @@ def parse_html_list(raw, base_url, now, include=None):
     p.close()
     inc = re.compile(include) if include else None
     out, seen, prev_date = [], set(), None
+    future_limit = now + timedelta(days=2)
     for b in p.blocks:
         text = clean_text(b["text"])
-        bdate, btext = find_jdate(text, now)
+        bdate, btext = _pub_date(text, now)
         if not b["anchors"]:
             # 日付だけのブロック（dt や日付のセル）は次のリンクの日付にする。行全体など見出しを含むブロックは引き継がない
             date_only = bdate and len(text.replace(btext, "").strip(" 　()（）[]［］")) <= 4
@@ -279,9 +291,9 @@ def parse_html_list(raw, base_url, now, include=None):
             if not link.startswith(("http://", "https://")) or link in seen or (inc and not inc.search(link)):
                 continue
             atext = clean_text("".join(a["text"]))
-            adate, dtext = find_jdate(atext, now)
+            adate, dtext = _pub_date(atext, now)
             date = adate or bdate or prev_date
-            if not date:
+            if not date or datetime.fromisoformat(date) > future_limit:  # 締切日・開催日など、発表日でない未来の日付は記事にしない
                 continue
             title = atext.replace(dtext, "").strip(" 　:：-－|｜") if adate else atext
             if len(title) < 6:  # 「詳細」「PDF」などはブロックの文字（日付と短いリンク文字を除く）を見出しにする
@@ -493,7 +505,8 @@ def retention_limit(cfg, key, now):
 
 def prune(items, cfg, key, now):
     limit = retention_limit(cfg, key, now)
-    kept = [it for it in items if sort_key(it) >= limit]
+    future = (now + timedelta(days=2)).isoformat(timespec="seconds")  # 締切日・開催日を拾った未来の日付は捨てる
+    kept = [it for it in items if limit <= sort_key(it) <= future]
     kept.sort(key=sort_key, reverse=True)
     return kept[: cfg["categories"][key].get("max_items", cfg["max_items_per_category"])]
 
@@ -611,8 +624,8 @@ def run(args, fetch=http_get, now=None):
             try:
                 if src.get("type") == "html":
                     entries = parse_html_list(fetch(src["url"]), src["url"], now, src.get("link_include"))
-                    if not entries:
-                        raise ValueError("日付付きのリンクが見つからない（ページ構成が変わった可能性。Antigravity のブラウザ収集で補う）")
+                    if len(entries) < int(src.get("min_items", 1)):
+                        raise ValueError(f"日付付きのリンクが{len(entries)}件しか見つからない（ページ構成が変わった可能性。Antigravity のブラウザ収集で補う）")
                 else:
                     entries = parse_feed(fetch(src["url"]))
                 batches.append((src, entries))
@@ -825,6 +838,8 @@ def validate(cfg):
             errors.append(f"sources[{label}].type は html・browser か、書かない（RSS）のどれか")
         if src.get("type") in ("browser", "html") and not src.get("how"):
             errors.append(f"sources[{label}] はRSSが無いので how（どの欄を読むか。ブラウザ収集の手がかり）を書く")
+        if "min_items" in src and not (isinstance(src["min_items"], int) and src["min_items"] >= 1):
+            errors.append(f"sources[{label}].min_items は1以上の整数にしてください")
         if src.get("link_include"):
             try:
                 re.compile(src["link_include"])
