@@ -49,6 +49,7 @@ from pathlib import Path
 BASE = Path(__file__).resolve().parent
 CONFIG_PATH = BASE / "config.json"
 DATA_DIR = BASE / "data"
+DEBUG_DIR = BASE / "debug"          # HTML 型で拾えなかったページの写し（抽出の直し方を考える材料）
 STATE_PATH = BASE / "state.json"
 LATEST_PATH = BASE / "latest.json"
 DIGEST_PATH = BASE / "digest.md"
@@ -66,7 +67,11 @@ LLM_MAX_ITEMS = 60               # 1回の実行でHaikuに送る見出しの上
 # ---------------------------------------------------------------- 取得・解析
 
 def http_get(url, timeout=25):
-    req = urllib.request.Request(url, headers={"User-Agent": UA})
+    # 名乗りの UA は変えずに、ブラウザと同じ Accept 系の見出しを付ける（見出しの無い要求を拒むサイト向け）
+    req = urllib.request.Request(url, headers={
+        "User-Agent": UA,
+        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+        "Accept-Language": "ja,en;q=0.5"})
     with urllib.request.urlopen(req, timeout=timeout) as resp:
         return resp.read()
 
@@ -264,6 +269,40 @@ def _pub_date(text, now):
     if d and DEADLINE_RE.match(text[text.find(dtext) + len(dtext):]):
         return None, dtext
     return d, dtext
+
+
+def html_source_urls(src, now):
+    """url と alt_urls（予備）を順に。{year} は今年、{prev_year} は前年に置き換える"""
+    urls = [src["url"]] + list(src.get("alt_urls", []))
+    return [u.replace("{year}", str(now.year)).replace("{prev_year}", str(now.year - 1)) for u in urls]
+
+
+def fetch_html_source(src, fetch, now):
+    """HTML 型の情報源を、url → alt_urls の順に min_items 件取れるまで試す。
+    全部だめなら、いちばん多く取れたページ（無ければ最後に読めたページ）を debug/<key>.html に残して失敗にする。"""
+    need = int(src.get("min_items", 1))
+    tried, best, sample = [], [], None
+    for url in html_source_urls(src, now):
+        try:
+            raw = fetch(url)
+        except Exception as e:
+            tried.append(f"{url} → {str(e)[:80]}")
+            continue
+        entries = parse_html_list(raw, url, now, src.get("link_include"))
+        tried.append(f"{url} → {len(entries)}件")
+        if len(entries) >= need:
+            (DEBUG_DIR / f"{src['key']}.html").unlink(missing_ok=True)
+            return entries
+        if sample is None or len(entries) >= len(best):
+            best, sample = entries, (url, raw)
+    if sample:
+        DEBUG_DIR.mkdir(exist_ok=True)
+        text = decode_html(sample[1]) if isinstance(sample[1], bytes) else sample[1]
+        note = "\n".join(tried).replace("--", "- -")
+        (DEBUG_DIR / f"{src['key']}.html").write_text(
+            f"<!-- ichiji: {src['name']} の抽出に失敗したページの写し（自動保存。直ったら消える）\n{note}\n-->\n" + text[:300_000],
+            encoding="utf-8")
+    raise ValueError(f"日付付きのリンクが{need}件に届かない（{' / '.join(tried)}）。Antigravity のブラウザ収集で補う")
 
 
 def parse_html_list(raw, base_url, now, include=None):
@@ -623,9 +662,7 @@ def run(args, fetch=http_get, now=None):
         for src in sources:
             try:
                 if src.get("type") == "html":
-                    entries = parse_html_list(fetch(src["url"]), src["url"], now, src.get("link_include"))
-                    if len(entries) < int(src.get("min_items", 1)):
-                        raise ValueError(f"日付付きのリンクが{len(entries)}件しか見つからない（ページ構成が変わった可能性。Antigravity のブラウザ収集で補う）")
+                    entries = fetch_html_source(src, fetch, now)
                 else:
                     entries = parse_feed(fetch(src["url"]))
                 batches.append((src, entries))
@@ -840,6 +877,9 @@ def validate(cfg):
             errors.append(f"sources[{label}] はRSSが無いので how（どの欄を読むか。ブラウザ収集の手がかり）を書く")
         if "min_items" in src and not (isinstance(src["min_items"], int) and src["min_items"] >= 1):
             errors.append(f"sources[{label}].min_items は1以上の整数にしてください")
+        alt = src.get("alt_urls", [])
+        if not (isinstance(alt, list) and all(isinstance(u, str) and u.startswith(("http://", "https://")) for u in alt)):
+            errors.append(f"sources[{label}].alt_urls は http(s) で始まるURLのリストにしてください")
         if src.get("link_include"):
             try:
                 re.compile(src["link_include"])
