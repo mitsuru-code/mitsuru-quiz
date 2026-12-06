@@ -92,7 +92,8 @@ class CollectorTest(unittest.TestCase):
         ]
         self.urls = {s["url"]: FEEDS.get(s["key"]) for s in cfg["sources"]}
         (self.tmp / "config.json").write_text(json.dumps(cfg, ensure_ascii=False), encoding="utf-8")
-        self.orig = {k: getattr(collect, k) for k in ("CONFIG_PATH", "DATA_DIR", "STATE_PATH", "LATEST_PATH", "DIGEST_PATH")}
+        self.orig = {k: getattr(collect, k) for k in ("CONFIG_PATH", "DATA_DIR", "STATE_PATH", "LATEST_PATH", "DIGEST_PATH", "DEBUG_DIR")}
+        collect.DEBUG_DIR = self.tmp / "debug"
         collect.CONFIG_PATH = self.tmp / "config.json"
         collect.DATA_DIR = self.tmp / "data"
         collect.STATE_PATH = self.tmp / "state.json"
@@ -378,7 +379,26 @@ class CollectorTest(unittest.TestCase):
         self.assertFalse(st["jftc"]["ok"])  # 拾えないときは失敗として残す（ブラウザ収集で補う合図）
         self.assertIn("日付付きのリンク", st["jftc"]["error"])
         self.assertFalse(st["few"]["ok"])  # min_items に届かなければ失敗扱い（見出し以外を1件だけ拾った場合など）
-        self.assertIn("3件しか", st["few"]["error"])
+        self.assertIn("5件に届かない", st["few"]["error"])
+        self.assertTrue((self.tmp / "debug" / "few.html").exists())  # 拾えなかったページの写しを残す（直す材料）
+        self.assertFalse((self.tmp / "debug" / "stat.html").exists())
+
+    def test_html_alt_urls_tried_in_order(self):
+        src = {"key": "jftc", "name": "公正取引委員会", "type": "html", "url": "https://www.jftc.go.jp/a",
+               "alt_urls": ["https://www.jftc.go.jp/{year}/index.html", "https://www.jftc.go.jp/c"], "min_items": 2}
+        calls = []
+        def fetch(url):
+            calls.append(url)
+            if url.endswith("/a"):
+                raise OSError("HTTP Error 403: Forbidden")
+            return HTML_TABLE
+        entries = collect.fetch_html_source(src, fetch, NOW)
+        self.assertEqual(len(entries), 2)
+        self.assertEqual(calls, ["https://www.jftc.go.jp/a", f"https://www.jftc.go.jp/{NOW.year}/index.html"])  # 取れたら先は試さない
+        with self.assertRaises(ValueError) as cm:
+            collect.fetch_html_source(src, lambda u: (_ for _ in ()).throw(OSError("HTTP Error 403: Forbidden")), NOW)
+        self.assertIn("403", str(cm.exception))
+        self.assertFalse((self.tmp / "debug" / "jftc.html").exists())  # 1ページも読めなければ写しは無い
 
     def test_export_writes_drive_layout(self):
         collect.run(self.args(), fetch=self.fetch, now=NOW)
