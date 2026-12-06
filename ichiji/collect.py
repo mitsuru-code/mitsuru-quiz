@@ -212,7 +212,12 @@ class _ListParser(HTMLParser):
         if tag in SKIP_TAGS:
             self.skip += 1
         elif tag in BLOCK_TAGS:
-            self.stack.append({"tag": tag, "text": [], "anchors": []})
+            # <time datetime> が先に出たブロックの中のブロックは、その日付を引き継ぐ（li > time + div > a の形）
+            self.stack.append({"tag": tag, "text": [], "anchors": [], "time": self.stack[-1]["time"] if self.stack else None})
+        elif tag == "time" and not self.skip and self.stack:
+            m = re.match(r"(\d{4})-(\d{2})-(\d{2})", dict(attrs).get("datetime") or "")
+            if m:
+                self.stack[-1]["time"] = f"{m.group(1)}-{m.group(2)}-{m.group(3)}T00:00:00+09:00"
         elif tag == "a" and not self.skip:
             href = dict(attrs).get("href") or ""
             self.anchor = {"href": href.strip(), "text": []}
@@ -229,7 +234,7 @@ class _ListParser(HTMLParser):
         elif tag in BLOCK_TAGS and any(f["tag"] == tag for f in self.stack):
             while self.stack:
                 f = self.stack.pop()
-                self.blocks.append({"text": "".join(f["text"]), "anchors": f["anchors"]})
+                self.blocks.append({"text": "".join(f["text"]), "anchors": f["anchors"], "time": f["time"]})
                 if f["tag"] == tag:
                     break
 
@@ -245,7 +250,7 @@ class _ListParser(HTMLParser):
         super().close()
         while self.stack:
             f = self.stack.pop()
-            self.blocks.append({"text": "".join(f["text"]), "anchors": f["anchors"]})
+            self.blocks.append({"text": "".join(f["text"]), "anchors": f["anchors"], "time": f["time"]})
 
 
 def decode_html(raw):
@@ -331,7 +336,7 @@ def parse_html_list(raw, base_url, now, include=None):
                 continue
             atext = clean_text("".join(a["text"]))
             adate, dtext = _pub_date(atext, now)
-            date = adate or bdate or prev_date
+            date = adate or bdate or prev_date or b.get("time")
             if not date or datetime.fromisoformat(date) > future_limit:  # 締切日・開催日など、発表日でない未来の日付は記事にしない
                 continue
             title = atext.replace(dtext, "").strip(" 　:：-－|｜") if adate else atext
@@ -718,7 +723,11 @@ def run(args, fetch=http_get, now=None):
     for it in new_items:
         store[it["category"]].append(it)
         run_new[it["category"]] += 1
+    # link_include を後から付けた情報源は、条件に合わない保存済みの記事も外す
+    incs = {f"{src['key']}-": re.compile(src["link_include"]) for src in cfg["sources"] if src.get("link_include")}
     for k in store:
+        store[k] = [it for it in store[k]
+                    if not any(it.get("id", "").startswith(pre) and not rx.search(it.get("link", "")) for pre, rx in incs.items())]
         store[k] = prune(store[k], cfg, k, now)
     state["seen"] = seen_list[-SEEN_LIMIT:]
 

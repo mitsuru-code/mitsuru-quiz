@@ -42,7 +42,7 @@ ichiji/ANTIGRAVITY.md を読んで、§5「エージェントが行うセット�
 ```
 【PC が寝ていても動く】
 ┌─ GitHub Actions（毎時・無料）──────────────────────────────┐
-│ RSS 14件＋RSSの無い4サイト（一覧ページから日付付きリンクを抽出）       │
+│ RSS 15件＋RSSの無い3サイト（一覧ページから日付付きリンクを抽出）       │
 │ → キーワード規則で5分類 → ichiji/data/ にコミット                   │
 └────────────────────────────────────────────────┘
 ┌─ クラウド連携係（Claude のクラウド定期タスク・1日2回）──────────────┐
@@ -70,7 +70,7 @@ ichiji/ANTIGRAVITY.md を読んで、§5「エージェントが行うセット�
 | RSS（Actions） | 財務省、日本銀行 | stats |
 | RSS（Actions） | TDnet適時開示（非公式の中継API経由。リンク先は各社の開示PDF） | corporate |
 | RSS（Actions） | PR TIMES（分類キーワードに当たったものだけ） | product |
-| HTML（Actions。拾えないときブラウザで補う） | 総務省統計局 `https://www.stat.go.jp/whatsnew/index.html`（予備: トップページ） | stats |
+| RSS（Actions） | 総務省統計局 `https://www.stat.go.jp/whatsnew/news.rdf`（新着情報） | stats |
 | HTML（Actions。拾えないときブラウザで補う） | e-Stat 新着統計 `https://www.e-stat.go.jp/whats-new`（各府省の統計の公表。統計局の分も出る） | stats |
 | HTML（Actions。拾えないときブラウザで補う） | 食品安全委員会 `https://www.fsc.go.jp/` | safety |
 | HTML（Actions。拾えないときブラウザで補う） | 公正取引委員会 `https://www.jftc.go.jp/houdou/pressrelease/index.html`（予備: 今年の報道発表・報道発表トップ・トップページ） | safety |
@@ -250,8 +250,8 @@ git add ichiji/ && git commit -m "ichiji: 一次情報を更新（Antigravity）
 |---|---|---|
 | 1 | `python -m unittest discover -s ichiji -p "test_*.py"` | 21件すべて合格 |
 | 2 | `python ichiji/collect.py --force --dry-run` | 情報源の成功が14件中12件以上。失敗した情報源の名前を報告 |
-| 2b | `python ichiji/collect.py --validate` | 「問題なし（RSS 14 / HTML 4 / ブラウザ 0 / …）」 |
-| 2c | HTML 型の取得 | #2 の結果で 総務省統計局・e-Stat 新着統計・食品安全委員会・公正取引委員会 がそれぞれ min_items 件以上。0件の情報源は名前を報告（ブラウザ補完の対象になる） |
+| 2b | `python ichiji/collect.py --validate` | 「問題なし（RSS 15 / HTML 3 / ブラウザ 0 / …）」 |
+| 2c | HTML 型の取得 | #2 の結果で e-Stat 新着統計・食品安全委員会・公正取引委員会 がそれぞれ min_items 件以上。0件の情報源は名前を報告（ブラウザ補完の対象になる） |
 | 3 | ルールとスキルの読み込み | Customizations にルール `ichiji` とスキル3つ（ichiji-collect / ichiji-browser / ichiji-escalate）が表示される |
 | 4 | ブラウザ収集（スキル ichiji-browser を1回、手動で実行） | 3つのサイトから各1件以上を `browser.json` に書けた。無作為の3件で見出し・日付がページと一致 |
 | 5 | 取り込み | `--import` で警告なし。新着が `ichiji/digest.md` に出る |
@@ -390,7 +390,8 @@ Claude 側の手順は `ichiji/CLAUDE_SIDE.md`（ドライブでは「Claude用�
 
 - **HTML 型の実サイト結果（2026-12-06 の最初の Actions 実行）**: 食品安全委員会は23件取得（締切日・開催日を発表日として拾う誤りがあったため、締切日を除き、2日より先の日付は捨てるよう修正済み）。総務省統計局は新着欄を拾えず1件だけ（`min_items: 3` に届かないので失敗扱いになり、ブラウザ収集で補う）。公正取引委員会は GitHub のサーバーからだと 403 で拒否される（ブラウザ収集で補う）。
 - **統計局・公取委の工夫（2026-12-06）**: ①予備URL（`alt_urls`）を順に試す（統計局は「新着情報」一覧ページを先に、公取委は今年の報道発表ページ等を予備に）②ブラウザと同じ Accept 系の見出しを付ける（名乗りの User-Agent は変えない）③統計の公表を広く拾うため e-Stat 新着統計を追加 ④拾えなかったページの写しを `ichiji/debug/<key>.html` に自動保存。写しがあれば、Claude に「ichiji/debug の写しを見て抽出を直して」と頼むだけで直せる
-- 公取委の 403 が GitHub のサーバー（海外のIP）を拒否しているためなら、見出しや予備URLでは解決しません。その場合は Antigravity のブラウザ収集（PC は国内）で補う運用になります。利用者になりすます User-Agent の偽装はしません
+- **結果（2026-12-06 の2回目の Actions 実行）**: e-Stat 新着統計は40件取得（1件の公表に e-Stat と省庁の2つのリンクがあったため、`link_include` で e-Stat 側だけにした）。統計局は自動保存された写しから、トップページに **RSS（`/whatsnew/news.rdf`）** があると分かったので RSS 型に切り替えた。あわせて `<time datetime>` の日付を中のリンクに引き継ぐよう抽出を改良（写しの実ページで6件取れることを確認）
+- 公取委は、予備URLと見出しを付けても全URLが 403。GitHub のサーバー（海外のIP）を拒否していると考えられるため、Antigravity のブラウザ収集（PC は国内）で補う運用です。利用者になりすます User-Agent の偽装はしません
 - RSS 14件は最初の Actions 実行ですべて取得できました
 - **クラウド連携係の Google Drive コネクタ**: 定期タスクを Claude Code から登録した場合、コネクタが付かないことがあります。claude.ai のスケジュール（定期タスク）の画面で「ichiji クラウド連携係」に Google Drive コネクタを付けてください。付いていないと、連携係は「Google Drive コネクタが使えません」と報告して終わります
 - 一次情報センターは、ドライブのコネクタが本文を返すときの記号の扱いに合わせて読み込んでいます。読めなかった行があれば件数を画面上部に表示します。件数が多いときは Claude に相談してください（§11）
