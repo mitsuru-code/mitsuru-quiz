@@ -1,8 +1,97 @@
 {
   "category": "safety",
   "label": "安全・リスク・行政処分",
-  "updated_at": "2026-12-07T10:28:27+09:00",
+  "updated_at": "2026-12-07T19:30:17+09:00",
   "items": [
+    {
+      "id": "maff-b64e4f67f3469d39",
+      "title": "愛知県で確認された高病原性鳥インフルエンザ（国内4例目）の遺伝子解析結果並びに患畜及びNA亜型の確定について",
+      "link": "https://www.maff.go.jp/j/press/syouan/douei/261207_1.html",
+      "published": "2026-12-07T18:00:00+09:00",
+      "summary": "",
+      "source": "農林水産省",
+      "source_kind": "政府",
+      "category": "safety",
+      "matched_keywords": [
+        "鳥インフルエンザ"
+      ],
+      "important": true,
+      "important_reasons": [
+        "鳥インフルエンザ"
+      ],
+      "decided_by": "rule",
+      "collected_at": "2026-12-07T19:30:17+09:00"
+    },
+    {
+      "id": "maff-fd7fa682ab4c0f84",
+      "title": "新潟県で確認された高病原性鳥インフルエンザ（国内5例目）の遺伝子解析結果並びに患畜及びNA亜型の確定について",
+      "link": "https://www.maff.go.jp/j/press/syouan/douei/261207.html",
+      "published": "2026-12-07T18:00:00+09:00",
+      "summary": "",
+      "source": "農林水産省",
+      "source_kind": "政府",
+      "category": "safety",
+      "matched_keywords": [
+        "鳥インフルエンザ"
+      ],
+      "important": true,
+      "important_reasons": [
+        "鳥インフルエンザ"
+      ],
+      "decided_by": "rule",
+      "collected_at": "2026-12-07T19:30:17+09:00"
+    },
+    {
+      "id": "caa-4a2faac76fd23af2",
+      "title": "技術専門職(非常勤一般職国家公務員)募集について",
+      "link": "https://www.caa.go.jp/notice/entry/048416/",
+      "published": "2026-12-07T11:02:48+09:00",
+      "summary": "技術専門職(非常勤一般職国家公務員)募集について",
+      "source": "消費者庁",
+      "source_kind": "政府",
+      "category": "safety",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-07T19:30:17+09:00"
+    },
+    {
+      "id": "caa-473704c38bd5b091",
+      "title": "鳥インフルエンザに関する情報(2026年12月7日更新)",
+      "link": "https://www.caa.go.jp/notice/entry/048414/",
+      "published": "2026-12-07T11:00:00+09:00",
+      "summary": "鳥インフルエンザに関する情報(2026年12月7日更新)",
+      "source": "消費者庁",
+      "source_kind": "政府",
+      "category": "safety",
+      "matched_keywords": [
+        "鳥インフルエンザ"
+      ],
+      "important": true,
+      "important_reasons": [
+        "鳥インフルエンザ"
+      ],
+      "decided_by": "rule",
+      "collected_at": "2026-12-07T19:30:17+09:00"
+    },
+    {
+      "id": "caa-80eff52e7af1152e",
+      "title": "任期付職員(食品衛生基準審査課残留農薬審査官)の募集について",
+      "link": "https://www.caa.go.jp/notice/entry/048415/",
+      "published": "2026-12-07T10:48:59+09:00",
+      "summary": "任期付職員(食品衛生基準審査課残留農薬審査官)の募集について",
+      "source": "消費者庁",
+      "source_kind": "政府",
+      "category": "safety",
+      "matched_keywords": [
+        "残留農薬"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-07T19:30:17+09:00"
+    },
     {
       "id": "caa-92ebfb4821b8c1c4",
       "title": "食品表示基準及び食品表示法第六条第八項に規定するアレルゲン、消費期限、食品を安全に摂取するために加熱を要するかどうかの別その他の食品...",
