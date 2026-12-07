@@ -1,8 +1,367 @@
 {
   "category": "corporate",
   "label": "企業情報（決算・IR）",
-  "updated_at": "2026-12-07T04:29:32+09:00",
+  "updated_at": "2026-12-07T10:28:27+09:00",
   "items": [
+    {
+      "id": "tdnet-8c9d9d4c9e263843",
+      "title": "Ｅ－シンプレクス:上場ＥＴＦ(管理会社：シンプレクス・アセット・マネジメント)に関する日々の開示事項",
+      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261207592389.pdf=",
+      "published": "2026-12-07T10:10:00+09:00",
+      "summary": "上場ＥＴＦ(管理会社：シンプレクス・アセット・マネジメント)に関する日々の開示事項",
+      "source": "TDnet適時開示",
+      "source_kind": "決算・開示",
+      "category": "corporate",
+      "matched_keywords": [
+        "上場"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-07T10:28:27+09:00"
+    },
+    {
+      "id": "mhlw-0b4678bd88fe9d75",
+      "title": "毎月勤労統計調査地方調査令和８年１月分～４月分結果の一部訂正について（令和８年12月７日）",
+      "link": "https://www.mhlw.go.jp/toukei/list/30-1b.html",
+      "published": "2026-12-07T10:00:00+09:00",
+      "summary": "",
+      "source": "厚生労働省",
+      "source_kind": "政府",
+      "category": "corporate",
+      "matched_keywords": [
+        "訂正"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-07T10:28:27+09:00"
+    },
+    {
+      "id": "tdnet-4ebf6265826526da",
+      "title": "Ｅ－ブラックロック:上場ETF（管理会社：ブラックロック・ジャパン）に関する日々の開示事項",
+      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261207592334.pdf=",
+      "published": "2026-12-07T10:00:00+09:00",
+      "summary": "上場ETF（管理会社：ブラックロック・ジャパン）に関する日々の開示事項",
+      "source": "TDnet適時開示",
+      "source_kind": "決算・開示",
+      "category": "corporate",
+      "matched_keywords": [
+        "上場"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-07T10:28:27+09:00"
+    },
+    {
+      "id": "tdnet-795faaaa466bcee6",
+      "title": "Ｅ－ＪＡＭＰＦＭ:上場ETF（管理会社：JAMPファンド・マネジメント）に関する日々の開示事項",
+      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261207592299.pdf=",
+      "published": "2026-12-07T10:00:00+09:00",
+      "summary": "上場ETF（管理会社：JAMPファンド・マネジメント）に関する日々の開示事項",
+      "source": "TDnet適時開示",
+      "source_kind": "決算・開示",
+      "category": "corporate",
+      "matched_keywords": [
+        "上場"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-07T10:28:27+09:00"
+    },
+    {
+      "id": "tdnet-405b7c1b12d40203",
+      "title": "エスペック:自己株式の取得状況に関するお知らせ",
+      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261204592110.pdf=",
+      "published": "2026-12-07T10:00:00+09:00",
+      "summary": "自己株式の取得状況に関するお知らせ",
+      "source": "TDnet適時開示",
+      "source_kind": "決算・開示",
+      "category": "corporate",
+      "matched_keywords": [
+        "自己株式"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-07T10:28:27+09:00"
+    },
+    {
+      "id": "tdnet-4669eaa9e7f6b391",
+      "title": "東京きらぼしＦＧ:主要株主及び主要株主である筆頭株主の異動に関するお知らせ",
+      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261204592254.pdf=",
+      "published": "2026-12-07T09:30:00+09:00",
+      "summary": "主要株主及び主要株主である筆頭株主の異動に関するお知らせ",
+      "source": "TDnet適時開示",
+      "source_kind": "決算・開示",
+      "category": "corporate",
+      "matched_keywords": [
+        "異動"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-07T10:28:27+09:00"
+    },
+    {
+      "id": "tdnet-19413afcb2bc0291",
+      "title": "壽屋:主要株主の異動に関するお知らせ",
+      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261207592290.pdf=",
+      "published": "2026-12-07T08:53:00+09:00",
+      "summary": "主要株主の異動に関するお知らせ",
+      "source": "TDnet適時開示",
+      "source_kind": "決算・開示",
+      "category": "corporate",
+      "matched_keywords": [
+        "異動"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-07T10:28:27+09:00"
+    },
+    {
+      "id": "tdnet-9437f07e7a1d9a72",
+      "title": "Ｅ－ＷｉｓｄｏｍＴｒ:上場ETF（管理会社：WisdomTree、外国投資法人：MSL）に関する日々の開示事項",
+      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261207592310.pdf=",
+      "published": "2026-12-07T08:30:00+09:00",
+      "summary": "上場ETF（管理会社：WisdomTree、外国投資法人：MSL）に関する日々の開示事項",
+      "source": "TDnet適時開示",
+      "source_kind": "決算・開示",
+      "category": "corporate",
+      "matched_keywords": [
+        "上場"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-07T10:28:27+09:00"
+    },
+    {
+      "id": "tdnet-d16f53c7cb0c00b4",
+      "title": "Ｅ－ＷｉｓｄｏｍＴｒ:上場ETF（管理会社：WisdomTree、外国投資法人：CSL）に関する日々の開示事項",
+      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261207592311.pdf=",
+      "published": "2026-12-07T08:30:00+09:00",
+      "summary": "上場ETF（管理会社：WisdomTree、外国投資法人：CSL）に関する日々の開示事項",
+      "source": "TDnet適時開示",
+      "source_kind": "決算・開示",
+      "category": "corporate",
+      "matched_keywords": [
+        "上場"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-07T10:28:27+09:00"
+    },
+    {
+      "id": "tdnet-baf6d170de1721e9",
+      "title": "Ｐ－Ｇｉｎｚａ:東京証券取引所TOKYO PRO Marketへの上場のお知らせ",
+      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261207592287.pdf=",
+      "published": "2026-12-07T08:00:00+09:00",
+      "summary": "東京証券取引所TOKYO PRO Marketへの上場のお知らせ",
+      "source": "TDnet適時開示",
+      "source_kind": "決算・開示",
+      "category": "corporate",
+      "matched_keywords": [
+        "上場"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-07T10:28:27+09:00"
+    },
+    {
+      "id": "tdnet-9fd03042e0a2dd63",
+      "title": "Ｐ－Ｇｉｎｚａ:東京証券取引所TOKYO PRO Marketへの上場目的の開示",
+      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261207592288.pdf=",
+      "published": "2026-12-07T08:00:00+09:00",
+      "summary": "東京証券取引所TOKYO PRO Marketへの上場目的の開示",
+      "source": "TDnet適時開示",
+      "source_kind": "決算・開示",
+      "category": "corporate",
+      "matched_keywords": [
+        "上場"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-07T10:28:27+09:00"
+    },
+    {
+      "id": "tdnet-4cddbb470c6ab533",
+      "title": "Ｐ－Ｇｉｎｚａ:東京証券取引所TOKYO PRO Marketへの上場に伴う当社決算情報等のお知らせ",
+      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261207592289.pdf=",
+      "published": "2026-12-07T08:00:00+09:00",
+      "summary": "東京証券取引所TOKYO PRO Marketへの上場に伴う当社決算情報等のお知らせ",
+      "source": "TDnet適時開示",
+      "source_kind": "決算・開示",
+      "category": "corporate",
+      "matched_keywords": [
+        "決算",
+        "上場"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-07T10:28:27+09:00"
+    },
+    {
+      "id": "prtimes-6094c1f903d80cbe",
+      "title": "教育テック大学院大学、知日教育グループと国際教育連携・留学生受け入れに関する業務提携を締結",
+      "link": "https://prtimes.jp/main/html/rd/p/000000049.000108804.html",
+      "published": "2026-12-07T08:00:00+09:00",
+      "summary": "[学校法人OCC] [画像: https://prcdn.freetls.fastly.net/release_image/108804/49/108804-49-87d0bba7fbb3e0801e4fec0cb2b56856-1920x1280.png?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&a...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "業務提携"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-07T10:28:27+09:00"
+    },
+    {
+      "id": "prtimes-0cd0967ce92ac2f4",
+      "title": "AIデータセンターの「大量ストレージ更新」に初期投資ゼロで即応。日東ホルカム、物理破壊機「CrushBox」全品種の法人向けレンタルを12月10日より本格展開",
+      "link": "https://prtimes.jp/main/html/rd/p/000000028.000081578.html",
+      "published": "2026-12-07T08:00:00+09:00",
+      "summary": "[日東ホルカム株式会社] 株式会社日東ホルカム（本社：千葉県茂原市、代表取締役：唐鎌 益男）は、データセンターおよびITAD（IT資産適正処分）業界におけるサーバー・ストレージの大量更新需要に対応するため、記録メディア物理破壊装置...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-07T10:28:27+09:00"
+    },
+    {
+      "id": "prtimes-a241b444f2df92b3",
+      "title": "【新機能紹介】eformsignにAIアシスタント「AIOZ Talk」を適用",
+      "link": "https://prtimes.jp/main/html/rd/p/000000053.000103316.html",
+      "published": "2026-12-07T08:00:00+09:00",
+      "summary": "[日本フォーシーエス株式会社] 日本フォーシーエス株式会社（東京都港区、代表取締役：南昌龍）は、2026年11月27日より、新たにAIを活用した「AIOZ（アイオズ） Talk」を適用しました。AIOZ Talkでは、電子帳票サービスeformsign(https://www.e...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-07T10:28:27+09:00"
+    },
+    {
+      "id": "prtimes-3722e5e4dea7615f",
+      "title": "株式会社リーピー代表・川口聡が財務省・東海財務局の管理職向け研修に登壇。「AI・DX時代の人材育成とマネジメント」をテーマに、組織づくりや生産性向上の実践手法を解説",
+      "link": "https://prtimes.jp/main/html/rd/p/000000195.000095919.html",
+      "published": "2026-12-07T08:00:00+09:00",
+      "summary": "[リーピー] 株式会社リーピー（本社：岐阜県岐阜市、代表取締役：川口 聡、以下：当社）は、2026年11月18日、財務省の地方出先機関である東海財務局が実施した管理職向け研修において、当社代表取締役の川口聡が講師を務めた...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-07T10:28:27+09:00"
+    },
+    {
+      "id": "prtimes-a97a08839d1afd2e",
+      "title": "【昼限定 “うどん屋” 開店！】「おでん屋たけし」が『うどん屋たけし』に！12/7（月）より、日暮里店限定でランチ営業開始！",
+      "link": "https://prtimes.jp/main/html/rd/p/000000818.000031747.html",
+      "published": "2026-12-07T08:00:00+09:00",
+      "summary": "[株式会社ホットランドホールディングス] 築地銀だこ(https://www.gindaco.com/) を展開する 株式会社ホットランドホールディングス(https://hotland.co.jp/)（本社：東京都中央区、代表取締役社長：佐瀬守男）の連結子会社で、「銀だこハイボール酒場...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "子会社",
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-07T10:28:27+09:00"
+    },
+    {
+      "id": "prtimes-48c050fe7a2961b8",
+      "title": "日々の記録を、一人ひとりに合った支援へ。療育向け観察記録アプリ「そだちノート」、利用施設を募集開始",
+      "link": "https://prtimes.jp/main/html/rd/p/000000002.000192735.html",
+      "published": "2026-12-07T08:00:00+09:00",
+      "summary": "[株式会社KOTOHA] 株式会社KOTOHA（所在地：東京都港区、代表取締役：南方翔守）は、人の行動・観察データをAIで構造化し、個々の特性に応じた教育・支援につなげるサービスを開発しています。現在、放課後等デイサービス・児童発...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-07T10:28:27+09:00"
+    },
+    {
+      "id": "prtimes-627a31fddabc99f2",
+      "title": "モノグサ公式Podcast「教えるを学ぶラジオ」シーズン2、『こども六法』著者・山崎聡一郎さんが出演",
+      "link": "https://prtimes.jp/main/html/rd/p/000000207.000029973.html",
+      "published": "2026-12-07T07:51:32+09:00",
+      "summary": "[モノグサ株式会社] 記憶のプラットフォーム「Monoxer（モノグサ）」を提供するモノグサ株式会社（本社：東京都千代田区、代表取締役：竹内 孝太朗、畔柳 圭佑）は、当社が配信する公式Podcast番組「教えるを学ぶラジオ」において、...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-07T10:28:27+09:00"
+    },
+    {
+      "id": "prtimes-d238e770c4ec1bd4",
+      "title": "自治体のBPO・外注は、QommonsAI 3.0 エージェント版が担う。BPO・コンサルティング事業者の活用方法を、12月15日のアマゾン ウェブ サービス（AWS）との共催セミナーで紹介",
+      "link": "https://prtimes.jp/main/html/rd/p/000000839.000088829.html",
+      "published": "2026-12-07T07:30:00+09:00",
+      "summary": "[ポリミル] 行政向け生成AI「QommonsAI（コモンズAI）」を開発・提供するPolimill株式会社（本社：東京都港区／代表取締役：伊藤あやめ・谷口野乃花）は、2026年12月15日（火）に東京・目黒で開催するベンダー・BPO事業者向...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-07T10:28:27+09:00"
+    },
+    {
+      "id": "prtimes-e342116a38ad9ef5",
+      "title": "FC今治初、スタジアム内のリユースカップとして「1Day Steel Cup」を導入",
+      "link": "https://prtimes.jp/main/html/rd/p/000000062.000109360.html",
+      "published": "2026-12-07T07:00:00+09:00",
+      "summary": "[大和製罐株式会社] 総合容器メーカー、大和製罐株式会社（本社：東京都千代田区丸の内、代表取締役社長：山口裕久）が開発したリユース可能なスチール製カップ「1Day Steel Cup（ワンデー・スチール・カップ）」が、FC今治のホーム...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-07T10:28:27+09:00"
+    },
     {
       "id": "prtimes-8fdc1ff08d422ce4",
       "title": "世界最大規模の1on1ソロダンスバトルイベントの予選大会『マイナビDANCEALIVE 2027 CHARISMAX Ｖ』開催決定！",
@@ -189,6 +548,23 @@
       "important_reasons": [],
       "decided_by": "rule",
       "collected_at": "2026-12-07T04:29:32+09:00"
+    },
+    {
+      "id": "prtimes-1834eb33c455eb3a",
+      "title": "『大学パワーランキング』が「国立大学 教授の平均年間給与ランキング」を発表 国立大学法人79法人の令和7年度の公表資料を集計した2026年調査レポート",
+      "link": "https://prtimes.jp/main/html/rd/p/000000220.000033900.html",
+      "published": "2026-12-06T23:00:00+09:00",
+      "summary": "[ポップコーン株式会社] ポップコーン株式会社（本社：東京都渋谷区千駄ケ谷5-21-5 ミサワビル601、代表取締役：大澤 陽平、URL：https://ppcn.co.jp/）は、webメディア「大学パワーランキング」にて『国立大学 教授の平均年間給与ランキ...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-07T10:28:27+09:00"
     },
     {
       "id": "prtimes-b7559d6141405d0c",
@@ -2368,6 +2744,40 @@
       "important_reasons": [],
       "decided_by": "rule",
       "collected_at": "2026-12-06T11:26:02+09:00"
+    },
+    {
+      "id": "prtimes-b63091034f5a3583",
+      "title": "「開業ジャパンEXPO 2027」1月27日に秋葉原UDXで開催決定 出展本部の募集を開始、ステージでの本部プレゼン枠も",
+      "link": "https://prtimes.jp/main/html/rd/p/000000033.000170307.html",
+      "published": "2026-11-25T22:10:03+09:00",
+      "summary": "[株式会社ウィズモー] 独立開業・フランチャイズ（FC）加盟の情報メディア「開業ジャパン」を運営する株式会社ウィズモー（本社：東京都渋谷区、代表取締役：小倉 和）は、2027年1月27日（水）に秋葉原UDXで「開業ジャパンEXPO 2027」...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-07T10:28:27+09:00"
+    },
+    {
+      "id": "prtimes-6a85f34194474196",
+      "title": "入場無料の独立開業イベント「開業ジャパンEXPO 2027」1月27日（水）に秋葉原UDXで開催 優木まおみさんらが登壇、来場予約の受付を開始",
+      "link": "https://prtimes.jp/main/html/rd/p/000000032.000170307.html",
+      "published": "2026-11-24T22:40:02+09:00",
+      "summary": "[株式会社ウィズモー] 独立開業・フランチャイズ（FC）加盟の情報メディア「開業ジャパン」を運営する株式会社ウィズモー（本社：東京都渋谷区、代表取締役：小倉 和）は、2027年1月27日（水）に秋葉原UDXで「開業ジャパンEXPO 2027」...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-07T10:28:27+09:00"
     }
   ]
 }
