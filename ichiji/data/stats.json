@@ -1,8 +1,260 @@
 {
   "category": "stats",
   "label": "統計・経済指標",
-  "updated_at": "2026-12-07T19:30:17+09:00",
+  "updated_at": "2026-12-08T09:00:29+09:00",
   "items": [
+    {
+      "id": "mof-7caa2fe20b937536",
+      "title": "貿易統計(令和8年11月上中旬分速報)【税関ホームページ】",
+      "link": "https://www.mof.go.jp/outside_link/20261207133814.html",
+      "published": "2026-12-08T08:50:00+09:00",
+      "summary": "",
+      "source": "財務省",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "統計",
+        "貿易統計",
+        "速報"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-08T09:00:29+09:00"
+    },
+    {
+      "id": "mof-573fbb2327fb588b",
+      "title": "対外及び対内証券売買契約等の状況(月次・指定報告機関ベース)",
+      "link": "https://www.mof.go.jp/policy/international_policy/reference/itn_transactions_in_securities/month.pdf",
+      "published": "2026-12-08T08:50:00+09:00",
+      "summary": "",
+      "source": "財務省",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-08T09:00:29+09:00"
+    },
+    {
+      "id": "mof-bfafce231f6db7ed",
+      "title": "令和8年10月中 国際収支状況（速報）の概要",
+      "link": "https://www.mof.go.jp/policy/international_policy/reference/balance_of_payments/preliminary/pg202610.htm",
+      "published": "2026-12-08T08:50:00+09:00",
+      "summary": "",
+      "source": "財務省",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "速報"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-08T09:00:29+09:00"
+    },
+    {
+      "id": "boj-78f4f441a78c6e97",
+      "title": "貸出・預金動向（11月）",
+      "link": "http://www.boj.or.jp/statistics/dl/depo/kashi/kasi2611.pdf",
+      "published": "2026-12-08T08:50:00+09:00",
+      "summary": "",
+      "source": "日本銀行",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-08T09:00:29+09:00"
+    },
+    {
+      "id": "mhlw-bd617886412bc919",
+      "title": "毎月勤労統計調査ー2026（令和8）年10月分結果速報",
+      "link": "https://www.mhlw.go.jp/toukei/itiran/roudou/monthly/r08/2610p/2610p.html",
+      "published": "2026-12-08T08:30:00+09:00",
+      "summary": "",
+      "source": "厚生労働省",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "統計",
+        "速報"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-08T09:00:29+09:00"
+    },
+    {
+      "id": "soumu-f749e9736ecdd9a3",
+      "title": "家計調査報告（二人以上の世帯）2026年（令和8年）10月分",
+      "link": "https://www.soumu.go.jp/menu_news/s-news/01toukei07_01000297.html",
+      "published": "2026-12-08T05:00:00+09:00",
+      "summary": "家計調査報告（二人以上の世帯）2026年（令和8年）10月分",
+      "source": "総務省",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "家計"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-08T09:00:29+09:00"
+    },
+    {
+      "id": "stat-76391f2a864f7fe9",
+      "title": "家計調査（二人以上の世帯：2026年（令和8年）10月分）",
+      "link": "https://www.stat.go.jp/data/kakei/sokuhou/tsuki/index.html",
+      "published": "2026-12-08T00:00:00+09:00",
+      "summary": "",
+      "source": "総務省統計局",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "家計"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-08T09:00:29+09:00"
+    },
+    {
+      "id": "stat-fe3203af316c6759",
+      "title": "家計消費状況調査結果 支出関連項目：2026年（令和8年）10月分",
+      "link": "https://www.stat.go.jp/data/joukyou/12.html",
+      "published": "2026-12-08T00:00:00+09:00",
+      "summary": "",
+      "source": "総務省統計局",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "調査結果",
+        "家計"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-08T09:00:29+09:00"
+    },
+    {
+      "id": "stat-cd39b75a4ad90cfc",
+      "title": "2025年基準 消費動向指数（CTI）2026年（令和8年）10月分",
+      "link": "https://www.stat.go.jp/data/cti/index2.html",
+      "published": "2026-12-08T00:00:00+09:00",
+      "summary": "",
+      "source": "総務省統計局",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "指数",
+        "消費動向"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-08T09:00:29+09:00"
+    },
+    {
+      "id": "estat-3161d0fedd88931a",
+      "title": "国際収支統計",
+      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00350503",
+      "published": "2026-12-08T00:00:00+09:00",
+      "summary": "",
+      "source": "e-Stat 新着統計",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "統計"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-08T09:00:29+09:00"
+    },
+    {
+      "id": "estat-385e4ad64a5d0b59",
+      "title": "対外及び対内証券売買契約等の状況",
+      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00350505",
+      "published": "2026-12-08T00:00:00+09:00",
+      "summary": "",
+      "source": "e-Stat 新着統計",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-08T09:00:29+09:00"
+    },
+    {
+      "id": "estat-d204354439525117",
+      "title": "新着 総務省",
+      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00200561",
+      "published": "2026-12-08T00:00:00+09:00",
+      "summary": "",
+      "source": "e-Stat 新着統計",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-08T09:00:29+09:00"
+    },
+    {
+      "id": "estat-c5d8b257fc5c4be2",
+      "title": "家計消費状況調査",
+      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00200565",
+      "published": "2026-12-08T00:00:00+09:00",
+      "summary": "",
+      "source": "e-Stat 新着統計",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "家計"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-08T09:00:29+09:00"
+    },
+    {
+      "id": "estat-dc163f8869716734",
+      "title": "家計消費単身モニター調査",
+      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00200568",
+      "published": "2026-12-08T00:00:00+09:00",
+      "summary": "",
+      "source": "e-Stat 新着統計",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "家計"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-08T09:00:29+09:00"
+    },
+    {
+      "id": "estat-ddfe3fb1cf387894",
+      "title": "毎月勤労統計調査",
+      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00450071",
+      "published": "2026-12-08T00:00:00+09:00",
+      "summary": "",
+      "source": "e-Stat 新着統計",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "統計"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-08T09:00:29+09:00"
+    },
     {
       "id": "prtimes-48d21674211d55e3",
       "title": "「Good 8 Squad」「REJECT」がプレイオフ進出確定！ 「ストリートファイターリーグ JAPAN 2026 Division F 第9節」結果速報",

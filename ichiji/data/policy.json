@@ -1,8 +1,25 @@
 {
   "category": "policy",
   "label": "政策・法令",
-  "updated_at": "2026-12-07T19:30:17+09:00",
+  "updated_at": "2026-12-08T09:00:29+09:00",
   "items": [
+    {
+      "id": "prtimes-4642e6248c3423ef",
+      "title": "「D&I AWARD 2026」において最高位の評価「ベストワークプレイス」に認定",
+      "link": "https://prtimes.jp/main/html/rd/p/000000288.000073738.html",
+      "published": "2026-12-08T08:10:02+09:00",
+      "summary": "[旭化成ホームズ株式会社] 旭化成ホームズ株式会社（本社：東京都千代田区、代表取締役社長：大和久 裕二）をはじめとする当社グループの6社は、株式会社JobRainbowがダイバーシティ＆インクルージョンに取り組む企業を認定する表彰制度「D...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "policy",
+      "matched_keywords": [
+        "制度"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-08T09:00:29+09:00"
+    },
     {
       "id": "kantei-67c023b39f2283c9",
       "title": "木原内閣官房長官は第２回ＡＩ・デジタル改革推進会議を開催しました",
@@ -49,6 +66,24 @@
       "important_reasons": [],
       "decided_by": "rule",
       "collected_at": "2026-12-07T19:30:17+09:00"
+    },
+    {
+      "id": "mhlw-319b6d7402f81f3f",
+      "title": "上野厚生労働大臣 閣議後記者会見のお知らせ",
+      "link": "https://www.mhlw.go.jp/stf/newpage_77883.html",
+      "published": "2026-12-07T17:20:00+09:00",
+      "summary": "",
+      "source": "厚生労働省",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [
+        "閣議",
+        "記者会見"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-08T09:00:29+09:00"
     },
     {
       "id": "fsa-1677375636e45488",
@@ -455,6 +490,23 @@
       "important_reasons": [],
       "decided_by": "fallback",
       "collected_at": "2026-12-07T19:30:17+09:00"
+    },
+    {
+      "id": "soumu-f2df2edadb90942d",
+      "title": "情報通信審議会 情報通信技術分科会 陸上無線通信委員会 特定ラジオマイク作業班（第10回）",
+      "link": "https://www.soumu.go.jp/main_sosiki/joho_tsusin/policyreports/joho_tsusin/rikujou/02kiban14_04001384.html",
+      "published": "2026-12-07T05:00:00+09:00",
+      "summary": "情報通信審議会 情報通信技術分科会 陸上無線通信委員会 特定ラジオマイク作業班（第10回）",
+      "source": "総務省",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [
+        "審議会"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-08T09:00:29+09:00"
     },
     {
       "id": "prtimes-9399b0347dd31231",
