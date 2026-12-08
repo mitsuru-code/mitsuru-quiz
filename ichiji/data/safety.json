@@ -1,8 +1,44 @@
 {
   "category": "safety",
   "label": "安全・リスク・行政処分",
-  "updated_at": "2026-12-07T19:30:17+09:00",
+  "updated_at": "2026-12-08T20:15:25+09:00",
   "items": [
+    {
+      "id": "maff-cf0d28e1284520f5",
+      "title": "埼玉県で確認された高病原性鳥インフルエンザ（国内6例目）の遺伝子解析結果並びに患畜及びNA亜型の確定について",
+      "link": "https://www.maff.go.jp/j/press/syouan/douei/261208.html",
+      "published": "2026-12-08T11:00:00+09:00",
+      "summary": "",
+      "source": "農林水産省",
+      "source_kind": "政府",
+      "category": "safety",
+      "matched_keywords": [
+        "鳥インフルエンザ"
+      ],
+      "important": true,
+      "important_reasons": [
+        "鳥インフルエンザ"
+      ],
+      "decided_by": "rule",
+      "collected_at": "2026-12-08T20:15:25+09:00"
+    },
+    {
+      "id": "maff-3c55c3582ff6db54",
+      "title": "家庭系廃食用油の回収キャンペーン「FRY to BLUE」を開始します",
+      "link": "https://www.maff.go.jp/j/press/kanbo/bio_g/261208.html",
+      "published": "2026-12-08T10:30:00+09:00",
+      "summary": "",
+      "source": "農林水産省",
+      "source_kind": "政府",
+      "category": "safety",
+      "matched_keywords": [
+        "回収"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-08T20:15:25+09:00"
+    },
     {
       "id": "maff-b64e4f67f3469d39",
       "title": "愛知県で確認された高病原性鳥インフルエンザ（国内4例目）の遺伝子解析結果並びに患畜及びNA亜型の確定について",
@@ -838,23 +874,6 @@
       "title": "「Food Safety」（食品安全委員会電子ジャーナル）Vol.14, No.3を掲載しました",
       "link": "https://www.jstage.jst.go.jp/browse/foodsafetyfscj/14/3/_contents/-char/en",
       "published": "2026-09-25T00:00:00+09:00",
-      "summary": "",
-      "source": "食品安全委員会",
-      "source_kind": "政府",
-      "category": "safety",
-      "matched_keywords": [
-        "食品安全"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-06T11:26:02+09:00"
-    },
-    {
-      "id": "fsc-f0074236e4a99c40",
-      "title": "食品安全委員会広報誌『食品安全』第63号を公開しました",
-      "link": "https://www.fsc.go.jp/visual/kikanshi/k_index.html",
-      "published": "2026-09-09T00:00:00+09:00",
       "summary": "",
       "source": "食品安全委員会",
       "source_kind": "政府",

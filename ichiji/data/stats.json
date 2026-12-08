@@ -1,8 +1,172 @@
 {
   "category": "stats",
   "label": "統計・経済指標",
-  "updated_at": "2026-12-08T09:00:29+09:00",
+  "updated_at": "2026-12-08T20:15:25+09:00",
   "items": [
+    {
+      "id": "mof-1e173e147f1afb0a",
+      "title": "財政投融資分科会（令和8年12月8日開催）資料一覧",
+      "link": "https://www.mof.go.jp/about_mof/councils/fiscal_system_council/sub-of_filp/proceedings/material/zaitoa20261208.html",
+      "published": "2026-12-08T17:15:00+09:00",
+      "summary": "",
+      "source": "財務省",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-08T20:15:25+09:00"
+    },
+    {
+      "id": "mof-56fb370550c00b2f",
+      "title": "令和８年度財政融資資金運用計画の一部変更を行いました",
+      "link": "https://www.mof.go.jp/insideLink/20261207135144.html",
+      "published": "2026-12-08T17:15:00+09:00",
+      "summary": "",
+      "source": "財務省",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-08T20:15:25+09:00"
+    },
+    {
+      "id": "boj-4917394b95174043",
+      "title": "バーゼル銀行監督委員会によるプレス・リリースの公表について",
+      "link": "http://www.boj.or.jp/finsys/intlact_fs/kisei/kis261208a.htm",
+      "published": "2026-12-08T17:00:00+09:00",
+      "summary": "",
+      "source": "日本銀行",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-08T20:15:25+09:00"
+    },
+    {
+      "id": "tdnet-0c56a6ccd0e47260",
+      "title": "ｒｏｂｏｔ ｈｏｍｅ:2026年11月度月次KPI（速報）に関するお知らせ",
+      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261208592877.pdf=",
+      "published": "2026-12-08T15:30:00+09:00",
+      "summary": "2026年11月度月次KPI（速報）に関するお知らせ",
+      "source": "TDnet適時開示",
+      "source_kind": "決算・開示",
+      "category": "stats",
+      "matched_keywords": [
+        "速報"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-08T20:15:25+09:00"
+    },
+    {
+      "id": "tdnet-e31a4255b7641cfd",
+      "title": "Ｔｒａｉｌｈｅａｄ:2026年11月の月次売上高（速報）に関するお知らせ",
+      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261208593315.pdf=",
+      "published": "2026-12-08T15:30:00+09:00",
+      "summary": "2026年11月の月次売上高（速報）に関するお知らせ",
+      "source": "TDnet適時開示",
+      "source_kind": "決算・開示",
+      "category": "stats",
+      "matched_keywords": [
+        "速報"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-08T20:15:25+09:00"
+    },
+    {
+      "id": "tdnet-1d0ed46c30e12600",
+      "title": "イルグルム:2026年11月の月次売上高（速報）に関するお知らせ",
+      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261208592913.pdf=",
+      "published": "2026-12-08T15:30:00+09:00",
+      "summary": "2026年11月の月次売上高（速報）に関するお知らせ",
+      "source": "TDnet適時開示",
+      "source_kind": "決算・開示",
+      "category": "stats",
+      "matched_keywords": [
+        "速報"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-08T20:15:25+09:00"
+    },
+    {
+      "id": "mhlw-9c5f15abaea841b1",
+      "title": "介護給付費等実態統計月報（令和８（2026）年８月審査分）",
+      "link": "https://www.mhlw.go.jp/toukei/saikin/hw/kaigo/kyufu/2026/08.html",
+      "published": "2026-12-08T14:00:00+09:00",
+      "summary": "",
+      "source": "厚生労働省",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "統計",
+        "月報"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-08T20:15:25+09:00"
+    },
+    {
+      "id": "digital-c1f23d9a3c81ac3d",
+      "title": "GDPの四半期別速報に関するダッシュボードを更新しました",
+      "link": "https://www.digital.go.jp/resources/japandashboard/gdp-quarterly-estimates",
+      "published": "2026-12-08T12:00:00+09:00",
+      "summary": "",
+      "source": "デジタル庁",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "GDP",
+        "速報"
+      ],
+      "important": true,
+      "important_reasons": [
+        "GDP"
+      ],
+      "decided_by": "rule",
+      "collected_at": "2026-12-08T20:15:25+09:00"
+    },
+    {
+      "id": "mof-e6d56825e06fc5a3",
+      "title": "製造たばこの小売定価の認可",
+      "link": "https://www.mof.go.jp/policy/tab_salt/topics/kouriteika.html",
+      "published": "2026-12-08T12:00:00+09:00",
+      "summary": "",
+      "source": "財務省",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-08T20:15:25+09:00"
+    },
+    {
+      "id": "boj-649e62dfaa4aaad7",
+      "title": "日本銀行やその役職員の関与を装った不審な連絡・勧誘・ウェブサイト・SNSアカウントなどにご注意ください",
+      "link": "http://www.boj.or.jp/about/organization/notice/index.htm",
+      "published": "2026-12-08T10:00:00+09:00",
+      "summary": "",
+      "source": "日本銀行",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-08T20:15:25+09:00"
+    },
     {
       "id": "mof-7caa2fe20b937536",
       "title": "貿易統計(令和8年11月上中旬分速報)【税関ホームページ】",
@@ -254,6 +418,55 @@
       "important_reasons": [],
       "decided_by": "rule",
       "collected_at": "2026-12-08T09:00:29+09:00"
+    },
+    {
+      "id": "estat-0319d0868b2e9b47",
+      "title": "景気ウォッチャー調査",
+      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00100001",
+      "published": "2026-12-08T00:00:00+09:00",
+      "summary": "",
+      "source": "e-Stat 新着統計",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "景気"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-08T20:15:25+09:00"
+    },
+    {
+      "id": "estat-324edeb26b931e9f",
+      "title": "新着 厚生労働省",
+      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00450023",
+      "published": "2026-12-08T00:00:00+09:00",
+      "summary": "",
+      "source": "e-Stat 新着統計",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-08T20:15:25+09:00"
+    },
+    {
+      "id": "estat-f1f7c7019e1377fa",
+      "title": "介護給付費等実態統計（旧：介護給付費等実態調査）",
+      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00450049",
+      "published": "2026-12-08T00:00:00+09:00",
+      "summary": "",
+      "source": "e-Stat 新着統計",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "統計"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-08T20:15:25+09:00"
     },
     {
       "id": "prtimes-48d21674211d55e3",
