@@ -1,8 +1,42 @@
 {
   "category": "policy",
   "label": "政策・法令",
-  "updated_at": "2026-12-08T20:15:25+09:00",
+  "updated_at": "2026-12-09T07:37:27+09:00",
   "items": [
+    {
+      "id": "prtimes-3eca13180d3e6415",
+      "title": "大和自動車交通、災害・異常気象時対応ガイドラインを策定",
+      "link": "https://prtimes.jp/main/html/rd/p/000000065.000036198.html",
+      "published": "2026-12-09T06:40:02+09:00",
+      "summary": "[大和自動車交通株式会社] 大和自動車交通株式会社（本社：東京都江東区、代表取締役社長：大塚一基）は、台風や大雨などの異常気象時における安全確保に向け、「大和自動車交通 災害・異常気象時対応ガイドライン」を策定しました。本ガイ...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "policy",
+      "matched_keywords": [
+        "ガイドライン"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-09T07:37:27+09:00"
+    },
+    {
+      "id": "prtimes-00e9f8f841f74e1b",
+      "title": "中小企業庁「ミラサポコネクト」でも紹介されたYKフューチャーコンサルティング、セカマチ経由の補助金申請支援で報酬5％OFFキャンペーンを実施",
+      "link": "https://prtimes.jp/main/html/rd/p/000000075.000122927.html",
+      "published": "2026-12-09T06:40:02+09:00",
+      "summary": "[YKFC] 株式会社YKフューチャーコンサルティング（本社：東京都渋谷区、代表取締役：河村裕司、以下「YKFC」）は、2026年12月1日より、中小企業庁の成長加速マッチングサービス（通称：セカマチ）を通じて当社と面談し、...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "policy",
+      "matched_keywords": [
+        "補助金"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-09T07:37:27+09:00"
+    },
     {
       "id": "kantei-a56916b30fac3266",
       "title": "ＧＺＥＲＯサミット 高市総理ビデオメッセージ",
@@ -32,6 +66,21 @@
       "important_reasons": [],
       "decided_by": "fallback",
       "collected_at": "2026-12-08T20:15:25+09:00"
+    },
+    {
+      "id": "mhlw-c70f5d5184d4991e",
+      "title": "第６回 医療関係職種の安定的な養成・確保に関する検討会：資料",
+      "link": "https://www.mhlw.go.jp/stf/newpage_77937.html",
+      "published": "2026-12-08T20:37:00+09:00",
+      "summary": "",
+      "source": "厚生労働省",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-09T07:37:27+09:00"
     },
     {
       "id": "kantei-b3c408c7831cb54f",

@@ -1,10 +1,10 @@
 # 一次情報ダイジェスト
 
-最終更新: 2026-12-08 20:15 JST　／　今回の新着 143 件
+最終更新: 2026-12-09 07:37 JST　／　今回の新着 20 件
 
 政府機関・企業の発表元から直接集めた情報です。⭐は重要（法律の成立・施行、業績修正、M&A、リコール等）。
 
-## 政策・法令（新着 35 件／保存 252 件）
+## 政策・法令（新着 3 件／保存 255 件）
 
 **重要**
 
@@ -15,8 +15,11 @@
 
 **最新**
 
+- 2026-12-09 [大和自動車交通、災害・異常気象時対応ガイドラインを策定](https://prtimes.jp/main/html/rd/p/000000065.000036198.html)（PR TIMES）
+- 2026-12-09 [中小企業庁「ミラサポコネクト」でも紹介されたYKフューチャーコンサルティング、セカマチ経由の補助金申請支援で報酬5％OFFキャンペーンを実施](https://prtimes.jp/main/html/rd/p/000000075.000122927.html)（PR TIMES）
 - 2026-12-09 [ＧＺＥＲＯサミット 高市総理ビデオメッセージ](https://www.kantei.go.jp/jp/105/discourse/20261208message.html)（首相官邸）
 - 2026-12-09 [高市総理は第１１回日本成長戦略会議を開催しました](https://www.kantei.go.jp/jp/105/actions/202612/08seichyou.html)（首相官邸）
+- 2026-12-08 [第６回 医療関係職種の安定的な養成・確保に関する検討会：資料](https://www.mhlw.go.jp/stf/newpage_77937.html)（厚生労働省）
 - 2026-12-08 [閣議の概要／北朝鮮人権侵害問題啓発週間について](https://www.kantei.go.jp/jp/tyoukanpress/202612/8_a.html)（首相官邸）
 - 2026-12-08 [片山財務大臣兼内閣府特命担当大臣閣議後記者会見の概要(令和8年12月8日(火曜日))](https://www.mof.go.jp/public_relations/conference/my20261208.html)（財務省）
 - 2026-12-08 [令和８年度『企業版ふるさと納税に係る大臣表彰式』を開催。受賞３自治体と５団体の企業版ふるさと納税活用の優良事例を紹介。](https://prtimes.jp/main/html/rd/p/000000004.000115012.html)（PR TIMES）
@@ -27,14 +30,13 @@
 - 2026-12-08 [「第38回 労働政策審議会勤労者生活分科会」を開催します（開催案内）](https://www.mhlw.go.jp/stf/newpage_77863.html)（厚生労働省）
 - 2026-12-08 [「社会福祉施設職員等退職手当共済制度の在り方に関する検討会」（第６回）を開催します](https://www.mhlw.go.jp/stf/newpage_77833.html)（厚生労働省）
 - 2026-12-08 [病院報告（令和８(2026)年9月分概数）](https://www.mhlw.go.jp/toukei/saikin/hw/byouin/m26/09.html)（厚生労働省）
-- 2026-12-08 [第28回成年後見制度利用促進専門家会議 開催案内](https://www.mhlw.go.jp/stf/newpage_77794.html)（厚生労働省）
-- 2026-12-08 [第218回労働政策審議会労働条件分科会 開催案内](https://www.mhlw.go.jp/stf/newpage_77633.html)（厚生労働省）
-- 2026-12-08 [第１１３回社会保障審議会年金数理部会の開催について（ペーパーレス開催）](https://www.mhlw.go.jp/stf/newpage_77085.html)（厚生労働省）
 
-## 新商品・サービス（新着 14 件／保存 68 件）
+## 新商品・サービス（新着 5 件／保存 73 件）
 
 **重要**
 
+- ⭐ 2026-12-09 [宛名リスト購入費0円の手書きDM代行を提供開始。ロボットがペンで書く「スマートカイタク 手書きお手紙DM」](https://prtimes.jp/main/html/rd/p/000000007.000067260.html)（PR TIMES）
+- ⭐ 2026-12-09 [【ルラ美容クリニック】切らないたるみ治療機「XERF」を新たに横浜・大宮・新潟・静岡の4院で12月より順次提供開始](https://prtimes.jp/main/html/rd/p/000000011.000187185.html)（PR TIMES）
 - ⭐ 2026-12-08 [AaaS with TTD、AIペルソナによるインサイト分析機能を提供開始媒体横断の配信・検証データを戦略立案やクリエイティブ企画に活用](https://prtimes.jp/main/html/rd/p/000001279.000008062.html)（PR TIMES）
 - ⭐ 2026-12-08 [星川サラ 2nd LIVE「星くず Shining Day-きみと紡ぐ星の軌跡-」グッズをにじさんじオフィシャルストアにて2026年12月9日(水)18時から事前販売開始！](https://prtimes.jp/main/html/rd/p/000001695.000030865.html)（PR TIMES）
 - ⭐ 2026-12-08 [専属トレーナーと3ヶ月で「再現性のある営業」を身につける。営業パーソナルトレーニング「My Own Sales」提供開始](https://prtimes.jp/main/html/rd/p/000000002.000178724.html)（PR TIMES）
@@ -43,11 +45,14 @@
 - ⭐ 2026-12-08 [専門書籍をAIで横断検索できる「Okina 税務リサーチ」を提供開始](https://prtimes.jp/main/html/rd/p/000000013.000180087.html)（PR TIMES）
 - ⭐ 2026-12-08 [サーバー証明書の発行から更新・管理までを自動化する証明書管理サービス「CertWatch」を2027年1月提供開始予定](https://prtimes.jp/main/html/rd/p/000000035.000164796.html)（PR TIMES）
 - ⭐ 2026-12-08 [建設業クラウドCONOC、JAPAN AIと共同開発したAIエージェント第2弾を提供開始。「ミツモリAI」「ブザイAI」で概算金額の提示と仕入れ単価の管理を支援](https://prtimes.jp/main/html/rd/p/000000086.000012493.html)（PR TIMES）
-- ⭐ 2026-12-07 [【新オプション】ハンドケアに「カスマラゴールド」ハンドパックが登場 キレイテ福岡天神店にて12月15日より提供開始](https://prtimes.jp/main/html/rd/p/000000010.000192912.html)（PR TIMES）
-- ⭐ 2026-12-07 [いつもの「LINE」のトークルームで「＠Agent i」に話しかけるだけ。友だちと一緒に使えるAI、「お願い」機能を本日より提供開始](https://prtimes.jp/main/html/rd/p/000001871.000129774.html)（PR TIMES）
 
 **最新**
 
+- 2026-12-09 [その常識、誰の常識？ 中谷彰宏の新刊『価値観の違う人とつきあう153の方法』12月25日発売](https://prtimes.jp/main/html/rd/p/000000007.000190864.html)（PR TIMES）
+- ⭐ 2026-12-09 [宛名リスト購入費0円の手書きDM代行を提供開始。ロボットがペンで書く「スマートカイタク 手書きお手紙DM」](https://prtimes.jp/main/html/rd/p/000000007.000067260.html)（PR TIMES）
+- 2026-12-09 [株式会社SoLabo 大阪支社をグランフロント大阪「ナレッジキャピタル コラボオフィス」へ移転](https://prtimes.jp/main/html/rd/p/000000445.000044897.html)（PR TIMES）
+- 2026-12-09 [【オーソフィートジャパン】公式ECサイトの返品送料無料サービス「Go Try」を常設化](https://prtimes.jp/main/html/rd/p/000000010.000180000.html)（PR TIMES）
+- ⭐ 2026-12-09 [【ルラ美容クリニック】切らないたるみ治療機「XERF」を新たに横浜・大宮・新潟・静岡の4院で12月より順次提供開始](https://prtimes.jp/main/html/rd/p/000000011.000187185.html)（PR TIMES）
 - 2026-12-08 [SPRIX公式VTuberプロジェクト「SPRIX学園」、日本テレビ「マジカル頭脳パワー!!」内コーナー「マジカルバナナ」とのコラボ特番配信！相良 茉優、峯田 茉優、本村 玲奈とクイズ対決を実施！](https://prtimes.jp/main/html/rd/p/000000221.000045711.html)（PR TIMES）
 - 2026-12-08 [AGM PADシリーズに新モデル登場！8インチ「ライトタフネスタブレット」AGM PAD P5 Activeが日本で正式発売、発売記念価格27,999円](https://prtimes.jp/main/html/rd/p/000000116.000133655.html)（PR TIMES）
 - 2026-12-08 [男なのに悪役令嬢に転生!?『悪役令嬢、俺』コミックス＆小説同時発売！ 杉山里穂さんが主人公・アスカ役を演じるボイスコミックに、メクリメクルの特集記事も公開！](https://prtimes.jp/main/html/rd/p/000020809.000007006.html)（PR TIMES）
@@ -58,13 +63,8 @@
 - 2026-12-08 [API を、一から作らない新常識へ。買って終わりじゃない“進化する”財務分析ボード「ZENITH Boards」を発売](https://prtimes.jp/main/html/rd/p/000000011.000167234.html)（PR TIMES）
 - ⭐ 2026-12-08 [専属トレーナーと3ヶ月で「再現性のある営業」を身につける。営業パーソナルトレーニング「My Own Sales」提供開始](https://prtimes.jp/main/html/rd/p/000000002.000178724.html)（PR TIMES）
 - ⭐ 2026-12-08 [EIZOが石川県白山市のふるさと納税返礼品に新発売の有機ELのカラーマネージメントモニターと34.1型のウルトラワイド曲面モニターが追加](https://prtimes.jp/main/html/rd/p/000000081.000021537.html)（PR TIMES）
-- ⭐ 2026-12-08 [シンカ、12月16日（水）に新商品「カイクラAI電話番」の記者発表会を開催](https://prtimes.jp/main/html/rd/p/000000336.000016795.html)（PR TIMES）
-- 2026-12-08 [【旅の荷物管理がもっとスマートに】持ち上げるだけで重さがわかる！計量機能搭載の多機能キャリーケース「J PULASi」がCAMPFIREに登場](https://prtimes.jp/main/html/rd/p/000000451.000059927.html)（PR TIMES）
-- ⭐ 2026-12-08 [専門書籍をAIで横断検索できる「Okina 税務リサーチ」を提供開始](https://prtimes.jp/main/html/rd/p/000000013.000180087.html)（PR TIMES）
-- 2026-12-08 [乾燥でゆらぎやすい冬肌を、オイルとセラミドで守る。2種のモリンガオイル×天然ヒト型セラミド配合「デュアルモリンガ バリアオイルセラム」。2026年12月21日（月）数量限定発売](https://prtimes.jp/main/html/rd/p/000000085.000032421.html)（PR TIMES）
-- ⭐ 2026-12-08 [サーバー証明書の発行から更新・管理までを自動化する証明書管理サービス「CertWatch」を2027年1月提供開始予定](https://prtimes.jp/main/html/rd/p/000000035.000164796.html)（PR TIMES）
 
-## 企業情報（決算・IR）（新着 79 件／保存 312 件）
+## 企業情報（決算・IR）（新着 12 件／保存 324 件）
 
 **重要**
 
@@ -81,23 +81,23 @@
 
 **最新**
 
+- 2026-12-09 [【衛星技術でカーボンクレジット事業の拡大へ】Green Carbon、タイ「Thailand Space Expo 2026」に登壇](https://prtimes.jp/main/html/rd/p/000000332.000117956.html)（PR TIMES）
+- 2026-12-09 [阿部養庵堂薬品、代表取締役・阿部朋孝が「日経健康経営・ロンジェビティEXPO 2026」に登壇](https://prtimes.jp/main/html/rd/p/000000126.000037884.html)（PR TIMES）
+- 2026-12-09 [美容医療のダウンタイムは“我慢して当たり前”？9割以上が「ダウンタイム中のQOL向上ケア」を熱望](https://prtimes.jp/main/html/rd/p/000000004.000145182.html)（PR TIMES）
+- 2026-12-09 [京都岡本記念病院、「ユビー生成AI」と「ユビーDPCサポーター」で書類作成とDPCコーディングにおける職員とAIの協働が進む](https://prtimes.jp/main/html/rd/p/000000238.000048083.html)（PR TIMES）
+- 2026-12-09 [【導入事例】コマニー株式会社：SAP S/4HANA導入で全社業務プロセス改革を推進](https://prtimes.jp/main/html/rd/p/000000033.000168691.html)（PR TIMES）
+- 2026-12-09 [キャストバイオ、難治性がんの克服に向け、間質標的抗がん剤の開発体制・戦略を刷新し、プレシード調達を実施](https://prtimes.jp/main/html/rd/p/000000006.000183200.html)（PR TIMES）
+- 2026-12-09 [キャリーミー代表・大澤 亮が『SamuraiDX 2026 冬』に登壇～秀吉に学ぶ「専門スキルの力で事業を成長させる方法」～を12/11に解説](https://prtimes.jp/main/html/rd/p/000000129.000027296.html)（PR TIMES）
+- 2026-12-09 [先輩ママたちに選ばれ続ける「ベルタ葉酸サプリ」｜「ママリ口コミ大賞2027」葉酸サプリ部門で4年連続受賞](https://prtimes.jp/main/html/rd/p/000000114.000070413.html)（PR TIMES）
+- 2026-12-09 [QUICK、デジタル資産メディア「NADA NEWS」の ニュース配信を開始](https://prtimes.jp/main/html/rd/p/000000056.000152643.html)（PR TIMES）
+- 2026-12-09 [「誰もが自分らしく働き、力を発揮できる職場づくり」で最高賞 ファミリーマートが「D&I AWARD大賞」を受賞 その社風が実業に直結 - 就職人気コンビニ第1位・スタッフ応募数の増加にも](https://prtimes.jp/main/html/rd/p/000002682.000046210.html)（PR TIMES）
+- 2026-12-09 [MSD株式会社、「D&I Award 2026」で 最上位の「ベストワークプレイス」に6年連続で認定](https://prtimes.jp/main/html/rd/p/000000020.000021129.html)（PR TIMES）
+- 2026-12-09 [推しは、ステージの上だけではない。我が家の子・孫・ペットの写真4枚を1枚の純金に描く「わたしの推し」、AURISE（オウライズ）が受注開始](https://prtimes.jp/main/html/rd/p/000000007.000183823.html)（PR TIMES）
 - ⭐ 2026-12-08 [シュナイダーエレクトリックが12億ユーロで買収を計画しているShelly、日本市場への展開を推進](https://prtimes.jp/main/html/rd/p/000000004.000195845.html)（PR TIMES）
 - 2026-12-08 [男子バレーボール選手・高橋藍の『高橋 藍 選手プレミアム応援ツアー in ポーランド』が決定！抽選応募開始！](https://prtimes.jp/main/html/rd/p/000000303.000005296.html)（PR TIMES）
 - 2026-12-08 [上場Ｊリート偶数月:ＥＴＦの収益分配のお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261208593477.pdf=)（TDnet適時開示）
-- 2026-12-08 [ウェルディッシュ:第70期定時株主総会の継続会の開催日等に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261208593468.pdf=)（TDnet適時開示）
-- 2026-12-08 [ウェルディッシュ:臨時株主総会招集のための基準日設定に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261208593473.pdf=)（TDnet適時開示）
-- 2026-12-08 [Ｇ－ＧＯ:自己株式取得に係る事項の決定に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261208593249.pdf=)（TDnet適時開示）
-- 2026-12-08 [第64回 技能五輪全国大会 大工職種、左官職種で「銀賞」、「銅賞」受賞](https://prtimes.jp/main/html/rd/p/000000321.000052275.html)（PR TIMES）
-- 2026-12-08 [【CEiRL】OVUS、デビュー前に累計300万回再生を突破！全10話のミュージックフィルムを毎週公開中](https://prtimes.jp/main/html/rd/p/000002111.000004473.html)（PR TIMES）
-- 2026-12-08 [第64回 技能五輪全国大会 スミリンケアライフが新規職種「介護」に出場](https://prtimes.jp/main/html/rd/p/000000320.000052275.html)（PR TIMES）
-- 2026-12-08 [マイナビ、子どもたちが実現したいキャリア（人生）を考える絵画コンクール「マイナビ小学生将来なりたい職業コンクール」を開催](https://prtimes.jp/main/html/rd/p/000002542.000002955.html)（PR TIMES）
-- 2026-12-08 [医学部受験専門個別指導塾「メディックTOMAS」、新高１～高３対象の冬期講習を12月21日（月）より開講](https://prtimes.jp/main/html/rd/p/000000923.000077507.html)（PR TIMES）
-- 2026-12-08 [AaaS with TTD、購買データをターゲティングとテレビ・デジタル横断の購買効果検証に活用](https://prtimes.jp/main/html/rd/p/000001278.000008062.html)（PR TIMES）
-- 2026-12-08 [無料OSSオフィススイートibisOffice 0.8.10をリリース ～ChatGPTからも文書を操作できるようにMCPを拡充、DocuWorks・一太郎の文書や法令の新旧対照表にも対応](https://prtimes.jp/main/html/rd/p/000000100.000015594.html)（PR TIMES）
-- 2026-12-08 [電気通信大学の国内留学プログラム「越境共創チャレンジプログラム」に、Socialupsが現地の実施運営で参画](https://prtimes.jp/main/html/rd/p/000000081.000124452.html)（PR TIMES）
-- 2026-12-08 [【三井住友海上賞を受賞】港区「LABIC」デモデイで登壇10社から選ばれ、三井住友海上とのPoCチャレンジ権を獲得。企業に眠る遊休資産をAIで発掘する「ASSET BATON」](https://prtimes.jp/main/html/rd/p/000000015.000173581.html)（PR TIMES）
 
-## 統計・経済指標（新着 13 件／保存 151 件）
+## 統計・経済指標（新着 0 件／保存 151 件）
 
 **重要**
 
@@ -123,7 +123,7 @@
 - 2026-12-08 [貸出・預金動向（11月）](http://www.boj.or.jp/statistics/dl/depo/kashi/kasi2611.pdf)（日本銀行）
 - 2026-12-08 [毎月勤労統計調査ー2026（令和8）年10月分結果速報](https://www.mhlw.go.jp/toukei/itiran/roudou/monthly/r08/2610p/2610p.html)（厚生労働省）
 
-## 安全・リスク・行政処分（新着 2 件／保存 52 件）
+## 安全・リスク・行政処分（新着 0 件／保存 52 件）
 
 **重要**
 
