@@ -27,6 +27,7 @@ jobs:
         run: |
           node --check cloud-bot/post-quiz.mjs
           node --check cloud-bot/material.mjs
+          node --check cloud-bot/stock-db.mjs
 
       # テストファイルを1つずつ列挙していると、新しく足したテストがCIから漏れる
       # （実際に material.test.mjs を足した時に漏れた）。globで全部拾う
