@@ -1,8 +1,42 @@
 {
   "category": "stats",
   "label": "統計・経済指標",
-  "updated_at": "2026-12-09T16:07:37+09:00",
+  "updated_at": "2026-12-10T07:45:02+09:00",
   "items": [
+    {
+      "id": "prtimes-ed4b25db194eecdc",
+      "title": "【独自調査】台湾で「スマート介護機器」のレンタル補助が開始。異業種連携で挑む家庭向け介護市場の最新動向を紐解くインサイトレポートを公開",
+      "link": "https://prtimes.jp/main/html/rd/p/000000404.000059899.html",
+      "published": "2026-12-10T07:10:02+09:00",
+      "summary": "[威志企管顧問股イ分有限公司（ワイズコンサルティンググループ）] 台湾のビジネス・市場動向調査に精通するワイズコンサルティンググループ（本社：中華民国台北市）傘下のワイズリサーチは、最新インサイトレポート『スマート介護機器、補助で家庭へ ～異業種と組む台湾のIT企業...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "stats",
+      "matched_keywords": [
+        "動向調査"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-10T07:45:02+09:00"
+    },
+    {
+      "id": "prtimes-2e32bc46f3e7eed3",
+      "title": "最低賃金+6.3%でも料金は+1.5%--事業者の約半数が値上げできず",
+      "link": "https://prtimes.jp/main/html/rd/p/000000135.000026519.html",
+      "published": "2026-12-10T07:10:02+09:00",
+      "summary": "[株式会社ミツモア] [画像1: https://prcdn.freetls.fastly.net/release_image/26519/135/26519-135-da73cb01fcbd422d84248343d037002d-1731x909.png?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&a...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "stats",
+      "matched_keywords": [
+        "賃金"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-10T07:45:02+09:00"
+    },
     {
       "id": "tdnet-56de1837227203db",
       "title": "物語コーポ:2027年６月期 11月度 月次売上高前期比（速報値）及び店舗数のお知らせ",
@@ -100,6 +134,21 @@
       "important_reasons": [],
       "decided_by": "fallback",
       "collected_at": "2026-12-09T16:07:37+09:00"
+    },
+    {
+      "id": "boj-9058df46ba2a2b48",
+      "title": "マネーストック（11月）",
+      "link": "http://www.boj.or.jp/statistics/money/ms/ms2611.pdf",
+      "published": "2026-12-09T08:50:00+09:00",
+      "summary": "",
+      "source": "日本銀行",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-10T07:45:02+09:00"
     },
     {
       "id": "mof-1e173e147f1afb0a",
