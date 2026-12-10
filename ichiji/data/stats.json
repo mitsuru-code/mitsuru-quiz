@@ -1,8 +1,210 @@
 {
   "category": "stats",
   "label": "統計・経済指標",
-  "updated_at": "2026-12-10T07:45:02+09:00",
+  "updated_at": "2026-12-10T20:32:40+09:00",
   "items": [
+    {
+      "id": "boj-f9f982e460af02f6",
+      "title": "フェイルの発生状況（11月）",
+      "link": "http://www.boj.or.jp/statistics/set/bffail/sjgb2611.pdf",
+      "published": "2026-12-10T16:30:00+09:00",
+      "summary": "",
+      "source": "日本銀行",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-10T20:32:40+09:00"
+    },
+    {
+      "id": "tdnet-080e5a767ca0639e",
+      "title": "山岡家:2027年1月期11月度売上高速報及び概況等について",
+      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261210594262.pdf=",
+      "published": "2026-12-10T16:00:00+09:00",
+      "summary": "2027年1月期11月度売上高速報及び概況等について",
+      "source": "TDnet適時開示",
+      "source_kind": "決算・開示",
+      "category": "stats",
+      "matched_keywords": [
+        "速報"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-10T20:32:40+09:00"
+    },
+    {
+      "id": "tdnet-dea6789ca1a32ef8",
+      "title": "ＳＲＡＨＤ:2026年11月 月次売上高速報",
+      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261210594601.pdf=",
+      "published": "2026-12-10T16:00:00+09:00",
+      "summary": "2026年11月 月次売上高速報",
+      "source": "TDnet適時開示",
+      "source_kind": "決算・開示",
+      "category": "stats",
+      "matched_keywords": [
+        "速報"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-10T20:32:40+09:00"
+    },
+    {
+      "id": "tdnet-d2a9baed0b22d076",
+      "title": "ヴィアＨＤ:2026年11月度 月次速報",
+      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261210594351.pdf=",
+      "published": "2026-12-10T16:00:00+09:00",
+      "summary": "2026年11月度 月次速報",
+      "source": "TDnet適時開示",
+      "source_kind": "決算・開示",
+      "category": "stats",
+      "matched_keywords": [
+        "速報"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-10T20:32:40+09:00"
+    },
+    {
+      "id": "tdnet-fa5d1efdaf37effb",
+      "title": "タマホーム:2026年11月度 受注速報",
+      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261210594226.pdf=",
+      "published": "2026-12-10T15:30:00+09:00",
+      "summary": "2026年11月度 受注速報",
+      "source": "TDnet適時開示",
+      "source_kind": "決算・開示",
+      "category": "stats",
+      "matched_keywords": [
+        "速報"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-10T20:32:40+09:00"
+    },
+    {
+      "id": "tdnet-1defba213686178b",
+      "title": "Ｇ－トライアル:2026年11月度 月次売上高速報(小売)",
+      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261209594154.pdf=",
+      "published": "2026-12-10T15:30:00+09:00",
+      "summary": "2026年11月度 月次売上高速報(小売)",
+      "source": "TDnet適時開示",
+      "source_kind": "決算・開示",
+      "category": "stats",
+      "matched_keywords": [
+        "速報"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-10T20:32:40+09:00"
+    },
+    {
+      "id": "boj-91a58dd5d3cc81ae",
+      "title": "（論文）金融研究所DPSの掲載について",
+      "link": "http://www.boj.or.jp/research/imes/dps/dps261210.htm",
+      "published": "2026-12-10T11:00:00+09:00",
+      "summary": "",
+      "source": "日本銀行",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-10T20:32:40+09:00"
+    },
+    {
+      "id": "mof-331d61a0a2f9a3f1",
+      "title": "20年利付国債（12月債）の発行予定額等（令和8年12月10日公表）",
+      "link": "https://www.mof.go.jp/jgbs/auction/calendar/yotei/auct20261210.htm",
+      "published": "2026-12-10T10:30:00+09:00",
+      "summary": "",
+      "source": "財務省",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "国債"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-10T20:32:40+09:00"
+    },
+    {
+      "id": "mof-41fa24507a2baad1",
+      "title": "国庫短期証券（第1427回）の発行予定額等",
+      "link": "https://www.mof.go.jp/jgbs/auction/calendar/tbill/tbill_auct/auct20261210.htm",
+      "published": "2026-12-10T10:20:00+09:00",
+      "summary": "",
+      "source": "財務省",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "国庫"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-10T20:32:40+09:00"
+    },
+    {
+      "id": "mof-4334397236649c74",
+      "title": "法人企業景気予測調査時系列データ(BSI項目)",
+      "link": "https://www.mof.go.jp/insideLink/20261209114158.html",
+      "published": "2026-12-10T08:50:00+09:00",
+      "summary": "",
+      "source": "財務省",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "景気"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-10T20:32:40+09:00"
+    },
+    {
+      "id": "mof-f6be35e4ce8277a0",
+      "title": "法人企業景気予測調査(令和8年10～12月期)の結果",
+      "link": "https://www.mof.go.jp/insideLink/20261209114117.html",
+      "published": "2026-12-10T08:50:00+09:00",
+      "summary": "",
+      "source": "財務省",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "景気"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-10T20:32:40+09:00"
+    },
+    {
+      "id": "boj-318adbb1bc6ef5b4",
+      "title": "企業物価指数（11月）",
+      "link": "http://www.boj.or.jp/statistics/pi/cgpi_release/cgpi2611.pdf",
+      "published": "2026-12-10T08:50:00+09:00",
+      "summary": "",
+      "source": "日本銀行",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "指数",
+        "物価",
+        "企業物価"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-10T20:32:40+09:00"
+    },
     {
       "id": "prtimes-ed4b25db194eecdc",
       "title": "【独自調査】台湾で「スマート介護機器」のレンタル補助が開始。異業種連携で挑む家庭向け介護市場の最新動向を紐解くインサイトレポートを公開",
@@ -36,6 +238,70 @@
       "important_reasons": [],
       "decided_by": "rule",
       "collected_at": "2026-12-10T07:45:02+09:00"
+    },
+    {
+      "id": "estat-98fdd2f911821d46",
+      "title": "建設工事受注動態統計調査",
+      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00600130",
+      "published": "2026-12-10T00:00:00+09:00",
+      "summary": "",
+      "source": "e-Stat 新着統計",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "統計"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-10T20:32:40+09:00"
+    },
+    {
+      "id": "estat-3fc22a286d813e0a",
+      "title": "食肉検査等情報還元調査",
+      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00450192",
+      "published": "2026-12-10T00:00:00+09:00",
+      "summary": "",
+      "source": "e-Stat 新着統計",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-10T20:32:40+09:00"
+    },
+    {
+      "id": "estat-03d1878538fe0a85",
+      "title": "自動車保有車両数",
+      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00600700",
+      "published": "2026-12-10T00:00:00+09:00",
+      "summary": "",
+      "source": "e-Stat 新着統計",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-10T20:32:40+09:00"
+    },
+    {
+      "id": "estat-0b5e3584572a0257",
+      "title": "法人企業景気予測調査",
+      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00350610",
+      "published": "2026-12-10T00:00:00+09:00",
+      "summary": "",
+      "source": "e-Stat 新着統計",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "景気"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-10T20:32:40+09:00"
     },
     {
       "id": "tdnet-56de1837227203db",
