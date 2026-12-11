@@ -1,8 +1,170 @@
 {
   "category": "stats",
   "label": "統計・経済指標",
-  "updated_at": "2026-12-10T20:32:40+09:00",
+  "updated_at": "2026-12-11T13:43:37+09:00",
   "items": [
+    {
+      "id": "tdnet-8f8d47c2906a6a6c",
+      "title": "Ｅ－ＳＳＧＡ－ＳＩＮ:アジア国債・公債ＥＴＦ（正式名称：ＡＢＦ汎アジア債券インデックス・ファンド）に関する日々の開示事項",
+      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261211595197.pdf=",
+      "published": "2026-12-11T12:45:00+09:00",
+      "summary": "アジア国債・公債ＥＴＦ（正式名称：ＡＢＦ汎アジア債券インデックス・ファンド）に関する日々の開示事項",
+      "source": "TDnet適時開示",
+      "source_kind": "決算・開示",
+      "category": "stats",
+      "matched_keywords": [
+        "国債"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-11T13:43:37+09:00"
+    },
+    {
+      "id": "tdnet-d6e65f3546ca660c",
+      "title": "石光商事:2026年11月度 月次売上高（速報）に関するお知らせ",
+      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261209594094.pdf=",
+      "published": "2026-12-11T12:00:00+09:00",
+      "summary": "2026年11月度 月次売上高（速報）に関するお知らせ",
+      "source": "TDnet適時開示",
+      "source_kind": "決算・開示",
+      "category": "stats",
+      "matched_keywords": [
+        "速報"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-11T13:43:37+09:00"
+    },
+    {
+      "id": "mof-4cc5bcde4ab93d9d",
+      "title": "法人企業景気予測調査 財務局等別主要データを掲載しました",
+      "link": "https://www.mof.go.jp/insideLink/20261210151123.html",
+      "published": "2026-12-11T11:00:00+09:00",
+      "summary": "",
+      "source": "財務省",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "景気"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-11T13:43:37+09:00"
+    },
+    {
+      "id": "mof-31e99dea37cbec1b",
+      "title": "「EBPM研究会－政策分析と政策形成をどのようにつなげるか－」第１回会合を開催しました",
+      "link": "https://www.mof.go.jp/insideLink/20261210152236.html",
+      "published": "2026-12-11T11:00:00+09:00",
+      "summary": "",
+      "source": "財務省",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-11T13:43:37+09:00"
+    },
+    {
+      "id": "boj-3e4ba320ed2eb035",
+      "title": "さくらレポート別冊「2027年度の地域企業の賃上げスタンス」",
+      "link": "http://www.boj.or.jp/research/brp/rer/rerb261211.htm",
+      "published": "2026-12-11T11:00:00+09:00",
+      "summary": "",
+      "source": "日本銀行",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-11T13:43:37+09:00"
+    },
+    {
+      "id": "mof-57f7e9a877846f06",
+      "title": "「国際物流と税関行政に関する懇談会」の開催について",
+      "link": "https://www.mof.go.jp/about_mof/councils/kokusaibutsuryu/kokusaibutsuryu_kaisai.html",
+      "published": "2026-12-11T10:00:00+09:00",
+      "summary": "",
+      "source": "財務省",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-11T13:43:37+09:00"
+    },
+    {
+      "id": "mof-0765e7e095bdf880",
+      "title": "新型窓口販売方式による5年利付国債（第190回）の発行条件等",
+      "link": "https://www.mof.go.jp/jgbs/individual/kojinmuke/houdouhappyou/shinmado20261211.htm",
+      "published": "2026-12-11T08:50:00+09:00",
+      "summary": "",
+      "source": "財務省",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "国債"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-11T13:43:37+09:00"
+    },
+    {
+      "id": "soumu-d456d28dad010bce",
+      "title": "統計委員会 第152回産業統計部会",
+      "link": "https://www.soumu.go.jp/main_sosiki/singi/toukei/sangyou/kaigi/02shingi05_02000852.html",
+      "published": "2026-12-11T05:00:00+09:00",
+      "summary": "統計委員会 第152回産業統計部会",
+      "source": "総務省",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "統計"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-11T13:43:37+09:00"
+    },
+    {
+      "id": "estat-be0021189ee59388",
+      "title": "更新 法務省",
+      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00250002",
+      "published": "2026-12-11T00:00:00+09:00",
+      "summary": "",
+      "source": "e-Stat 新着統計",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-11T13:43:37+09:00"
+    },
+    {
+      "id": "estat-58aeffe89f7b11c6",
+      "title": "在留外国人統計（旧登録外国人統計）",
+      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00250012",
+      "published": "2026-12-11T00:00:00+09:00",
+      "summary": "",
+      "source": "e-Stat 新着統計",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "統計"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-11T13:43:37+09:00"
+    },
     {
       "id": "boj-f9f982e460af02f6",
       "title": "フェイルの発生状況（11月）",
