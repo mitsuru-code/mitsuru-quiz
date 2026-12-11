@@ -1,8 +1,87 @@
 {
   "category": "stats",
   "label": "統計・経済指標",
-  "updated_at": "2026-12-11T13:43:37+09:00",
+  "updated_at": "2026-12-12T07:22:34+09:00",
   "items": [
+    {
+      "id": "tdnet-ff0dd3dc52bbca49",
+      "title": "フェスタリアＨＤ:【フェスタリアHD】国内事業月次売上速報（11月速報）",
+      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261211595378.pdf=",
+      "published": "2026-12-11T16:00:00+09:00",
+      "summary": "【フェスタリアHD】国内事業月次売上速報（11月速報）",
+      "source": "TDnet適時開示",
+      "source_kind": "決算・開示",
+      "category": "stats",
+      "matched_keywords": [
+        "速報"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-12T07:22:34+09:00"
+    },
+    {
+      "id": "tdnet-8342fb959e7f78f3",
+      "title": "ホリイフード:2026年11月期 月次売上速報（11月度）のお知らせ",
+      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261210594841.pdf=",
+      "published": "2026-12-11T16:00:00+09:00",
+      "summary": "2026年11月期 月次売上速報（11月度）のお知らせ",
+      "source": "TDnet適時開示",
+      "source_kind": "決算・開示",
+      "category": "stats",
+      "matched_keywords": [
+        "速報"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-12T07:22:34+09:00"
+    },
+    {
+      "id": "mof-b820e7dc06a472aa",
+      "title": "フィンランドとの新租税条約について実質合意に至りました",
+      "link": "https://www.mof.go.jp/tax_policy/summary/international/tax_convention/press_release/20261211fin.html",
+      "published": "2026-12-11T15:00:00+09:00",
+      "summary": "",
+      "source": "財務省",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-12T07:22:34+09:00"
+    },
+    {
+      "id": "mof-24431d329ce1672a",
+      "title": "「AI時代の人材・組織開発に関するワークショップ」第２回会合を開催しました",
+      "link": "https://www.mof.go.jp/insideLink/20261211134815.html",
+      "published": "2026-12-11T15:00:00+09:00",
+      "summary": "",
+      "source": "財務省",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-12T07:22:34+09:00"
+    },
+    {
+      "id": "boj-b641ceba5fd0648a",
+      "title": "通貨及び金融の調節に関する報告書",
+      "link": "http://www.boj.or.jp/mopo/diet/d_report_2026/semi2612a.pdf",
+      "published": "2026-12-11T14:00:00+09:00",
+      "summary": "",
+      "source": "日本銀行",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-12T07:22:34+09:00"
+    },
     {
       "id": "tdnet-8f8d47c2906a6a6c",
       "title": "Ｅ－ＳＳＧＡ－ＳＩＮ:アジア国債・公債ＥＴＦ（正式名称：ＡＢＦ汎アジア債券インデックス・ファンド）に関する日々の開示事項",
@@ -164,6 +243,38 @@
       "important_reasons": [],
       "decided_by": "rule",
       "collected_at": "2026-12-11T13:43:37+09:00"
+    },
+    {
+      "id": "estat-c0f4a49534d30c4a",
+      "title": "作物統計調査",
+      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00500215",
+      "published": "2026-12-11T00:00:00+09:00",
+      "summary": "",
+      "source": "e-Stat 新着統計",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "統計"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-12T07:22:34+09:00"
+    },
+    {
+      "id": "estat-2ac483ace1de3e55",
+      "title": "水産物流通調査",
+      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00500228",
+      "published": "2026-12-11T00:00:00+09:00",
+      "summary": "",
+      "source": "e-Stat 新着統計",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-12T07:22:34+09:00"
     },
     {
       "id": "boj-f9f982e460af02f6",
