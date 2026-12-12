@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-12T07:22:34+09:00",
+  "fetched_at": "2026-12-12T20:58:43+09:00",
   "sources": {
     "caa": {
       "name": "消費者庁",
@@ -10,21 +10,21 @@
       "name": "首相官邸",
       "ok": true,
       "fetched": 23,
-      "new": 5,
+      "new": 0,
       "skipped": 0
     },
     "egov_pcm": {
       "name": "e-Gov パブリックコメント",
       "ok": true,
-      "fetched": 17,
-      "new": 0,
+      "fetched": 22,
+      "new": 7,
       "skipped": 0
     },
     "digital": {
       "name": "デジタル庁",
       "ok": true,
       "fetched": 30,
-      "new": 9,
+      "new": 0,
       "skipped": 2
     },
     "meti": {
@@ -38,70 +38,70 @@
       "name": "国土交通省",
       "ok": true,
       "fetched": 15,
-      "new": 1,
+      "new": 0,
       "skipped": 0
     },
     "soumu": {
       "name": "総務省",
       "ok": true,
       "fetched": 20,
-      "new": 10,
+      "new": 0,
       "skipped": 1
     },
     "mhlw": {
       "name": "厚生労働省",
       "ok": true,
       "fetched": 40,
-      "new": 4,
+      "new": 1,
       "skipped": 4
     },
     "maff": {
       "name": "農林水産省",
       "ok": true,
       "fetched": 38,
-      "new": 5,
+      "new": 0,
       "skipped": 0
     },
     "fsa": {
       "name": "金融庁",
       "ok": true,
       "fetched": 15,
-      "new": 1,
+      "new": 0,
       "skipped": 0
     },
     "mof": {
       "name": "財務省",
       "ok": true,
       "fetched": 40,
-      "new": 3,
+      "new": 2,
       "skipped": 12
     },
     "boj": {
       "name": "日本銀行",
       "ok": true,
       "fetched": 40,
-      "new": 1,
+      "new": 0,
       "skipped": 1
     },
     "tdnet": {
       "name": "TDnet適時開示",
       "ok": true,
       "fetched": 100,
-      "new": 66,
+      "new": 1,
       "skipped": 34
     },
     "prtimes": {
       "name": "PR TIMES",
       "ok": true,
       "fetched": 60,
-      "new": 23,
-      "skipped": 34
+      "new": 21,
+      "skipped": 31
     },
     "stat": {
       "name": "総務省統計局",
       "ok": true,
       "fetched": 15,
-      "new": 1,
+      "new": 0,
       "skipped": 0
     },
     "fsc": {
@@ -115,46 +115,150 @@
       "name": "e-Stat 新着統計",
       "ok": true,
       "fetched": 20,
-      "new": 2,
+      "new": 0,
       "skipped": 0
     },
     "jftc": {
       "name": "公正取引委員会",
       "ok": true,
       "fetched": 40,
-      "new": 40,
+      "new": 0,
       "skipped": 0
     }
   },
   "new_counts": {
-    "policy": 37,
-    "product": 8,
-    "corporate": 78,
-    "stats": 7,
-    "safety": 41
+    "policy": 9,
+    "product": 4,
+    "corporate": 16,
+    "stats": 3,
+    "safety": 0
   },
   "new_items": [
     {
-      "id": "soumu-f7a9bb3ccc6d99ae",
-      "title": "「AIによるリスク」の検討ワーキンググループ（第4回）",
-      "link": "https://www.soumu.go.jp/main_sosiki/kenkyu/ai_network/02tsushin06_04000150.html",
-      "published": "2026-12-15T05:00:00+09:00",
-      "summary": "「AIによるリスク」の検討ワーキンググループ（第4回）",
-      "source": "総務省",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
+      "id": "prtimes-e22e9a9f87269b7f",
+      "title": "応募率約116％・応募額1億5,925万円 成長市場への先行投資となるEXITファンド『熊本県阿蘇郡南阿蘇村系統用蓄電池用 接続権取得・譲渡ファンド』が年利20.0％の償還および分配を実施",
+      "link": "https://prtimes.jp/main/html/rd/p/000000085.000170473.html",
+      "published": "2026-12-12T20:40:03+09:00",
+      "summary": "[ミラリタ株式会社] 事業投資型クラウドファンディングプラットフォーム『ミラリタ』を運営する、ミラリタ株式会社（本社：東京都港区／代表取締役社長：重田恭宏）は、「熊本県阿蘇郡南阿蘇村系統用蓄電池用 接続権取得・譲渡ファン...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-12T07:22:34+09:00"
+      "decided_by": "rule",
+      "collected_at": "2026-12-12T20:58:43+09:00"
     },
     {
-      "id": "prtimes-1e4e9f946ad4f6f3",
-      "title": "早くも重版決定！須田亜香里エッセイ第2弾『ひと抱えの幸せ♪てくてく歩いてく２』、12月10日より「新帯」仕様で順次流通開始",
-      "link": "https://prtimes.jp/main/html/rd/p/000000353.000022390.html",
-      "published": "2026-12-12T07:10:02+09:00",
-      "summary": "[株式会社中日新聞社] 株式会社中日新聞社は、2026年10月8日に発売した須田亜香里さんのエッセイ集『ひと抱えの幸せ♪てくてく歩いてく２』が、発売後の大好評につき重版を決定したことをお知らせいたします。あわせて、重版分より装い...",
+      "id": "prtimes-60ef11c5f20716a8",
+      "title": "堀江貴文氏×ホリエモンAI学校×TRIPORT対談セミナー／当社の助成金アドバイザーが登壇",
+      "link": "https://prtimes.jp/main/html/rd/p/000000023.000121470.html",
+      "published": "2026-12-12T20:40:03+09:00",
+      "summary": "[TRIPORT社会保険労務士法人] TRIPORT社会保険労務士法人（代表社員：岡本 秀興、以下 TRIPORT）は、AI人材育成スクールを運営するホリエモンAI学校株式会社（代表取締役CEO：荒木 賢二郎、以下 ホリエモンAI学校）が開催した対談セミナーにお...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-12T20:58:43+09:00"
+    },
+    {
+      "id": "prtimes-eff73fe521442a27",
+      "title": "2026年12月末基準日の初回「株主優待制度」対象条件及びスケジュールのお知らせ権利付最終売買日は2026年12月28日（月）",
+      "link": "https://prtimes.jp/main/html/rd/p/000000084.000012366.html",
+      "published": "2026-12-12T20:40:03+09:00",
+      "summary": "[インフォメティス株式会社] エネルギーデータの活用により持続可能な社会の実現を目指すインフォメティス株式会社（本社：東京都港区、代表取締役社長：只野 太郎、以下「当社」）は、2026年11月16日（月）に新設を発表いたしました株主優...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "policy",
+      "matched_keywords": [
+        "制度"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-12T20:58:43+09:00"
+    },
+    {
+      "id": "prtimes-6de607fda3655a2c",
+      "title": "トレーダム、シリーズA+ラウンドで総額5億円を調達、累計調達額13億円に",
+      "link": "https://prtimes.jp/main/html/rd/p/000000056.000110792.html",
+      "published": "2026-12-12T20:40:03+09:00",
+      "summary": "[トレーダム株式会社] トレーダム株式会社（本社：東京都千代田区、代表取締役社長：浦島 伸一郎、代表取締役：阪根 信一、以下「当社」）は、シリーズA+ラウンドのファイナルクローズとして、ラウンド総額5億円の資金調達を実施し、累...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-12T20:58:43+09:00"
+    },
+    {
+      "id": "prtimes-98d4ae76e855a2fd",
+      "title": "【渋谷・神南】「C.STAND 渋谷神南店」12月11日（金）グランドオープン！2週間限定でレギュラーシーシャ半額",
+      "link": "https://prtimes.jp/main/html/rd/p/000000273.000035671.html",
+      "published": "2026-12-12T20:40:03+09:00",
+      "summary": "[株式会社 FS.shake] 株式会社FS.shake（本社：東京都豊島区、代表取締役：遠藤勇太）は、2026年12月11日（金）、渋谷・神南にシーシャ カフェ＆バー「C.STAND（シースタンド）渋谷神南店」をグランドオープンします。オープンを記念...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-12T20:58:43+09:00"
+    },
+    {
+      "id": "prtimes-2f7485965d37d0fd",
+      "title": "個人向け合同運用指定金銭信託「E-Trust王子ホールディングス株式会社第1号」の募集開始について",
+      "link": "https://prtimes.jp/main/html/rd/p/000000401.000036656.html",
+      "published": "2026-12-12T20:40:03+09:00",
+      "summary": "[三菱ＵＦＪ信託銀行株式会社] 三菱UFJ信託銀行株式会社は、このたび個人向け実績配当型合同運用指定金銭信託「E-Trust 王子ホールディングス株式会社第1号」（以下「本商品」）の募集を開始しました。 本商品は、王子ホールディングス株式...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "配当"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-12T20:58:43+09:00"
+    },
+    {
+      "id": "prtimes-ab04e20a9a55b040",
+      "title": "第66回「社会貢献者表彰」を受賞。授賞式典で表彰状を授与～昭和35年から続く障がい者雇用と人材育成の取り組みが高く評価～",
+      "link": "https://prtimes.jp/main/html/rd/p/000000059.000164943.html",
+      "published": "2026-12-12T20:40:03+09:00",
+      "summary": "[日本理化学工業株式会社] 日本理化学工業株式会社（神奈川県川崎市高津区、代表取締役社長大山隆久）は、このたび公益財団法人社会貢献支援財団が主催する第66回「社会貢献者表彰」の受賞者に選ばれました。 2026年11月30日に帝国ホテル東...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "stats",
+      "matched_keywords": [
+        "雇用"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-12T20:58:43+09:00"
+    },
+    {
+      "id": "prtimes-947bda74e35adbc6",
+      "title": "DR.CHILL、新フレーバーのアロエアイスとピーチティーを12月10日に発売",
+      "link": "https://prtimes.jp/main/html/rd/p/000000036.000159724.html",
+      "published": "2026-12-12T20:40:03+09:00",
+      "summary": "[株式会社SOCIAL GREEN TECH] [画像1: https://prcdn.freetls.fastly.net/release_image/159724/36/159724-36-73967736b16bf5b0e73ea0ee375d7a68-2048x1152.png?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=boun…",
       "source": "PR TIMES",
       "source_kind": "企業発表",
       "category": "product",
@@ -164,31 +268,65 @@
       "important": false,
       "important_reasons": [],
       "decided_by": "rule",
-      "collected_at": "2026-12-12T07:22:34+09:00"
+      "collected_at": "2026-12-12T20:58:43+09:00"
     },
     {
-      "id": "prtimes-39c34ab98f093ddd",
-      "title": "累計相談50万件突破「エキサイトお悩み相談室」が20周年。記念アンケートで回答者全員に20%OFFクーポンをプレゼント",
-      "link": "https://prtimes.jp/main/html/rd/p/000001197.000001346.html",
-      "published": "2026-12-12T07:10:02+09:00",
-      "summary": "[エキサイトホールディングス] エキサイト株式会社（本社：東京都港区、代表取締役社長：西條 晋一）が運営する、オンラインカウンセリングサービス「エキサイトお悩み相談室」は、2026年12月12日（土）にサービス開始20周年を迎えます。これを...",
+      "id": "prtimes-f9d8399a7f4afb93",
+      "title": "未来予測に留まらない、運命を好転させる開運占いをお届けします。池田沙織氏が監修する占いコンテンツの提供を開始",
+      "link": "https://prtimes.jp/main/html/rd/p/000000814.000005725.html",
+      "published": "2026-12-12T20:40:03+09:00",
+      "summary": "[株式会社ザッパラス] ザッパラスグループの株式会社cocoloni（本社：東京都渋谷区、代表取締役：溝上雅俊）は、2026年12月9日（水）より、運営する占いコンテンツポータル『cocoloni占い館 Moon』にて、テレシスネットワーク株式会社...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-12T20:58:43+09:00"
+    },
+    {
+      "id": "prtimes-20a2e8f197fe234f",
+      "title": "子どものオンライン診療アプリ『キッズドクター』、年末年始の診察体制を大幅強化し、初の24時間対応へ",
+      "link": "https://prtimes.jp/main/html/rd/p/000000112.000077866.html",
+      "published": "2026-12-12T20:40:03+09:00",
+      "summary": "[株式会社ノーススター] 株式会社ノーススター（本社：東京都港区、代表取締役社長：田北 浩大、以下「ノーススター」）は、年末年始にかけて増加が懸念される小児感染症の流行に備え、子どものオンライン診療アプリ「キッズドクター」に...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-12T20:58:43+09:00"
+    },
+    {
+      "id": "prtimes-93b1de1e8b70e215",
+      "title": "「Marmot × DESCENDANT」初の共同開発コレクションからダウンジャケット発売",
+      "link": "https://prtimes.jp/main/html/rd/p/000000042.000071877.html",
+      "published": "2026-12-12T20:40:03+09:00",
+      "summary": "[株式会社サードシップ] [画像1: https://prcdn.freetls.fastly.net/release_image/71877/42/71877-42-daf1e487788a42345004cfbaecf7a4db-1914x2700.jpg?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&am...",
       "source": "PR TIMES",
       "source_kind": "企業発表",
       "category": "product",
       "matched_keywords": [
-        "サービス開始"
+        "発売"
       ],
       "important": false,
       "important_reasons": [],
       "decided_by": "rule",
-      "collected_at": "2026-12-12T07:22:34+09:00"
+      "collected_at": "2026-12-12T20:58:43+09:00"
     },
     {
-      "id": "prtimes-de2bfd72c03fffc2",
-      "title": "【男女460人調査】付き合う前のクリスマスデートはアリ？「アリ」43%、男性は57%・女性は「相手によってはアリ」52%",
-      "link": "https://prtimes.jp/main/html/rd/p/000000074.000044869.html",
-      "published": "2026-12-12T07:10:02+09:00",
-      "summary": "[株式会社ワクワクコミュニケーションズ] 国内最大級の恋愛マッチングサービス「ワクワクメール」（https://550909.com(https://550909.com/prtimes)/ 運営：株式会社ワクワクコミュニケーションズ｜本社：東京都港区｜代表取締役社長：大林 正広）は、会...",
+      "id": "prtimes-9a8ae48d12675811",
+      "title": "千葉大学とブレーンセンターが推進する「サステナ×キャリア共育プロジェクト」が「第12回サステイナブルキャンパス賞」を受賞",
+      "link": "https://prtimes.jp/main/html/rd/p/000000038.000101181.html",
+      "published": "2026-12-12T20:40:03+09:00",
+      "summary": "[株式会社ブレーンセンター] 企業と大学が連携し、学生と社会をつなぐ実践的な学びの仕組みが高く評価 株式会社ブレーンセンター（本社：大阪市、代表取締役社長：平石隆生）は、千葉大学と連携して推進する「サステナ×キャリア共育プロジェ...",
       "source": "PR TIMES",
       "source_kind": "企業発表",
       "category": "corporate",
@@ -198,169 +336,48 @@
       "important": false,
       "important_reasons": [],
       "decided_by": "rule",
-      "collected_at": "2026-12-12T07:22:34+09:00"
+      "collected_at": "2026-12-12T20:58:43+09:00"
     },
     {
-      "id": "prtimes-6600f414f1249c62",
-      "title": "塩野義製薬、社内の品質・コンプライアンス啓発イベントにYONDE制作の「オンラインガチャ」を採用",
-      "link": "https://prtimes.jp/main/html/rd/p/000000068.000055663.html",
-      "published": "2026-12-12T07:10:02+09:00",
-      "summary": "[株式会社YONDE] 株式会社YONDE（本社：福岡市中央区、代表取締役：田坂 洋一、以下「YONDE」）は、塩野義製薬株式会社（本社：大阪市北区、以下「塩野義製薬」）が実施する社内イベント「GCQW（グローバル・コンプライアンス＆ク...",
-      "source": "PR TIMES",
-      "source_kind": "企業発表",
-      "category": "corporate",
-      "matched_keywords": [
-        "代表取締役"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-12T07:22:34+09:00"
-    },
-    {
-      "id": "prtimes-7abc9a6cff2dd8cd",
-      "title": "レノボ、中堅・中小企業のデジタル活用を「導入」から「成果創出」へ",
-      "link": "https://prtimes.jp/main/html/rd/p/000000286.000013608.html",
-      "published": "2026-12-12T07:10:02+09:00",
-      "summary": "[レノボ] レノボ・ジャパン合同会社（本社：東京都千代田区、代表取締役社長：檜山太郎、以下レノボ）は、中堅・中小企業のデジタル活用を、ITの「導入」から「活用」、さらには具体的な「成果創出」へとつなげるため、デ...",
-      "source": "PR TIMES",
-      "source_kind": "企業発表",
-      "category": "corporate",
-      "matched_keywords": [
-        "代表取締役"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-12T07:22:34+09:00"
-    },
-    {
-      "id": "prtimes-8faa302615f3f61c",
-      "title": "【INTLOOP】これまでにない「チャレンジ」をテーマにコンサルタントのパフォーマンスを高めるオフィスを追求し新設",
-      "link": "https://prtimes.jp/main/html/rd/p/000000217.000023636.html",
-      "published": "2026-12-12T07:10:02+09:00",
-      "summary": "[INTLOOP株式会社] INTLOOP株式会社（本社：東京都港区、代表取締役CEO：林 博文、以下 INTLOOP）は、事業拡大およびコンサルタント社員の増員に伴う東京拠点機能の強化を目的として、東京都港区赤坂の本社に加え、東京都千代田区の...",
-      "source": "PR TIMES",
-      "source_kind": "企業発表",
-      "category": "corporate",
-      "matched_keywords": [
-        "代表取締役"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-12T07:22:34+09:00"
-    },
-    {
-      "id": "prtimes-8d26799fee6dfa48",
-      "title": "ベリーベスト法律事務所、アスベスト健康被害の相談件数が前年比22％増。石綿による疾病の労災保険給付請求件数も16.9％増（厚生労働省公表）、過去の職歴と病気の関係を確認したい本人・遺族からの相談が増加",
-      "link": "https://prtimes.jp/main/html/rd/p/000000107.000046362.html",
-      "published": "2026-12-12T07:10:02+09:00",
-      "summary": "[ベリーベスト弁護士法人] ベリーベスト法律事務所（本店：東京都港区、代表：酒井 将弁護士、浅野 健太郎弁護士、萩原 達也弁護士、HP：https://www.vbest.jp/ (https://www.vbest.jp/)）では、アスベストによる健康被害を受けた本人やご...",
-      "source": "PR TIMES",
-      "source_kind": "企業発表",
-      "category": "policy",
-      "matched_keywords": [
-        "法律"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-12T07:22:34+09:00"
-    },
-    {
-      "id": "prtimes-84a8af06f086576f",
-      "title": "JPEGやPNGを超える驚異的な圧縮の秘密に迫る！ 『WebPの秘密 次世代画像フォーマットの仕組みから実践的な最適化まで』発行 技術の泉シリーズ 12月の新刊",
-      "link": "https://prtimes.jp/main/html/rd/p/000007903.000005875.html",
-      "published": "2026-12-12T07:10:02+09:00",
-      "summary": "[株式会社インプレスホールディングス] インプレスグループでIT・デザイン関連メディア事業を展開する株式会社インプレス（本社：東京都千代田区、代表取締役社長：高橋隆志）は、『WebPの秘密 次世代画像フォーマットの仕組みから実践的な最適化まで』...",
-      "source": "PR TIMES",
-      "source_kind": "企業発表",
-      "category": "corporate",
-      "matched_keywords": [
-        "代表取締役"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-12T07:22:34+09:00"
-    },
-    {
-      "id": "prtimes-85b051ccf80adbf7",
-      "title": "秘蔵解禁※霊力圧倒“望み/宿縁を綴り”結願成就◆紫麗娜の霊聴書記が「本格占い｜みのり」で提供開始",
-      "link": "https://prtimes.jp/main/html/rd/p/000001388.000074768.html",
-      "published": "2026-12-12T07:10:02+09:00",
-      "summary": "[株式会社レンサ] 株式会社レンサ（本社：東京都渋谷区、代表取締役：武井哲也）とテレシスネットワーク株式会社（本社：東京都港区、代表取締役：鷹石惠充）は、2026年12月10日（木）より、運営する、『みのり～本格占い～』にて...",
+      "id": "prtimes-897eb1817083baca",
+      "title": "法改正でさらにパワーアップ！節税しながら老後のお金が作れる！『一番売れてる月刊マネー誌ザイが作った iDeCo入門』（ダイヤモンド・ザイ編集部:編）12月9日発売！",
+      "link": "https://prtimes.jp/main/html/rd/p/000000630.000045710.html",
+      "published": "2026-12-12T20:40:03+09:00",
+      "summary": "[株式会社ダイヤモンド社] 法改正に完全対応！最新の改正ポイントから、iDeCoの始め方、年代別の投資戦略、おトクな受け取り方まで徹底解説した一冊、『一番売れてる月刊マネー誌ザイが作った iDeCo入門』（ダイヤモンド・ザイ編集部:編...",
       "source": "PR TIMES",
       "source_kind": "企業発表",
       "category": "product",
       "matched_keywords": [
-        "提供開始"
-      ],
-      "important": true,
-      "important_reasons": [
-        "提供開始"
-      ],
-      "decided_by": "rule",
-      "collected_at": "2026-12-12T07:22:34+09:00"
-    },
-    {
-      "id": "prtimes-a08bc59ab08c7420",
-      "title": "渋谷店の移転・リニューアルに関するお知らせ",
-      "link": "https://prtimes.jp/main/html/rd/p/000000305.000022091.html",
-      "published": "2026-12-12T07:10:02+09:00",
-      "summary": "[オーネット] 結婚相談所事業を展開する株式会社オーネット（本社：東京都千代田区、代表取締役社長：小濱直人）は、創業以来46年以上にわたり、多くの会員さまの理想のパートナー探しからご成婚までをサポートしてまいりまし...",
-      "source": "PR TIMES",
-      "source_kind": "企業発表",
-      "category": "product",
-      "matched_keywords": [
-        "リニューアル"
+        "発売"
       ],
       "important": false,
       "important_reasons": [],
       "decided_by": "rule",
-      "collected_at": "2026-12-12T07:22:34+09:00"
+      "collected_at": "2026-12-12T20:58:43+09:00"
     },
     {
-      "id": "prtimes-8d3308e61f566350",
-      "title": "学習eポータル＋AI型教材「キュビナ」を開発・提供する株式会社COMPASS、「先生に学ぶ！キュビナ活用実践セミナー」を開催 ～学校現場の実践から、活用後の変化や手応えを共有～",
-      "link": "https://prtimes.jp/main/html/rd/p/000000285.000024557.html",
-      "published": "2026-12-12T07:10:02+09:00",
-      "summary": "[株式会社COMPASS] 学習eポータル＋AI型教材「キュビナ」を開発・提供する株式会社COMPASS（本社：東京都千代田区、代表取締役：佐藤 潤、以下COMPASS）は、キュビナを活用中の学校の先生方に向けて、学校現場での実践を共有するオ...",
+      "id": "prtimes-a4d23898cbff11c2",
+      "title": "【1月開催の無料セミナー5講座】2027年の経済・人事・資産コンサルティングを専門家が解説",
+      "link": "https://prtimes.jp/main/html/rd/p/000000068.000129267.html",
+      "published": "2026-12-12T20:40:03+09:00",
+      "summary": "[株式会社ビズアップ総研] [画像1: https://prcdn.freetls.fastly.net/release_image/129267/68/129267-68-051e228fe6f31bfb29b4e371d568111d-2560x1440.jpg?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&...",
       "source": "PR TIMES",
       "source_kind": "企業発表",
       "category": "corporate",
       "matched_keywords": [
-        "代表取締役"
+        "人事"
       ],
       "important": false,
       "important_reasons": [],
       "decided_by": "rule",
-      "collected_at": "2026-12-12T07:22:34+09:00"
+      "collected_at": "2026-12-12T20:58:43+09:00"
     },
     {
-      "id": "prtimes-55c46a6ed2d36719",
-      "title": "【Earth hacks×.Gab】子どもの環境行動を“楽しい体験”に変える「デカボヒーローズ」を共同開発！第1弾として福岡市で「清走中」を実施",
-      "link": "https://prtimes.jp/main/html/rd/p/000000175.000122970.html",
-      "published": "2026-12-12T07:10:02+09:00",
-      "summary": "[Earth hacks株式会社] 生活者の声をもとに、脱炭素関連商品・サービスや事業の開発を目指す生活者共創型プラットフォームを展開するEarth hacks株式会社（本社：東京都渋谷区、代表取締役社長CEO：関根澄人、以下「Earth hacks」）と、...",
-      "source": "PR TIMES",
-      "source_kind": "企業発表",
-      "category": "corporate",
-      "matched_keywords": [
-        "代表取締役"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-12T07:22:34+09:00"
-    },
-    {
-      "id": "prtimes-74de37887034747e",
-      "title": "【アプラス×SBI VCトレード】アプラスポイントの交換賞品にJPYSCを追加 ～国内初！ポイントから円建てステーブルコイン「JPYSC」に交換できる～",
-      "link": "https://prtimes.jp/main/html/rd/p/000000102.000005563.html",
-      "published": "2026-12-12T07:10:02+09:00",
-      "summary": "[株式会社アプラス] SBIホールディングス株式会社（本社：東京都港区、代表取締役会長兼社長：北尾 吉孝）の連結子会社で、クレジットカード事業等を営む株式会社アプラス（東京本部：東京都中央区、代表取締役社長：嶋田 貴之、以下...",
+      "id": "prtimes-db3690066f5f7460",
+      "title": "株式会社クオレガ、特定技能外国人の支援・紹介を手がける神戸の株式会社Dogwood Communityを完全子会社化し、介護領域へ進出",
+      "link": "https://prtimes.jp/main/html/rd/p/000000056.000041733.html",
+      "published": "2026-12-12T20:40:03+09:00",
+      "summary": "[株式会社クオレガ] 飲食・宿泊業界に特化した採用DXプラットフォーム「フーズラボ」「ホテルズラボ」を運営する株式会社クオレガ（本社：東京都港区、代表取締役：佐藤 康成）は、2026年11月30日付で、株式会社Dogwood Community（...",
       "source": "PR TIMES",
       "source_kind": "企業発表",
       "category": "corporate",
@@ -371,48 +388,14 @@
       "important": false,
       "important_reasons": [],
       "decided_by": "rule",
-      "collected_at": "2026-12-12T07:22:34+09:00"
+      "collected_at": "2026-12-12T20:58:43+09:00"
     },
     {
-      "id": "prtimes-ab8a0563dbb18bd8",
-      "title": "dataSpring、CP グループの Ascend Commerce と業務提携 タイのスーパーアプリ「Amaze」の会員を対象にした調査の提供を開始",
-      "link": "https://prtimes.jp/main/html/rd/p/000000013.000151515.html",
-      "published": "2026-12-12T07:10:02+09:00",
-      "summary": "[株式会社データスプリング] [画像1: https://prcdn.freetls.fastly.net/release_image/151515/13/151515-13-75318bbed73376fb863f841a7ea19ddc-613x177.png?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&am...",
-      "source": "PR TIMES",
-      "source_kind": "企業発表",
-      "category": "corporate",
-      "matched_keywords": [
-        "業務提携"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-12T07:22:34+09:00"
-    },
-    {
-      "id": "prtimes-a2d2f09654169455",
-      "title": "家庭の使用済み食用油を回収しています",
-      "link": "https://prtimes.jp/main/html/rd/p/000000006.000171637.html",
-      "published": "2026-12-12T07:10:02+09:00",
-      "summary": "[猪名川町役場] 猪名川町では、令和８年度よりご家庭から出る使用済み食用油（廃食用油）の回収ボックスを設置し、家庭系廃食用油の回収・リサイクル事業を実施しています。 [画像1: https://prcdn.freetls.fastly.net/release...",
-      "source": "PR TIMES",
-      "source_kind": "企業発表",
-      "category": "safety",
-      "matched_keywords": [
-        "回収"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-12T07:22:34+09:00"
-    },
-    {
-      "id": "prtimes-d6f182c1584c6a52",
-      "title": "不動産AI総合研究所、1本5～15分で試せる「不動産業務AI活用 10本ノック」を無料公開",
-      "link": "https://prtimes.jp/main/html/rd/p/000000003.000193116.html",
-      "published": "2026-12-12T07:10:02+09:00",
-      "summary": "[株式会社WIG] 不動産業界に特化した生成AI活用メディア「不動産AI総合研究所(https://realestate-airi.wiginc.jp/)」（URL：https://realestate-airi.wiginc.jp/、運営：株式会社WIG、本社：東京都渋谷区、代表取締役：藤田 遼...",
+      "id": "prtimes-90ae8a13b959eddb",
+      "title": "ＲＤサポートと日本薬業支援家協会、創薬・製薬分野における業務連携に関する覚書を締結",
+      "link": "https://prtimes.jp/main/html/rd/p/000000023.000112398.html",
+      "published": "2026-12-12T20:40:03+09:00",
+      "summary": "[株式会社ＲＤサポート] 株式会社ＲＤサポート（代表取締役CEO：大澤 裕樹、代表取締役COO：大島 康治、以下「ＲＤサポート」）と一般社団法人日本薬業支援家協会（代表理事：鈴木 聡、以下「JPBSA」）は、業務連携に関する覚書を締結し...",
       "source": "PR TIMES",
       "source_kind": "企業発表",
       "category": "corporate",
@@ -422,1507 +405,293 @@
       "important": false,
       "important_reasons": [],
       "decided_by": "rule",
-      "collected_at": "2026-12-12T07:22:34+09:00"
+      "collected_at": "2026-12-12T20:58:43+09:00"
     },
     {
-      "id": "prtimes-576061bf12b59434",
-      "title": "【調査】人事評価制度が「ない」35.5%、「作っている途中」10.0% 制度の状況が分かった349社の半数近くが未整備──当社に相談のあった中小企業507社の分析２.",
-      "link": "https://prtimes.jp/main/html/rd/p/000000143.000080381.html",
-      "published": "2026-12-12T07:10:02+09:00",
-      "summary": "[株式会社給与アップ研究所] 株式会社給与アップ研究所（本社：東京都千代田区、代表取締役：高橋恭介）は、2025年10月から2026年11月までに当社へ人事評価のご相談をいただいた企業507社の相談内容を分析しました。 人事評価制度の状況が分...",
+      "id": "prtimes-11efd8ea4e35be18",
+      "title": "朝日新聞社が「２０２７年国際園芸博覧会」に協賛",
+      "link": "https://prtimes.jp/main/html/rd/p/000002356.000009214.html",
+      "published": "2026-12-12T20:40:03+09:00",
+      "summary": "[株式会社朝日新聞社] 株式会社朝日新聞社（代表取締役社長：角田克）は、2027年3月に横浜市で開幕する「２０２７年国際園芸博覧会(GREEN×EXPO 2027)」に、シルバーパートナーとして協賛します。 [画像: https://prcdn.freetls.fast...",
       "source": "PR TIMES",
       "source_kind": "企業発表",
       "category": "corporate",
       "matched_keywords": [
-        "代表取締役",
-        "人事"
+        "代表取締役"
       ],
       "important": false,
       "important_reasons": [],
       "decided_by": "rule",
-      "collected_at": "2026-12-12T07:22:34+09:00"
+      "collected_at": "2026-12-12T20:58:43+09:00"
     },
     {
-      "id": "prtimes-275a23809045514a",
-      "title": "コンクリートの床が天然石のような仕上がりに！人気の乱石模様「ポルフィード」に新色アースベージュが登場",
-      "link": "https://prtimes.jp/main/html/rd/p/000000036.000139622.html",
-      "published": "2026-12-12T07:10:02+09:00",
-      "summary": "[Design Garden株式会社] 外構・エクステリアの設計・施工を手がけるDesign Garden株式会社（本社：埼玉県北足立郡伊奈町）は、主力コンクリート床材「タイヤNo痕(R)」に新たに登場した「アースベージュ」を、スタンプコンクリートの乱石...",
-      "source": "PR TIMES",
-      "source_kind": "企業発表",
-      "category": "product",
-      "matched_keywords": [
-        "登場"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-12T07:22:34+09:00"
-    },
-    {
-      "id": "prtimes-1939cb8505d01d65",
-      "title": "【新サービス】社長のXを月180本・月額5万円で運用代行。社長は届いた案に「番号で返すだけ」──株式会社SNSコーチ、X運用代行「KoeLive」を提供開始",
-      "link": "https://prtimes.jp/main/html/rd/p/000000142.000080381.html",
-      "published": "2026-12-12T07:10:02+09:00",
-      "summary": "[株式会社給与アップ研究所] 株式会社給与アップ研究所（本社：東京都千代田区、代表取締役：高橋恭介）は、グループ会社である株式会社SNSコーチ（代表取締役社長：高橋恭介）にて、社長のX（旧Twitter）を運用代行するサービス「KoeLive（...",
-      "source": "PR TIMES",
-      "source_kind": "企業発表",
-      "category": "product",
-      "matched_keywords": [
-        "新サービス",
-        "提供開始"
-      ],
-      "important": true,
-      "important_reasons": [
-        "提供開始"
-      ],
-      "decided_by": "rule",
-      "collected_at": "2026-12-12T07:22:34+09:00"
-    },
-    {
-      "id": "prtimes-b1ae5740de6a0e55",
-      "title": "高級入浴剤「Chapon」、年末の贈りものに新商品「一年のねぎらい 4本セット」を11月27日に発売",
-      "link": "https://prtimes.jp/main/html/rd/p/000000065.000079077.html",
-      "published": "2026-12-12T07:10:02+09:00",
-      "summary": "[株式会社Tokel] 高級入浴剤ブランド「Chapon（チャポン）」を展開する株式会社Tokel（本社：東京都板橋区、代表：瀬戸口 翔大）は、年末の贈りものに向けた新商品「一年のねぎらい 4本セット」を、2026年11月27日に公式オンライ...",
-      "source": "PR TIMES",
-      "source_kind": "企業発表",
-      "category": "product",
-      "matched_keywords": [
-        "発売",
-        "新商品"
-      ],
-      "important": true,
-      "important_reasons": [
-        "新商品"
-      ],
-      "decided_by": "rule",
-      "collected_at": "2026-12-12T07:22:34+09:00"
-    },
-    {
-      "id": "prtimes-3f37ccce49a63d6f",
-      "title": "アデコ株式会社、常務執行役員・執行役員人事に関するお知らせ",
-      "link": "https://prtimes.jp/main/html/rd/p/000001098.000001264.html",
-      "published": "2026-12-12T07:10:02+09:00",
-      "summary": "[アデコ] [画像: https://prcdn.freetls.fastly.net/release_image/1264/1098/1264-1098-7fdda6dea1d5085c86e343b35b27785d-586x278.png?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&...",
-      "source": "PR TIMES",
-      "source_kind": "企業発表",
-      "category": "corporate",
-      "matched_keywords": [
-        "役員",
-        "人事"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-12T07:22:34+09:00"
-    },
-    {
-      "id": "prtimes-b7590d8b2c8d63b9",
-      "title": "アデコ株式会社、取締役人事に関するお知らせ",
-      "link": "https://prtimes.jp/main/html/rd/p/000001097.000001264.html",
-      "published": "2026-12-12T07:10:02+09:00",
-      "summary": "[アデコ] [画像1: https://prcdn.freetls.fastly.net/release_image/1264/1097/1264-1097-19941216e127f0c405d805b69b12e796-586x278.png?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&am...",
-      "source": "PR TIMES",
-      "source_kind": "企業発表",
-      "category": "corporate",
-      "matched_keywords": [
-        "人事"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-12T07:22:34+09:00"
-    },
-    {
-      "id": "prtimes-b9826f0bf174910b",
-      "title": "【エステ版チタニウムリフト】韓国で話題の美容トレンドをエステサロンへ。Dr.Viseaが近赤外線LED搭載マシン「クリアスキンLEDリフト」を新発売",
-      "link": "https://prtimes.jp/main/html/rd/p/000000047.000086191.html",
-      "published": "2026-12-12T07:10:02+09:00",
-      "summary": "[株式会社Dr.Visea] [画像1: https://prcdn.freetls.fastly.net/release_image/86191/47/86191-47-51c27ae696bb1ac881ba7c78cb0b75c6-760x1273.jpg?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&...",
+      "id": "prtimes-9e0b310cb40fcda7",
+      "title": "【新発売】VITASから、レンジで作れる手軽なソイプロテインスイーツ「YOMEMUG」が15日に販売開始！",
+      "link": "https://prtimes.jp/main/html/rd/p/000000204.000086328.html",
+      "published": "2026-12-12T20:40:03+09:00",
+      "summary": "[株式会社VITAS] [画像1: https://prcdn.freetls.fastly.net/release_image/86328/204/86328-204-db57af89cf76ce5a8a3f9ae5a3ddf211-1921x1281.png?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&...",
       "source": "PR TIMES",
       "source_kind": "企業発表",
       "category": "product",
       "matched_keywords": [
         "新発売",
-        "発売"
+        "発売",
+        "販売開始"
       ],
       "important": true,
       "important_reasons": [
-        "新発売"
+        "新発売",
+        "販売開始"
       ],
       "decided_by": "rule",
-      "collected_at": "2026-12-12T07:22:34+09:00"
+      "collected_at": "2026-12-12T20:58:43+09:00"
     },
     {
-      "id": "kantei-826b33e77245583e",
-      "title": "高市総理は｢安保関連三文書策定｣に向けた今後の対応についての会見を行いました",
-      "link": "https://www.kantei.go.jp/jp/105/actions/202612/11kaiken.html",
-      "published": "2026-12-12T07:00:00+09:00",
-      "summary": "",
-      "source": "首相官邸",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-12T07:22:34+09:00"
-    },
-    {
-      "id": "kantei-4bf7283b08c881b0",
-      "title": "高市総理は｢安保関連三文書策定｣に向けた今後の対応についての会見を行いました",
-      "link": "https://www.kantei.go.jp/jp/105/statement/2026/1211kaiken.html",
-      "published": "2026-12-12T07:00:00+09:00",
-      "summary": "",
-      "source": "首相官邸",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-12T07:22:34+09:00"
-    },
-    {
-      "id": "kantei-abcbf2e32e93bc6e",
-      "title": "高市総理大臣発ガディ・アイゼンコット・イスラエル首相宛祝辞の発出",
-      "link": "https://www.kantei.go.jp/jp/105/discourse/20261211message2.html",
-      "published": "2026-12-12T06:50:00+09:00",
-      "summary": "",
-      "source": "首相官邸",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-12T07:22:34+09:00"
-    },
-    {
-      "id": "soumu-6fb5a627e7dac4a8",
-      "title": "令和8年度地方財政審議会（10月27日）議事要旨",
-      "link": "https://www.soumu.go.jp/main_sosiki/singi/chizai/02zaisei02_04001397_00990.html",
-      "published": "2026-12-12T05:00:00+09:00",
-      "summary": "令和8年度地方財政審議会（10月27日）議事要旨",
-      "source": "総務省",
-      "source_kind": "政府",
-      "category": "policy",
+      "id": "prtimes-b40ab080415efc1a",
+      "title": "テスホールディングス、香港で開催された海外IRイベントにて代表取締役社長 山本 一樹が海外機関投資家と面談",
+      "link": "https://prtimes.jp/main/html/rd/p/000000197.000143072.html",
+      "published": "2026-12-12T20:40:03+09:00",
+      "summary": "[テスホールディングス株式会社] テスホールディングス株式会社（本社：大阪市淀川区、代表取締役社長：山本 一樹、以下「当社」）は、2026年12月３日（木）に香港で開催された、SESSAパートナーズ株式会社主催、株式会社東京証券取引所後援の...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
       "matched_keywords": [
-        "審議会"
+        "代表取締役"
       ],
       "important": false,
       "important_reasons": [],
       "decided_by": "rule",
-      "collected_at": "2026-12-12T07:22:34+09:00"
+      "collected_at": "2026-12-12T20:58:43+09:00"
     },
     {
-      "id": "kantei-9f126110b8ebad5d",
-      "title": "高市総理は第６回総合的な国力から安全保障を考える有識者会議を開催しました",
-      "link": "https://www.kantei.go.jp/jp/105/actions/202612/11sougouanzenhosyou.html",
-      "published": "2026-12-12T03:00:00+09:00",
-      "summary": "",
-      "source": "首相官邸",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
+      "id": "prtimes-6a28b17128e46038",
+      "title": "【Special Learning】社労士が伝授「処遇改善加算から始める『選ばれる事業所』への成長戦略」の無料オンラインセミナーを12月16日に開催",
+      "link": "https://prtimes.jp/main/html/rd/p/000000175.000038466.html",
+      "published": "2026-12-12T20:40:03+09:00",
+      "summary": "[株式会社Lean on Me] 株式会社Lean on Me（本社：大阪府高槻市、代表取締役：志村 駿介、以下「リーンオンミー」）は、障がいのある方とそのご家族が「生涯を楽しめる世界」の実現をめざし、インクルーシブな社会を実現するための\"社...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-12T07:22:34+09:00"
+      "decided_by": "rule",
+      "collected_at": "2026-12-12T20:58:43+09:00"
     },
     {
-      "id": "kantei-f07c0266867372d2",
-      "title": "クリステション・スウェーデン首相に対する高市総理大臣からの祝意の伝達",
-      "link": "https://www.kantei.go.jp/jp/105/discourse/20261211message.html",
-      "published": "2026-12-12T01:30:00+09:00",
-      "summary": "",
-      "source": "首相官邸",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
+      "id": "prtimes-4a1471d428e7df8f",
+      "title": "Japan Asset Management、日本金融商品仲介業協会に加入",
+      "link": "https://prtimes.jp/main/html/rd/p/000000056.000045241.html",
+      "published": "2026-12-12T20:40:03+09:00",
+      "summary": "[株式会社 Japan Asset Management] 総合金融サービスを提供するIFA（独立系ファイナンシャルアドバイザー）法人の株式会社Japan Asset Management （本社：東京都新宿区、代表取締役：堀江智生、以下「当社」）は、金融商品仲介業者の顧客本位のア...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-12T07:22:34+09:00"
+      "decided_by": "rule",
+      "collected_at": "2026-12-12T20:58:43+09:00"
     },
     {
-      "id": "tdnet-77137e0ccb4ec849",
-      "title": "Ｇ－雨風太陽:不正アクセスによる個人情報の漏えいに関するお詫びとお知らせ（第２報）",
-      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261211595614.pdf=",
-      "published": "2026-12-11T19:25:00+09:00",
-      "summary": "不正アクセスによる個人情報の漏えいに関するお詫びとお知らせ（第２報）",
+      "id": "tdnet-eae10d85d00c3ea7",
+      "title": "シンクレイヤ:代表取締役の逝去及び異動に関するお知らせ",
+      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261212595679.pdf=",
+      "published": "2026-12-12T15:45:00+09:00",
+      "summary": "代表取締役の逝去及び異動に関するお知らせ",
       "source": "TDnet適時開示",
       "source_kind": "決算・開示",
       "category": "corporate",
       "matched_keywords": [
-        "お詫び",
-        "不正"
-      ],
-      "important": true,
-      "important_reasons": [
-        "不正"
-      ],
-      "decided_by": "rule",
-      "collected_at": "2026-12-12T07:22:34+09:00"
-    },
-    {
-      "id": "tdnet-f89cd5bbecf82e5f",
-      "title": "Ｐ－Ｄ＆Ｉ:臨時株主総会招集のための基準日設定に関するお知らせ",
-      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261211595118.pdf=",
-      "published": "2026-12-11T18:30:00+09:00",
-      "summary": "臨時株主総会招集のための基準日設定に関するお知らせ",
-      "source": "TDnet適時開示",
-      "source_kind": "決算・開示",
-      "category": "corporate",
-      "matched_keywords": [
-        "株主総会"
+        "代表取締役",
+        "異動"
       ],
       "important": false,
       "important_reasons": [],
       "decided_by": "rule",
-      "collected_at": "2026-12-12T07:22:34+09:00"
+      "collected_at": "2026-12-12T20:58:43+09:00"
     },
     {
-      "id": "maff-48ad76aab1f19108",
-      "title": "宮崎県で確認された高病原性鳥インフルエンザ（国内7例目）の遺伝子解析結果並びに患畜及びNA亜型の確定について",
-      "link": "https://www.maff.go.jp/j/press/syouan/douei/261211.html",
-      "published": "2026-12-11T18:00:00+09:00",
-      "summary": "",
-      "source": "農林水産省",
-      "source_kind": "政府",
-      "category": "safety",
-      "matched_keywords": [
-        "鳥インフルエンザ"
-      ],
-      "important": true,
-      "important_reasons": [
-        "鳥インフルエンザ"
-      ],
-      "decided_by": "rule",
-      "collected_at": "2026-12-12T07:22:34+09:00"
-    },
-    {
-      "id": "tdnet-d834893e9d6633e1",
-      "title": "オカムラ:連結子会社との吸収合併（簡易合併・略式合併）に関するお知らせ",
-      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261211595309.pdf=",
-      "published": "2026-12-11T18:00:00+09:00",
-      "summary": "連結子会社との吸収合併（簡易合併・略式合併）に関するお知らせ",
-      "source": "TDnet適時開示",
-      "source_kind": "決算・開示",
-      "category": "corporate",
-      "matched_keywords": [
-        "合併",
-        "子会社"
-      ],
-      "important": true,
-      "important_reasons": [
-        "合併"
-      ],
-      "decided_by": "rule",
-      "collected_at": "2026-12-12T07:22:34+09:00"
-    },
-    {
-      "id": "tdnet-8c1c73ce0b3e0575",
-      "title": "サンネクスタグループ:当社連結子会社のサービスに対する不正アクセスの検知に関するお知らせ",
-      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261211595609.pdf=",
-      "published": "2026-12-11T17:45:00+09:00",
-      "summary": "当社連結子会社のサービスに対する不正アクセスの検知に関するお知らせ",
-      "source": "TDnet適時開示",
-      "source_kind": "決算・開示",
-      "category": "corporate",
-      "matched_keywords": [
-        "子会社",
-        "不正"
-      ],
-      "important": true,
-      "important_reasons": [
-        "不正"
-      ],
-      "decided_by": "rule",
-      "collected_at": "2026-12-12T07:22:34+09:00"
-    },
-    {
-      "id": "mof-c0d09bda776ebd51",
-      "title": "片山財務大臣兼内閣府特命担当大臣閣議後記者会見の概要(令和8年12月11日(金曜日))",
-      "link": "https://www.mof.go.jp/public_relations/conference/my20261211.html",
-      "published": "2026-12-11T17:40:00+09:00",
-      "summary": "",
-      "source": "財務省",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [
-        "閣議",
-        "記者会見"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-12T07:22:34+09:00"
-    },
-    {
-      "id": "tdnet-07ae4ecff4af7683",
-      "title": "まぐまぐ:当社サービスへの不正アクセスの発生及び対応に関するお知らせ",
-      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261211595597.pdf=",
-      "published": "2026-12-11T17:40:00+09:00",
-      "summary": "当社サービスへの不正アクセスの発生及び対応に関するお知らせ",
-      "source": "TDnet適時開示",
-      "source_kind": "決算・開示",
-      "category": "corporate",
-      "matched_keywords": [
-        "不正"
-      ],
-      "important": true,
-      "important_reasons": [
-        "不正"
-      ],
-      "decided_by": "rule",
-      "collected_at": "2026-12-12T07:22:34+09:00"
-    },
-    {
-      "id": "mhlw-455f8851ac562774",
-      "title": "第34回キャリアコンサルタント登録制度等に関する検討会（会議資料）",
-      "link": "https://www.mhlw.go.jp/stf/newpage_78020.html",
-      "published": "2026-12-11T17:30:00+09:00",
+      "id": "mhlw-1a25f01e26e220d5",
+      "title": "日本からCEPI（セピ）に対する新たな拠出について",
+      "link": "https://www.mhlw.go.jp/stf/newpage_78018.html",
+      "published": "2026-12-12T10:00:00+09:00",
       "summary": "",
       "source": "厚生労働省",
       "source_kind": "政府",
       "category": "policy",
-      "matched_keywords": [
-        "制度"
-      ],
+      "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-12T07:22:34+09:00"
+      "decided_by": "fallback",
+      "collected_at": "2026-12-12T20:58:43+09:00"
     },
     {
-      "id": "tdnet-9a3c6d07b35ded95",
-      "title": "Ｐ－フローバル:当社お客様専用サイト「らくねっと」における不正な動作の検知及びサービスの一時停止に関するお知らせ",
-      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261211595607.pdf=",
-      "published": "2026-12-11T17:30:00+09:00",
-      "summary": "当社お客様専用サイト「らくねっと」における不正な動作の検知及びサービスの一時停止に関するお知らせ",
-      "source": "TDnet適時開示",
-      "source_kind": "決算・開示",
-      "category": "corporate",
-      "matched_keywords": [
-        "不正"
-      ],
-      "important": true,
-      "important_reasons": [
-        "不正"
-      ],
-      "decided_by": "rule",
-      "collected_at": "2026-12-12T07:22:34+09:00"
-    },
-    {
-      "id": "tdnet-5a34e35d4ae2ba86",
-      "title": "テアトル:当社が利用する外部サーバーへの不正アクセスおよび個人情報漏えいの可能性に関するお知らせ",
-      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261211595595.pdf=",
-      "published": "2026-12-11T17:30:00+09:00",
-      "summary": "当社が利用する外部サーバーへの不正アクセスおよび個人情報漏えいの可能性に関するお知らせ",
-      "source": "TDnet適時開示",
-      "source_kind": "決算・開示",
-      "category": "corporate",
-      "matched_keywords": [
-        "不正"
-      ],
-      "important": true,
-      "important_reasons": [
-        "不正"
-      ],
-      "decided_by": "rule",
-      "collected_at": "2026-12-12T07:22:34+09:00"
-    },
-    {
-      "id": "tdnet-785c3eb5d3f2c19c",
-      "title": "Ｇ－ファンディーノ:2026年10月期 決算短信〔日本基準〕（連結）",
-      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261211594903.pdf=",
-      "published": "2026-12-11T16:30:00+09:00",
-      "summary": "2026年10月期 決算短信〔日本基準〕（連結）",
-      "source": "TDnet適時開示",
-      "source_kind": "決算・開示",
-      "category": "corporate",
-      "matched_keywords": [
-        "決算",
-        "決算短信"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-12T07:22:34+09:00"
-    },
-    {
-      "id": "tdnet-b1aa9ece84a3b103",
-      "title": "Ｇ－ファンディーノ:2026年10月期 決算説明資料",
-      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261211594904.pdf=",
-      "published": "2026-12-11T16:30:00+09:00",
-      "summary": "2026年10月期 決算説明資料",
-      "source": "TDnet適時開示",
-      "source_kind": "決算・開示",
-      "category": "corporate",
-      "matched_keywords": [
-        "決算"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-12T07:22:34+09:00"
-    },
-    {
-      "id": "tdnet-d172b66122d10fff",
-      "title": "Ｇ－ファンディーノ:2026年10月期 決算説明資料（書き起こし）公開に関するお知らせ",
-      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261211594905.pdf=",
-      "published": "2026-12-11T16:30:00+09:00",
-      "summary": "2026年10月期 決算説明資料（書き起こし）公開に関するお知らせ",
-      "source": "TDnet適時開示",
-      "source_kind": "決算・開示",
-      "category": "corporate",
-      "matched_keywords": [
-        "決算"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-12T07:22:34+09:00"
-    },
-    {
-      "id": "tdnet-5e3c9af81bd35460",
-      "title": "Ｇ－ファンディーノ:希望退職者の募集結果及び特別損失の計上見込みに関するお知らせ",
-      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261211594908.pdf=",
-      "published": "2026-12-11T16:30:00+09:00",
-      "summary": "希望退職者の募集結果及び特別損失の計上見込みに関するお知らせ",
-      "source": "TDnet適時開示",
-      "source_kind": "決算・開示",
-      "category": "corporate",
-      "matched_keywords": [
-        "特別損失"
-      ],
-      "important": true,
-      "important_reasons": [
-        "特別損失"
-      ],
-      "decided_by": "rule",
-      "collected_at": "2026-12-12T07:22:34+09:00"
-    },
-    {
-      "id": "tdnet-f82ec9745f314eef",
-      "title": "Ｇ－リッジアイ:2027年７月期 第１四半期決算短信〔日本基準〕(連結)",
-      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261211595478.pdf=",
-      "published": "2026-12-11T16:30:00+09:00",
-      "summary": "2027年７月期 第１四半期決算短信〔日本基準〕(連結)",
-      "source": "TDnet適時開示",
-      "source_kind": "決算・開示",
-      "category": "corporate",
-      "matched_keywords": [
-        "決算",
-        "決算短信",
-        "四半期"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-12T07:22:34+09:00"
-    },
-    {
-      "id": "tdnet-91211ae71fe13926",
-      "title": "Ｇ－リッジアイ:2027年７月期第２四半期（中間期）及び通期連結業績予想の修正に関するお知らせ",
-      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261211595483.pdf=",
-      "published": "2026-12-11T16:30:00+09:00",
-      "summary": "2027年７月期第２四半期（中間期）及び通期連結業績予想の修正に関するお知らせ",
-      "source": "TDnet適時開示",
-      "source_kind": "決算・開示",
-      "category": "corporate",
-      "matched_keywords": [
-        "四半期",
-        "業績",
-        "業績予想"
-      ],
-      "important": true,
-      "important_reasons": [
-        "業績予想の修正"
-      ],
-      "decided_by": "rule",
-      "collected_at": "2026-12-12T07:22:34+09:00"
-    },
-    {
-      "id": "tdnet-96df9b31102d0613",
-      "title": "Ｇ－リッジアイ:2027年７月期 第１四半期決算説明資料",
-      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261211595491.pdf=",
-      "published": "2026-12-11T16:30:00+09:00",
-      "summary": "2027年７月期 第１四半期決算説明資料",
-      "source": "TDnet適時開示",
-      "source_kind": "決算・開示",
-      "category": "corporate",
-      "matched_keywords": [
-        "決算",
-        "四半期"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-12T07:22:34+09:00"
-    },
-    {
-      "id": "tdnet-e94accb3a9a83844",
-      "title": "千趣会:主要株主及び主要株主である筆頭株主の異動に関するお知らせ",
-      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261211595545.pdf=",
-      "published": "2026-12-11T16:30:00+09:00",
-      "summary": "主要株主及び主要株主である筆頭株主の異動に関するお知らせ",
-      "source": "TDnet適時開示",
-      "source_kind": "決算・開示",
-      "category": "corporate",
-      "matched_keywords": [
-        "異動"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-12T07:22:34+09:00"
-    },
-    {
-      "id": "tdnet-ae5b27734458a74a",
-      "title": "フジ日本:連結子会社（ユニテックフーズ株式会社）株式上場に伴う当社所有株式の一部売出しの条件決定に関するお知らせ",
-      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261211595274.pdf=",
-      "published": "2026-12-11T16:15:00+09:00",
-      "summary": "連結子会社（ユニテックフーズ株式会社）株式上場に伴う当社所有株式の一部売出しの条件決定に関するお知らせ",
-      "source": "TDnet適時開示",
-      "source_kind": "決算・開示",
-      "category": "corporate",
-      "matched_keywords": [
-        "子会社",
-        "上場"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-12T07:22:34+09:00"
-    },
-    {
-      "id": "tdnet-3343d4f7e8d1cedf",
-      "title": "楽天銀行:連結子会社（楽天証券株式会社）における不正アクセスによる情報漏えいに関するお客さまへの対応について",
-      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261211595517.pdf=",
-      "published": "2026-12-11T16:15:00+09:00",
-      "summary": "連結子会社（楽天証券株式会社）における不正アクセスによる情報漏えいに関するお客さまへの対応について",
-      "source": "TDnet適時開示",
-      "source_kind": "決算・開示",
-      "category": "corporate",
-      "matched_keywords": [
-        "子会社",
-        "不正"
-      ],
-      "important": true,
-      "important_reasons": [
-        "不正"
-      ],
-      "decided_by": "rule",
-      "collected_at": "2026-12-12T07:22:34+09:00"
-    },
-    {
-      "id": "tdnet-a40647e7312c8d8d",
-      "title": "カカクコム:（変更）「Kamgras １株式会社による当社株券等に対する公開買付けに関する賛同の意見表明及び応募推奨のお知らせ」の一部変更に関するお知らせ",
-      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261211595482.pdf=",
-      "published": "2026-12-11T16:10:00+09:00",
-      "summary": "（変更）「Kamgras １株式会社による当社株券等に対する公開買付けに関する賛同の意見表明及び応募推奨のお知らせ」の一部変更に関するお知らせ",
-      "source": "TDnet適時開示",
-      "source_kind": "決算・開示",
-      "category": "corporate",
-      "matched_keywords": [
-        "公開買付"
-      ],
-      "important": true,
-      "important_reasons": [
-        "公開買付"
-      ],
-      "decided_by": "rule",
-      "collected_at": "2026-12-12T07:22:34+09:00"
-    },
-    {
-      "id": "tdnet-0b27ae40e64d5af1",
-      "title": "カカクコム:「BCPE Blitz Cayman, L.P.による当社株券等に対する公開買付けの開始予定に関するお知らせ」の一部変更に関するお知らせ",
-      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261211595488.pdf=",
-      "published": "2026-12-11T16:10:00+09:00",
-      "summary": "「BCPE Blitz Cayman, L.P.による当社株券等に対する公開買付けの開始予定に関するお知らせ」の一部変更に関するお知らせ",
-      "source": "TDnet適時開示",
-      "source_kind": "決算・開示",
-      "category": "corporate",
-      "matched_keywords": [
-        "公開買付"
-      ],
-      "important": true,
-      "important_reasons": [
-        "公開買付"
-      ],
-      "decided_by": "rule",
-      "collected_at": "2026-12-12T07:22:34+09:00"
-    },
-    {
-      "id": "tdnet-4cbdfbedaac329c1",
-      "title": "Ｇ－アストロスケール:2027年4月期 第2四半期（中間期）決算短信〔IFRS〕(連結)",
-      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261211595486.pdf=",
-      "published": "2026-12-11T16:00:00+09:00",
-      "summary": "2027年4月期 第2四半期（中間期）決算短信〔IFRS〕(連結)",
-      "source": "TDnet適時開示",
-      "source_kind": "決算・開示",
-      "category": "corporate",
-      "matched_keywords": [
-        "決算",
-        "決算短信",
-        "四半期"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-12T07:22:34+09:00"
-    },
-    {
-      "id": "tdnet-17a8f6a9abe6c8c7",
-      "title": "Ｇ－アストロスケール:2027年4月期第2四半期 決算説明資料",
-      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261211595467.pdf=",
-      "published": "2026-12-11T16:00:00+09:00",
-      "summary": "2027年4月期第2四半期 決算説明資料",
-      "source": "TDnet適時開示",
-      "source_kind": "決算・開示",
-      "category": "corporate",
-      "matched_keywords": [
-        "決算",
-        "四半期"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-12T07:22:34+09:00"
-    },
-    {
-      "id": "tdnet-18acb81b775c9f97",
-      "title": "Ｇ－リベラウェア:2027年7月期第1四半期決算説明資料",
-      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261211595492.pdf=",
-      "published": "2026-12-11T16:00:00+09:00",
-      "summary": "2027年7月期第1四半期決算説明資料",
-      "source": "TDnet適時開示",
-      "source_kind": "決算・開示",
-      "category": "corporate",
-      "matched_keywords": [
-        "決算",
-        "四半期"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-12T07:22:34+09:00"
-    },
-    {
-      "id": "tdnet-9572e370a7aad4d9",
-      "title": "Ｇ－リベラウェア:2027年7月期 第1四半期決算短信〔日本基準〕(連結)",
-      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261211595484.pdf=",
-      "published": "2026-12-11T16:00:00+09:00",
-      "summary": "2027年7月期 第1四半期決算短信〔日本基準〕(連結)",
-      "source": "TDnet適時開示",
-      "source_kind": "決算・開示",
-      "category": "corporate",
-      "matched_keywords": [
-        "決算",
-        "決算短信",
-        "四半期"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-12T07:22:34+09:00"
-    },
-    {
-      "id": "tdnet-7f55c7046d0b8a01",
-      "title": "Ａｏｂａ‐ＢＢＴ:当社システムへの不正アクセスに関するお知らせ（第一報）",
-      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261211595524.pdf=",
-      "published": "2026-12-11T16:00:00+09:00",
-      "summary": "当社システムへの不正アクセスに関するお知らせ（第一報）",
-      "source": "TDnet適時開示",
-      "source_kind": "決算・開示",
-      "category": "corporate",
-      "matched_keywords": [
-        "不正"
-      ],
-      "important": true,
-      "important_reasons": [
-        "不正"
-      ],
-      "decided_by": "rule",
-      "collected_at": "2026-12-12T07:22:34+09:00"
-    },
-    {
-      "id": "tdnet-ff0dd3dc52bbca49",
-      "title": "フェスタリアＨＤ:【フェスタリアHD】国内事業月次売上速報（11月速報）",
-      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261211595378.pdf=",
-      "published": "2026-12-11T16:00:00+09:00",
-      "summary": "【フェスタリアHD】国内事業月次売上速報（11月速報）",
-      "source": "TDnet適時開示",
-      "source_kind": "決算・開示",
+      "id": "mof-1bf2a286b32dd689",
+      "title": "片山大臣と南アフリカ共和国のゴドングワナ財務大臣との面会（令和8年12月12日（土））",
+      "link": "https://www.mof.go.jp/policy/international_policy/convention/UHC/20261211155009.html",
+      "published": "2026-12-12T09:58:00+09:00",
+      "summary": "",
+      "source": "財務省",
+      "source_kind": "政府",
       "category": "stats",
-      "matched_keywords": [
-        "速報"
-      ],
+      "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-12T07:22:34+09:00"
+      "decided_by": "fallback",
+      "collected_at": "2026-12-12T20:58:43+09:00"
     },
     {
-      "id": "tdnet-8342fb959e7f78f3",
-      "title": "ホリイフード:2026年11月期 月次売上速報（11月度）のお知らせ",
-      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261210594841.pdf=",
-      "published": "2026-12-11T16:00:00+09:00",
-      "summary": "2026年11月期 月次売上速報（11月度）のお知らせ",
-      "source": "TDnet適時開示",
-      "source_kind": "決算・開示",
+      "id": "mof-992937dd76f3aea3",
+      "title": "片山大臣と世界銀行ドナフー専務理事との面会（令和8年12月12日（土））",
+      "link": "https://www.mof.go.jp/policy/international_policy/convention/UHC/20261211150851.html",
+      "published": "2026-12-12T09:58:00+09:00",
+      "summary": "",
+      "source": "財務省",
+      "source_kind": "政府",
       "category": "stats",
-      "matched_keywords": [
-        "速報"
-      ],
+      "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-12T07:22:34+09:00"
+      "decided_by": "fallback",
+      "collected_at": "2026-12-12T20:58:43+09:00"
     },
     {
-      "id": "tdnet-971d6109664bdaea",
-      "title": "アゼアス:2027年4月期第2四半期（中間期）決算短信〔日本基準〕（連結）",
-      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261208593499.pdf=",
-      "published": "2026-12-11T16:00:00+09:00",
-      "summary": "2027年4月期第2四半期（中間期）決算短信〔日本基準〕（連結）",
-      "source": "TDnet適時開示",
-      "source_kind": "決算・開示",
-      "category": "corporate",
-      "matched_keywords": [
-        "決算",
-        "決算短信",
-        "四半期"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-12T07:22:34+09:00"
-    },
-    {
-      "id": "tdnet-0a0afc7f610d92c4",
-      "title": "トーエル:2027年４月期第２四半期（中間期）決算短信〔日本基準〕(連結)",
-      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261211595287.pdf=",
-      "published": "2026-12-11T16:00:00+09:00",
-      "summary": "2027年４月期第２四半期（中間期）決算短信〔日本基準〕(連結)",
-      "source": "TDnet適時開示",
-      "source_kind": "決算・開示",
-      "category": "corporate",
-      "matched_keywords": [
-        "決算",
-        "決算短信",
-        "四半期"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-12T07:22:34+09:00"
-    },
-    {
-      "id": "tdnet-8485243c154349a7",
-      "title": "山岡家:2027年１月期 第３四半期決算短信〔日本基準〕（非連結）",
-      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261211595195.pdf=",
-      "published": "2026-12-11T16:00:00+09:00",
-      "summary": "2027年１月期 第３四半期決算短信〔日本基準〕（非連結）",
-      "source": "TDnet適時開示",
-      "source_kind": "決算・開示",
-      "category": "corporate",
-      "matched_keywords": [
-        "決算",
-        "決算短信",
-        "四半期"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-12T07:22:34+09:00"
-    },
-    {
-      "id": "tdnet-cac3b22e546d1122",
-      "title": "日東網:2027年４月期 第２四半期（中間期）決算短信〔日本基準〕（連結）",
-      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261208592941.pdf=",
-      "published": "2026-12-11T16:00:00+09:00",
-      "summary": "2027年４月期 第２四半期（中間期）決算短信〔日本基準〕（連結）",
-      "source": "TDnet適時開示",
-      "source_kind": "決算・開示",
-      "category": "corporate",
-      "matched_keywords": [
-        "決算",
-        "決算短信",
-        "四半期"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-12T07:22:34+09:00"
-    },
-    {
-      "id": "tdnet-a97b58a48345be32",
-      "title": "日本化:自己株式の取得状況及び取得終了に関するお知らせ",
-      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261211595186.pdf=",
-      "published": "2026-12-11T16:00:00+09:00",
-      "summary": "自己株式の取得状況及び取得終了に関するお知らせ",
-      "source": "TDnet適時開示",
-      "source_kind": "決算・開示",
-      "category": "corporate",
-      "matched_keywords": [
-        "自己株式"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-12T07:22:34+09:00"
-    },
-    {
-      "id": "tdnet-e85dbc301a713c1c",
-      "title": "Ｐ－ネクストハンズ:福岡証券取引所Fukuoka PRO Marketへの上場申請（重複上場）のお知らせ",
-      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261211595331.pdf=",
-      "published": "2026-12-11T16:00:00+09:00",
-      "summary": "福岡証券取引所Fukuoka PRO Marketへの上場申請（重複上場）のお知らせ",
-      "source": "TDnet適時開示",
-      "source_kind": "決算・開示",
-      "category": "corporate",
-      "matched_keywords": [
-        "上場"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-12T07:22:34+09:00"
-    },
-    {
-      "id": "tdnet-528bf796cd8dc97e",
-      "title": "Ｇ－ＣＩＮＣ:2026年10月期 決算短信〔日本基準〕(連結)",
-      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261211595306.pdf=",
-      "published": "2026-12-11T16:00:00+09:00",
-      "summary": "2026年10月期 決算短信〔日本基準〕(連結)",
-      "source": "TDnet適時開示",
-      "source_kind": "決算・開示",
-      "category": "corporate",
-      "matched_keywords": [
-        "決算",
-        "決算短信"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-12T07:22:34+09:00"
-    },
-    {
-      "id": "tdnet-b926e83c5440225a",
-      "title": "Ｇ－ＣＩＮＣ:通期業績予想と実績の差異に関するお知らせ",
-      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261211595348.pdf=",
-      "published": "2026-12-11T16:00:00+09:00",
-      "summary": "通期業績予想と実績の差異に関するお知らせ",
-      "source": "TDnet適時開示",
-      "source_kind": "決算・開示",
-      "category": "corporate",
-      "matched_keywords": [
-        "業績",
-        "業績予想"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-12T07:22:34+09:00"
-    },
-    {
-      "id": "tdnet-e766dcce23c94036",
-      "title": "Ｇ－ＣＩＮＣ:2026年10月期 決算説明資料",
-      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261211595400.pdf=",
-      "published": "2026-12-11T16:00:00+09:00",
-      "summary": "2026年10月期 決算説明資料",
-      "source": "TDnet適時開示",
-      "source_kind": "決算・開示",
-      "category": "corporate",
-      "matched_keywords": [
-        "決算"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-12T07:22:34+09:00"
-    },
-    {
-      "id": "tdnet-4a1e76e5ca2b3c47",
-      "title": "Ｇ－アンジェス:会計監査人の異動に関するお知らせ",
-      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261210594742.pdf=",
-      "published": "2026-12-11T16:00:00+09:00",
-      "summary": "会計監査人の異動に関するお知らせ",
-      "source": "TDnet適時開示",
-      "source_kind": "決算・開示",
-      "category": "corporate",
-      "matched_keywords": [
-        "異動"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-12T07:22:34+09:00"
-    },
-    {
-      "id": "tdnet-6441e6cdb5af2621",
-      "title": "Ｇ－ヒューマンメイド:2027年１月期第３四半期決算短信〔日本基準〕(連結)",
-      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261211595097.pdf=",
-      "published": "2026-12-11T16:00:00+09:00",
-      "summary": "2027年１月期第３四半期決算短信〔日本基準〕(連結)",
-      "source": "TDnet適時開示",
-      "source_kind": "決算・開示",
-      "category": "corporate",
-      "matched_keywords": [
-        "決算",
-        "決算短信",
-        "四半期"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-12T07:22:34+09:00"
-    },
-    {
-      "id": "tdnet-406260886c096f0d",
-      "title": "Ｇ－ヒューマンメイド:2027年1月期第3四半期決算説明資料",
-      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261211595246.pdf=",
-      "published": "2026-12-11T16:00:00+09:00",
-      "summary": "2027年1月期第3四半期決算説明資料",
-      "source": "TDnet適時開示",
-      "source_kind": "決算・開示",
-      "category": "corporate",
-      "matched_keywords": [
-        "決算",
-        "四半期"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-12T07:22:34+09:00"
-    },
-    {
-      "id": "tdnet-46cc58bc3d81d13a",
-      "title": "クレスコ:当社の従業員ならびに当社子会社の従業員に対する譲渡制限付株式報酬としての自己株式の処分の払込完了に関するお知らせ",
-      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261211595131.pdf=",
-      "published": "2026-12-11T16:00:00+09:00",
-      "summary": "当社の従業員ならびに当社子会社の従業員に対する譲渡制限付株式報酬としての自己株式の処分の払込完了に関するお知らせ",
-      "source": "TDnet適時開示",
-      "source_kind": "決算・開示",
-      "category": "corporate",
-      "matched_keywords": [
-        "自己株式",
-        "子会社"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-12T07:22:34+09:00"
-    },
-    {
-      "id": "tdnet-7ec4a4579d5ede98",
-      "title": "京進:グループ内組織再編（連結子会社間の吸収分割及び吸収合併）に関するお知らせ",
-      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261211595362.pdf=",
-      "published": "2026-12-11T16:00:00+09:00",
-      "summary": "グループ内組織再編（連結子会社間の吸収分割及び吸収合併）に関するお知らせ",
-      "source": "TDnet適時開示",
-      "source_kind": "決算・開示",
-      "category": "corporate",
-      "matched_keywords": [
-        "合併",
-        "子会社"
-      ],
-      "important": true,
-      "important_reasons": [
-        "合併"
-      ],
-      "decided_by": "rule",
-      "collected_at": "2026-12-12T07:22:34+09:00"
-    },
-    {
-      "id": "tdnet-ff8737931849d212",
-      "title": "Ｇ－リンカーズ:2027年7月期第１四半期 決算短信〔日本基準〕（連結）",
-      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261211595451.pdf=",
-      "published": "2026-12-11T16:00:00+09:00",
-      "summary": "2027年7月期第１四半期 決算短信〔日本基準〕（連結）",
-      "source": "TDnet適時開示",
-      "source_kind": "決算・開示",
-      "category": "corporate",
-      "matched_keywords": [
-        "決算",
-        "決算短信",
-        "四半期"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-12T07:22:34+09:00"
-    },
-    {
-      "id": "tdnet-5d1cd66d5822a938",
-      "title": "Ｇ－リンカーズ:2027年7月期第１四半期 決算説明資料",
-      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261211595446.pdf=",
-      "published": "2026-12-11T16:00:00+09:00",
-      "summary": "2027年7月期第１四半期 決算説明資料",
-      "source": "TDnet適時開示",
-      "source_kind": "決算・開示",
-      "category": "corporate",
-      "matched_keywords": [
-        "決算",
-        "四半期"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-12T07:22:34+09:00"
-    },
-    {
-      "id": "tdnet-2ebe934cc8983af3",
-      "title": "Ｇ－テクノロジーズ:特別損失（関係会社株式売却損）の計上に関するお知らせ",
-      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261211594998.pdf=",
-      "published": "2026-12-11T16:00:00+09:00",
-      "summary": "特別損失（関係会社株式売却損）の計上に関するお知らせ",
-      "source": "TDnet適時開示",
-      "source_kind": "決算・開示",
-      "category": "corporate",
-      "matched_keywords": [
-        "特別損失"
-      ],
-      "important": true,
-      "important_reasons": [
-        "特別損失"
-      ],
-      "decided_by": "rule",
-      "collected_at": "2026-12-12T07:22:34+09:00"
-    },
-    {
-      "id": "tdnet-671f3e922195be49",
-      "title": "ウエスコＨＤ:2027年７月期 第１四半期決算短信〔日本基準〕（連結）",
-      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261125586025.pdf=",
-      "published": "2026-12-11T16:00:00+09:00",
-      "summary": "2027年７月期 第１四半期決算短信〔日本基準〕（連結）",
-      "source": "TDnet適時開示",
-      "source_kind": "決算・開示",
-      "category": "corporate",
-      "matched_keywords": [
-        "決算",
-        "決算短信",
-        "四半期"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-12T07:22:34+09:00"
-    },
-    {
-      "id": "tdnet-39ccf9fa9220e19d",
-      "title": "パンチ:執行役員人事に関するお知らせ",
-      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261210594747.pdf=",
-      "published": "2026-12-11T16:00:00+09:00",
-      "summary": "執行役員人事に関するお知らせ",
-      "source": "TDnet適時開示",
-      "source_kind": "決算・開示",
-      "category": "corporate",
-      "matched_keywords": [
-        "役員",
-        "人事"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-12T07:22:34+09:00"
-    },
-    {
-      "id": "tdnet-76e158958f93de62",
-      "title": "巴工業:2026年10月期 決算短信〔日本基準〕(連結)",
-      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261210594323.pdf=",
-      "published": "2026-12-11T16:00:00+09:00",
-      "summary": "2026年10月期 決算短信〔日本基準〕(連結)",
-      "source": "TDnet適時開示",
-      "source_kind": "決算・開示",
-      "category": "corporate",
-      "matched_keywords": [
-        "決算",
-        "決算短信"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-12T07:22:34+09:00"
-    },
-    {
-      "id": "tdnet-54d6ef9ac9c003f8",
-      "title": "巴工業:剰余金の配当（増配）に関するお知らせ",
-      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261211595117.pdf=",
-      "published": "2026-12-11T16:00:00+09:00",
-      "summary": "剰余金の配当（増配）に関するお知らせ",
-      "source": "TDnet適時開示",
-      "source_kind": "決算・開示",
-      "category": "corporate",
-      "matched_keywords": [
-        "配当",
-        "増配"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-12T07:22:34+09:00"
-    },
-    {
-      "id": "tdnet-84b6883cc8ecf441",
-      "title": "ピクセラ:（訂正・数値データ訂正）「2026年９月期 決算短信〔日本基準〕（連結）」の一部訂正について",
-      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261211595036.pdf=",
-      "published": "2026-12-11T16:00:00+09:00",
-      "summary": "（訂正・数値データ訂正）「2026年９月期 決算短信〔日本基準〕（連結）」の一部訂正について",
-      "source": "TDnet適時開示",
-      "source_kind": "決算・開示",
-      "category": "corporate",
-      "matched_keywords": [
-        "決算",
-        "決算短信",
-        "訂正"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-12T07:22:34+09:00"
-    },
-    {
-      "id": "tdnet-2214163636d4b749",
-      "title": "ＥＩＺＯ:社員持株会向け譲渡制限付株式インセンティブとしての自己株式の処分に関するお知らせ",
-      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261211595423.pdf=",
-      "published": "2026-12-11T16:00:00+09:00",
-      "summary": "社員持株会向け譲渡制限付株式インセンティブとしての自己株式の処分に関するお知らせ",
-      "source": "TDnet適時開示",
-      "source_kind": "決算・開示",
-      "category": "corporate",
-      "matched_keywords": [
-        "自己株式"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-12T07:22:34+09:00"
-    },
-    {
-      "id": "tdnet-499567c5fc19cac3",
-      "title": "トミタ電機:2027年１月期第３四半期決算短信〔日本基準〕(連結)",
-      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261211595153.pdf=",
-      "published": "2026-12-11T16:00:00+09:00",
-      "summary": "2027年１月期第３四半期決算短信〔日本基準〕(連結)",
-      "source": "TDnet適時開示",
-      "source_kind": "決算・開示",
-      "category": "corporate",
-      "matched_keywords": [
-        "決算",
-        "決算短信",
-        "四半期"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-12T07:22:34+09:00"
-    },
-    {
-      "id": "tdnet-b4977b2b84b9d3aa",
-      "title": "トミタ電機:臨時株主総会招集のための基準日設定に関するお知らせ",
-      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261211595209.pdf=",
-      "published": "2026-12-11T16:00:00+09:00",
-      "summary": "臨時株主総会招集のための基準日設定に関するお知らせ",
-      "source": "TDnet適時開示",
-      "source_kind": "決算・開示",
-      "category": "corporate",
-      "matched_keywords": [
-        "株主総会"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-12T07:22:34+09:00"
-    },
-    {
-      "id": "tdnet-4da56015f4cfeb47",
-      "title": "ソフィアＨＤ:当社連結子会社（孫会社）における財務上の特約が付された金銭消費貸借契約の締結について",
-      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261211594900.pdf=",
-      "published": "2026-12-11T16:00:00+09:00",
-      "summary": "当社連結子会社（孫会社）における財務上の特約が付された金銭消費貸借契約の締結について",
-      "source": "TDnet適時開示",
-      "source_kind": "決算・開示",
-      "category": "corporate",
-      "matched_keywords": [
-        "子会社"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-12T07:22:34+09:00"
-    },
-    {
-      "id": "tdnet-6ddfd9319e65eba9",
-      "title": "進和:譲渡制限付株式報酬としての自己株式の処分の払込完了に関するお知らせ",
-      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261208593417.pdf=",
-      "published": "2026-12-11T16:00:00+09:00",
-      "summary": "譲渡制限付株式報酬としての自己株式の処分の払込完了に関するお知らせ",
-      "source": "TDnet適時開示",
-      "source_kind": "決算・開示",
-      "category": "corporate",
-      "matched_keywords": [
-        "自己株式"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-12T07:22:34+09:00"
-    },
-    {
-      "id": "tdnet-eb80a933f4a93b8b",
-      "title": "Ｇ－ＮＡＴＴＹＨＤ:2027年１月期 第３四半期決算短信〔日本基準〕(連結)",
-      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261211595000.pdf=",
-      "published": "2026-12-11T16:00:00+09:00",
-      "summary": "2027年１月期 第３四半期決算短信〔日本基準〕(連結)",
-      "source": "TDnet適時開示",
-      "source_kind": "決算・開示",
-      "category": "corporate",
-      "matched_keywords": [
-        "決算",
-        "決算短信",
-        "四半期"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-12T07:22:34+09:00"
-    },
-    {
-      "id": "tdnet-37f287bb366ae85c",
-      "title": "Ｇ－ＮＡＴＴＹＨＤ:特別損失（関係会社株式評価損）の計上に関するお知らせ",
-      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261211595047.pdf=",
-      "published": "2026-12-11T16:00:00+09:00",
-      "summary": "特別損失（関係会社株式評価損）の計上に関するお知らせ",
-      "source": "TDnet適時開示",
-      "source_kind": "決算・開示",
-      "category": "corporate",
-      "matched_keywords": [
-        "特別損失"
-      ],
-      "important": true,
-      "important_reasons": [
-        "特別損失"
-      ],
-      "decided_by": "rule",
-      "collected_at": "2026-12-12T07:22:34+09:00"
-    },
-    {
-      "id": "tdnet-d848287241106b5b",
-      "title": "総合商研:令和９年７月期第１四半期決算短信〔日本基準〕(連結)",
-      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261210594802.pdf=",
-      "published": "2026-12-11T16:00:00+09:00",
-      "summary": "令和９年７月期第１四半期決算短信〔日本基準〕(連結)",
-      "source": "TDnet適時開示",
-      "source_kind": "決算・開示",
-      "category": "corporate",
-      "matched_keywords": [
-        "決算",
-        "決算短信",
-        "四半期"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-12T07:22:34+09:00"
-    },
-    {
-      "id": "tdnet-ad9b640564a139f9",
-      "title": "ＳＯＭＰＯＨＤ:代表執行役および役員の異動等に関するお知らせ",
-      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261211595044.pdf=",
-      "published": "2026-12-11T16:00:00+09:00",
-      "summary": "代表執行役および役員の異動等に関するお知らせ",
-      "source": "TDnet適時開示",
-      "source_kind": "決算・開示",
-      "category": "corporate",
-      "matched_keywords": [
-        "役員",
-        "異動"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-12T07:22:34+09:00"
-    },
-    {
-      "id": "tdnet-5117cdc0a78aff71",
-      "title": "シルバーライフ:2027年７月期 第１四半期決算短信〔日本基準〕（連結）",
-      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261210594197.pdf=",
-      "published": "2026-12-11T16:00:00+09:00",
-      "summary": "2027年７月期 第１四半期決算短信〔日本基準〕（連結）",
-      "source": "TDnet適時開示",
-      "source_kind": "決算・開示",
-      "category": "corporate",
-      "matched_keywords": [
-        "決算",
-        "決算短信",
-        "四半期"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-12T07:22:34+09:00"
-    },
-    {
-      "id": "tdnet-451712ea4d0c113c",
-      "title": "ソフトウェアＳ:2026年10月期決算短信〔日本基準〕（連結）",
-      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261210594554.pdf=",
-      "published": "2026-12-11T15:45:00+09:00",
-      "summary": "2026年10月期決算短信〔日本基準〕（連結）",
-      "source": "TDnet適時開示",
-      "source_kind": "決算・開示",
-      "category": "corporate",
-      "matched_keywords": [
-        "決算",
-        "決算短信"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-12T07:22:34+09:00"
-    },
-    {
-      "id": "tdnet-ca56c314cb826019",
-      "title": "ソフトウェアＳ:配当予想の修正に関するお知らせ",
-      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261210594560.pdf=",
-      "published": "2026-12-11T15:45:00+09:00",
-      "summary": "配当予想の修正に関するお知らせ",
-      "source": "TDnet適時開示",
-      "source_kind": "決算・開示",
-      "category": "corporate",
-      "matched_keywords": [
-        "配当"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-12T07:22:34+09:00"
-    },
-    {
-      "id": "tdnet-c394cbb126aa67fe",
-      "title": "ドライルーブ:剰余金の配当（中間配当）および 期末配当予想の修正に関するお知らせ",
-      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261210594808.pdf=",
-      "published": "2026-12-11T15:45:00+09:00",
-      "summary": "剰余金の配当（中間配当）および 期末配当予想の修正に関するお知らせ",
-      "source": "TDnet適時開示",
-      "source_kind": "決算・開示",
-      "category": "corporate",
-      "matched_keywords": [
-        "配当"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-12T07:22:34+09:00"
-    },
-    {
-      "id": "tdnet-99fa3b37d88e9b36",
-      "title": "倉元:株主優待制度の廃止に関するお知らせ",
-      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261211594964.pdf=",
-      "published": "2026-12-11T15:40:00+09:00",
-      "summary": "株主優待制度の廃止に関するお知らせ",
-      "source": "TDnet適時開示",
-      "source_kind": "決算・開示",
+      "id": "egov_pcm-bf3d4ec5324124f2",
+      "title": "「譲渡担保契約及び所有権留保契約に関する法律及び譲渡担保契約及び所有権留保契約に関する法律の施行に伴う関係法律の整備等に関する法律の施行に伴う関係政令の整備等に関する政令案」に関する意見募集について",
+      "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=300080361&Mode=0",
+      "published": "2026-12-12T00:00:00+09:00",
+      "summary": "案の公示日：2026/12/12 受付締切日時：2027/01/12 23:59 カテゴリー：民事 問合せ先（所管省庁・部局名等）：法務省民事局商事課 03-3580-4111（内線2377）",
+      "source": "e-Gov パブリックコメント",
+      "source_kind": "政府",
       "category": "policy",
       "matched_keywords": [
-        "制度"
+        "法律",
+        "施行",
+        "政令",
+        "意見募集"
       ],
       "important": true,
       "important_reasons": [
-        "廃止"
+        "施行"
       ],
       "decided_by": "rule",
-      "collected_at": "2026-12-12T07:22:34+09:00"
+      "collected_at": "2026-12-12T20:58:43+09:00"
     },
     {
-      "id": "tdnet-4fb0cc7a662e698c",
-      "title": "ＧＭＯプライム:通期業績予想の修正に関するお知らせ",
-      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261211595196.pdf=",
-      "published": "2026-12-11T15:31:00+09:00",
-      "summary": "通期業績予想の修正に関するお知らせ",
-      "source": "TDnet適時開示",
-      "source_kind": "決算・開示",
-      "category": "corporate",
+      "id": "egov_pcm-c3321a0e97f246f4",
+      "title": "発電用火力設備の技術基準の解釈の一部を改正する規程",
+      "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=595320131&Mode=0",
+      "published": "2026-12-11T00:00:00+09:00",
+      "summary": "案の公示日：2026/12/11 受付締切日時：2027/01/09 10:00 カテゴリー：工業 問合せ先（所管省庁・部局名等）：経済産業省 産業保安・安全グループ 電力安全課",
+      "source": "e-Gov パブリックコメント",
+      "source_kind": "政府",
+      "category": "policy",
       "matched_keywords": [
-        "業績",
-        "業績予想"
+        "改正"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-12T20:58:43+09:00"
+    },
+    {
+      "id": "egov_pcm-20104a04bf7192a6",
+      "title": "高齢者の医療の確保に関する法律による保険者の前期高齢者交付金等の額の算定等に関する省令の一部を改正する省令案に関する意見募集について",
+      "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260301&Mode=0",
+      "published": "2026-12-11T00:00:00+09:00",
+      "summary": "案の公示日：2026/12/11 受付締切日時：2027/01/11 00:00 カテゴリー：社会保険 問合せ先（所管省庁・部局名等）：厚生労働省保険局高齢者医療課 電話：03-3595-2090",
+      "source": "e-Gov パブリックコメント",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [
+        "法律",
+        "改正",
+        "省令",
+        "意見募集",
+        "交付金"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-12T20:58:43+09:00"
+    },
+    {
+      "id": "egov_pcm-6c5123175e9ee4dc",
+      "title": "道路運送車両法施行規則の一部を改正する省令案に関する意見募集について",
+      "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=155260942&Mode=0",
+      "published": "2026-12-11T00:00:00+09:00",
+      "summary": "案の公示日：2026/12/11 受付締切日時：2027/01/11 23:59 カテゴリー：陸運 問合せ先（所管省庁・部局名等）：国土交通省 物流・自動車局 自動車整備課",
+      "source": "e-Gov パブリックコメント",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [
+        "改正",
+        "施行",
+        "省令",
+        "意見募集"
       ],
       "important": true,
       "important_reasons": [
-        "業績予想の修正"
+        "施行"
       ],
       "decided_by": "rule",
-      "collected_at": "2026-12-12T07:22:34+09:00"
+      "collected_at": "2026-12-12T20:58:43+09:00"
     },
     {
-      "id": "tdnet-2393ac740e6aeee6",
-      "title": "ＧＭＯプライム:特定子会社設立に関するお知らせ",
-      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261211595249.pdf=",
-      "published": "2026-12-11T15:31:00+09:00",
-      "summary": "特定子会社設立に関するお知らせ",
-      "source": "TDnet適時開示",
-      "source_kind": "決算・開示",
-      "category": "corporate",
+      "id": "egov_pcm-db927f50430c38b6",
+      "title": "「電気事業法に基づく経済産業大臣の処分に係る審査基準等の一部を改正する訓令​（案）」に対する意見の募集について",
+      "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=620340108&Mode=0",
+      "published": "2026-12-11T00:00:00+09:00",
+      "summary": "案の公示日：2026/12/11 受付締切日時：2027/01/10 23:59 カテゴリー：工業 問合せ先（所管省庁・部局名等）：資源エネルギー庁電力・ガス事業部電力産業・市場室",
+      "source": "e-Gov パブリックコメント",
+      "source_kind": "政府",
+      "category": "policy",
       "matched_keywords": [
-        "子会社"
+        "改正"
       ],
       "important": false,
       "important_reasons": [],
       "decided_by": "rule",
-      "collected_at": "2026-12-12T07:22:34+09:00"
+      "collected_at": "2026-12-12T20:58:43+09:00"
     },
     {
-      "id": "tdnet-384e8943012f4f8b",
-      "title": "ＪＥＳＣＯ ＨＤ:連結子会社における資金の借入に関するお知らせ",
-      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261211595021.pdf=",
-      "published": "2026-12-11T15:30:00+09:00",
-      "summary": "連結子会社における資金の借入に関するお知らせ",
-      "source": "TDnet適時開示",
-      "source_kind": "決算・開示",
-      "category": "corporate",
+      "id": "egov_pcm-093010a949371571",
+      "title": "指定居宅サービス等の事業の人員、設備及び運営に関する基準等の一部を改正する省令案に関する意見募集について",
+      "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260288&Mode=0",
+      "published": "2026-12-11T00:00:00+09:00",
+      "summary": "案の公示日：2026/12/11 受付締切日時：2027/01/10 23:59 カテゴリー：社会福祉 問合せ先（所管省庁・部局名等）：厚生労働省老健局老人保健課",
+      "source": "e-Gov パブリックコメント",
+      "source_kind": "政府",
+      "category": "policy",
       "matched_keywords": [
-        "子会社"
+        "改正",
+        "省令",
+        "意見募集"
       ],
       "important": false,
       "important_reasons": [],
       "decided_by": "rule",
-      "collected_at": "2026-12-12T07:22:34+09:00"
+      "collected_at": "2026-12-12T20:58:43+09:00"
     },
     {
-      "id": "tdnet-6524ba1960aba790",
-      "title": "五洋建:自己株式の取得状況及び取得完了に関するお知らせ",
-      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261211595416.pdf=",
-      "published": "2026-12-11T15:30:00+09:00",
-      "summary": "自己株式の取得状況及び取得完了に関するお知らせ",
-      "source": "TDnet適時開示",
-      "source_kind": "決算・開示",
-      "category": "corporate",
-      "matched_keywords": [
-        "自己株式"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-12T07:22:34+09:00"
-    },
-    {
-      "id": "digital-66567068f1845d1d",
-      "title": "令和8年度病院情報システム等の刷新に向けた協議会（分科会C）の構成員一覧を掲載しました",
-      "link": "https://www.digital.go.jp/press/1f63230f-4c8a-45ee-a653-25c15491ff57",
-      "published": "2026-12-11T15:00:00+09:00",
-      "summary": "",
-      "source": "デジタル庁",
+      "id": "egov_pcm-7493c7247ac95dbc",
+      "title": "指定登録施設介護支援等の事業の人員及び運営並びに指定登録施設介護予防支援等に係る介護予防のための効果的な支援の方法に関する基準（仮称）案に関する御意見の募集について",
+      "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260299&Mode=0",
+      "published": "2026-12-11T00:00:00+09:00",
+      "summary": "案の公示日：2026/12/11 受付締切日時：2027/01/10 23:59 カテゴリー：社会福祉 問合せ先（所管省庁・部局名等）：厚生労働省老健局認知症施策・地域介護推進課",
+      "source": "e-Gov パブリックコメント",
       "source_kind": "政府",
       "category": "policy",
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
       "decided_by": "fallback",
-      "collected_at": "2026-12-12T07:22:34+09:00"
+      "collected_at": "2026-12-12T20:58:43+09:00"
     }
   ]
 }

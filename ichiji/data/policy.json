@@ -1,8 +1,40 @@
 {
   "category": "policy",
   "label": "政策・法令",
-  "updated_at": "2026-12-12T07:22:34+09:00",
+  "updated_at": "2026-12-12T20:58:43+09:00",
   "items": [
+    {
+      "id": "prtimes-eff73fe521442a27",
+      "title": "2026年12月末基準日の初回「株主優待制度」対象条件及びスケジュールのお知らせ権利付最終売買日は2026年12月28日（月）",
+      "link": "https://prtimes.jp/main/html/rd/p/000000084.000012366.html",
+      "published": "2026-12-12T20:40:03+09:00",
+      "summary": "[インフォメティス株式会社] エネルギーデータの活用により持続可能な社会の実現を目指すインフォメティス株式会社（本社：東京都港区、代表取締役社長：只野 太郎、以下「当社」）は、2026年11月16日（月）に新設を発表いたしました株主優...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "policy",
+      "matched_keywords": [
+        "制度"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-12T20:58:43+09:00"
+    },
+    {
+      "id": "mhlw-1a25f01e26e220d5",
+      "title": "日本からCEPI（セピ）に対する新たな拠出について",
+      "link": "https://www.mhlw.go.jp/stf/newpage_78018.html",
+      "published": "2026-12-12T10:00:00+09:00",
+      "summary": "",
+      "source": "厚生労働省",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-12T20:58:43+09:00"
+    },
     {
       "id": "prtimes-8d26799fee6dfa48",
       "title": "ベリーベスト法律事務所、アスベスト健康被害の相談件数が前年比22％増。石綿による疾病の労災保険給付請求件数も16.9％増（厚生労働省公表）、過去の職歴と病気の関係を確認したい本人・遺族からの相談が増加",
@@ -111,6 +143,28 @@
       "important_reasons": [],
       "decided_by": "fallback",
       "collected_at": "2026-12-12T07:22:34+09:00"
+    },
+    {
+      "id": "egov_pcm-bf3d4ec5324124f2",
+      "title": "「譲渡担保契約及び所有権留保契約に関する法律及び譲渡担保契約及び所有権留保契約に関する法律の施行に伴う関係法律の整備等に関する法律の施行に伴う関係政令の整備等に関する政令案」に関する意見募集について",
+      "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=300080361&Mode=0",
+      "published": "2026-12-12T00:00:00+09:00",
+      "summary": "案の公示日：2026/12/12 受付締切日時：2027/01/12 23:59 カテゴリー：民事 問合せ先（所管省庁・部局名等）：法務省民事局商事課 03-3580-4111（内線2377）",
+      "source": "e-Gov パブリックコメント",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [
+        "法律",
+        "施行",
+        "政令",
+        "意見募集"
+      ],
+      "important": true,
+      "important_reasons": [
+        "施行"
+      ],
+      "decided_by": "rule",
+      "collected_at": "2026-12-12T20:58:43+09:00"
     },
     {
       "id": "kantei-9ec034af26d6f82b",
@@ -902,6 +956,117 @@
       "important_reasons": [],
       "decided_by": "rule",
       "collected_at": "2026-12-11T13:43:37+09:00"
+    },
+    {
+      "id": "egov_pcm-c3321a0e97f246f4",
+      "title": "発電用火力設備の技術基準の解釈の一部を改正する規程",
+      "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=595320131&Mode=0",
+      "published": "2026-12-11T00:00:00+09:00",
+      "summary": "案の公示日：2026/12/11 受付締切日時：2027/01/09 10:00 カテゴリー：工業 問合せ先（所管省庁・部局名等）：経済産業省 産業保安・安全グループ 電力安全課",
+      "source": "e-Gov パブリックコメント",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [
+        "改正"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-12T20:58:43+09:00"
+    },
+    {
+      "id": "egov_pcm-20104a04bf7192a6",
+      "title": "高齢者の医療の確保に関する法律による保険者の前期高齢者交付金等の額の算定等に関する省令の一部を改正する省令案に関する意見募集について",
+      "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260301&Mode=0",
+      "published": "2026-12-11T00:00:00+09:00",
+      "summary": "案の公示日：2026/12/11 受付締切日時：2027/01/11 00:00 カテゴリー：社会保険 問合せ先（所管省庁・部局名等）：厚生労働省保険局高齢者医療課 電話：03-3595-2090",
+      "source": "e-Gov パブリックコメント",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [
+        "法律",
+        "改正",
+        "省令",
+        "意見募集",
+        "交付金"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-12T20:58:43+09:00"
+    },
+    {
+      "id": "egov_pcm-6c5123175e9ee4dc",
+      "title": "道路運送車両法施行規則の一部を改正する省令案に関する意見募集について",
+      "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=155260942&Mode=0",
+      "published": "2026-12-11T00:00:00+09:00",
+      "summary": "案の公示日：2026/12/11 受付締切日時：2027/01/11 23:59 カテゴリー：陸運 問合せ先（所管省庁・部局名等）：国土交通省 物流・自動車局 自動車整備課",
+      "source": "e-Gov パブリックコメント",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [
+        "改正",
+        "施行",
+        "省令",
+        "意見募集"
+      ],
+      "important": true,
+      "important_reasons": [
+        "施行"
+      ],
+      "decided_by": "rule",
+      "collected_at": "2026-12-12T20:58:43+09:00"
+    },
+    {
+      "id": "egov_pcm-db927f50430c38b6",
+      "title": "「電気事業法に基づく経済産業大臣の処分に係る審査基準等の一部を改正する訓令​（案）」に対する意見の募集について",
+      "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=620340108&Mode=0",
+      "published": "2026-12-11T00:00:00+09:00",
+      "summary": "案の公示日：2026/12/11 受付締切日時：2027/01/10 23:59 カテゴリー：工業 問合せ先（所管省庁・部局名等）：資源エネルギー庁電力・ガス事業部電力産業・市場室",
+      "source": "e-Gov パブリックコメント",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [
+        "改正"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-12T20:58:43+09:00"
+    },
+    {
+      "id": "egov_pcm-093010a949371571",
+      "title": "指定居宅サービス等の事業の人員、設備及び運営に関する基準等の一部を改正する省令案に関する意見募集について",
+      "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260288&Mode=0",
+      "published": "2026-12-11T00:00:00+09:00",
+      "summary": "案の公示日：2026/12/11 受付締切日時：2027/01/10 23:59 カテゴリー：社会福祉 問合せ先（所管省庁・部局名等）：厚生労働省老健局老人保健課",
+      "source": "e-Gov パブリックコメント",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [
+        "改正",
+        "省令",
+        "意見募集"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-12T20:58:43+09:00"
+    },
+    {
+      "id": "egov_pcm-7493c7247ac95dbc",
+      "title": "指定登録施設介護支援等の事業の人員及び運営並びに指定登録施設介護予防支援等に係る介護予防のための効果的な支援の方法に関する基準（仮称）案に関する御意見の募集について",
+      "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260299&Mode=0",
+      "published": "2026-12-11T00:00:00+09:00",
+      "summary": "案の公示日：2026/12/11 受付締切日時：2027/01/10 23:59 カテゴリー：社会福祉 問合せ先（所管省庁・部局名等）：厚生労働省老健局認知症施策・地域介護推進課",
+      "source": "e-Gov パブリックコメント",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-12T20:58:43+09:00"
     },
     {
       "id": "kantei-f6a2e336a1727a22",
