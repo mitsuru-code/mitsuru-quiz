@@ -1,7 +1,109 @@
 {
  "key": "2026-12-13-en",
  "sha": "0e3e0f043b7efe82a09152cf5cc45927fae71956",
- "status": "checked",
- "at": 1797166116029,
- "log": []
+ "status": "ok",
+ "at": 1797166197379,
+ "file": "2026-12-13-en_鏡もちを包丁で切らない理由（英語）.mp4",
+ "db": [
+  {
+   "op": "set",
+   "path": "shorts/2026-12-13-en",
+   "data": {
+    "key": "2026-12-13-en",
+    "lang": "en",
+    "date": "2026-12-13",
+    "theme": "鏡もちを包丁で切らない理由（英語）",
+    "text": "Japan's New Year rice cake is traditionally never cut with a knife 🔨\n\nIt is called kagami mochi: round rice cakes offered to the New Year god.\nPointing a blade at an offering is considered bad luck, so people strike it with wood until it breaks.\n\nThen comes a second problem. \"Break\" is an unlucky word too.\nSo on January 11, families say they are \"opening\" it. The custom is named kagami-biraki, or \"opening the mirror\", because the round shape looks like an ancient bronze mirror.\n\nAs a hamster, I respect any snack that needs a hammer 🐹\n\nSource: Ministry of Agriculture, Forestry and Fisheries of Japan",
+    "file": "2026-12-13-en_鏡もちを包丁で切らない理由（英語）.mp4",
+    "narration": [
+     "By tradition, Japan's New Year rice cake is never cut with a knife.",
+     "Pointing a blade at an offering is bad luck. So people hit it until it breaks.",
+     "But break is an unlucky word too. So they call it, opening the mirror."
+    ],
+    "imagePrompts": [
+     "Vertical 9:16, photorealistic, cinematic, shallow depth of field. A surprised hamster next to a two-tier round white kagami mochi rice cake with a small orange on top, on a wooden stand. The main character is exactly one Kinkuma hamster, a solid cream-colored pet hamster. Its whole body, including the top of the head, the forehead, the back and the cheeks, is one uniform light cream to pale honey color; only the belly and muzzle are a slightly whiter cream. No stripes, no darker patch or line on the head, no spots. Round mochi-like body, shiny black eyes, pink ears, nose and paws. Keep the bottom third simple and empty for subtitles. Soft warm light, rich colors. No text, letters, numbers or logos anywhere.",
+     "Vertical 9:16, photorealistic, cinematic, shallow depth of field. The hamster lifts a small wooden mallet above a cracked round white rice cake. The main character is exactly one Kinkuma hamster, a solid cream-colored pet hamster. Its whole body, including the top of the head, the forehead, the back and the cheeks, is one uniform light cream to pale honey color; only the belly and muzzle are a slightly whiter cream. No stripes, no darker patch or line on the head, no spots. Round mochi-like body, shiny black eyes, pink ears, nose and paws. Keep the bottom third simple and empty for subtitles. Soft warm light, rich colors. No text, letters, numbers or logos anywhere. Use the attached first image as reference: keep exactly the same hamster, fur color, lighting and style.",
+     "Vertical 9:16, photorealistic, cinematic, shallow depth of field. The hamster happily holds a round ancient bronze mirror beside pieces of white rice cake. The main character is exactly one Kinkuma hamster, a solid cream-colored pet hamster. Its whole body, including the top of the head, the forehead, the back and the cheeks, is one uniform light cream to pale honey color; only the belly and muzzle are a slightly whiter cream. No stripes, no darker patch or line on the head, no spots. Round mochi-like body, shiny black eyes, pink ears, nose and paws. Keep the bottom third simple and empty for subtitles. Soft warm light, rich colors. No text, letters, numbers or logos anywhere. Use the attached first image as reference: keep exactly the same hamster, fur color, lighting and style."
+    ],
+    "sources": [
+     {
+      "title": "鏡もちの由来と美味しく食べるコツ",
+      "url": "https://www.maff.go.jp/j/keikaku/syokubunka/culture/wagohan/articles/2301/spe13_01.html",
+      "media": "農林水産省",
+      "date": "",
+      "trust": true
+     },
+     {
+      "title": "神社Q&A 鏡開き",
+      "url": "http://www.tokyo-jinjacho.or.jp/qa/shikinomatsuri_gyoji/06/",
+      "media": "東京都神社庁",
+      "date": "",
+      "trust": true
+     }
+    ],
+    "quotes": [
+     "1月11日は「鏡開き」 「鏡開き」とは、お供えしていた鏡もちを下ろして、無病息災を願って食べる行事です。鏡もちは、お供え物に刃物を向けるのは縁起が悪いとして、包丁は使わず、木口で叩いて割りますが、「割る」という言葉も縁起が悪いので「開く」という言葉が使われます。おもちを鏡というのは、おもちの丸い形が昔の銅鏡に似ているからだそうです。",
+     "鏡餅は刃物で切らずに、手や槌（つち）で割って食べるのがしきたりですが、刃物を使わない理由としては、餅が固いことと「切る」という言葉を忌むためです。"
+    ],
+    "check": "check_short: OK（15.0秒・1080x1920・引用の照合 2/2件）",
+    "createdAt": 1797166189290
+   }
+  },
+  {
+   "op": "set",
+   "path": "trivia/short-2026-12-13-en",
+   "data": {
+    "id": "short-2026-12-13-en",
+    "batch": "short-2026-12-13-en",
+    "title": "By tradition, Japan's New Year rice cake is broken by hand or with a mallet, not cut with a knife 🔨",
+    "hook": "Japan's New Year rice cake is not cut with a knife",
+    "conclusion": "By tradition, Japan's New Year rice cake is broken by hand or with a mallet, not cut with a knife 🔨",
+    "lines": [
+     "It is called kagami mochi: round rice cakes offered to the New Year god.",
+     "Pointing a blade at an offering is considered bad luck, so people strike it with wood until it breaks.",
+     "Then comes a second problem. \"Break\" is an unlucky word too.",
+     "So on January 11, families say they are \"opening\" it. The custom is named kagami-biraki, or \"opening the mirror\", because the round shape looks like an ancient bronze mirror.",
+     "As a hamster, I respect any snack that needs a hammer 🐹"
+    ],
+    "topic": "鏡開きで刃物を使わない理由",
+    "subject": "鏡開きで刃物を使わない理由",
+    "theme": "鏡もちを包丁で切らない理由（英語）",
+    "keyword": "鏡もちを包丁で切らない理由（英語）",
+    "facts": [
+     "鏡もちはお供え物に刃物を向けるのは縁起が悪いとして包丁を使わず叩いて割る",
+     "「割る」も縁起が悪いので「開く」と言う",
+     "丸い形が昔の銅鏡に似ている"
+    ],
+    "genre": "文化",
+    "field": "歴史・文化",
+    "angle": "",
+    "calc": "",
+    "question": "",
+    "quiz": "",
+    "lang": "en",
+    "pasted": false,
+    "sources": [
+     {
+      "title": "鏡もちの由来と美味しく食べるコツ",
+      "url": "https://www.maff.go.jp/j/keikaku/syokubunka/culture/wagohan/articles/2301/spe13_01.html",
+      "media": "農林水産省",
+      "date": "",
+      "trust": true
+     },
+     {
+      "title": "神社Q&A 鏡開き",
+      "url": "http://www.tokyo-jinjacho.or.jp/qa/shikinomatsuri_gyoji/06/",
+      "media": "東京都神社庁",
+      "date": "",
+      "trust": true
+     }
+    ],
+    "slot": "video",
+    "planDate": "2026-12-13",
+    "source": "pc",
+    "xUsed": false,
+    "createdAt": 1797166189290
+   }
+  }
+ ]
 }
