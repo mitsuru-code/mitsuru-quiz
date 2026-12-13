@@ -18,9 +18,11 @@ imread = lambda p: cv2.imdecode(np.fromfile(p, np.uint8), cv2.IMREAD_COLOR)[:, :
 # ---- 声（文ごとに作り、字幕の時刻をそこから決める）
 tl, caps, OVER = [], [], False
 for i, sc in enumerate(C["scenes"]):
-    t = ST[i] + 0.12
-    for s in sc["say"]:
-        pcm, dur = tv.tts(s["voice"])
+    t = ST[i] + 0.12; room = SECS[i]-0.1-0.12-sc.get("gap", 0.3)*(len(sc["say"])-1)
+    for take in range(5):   # はみ出したら声だけ作り直し、収まるものを使う
+        vs = [tv.tts(s["voice"], take) for s in sc["say"]]
+        if sum(v[1] for v in vs) <= room: break
+    for s, (pcm, dur) in zip(sc["say"], vs):
         tl.append(dict(kind="x", start=t, vstart=t, vdur=dur, pcm=pcm, dur=dur))
         wt = [len(c.replace("*", "")) for c in s["caps"]]; u = t
         for c, w in zip(s["caps"], wt):

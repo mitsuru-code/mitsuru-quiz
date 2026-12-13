@@ -42,9 +42,10 @@ def _gemini_tts(text, path):
     with wave.open(path, "wb") as w:
         w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes(out.tobytes())
 
-def tts(text):
+def tts(text, take=0):   # take: 同じ文の作り直し（声の長さは作るたびに最大2割ほど変わる）
     cache = os.path.join(HERE, "tts_cache"); os.makedirs(cache, exist_ok=True)
     tag = f"{GEMINI_MODEL}|{GEMINI_VOICE}|{GEMINI_STYLE}" if ENGINE == "gemini" else f"{VOICE}|{RATE}"
+    if take: tag += f"|take{take}"
     path = os.path.join(cache, hashlib.sha1(f"{tag}|{text}".encode()).hexdigest()[:16] + ".wav")
     if not os.path.exists(path) and ENGINE == "gemini":
         _gemini_tts(text, path)
