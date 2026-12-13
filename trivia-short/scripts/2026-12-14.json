@@ -1,0 +1,87 @@
+{
+ "date": "2026-12-14",
+ "cap_y": 1580,
+ "theme": "消しゴムに紙ケースが付く理由",
+ "topic": "プラスチック消しゴムの紙ケースの役割",
+ "field": "食・生活",
+ "genre": "生活",
+ "label": "消しゴムの豆知識",
+ "credit": "出典：三菱鉛筆 ／ 絵はAI生成",
+ "title": "プラスチック消しゴムの紙ケースは、鉛筆の塗装を溶かさないために付いています✏️",
+ "hook": "消しゴムは、鉛筆の塗装を溶かすことがあります",
+ "post": "プラスチック消しゴムは、鉛筆の塗装を溶かすことがあります✏️\n\n原因は、消しゴムに含まれる「可塑剤」。\n樹脂をやわらかくする成分で、時間がたつと鉛筆の塗装へ移り、溶かしてしまいます。\n\n三菱鉛筆が公開している写真では、消しゴムの上に4週間置いた鉛筆の塗料が溶けて、消しゴムに付いています。\n\n紙などのケースが付いているのは、これを防ぐため。\n\n毎日見ていた紙のケースに、ちゃんと役目があったことに感心しました🐹\n\n出典：三菱鉛筆「よくあるご質問」",
+ "facts": [
+  "消しゴムの可塑剤が時間とともに鉛筆の塗装へ移り、溶かす",
+  "消しゴムの上に鉛筆を4週間置くと、塗料が溶けて消しゴムに付いた",
+  "紙などのケースは、くっつきや色移りを防ぐために付属している"
+ ],
+ "sources": [
+  {
+   "media": "三菱鉛筆",
+   "title": "消しゴムに鉛筆がくっつく｜よくあるご質問｜三菱鉛筆株式会社",
+   "url": "https://www.mpuni.co.jp/customer/ans_147.html",
+   "quote": "くっつくのも、また、色が移るのも、消しゴムに含まれた樹脂を柔らかくする「可塑剤」(蒸発しにくい溶剤)が、時間の経過とともに塗装へ移り、溶かすことが原因です。プラスチック消しゴムには、紙などのケースが付属しているのは、この発生を防ぐためです。"
+  },
+  {
+   "media": "三菱鉛筆",
+   "title": "消しゴムに鉛筆がくっつく｜よくあるご質問｜三菱鉛筆株式会社",
+   "url": "https://www.mpuni.co.jp/customer/ans_147.html",
+   "quote": "上の写真は、プラスチック製の消しゴムの上に鉛筆を置き、４週間放置してから、消しゴムにくっついた鉛筆を剥がしたもので、黄色い枠の箇所の鉛筆の塗料が溶けて、消しゴムに付いている状態が確認できます。"
+  }
+ ],
+ "scenes": [
+  {
+   "secs": 4.6,
+   "pose": "q26",
+   "motion": "shake",
+   "emoji": "✏️✏️✏️",
+   "say": [
+    {
+     "voice": "プラスチック消しゴムは、えんぴつの塗装を、とかすことがあります。",
+     "caps": [
+      "*プラスチック*/*消しゴム*は",
+      "*鉛筆の塗装*を",
+      "*溶かす*ことがある"
+     ]
+    }
+   ],
+   "imageScene": "A shocked hamster on a wooden school desk, paws on its cheeks, staring at a wooden pencil stuck to a plain white plastic eraser"
+  },
+  {
+   "secs": 5.6,
+   "pose": "d16",
+   "motion": "nod",
+   "big": "溶ける",
+   "emoji": "✏️",
+   "say": [
+    {
+     "voice": "消しゴムをやわらかくする成分が、時間とともに、塗装へ、うつるためです。",
+     "caps": [
+      "消しゴムを",
+      "*やわらかく*/*する成分*が",
+      "*時間*とともに",
+      "*塗装へ移る*ため"
+     ]
+    }
+   ],
+   "imageScene": "The hamster dressed as a teacher points at a plain white eraser with a pencil lying on top, a small patch of yellow pencil paint softened and stuck to the eraser"
+  },
+  {
+   "secs": 4.8,
+   "pose": "d14",
+   "motion": "jump",
+   "emoji": "✏️✨",
+   "say": [
+    {
+     "voice": "紙のケースは、それを防ぐために、ついているんです。",
+     "caps": [
+      "*紙のケース*は",
+      "*それを防ぐ*ために",
+      "*付いて*いるんです"
+     ]
+    }
+   ],
+   "imageScene": "The hamster happily hugs a white eraser wrapped in a plain blank paper sleeve, a clean shiny pencil standing safely beside it"
+  }
+ ]
+}

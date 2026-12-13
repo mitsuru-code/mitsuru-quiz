@@ -1,0 +1,81 @@
+{
+ "date": "2026-12-13",
+ "cap_y": 1580,
+ "theme": "江戸時代に避けられたみかん",
+ "topic": "温州みかんが江戸時代に避けられた理由",
+ "field": "食・生活",
+ "genre": "歴史",
+ "label": "みかんの豆知識",
+ "credit": "出典：農林水産省 ／ 絵はAI生成",
+ "title": "今のみかんは、種がないせいで江戸時代には避けられていました🍊",
+ "hook": "今のみかん、江戸時代は避けられていました",
+ "post": "今のみかんは、江戸時代には避けられていました🍊\n\n理由は、種がないこと。\n家の名前を絶やさないことが重んじられた時代で、種のない温州みかんは好まれなかったそうです。\n当時みかんといえば、紀州みかんが主流でした。\n\n明治時代になると、食べやすさと玉の大きさで人気になり、生産が盛んになりました。\n\n嫌われた理由が、そのまま人気の理由に変わったのが面白いところです🐹\n\n出典：農林水産省「aff」",
+ "facts": [
+  "江戸時代は紀州みかんが主流",
+  "家名の存続が重視され、種の無い温州みかんは避けられた",
+  "明治時代に食べやすさと玉の大きさで人気になった"
+ ],
+ "sources": [
+  {
+   "media": "農林水産省",
+   "title": "特集1 みかん(1)：農林水産省",
+   "url": "https://www.maff.go.jp/j/pr/aff/1701/spe1_01.html",
+   "quote": "江戸時代にみかんといえば紀州みかんが主流で、家名の存続が重視されていたことから種の無い温州みかんは避けられていましたが、明治時代を迎えると、その食べやすさと玉の大きさが人気となり、生産が盛んになっていきました。"
+  }
+ ],
+ "scenes": [
+  {
+   "secs": 4.2,
+   "pose": "e01",
+   "motion": "bounce",
+   "emoji": "🍊🍊🍊",
+   "say": [
+    {
+     "voice": "今のみかんは、江戸時代には、避けられていました。",
+     "caps": [
+      "今の*みかん*は",
+      "*江戸時代*には",
+      "*避けられて*いた"
+     ]
+    }
+   ],
+   "imageScene": "A surprised hamster standing on a wooden kotatsu table beside a basket of bright orange mandarins, mouth wide open, paws raised"
+  },
+  {
+   "secs": 5.6,
+   "pose": "e07",
+   "motion": "breathe",
+   "big": "種がない",
+   "emoji": "🏯",
+   "say": [
+    {
+     "voice": "理由は、たねがないこと。いえの名を絶やさないことが、大事な時代でした。",
+     "caps": [
+      "理由は*種がない*",
+      "*家の名*を/*絶やさない*",
+      "ことが*大事*",
+      "だった時代"
+     ]
+    }
+   ],
+   "imageScene": "The hamster sits in an old Edo-period Japanese room, looking down sadly at a peeled seedless mandarin on a small tray, paper sliding doors behind"
+  },
+  {
+   "secs": 5.2,
+   "pose": "d14",
+   "motion": "jump",
+   "emoji": "🍊🎉",
+   "say": [
+    {
+     "voice": "明治になると、食べやすさと大きさで、人気者になりました。",
+     "caps": [
+      "*明治*になると",
+      "*食べやすさ*と/*大きさ*で",
+      "*人気者*に！"
+     ]
+    }
+   ],
+   "imageScene": "The hamster happily hugs a big peeled mandarin, cheeks stuffed, a huge pile of shiny mandarins behind it"
+  }
+ ]
+}

@@ -1,0 +1,87 @@
+{
+ "date": "2026-12-13",
+ "theme": "消防車の色は赤ではなく朱色",
+ "topic": "消防車の塗色のきまり",
+ "field": "その他",
+ "genre": "生活",
+ "label": "消防車の豆知識",
+ "credit": "出典：東京消防庁 ／ 絵はAI生成",
+ "title": "消防車の色は、きまりの上では赤ではなく「朱色」です🚒",
+ "hook": "消防車の色は、きまりの上では朱色です",
+ "post": "消防車の色は、きまりの上では赤ではなく「朱色」です🚒\n\n国の「道路運送車両の保安基準」の細かいきまりで、消防自動車は朱色、その他の緊急自動車は原則として白色、と定められています。\n救急車が白いのも、同じきまりによるものです。\n\nなぜこの色になったのかは、はっきり分かっていません。\n外国から輸入した蒸気ポンプや消防車が赤かったから、という説明が一般的だそうです。\n\n見慣れた色に、ちゃんと名前まで決まっていたことに驚きました🐹\n\n出典：東京消防庁「消防雑学事典」",
+ "facts": [
+  "国の告示で消防自動車は朱色、その他の緊急自動車は原則白色と定められている",
+  "赤色の理由は定かでないが、輸入した蒸気ポンプや消防車が赤だったためという説明が一般的"
+ ],
+ "sources": [
+  {
+   "media": "東京消防庁",
+   "title": "消防雑学事典 消防車が赤い理由",
+   "url": "https://www.tfd.metro.tokyo.lg.jp/learning/elib/qa/qa_65.html",
+   "quote": "第49条第２項には、 「緊急自動車の車体の塗色は、消防自動車にあっては朱色とし、その他の緊急自動車にあっては白色とする」と定められています。"
+  },
+  {
+   "media": "東京消防庁",
+   "title": "消防雑学事典 消防車が赤い理由",
+   "url": "https://www.tfd.metro.tokyo.lg.jp/learning/elib/qa/qa_65.html",
+   "quote": "消防車が赤色とされた理由は定かではありませんが、外国から輸入した蒸気ポンプや消防車が赤であったことから、わが国でも赤色としたというのが一般的な理由のようです。"
+  }
+ ],
+ "scenes": [
+  {
+   "secs": 4.8,
+   "pose": "p09",
+   "motion": "bounce",
+   "emoji": "🚒",
+   "say": [
+    {
+     "voice": "消防車の色は、きまりの上では、赤ではなく、しゅいろです。",
+     "caps": [
+      "*消防車*の色は",
+      "きまりの上では",
+      "*赤ではなく*",
+      "*朱色*です"
+     ]
+    }
+   ],
+   "imageScene": "The hamster in a small plain firefighter outfit stands amazed in front of a shiny vermilion fire engine with no markings"
+  },
+  {
+   "secs": 5.4,
+   "pose": "q25",
+   "motion": "nod",
+   "emoji": "📖",
+   "say": [
+    {
+     "voice": "国のきまりに、消防自動車は、しゅいろにすると、書かれているんです。",
+     "caps": [
+      "*国のきまり*に",
+      "*消防自動車*は",
+      "*朱色*にすると",
+      "書かれている"
+     ]
+    }
+   ],
+   "imageScene": "The hamster reads a thick old blank-covered book on a desk, a tiny vermilion toy fire engine beside it",
+   "big": "朱色"
+  },
+  {
+   "secs": 4.8,
+   "pose": "q05",
+   "motion": "breathe",
+   "emoji": "🚒🌍",
+   "say": [
+    {
+     "voice": "外国から来た車が、赤かったから、という説が、一般的です。",
+     "caps": [
+      "*外国*から来た",
+      "車が*赤かった*",
+      "という説が",
+      "*一般的*です"
+     ]
+    }
+   ],
+   "imageScene": "The hamster whispers a secret next to an antique red steam fire pump at an old harbor"
+  }
+ ]
+}

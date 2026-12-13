@@ -1,0 +1,87 @@
+{
+ "date": "2026-12-13",
+ "theme": "冬至のかぼちゃは夏の野菜",
+ "topic": "冬至のかぼちゃの旬と貯蔵",
+ "field": "食・生活",
+ "genre": "生活",
+ "label": "冬至の豆知識",
+ "credit": "出典：農畜産業振興機構 ／ 絵はAI生成",
+ "title": "冬至に食べるかぼちゃは、夏に収穫される野菜です☀️",
+ "hook": "冬至のかぼちゃは、夏にとれる野菜です",
+ "post": "冬至に食べるかぼちゃは、夏に収穫される野菜です☀️\n\nとれたてをすぐ出荷するのではなく、2週間ほどの「キュアリング」という工程と、その後の貯蔵を経ます。\nこの間にでんぷんが糖質に変わり、甘みが増すそうです。\n\n切らなければ1〜2か月ほど貯蔵できるので、冬場の貴重な栄養源として昔から親しまれてきました。\n\n夏の実りを、甘くしながら冬まで取っておく。昔の人の段取りのよさに感心しました🐹\n\n出典：農畜産業振興機構「冬至とかぼちゃ」",
+ "facts": [
+  "かぼちゃは夏に収穫される",
+  "キュアリングと貯蔵ででんぷんが糖質に変わり甘くなる",
+  "切らなければ1〜2か月ほど貯蔵できる"
+ ],
+ "sources": [
+  {
+   "media": "農畜産業振興機構",
+   "title": "冬至とかぼちゃ",
+   "url": "https://alic.go.jp/koho/kikaku03_000266.html",
+   "quote": "かぼちゃは夏に収穫されるウリ科の野菜です。"
+  },
+  {
+   "media": "農畜産業振興機構",
+   "title": "冬至とかぼちゃ",
+   "url": "https://alic.go.jp/koho/kikaku03_000266.html",
+   "quote": "2週間ほどのキュアリングという工程とその後の貯蔵を経ることにより、デンプンが糖質に変化して、甘味が増した状態で出荷されます。カットしなければ1～2か月ほど貯蔵ができることから冬場の貴重な栄養源として昔から親しまれてきました。"
+  }
+ ],
+ "scenes": [
+  {
+   "secs": 4.6,
+   "pose": "e01",
+   "motion": "shake",
+   "emoji": "☀️",
+   "say": [
+    {
+     "voice": "とうじに食べるかぼちゃは、じつは、夏にとれる野菜です。",
+     "caps": [
+      "*冬至*に食べる",
+      "*かぼちゃ*は",
+      "じつは",
+      "*夏にとれる*野菜"
+     ]
+    }
+   ],
+   "imageScene": "A shocked hamster in a sunny summer vegetable field hugging a dark green Japanese kabocha squash",
+   "big": "かぼちゃ"
+  },
+  {
+   "secs": 5.8,
+   "pose": "q28",
+   "motion": "nod",
+   "emoji": "⏳🍯",
+   "say": [
+    {
+     "voice": "寝かせているあいだに、でんぷんが、とうに変わって、甘くなります。",
+     "caps": [
+      "*寝かせる*間に",
+      "*でんぷん*が",
+      "*糖*に変わって",
+      "*甘くなります*"
+     ]
+    }
+   ],
+   "imageScene": "The hamster sits beside a large sand timer in a cool storage room stacked with dark green kabocha squashes"
+  },
+  {
+   "secs": 4.6,
+   "pose": "q20",
+   "motion": "breathe",
+   "emoji": "❄️",
+   "say": [
+    {
+     "voice": "長くもつので、冬の大事な、栄養源だったんです。",
+     "caps": [
+      "*長くもつ*ので",
+      "*冬*の大事な",
+      "*栄養源*だった"
+     ]
+    }
+   ],
+   "imageScene": "The hamster sits at a warm kotatsu table with a bowl of simmered kabocha squash, snow outside the window"
+  }
+ ]
+}

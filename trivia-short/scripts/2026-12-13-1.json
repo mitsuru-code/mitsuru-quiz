@@ -1,0 +1,94 @@
+{
+ "date": "2026-12-13",
+ "theme": "段ボールは帽子の中から生まれた",
+ "topic": "段ボールの発祥",
+ "field": "科学・自然",
+ "genre": "歴史",
+ "label": "段ボールの豆知識",
+ "credit": "出典：全国段ボール工業組合連合会 ／ 絵はAI生成",
+ "title": "段ボールは箱ではなく、シルクハットの内側の素材として生まれました🎩",
+ "hook": "段ボールは、もともと帽子の中に使われていました",
+ "post": "段ボールは、もともと箱ではなく、帽子の中に使われる素材でした🎩\n\n生まれたのは1856年のイギリス。\nシルクハットの内側に入れる、通気とクッションを兼ねた素材として特許が取られています。\n\n包装に使われ始めたのは、その後のアメリカです。\n1871年に特許が取られた波形の紙が、石油ランプなどのガラス類を運ぶときの緩衝材になりました。\n\n頭を守っていた波形の紙が、今は荷物を守っていると思うと、届いた箱の見え方が変わります🐹\n\n出典：全国段ボール工業組合連合会「段ボールの発祥」",
+ "facts": [
+  "1856年の英国で、シルクハットの内側の素材として特許",
+  "通気とクッションを兼ね備えた素材だった",
+  "1871年に米国で特許、ガラス類の輸送の緩衝材になった"
+ ],
+ "sources": [
+  {
+   "media": "全国段ボール工業組合連合会",
+   "title": "段ボールの発祥",
+   "url": "https://zendanren.or.jp/pages/66/",
+   "quote": "この世に段ボールが生まれたのは、1856年の英国です。シルクハットの内側に通気とクッションを兼ね備えた素材としてE.C.ヒアリーとE.E.アレンが特許を取得しています。"
+  },
+  {
+   "media": "全国段ボール工業組合連合会",
+   "title": "段ボールの発祥",
+   "url": "https://zendanren.or.jp/pages/66/",
+   "quote": "わらやおがくずに替わる緩衝材として、石油ランプ等、ガラス類の輸送に使用されました。"
+  },
+  {
+   "media": "全国段ボール工業組合連合会",
+   "title": "段ボールの発祥",
+   "url": "https://zendanren.or.jp/pages/66/",
+   "quote": "米国で初めて包装材として段ボールが使用されます。1871年、"
+  }
+ ],
+ "scenes": [
+  {
+   "secs": 4.4,
+   "pose": "q32",
+   "motion": "bounce",
+   "emoji": "📦🎩",
+   "say": [
+    {
+     "voice": "段ボールは、もともと、帽子のなかに、使われていました。",
+     "caps": [
+      "*段ボール*は",
+      "もともと",
+      "*帽子の中*に",
+      "使われていた"
+     ]
+    }
+   ],
+   "imageScene": "A surprised hamster carrying a plain brown cardboard box, a black silk top hat lying open beside it on a wooden floor"
+  },
+  {
+   "secs": 6.0,
+   "pose": "q16",
+   "motion": "nod",
+   "emoji": "🎩",
+   "say": [
+    {
+     "voice": "イギリスで、シルクハットの内側の、通気とクッションのために、生まれたんです。",
+     "caps": [
+      "*イギリス*で",
+      "*シルクハット*の/内側の",
+      "*通気*と/*クッション*のため",
+      "生まれたんです"
+     ]
+    }
+   ],
+   "imageScene": "The hamster as a 19th century gentleman looks into an upside-down black silk top hat lined with wavy corrugated paper",
+   "big": "1856年"
+  },
+  {
+   "secs": 4.6,
+   "pose": "q02",
+   "motion": "jump",
+   "emoji": "📦✨",
+   "say": [
+    {
+     "voice": "そのあと、アメリカで、ガラスを守る、緩衝材になりました。",
+     "caps": [
+      "そのあと",
+      "*アメリカ*で",
+      "*ガラスを守る*",
+      "*緩衝材*になった"
+     ]
+    }
+   ],
+   "imageScene": "The hamster proudly presents an old glass oil lamp wrapped in wavy corrugated paper inside a plain wooden crate"
+  }
+ ]
+}
