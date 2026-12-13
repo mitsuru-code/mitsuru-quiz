@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-13T13:53:15+09:00",
+  "fetched_at": "2026-12-14T05:19:11+09:00",
   "sources": {
     "caa": {
       "name": "消費者庁",
@@ -45,7 +45,7 @@
       "name": "総務省",
       "ok": true,
       "fetched": 20,
-      "new": 0,
+      "new": 1,
       "skipped": 1
     },
     "mhlw": {
@@ -59,7 +59,7 @@
       "name": "農林水産省",
       "ok": true,
       "fetched": 39,
-      "new": 1,
+      "new": 0,
       "skipped": 0
     },
     "fsa": {
@@ -94,8 +94,8 @@
       "name": "PR TIMES",
       "ok": true,
       "fetched": 60,
-      "new": 11,
-      "skipped": 31
+      "new": 29,
+      "skipped": 27
     },
     "stat": {
       "name": "総務省統計局",
@@ -107,7 +107,7 @@
     "fsc": {
       "name": "食品安全委員会",
       "ok": true,
-      "fetched": 15,
+      "fetched": 16,
       "new": 1,
       "skipped": 0
     },
@@ -127,36 +127,34 @@
     }
   },
   "new_counts": {
-    "policy": 1,
+    "policy": 6,
     "product": 5,
-    "corporate": 6,
-    "stats": 0,
-    "safety": 2
+    "corporate": 19,
+    "stats": 1,
+    "safety": 1
   },
   "new_items": [
     {
-      "id": "fsc-200ee9e5810d9904",
-      "title": "食品安全委員会（第1045回）の開催について【開催】",
-      "link": "https://www.fsc.go.jp/iinkai_annai/annai/annai1045.html",
-      "published": "2026-12-15T00:00:00+09:00",
+      "id": "fsc-2a80a33576b309ef",
+      "title": "農薬第四専門調査会（第54回）の開催について（非公開）【開催】",
+      "link": "https://www.fsc.go.jp/senmon/nouyaku/annai/nouyaku_annai_dai4_senmon_54.html",
+      "published": "2026-12-16T00:00:00+09:00",
       "summary": "",
       "source": "食品安全委員会",
       "source_kind": "政府",
       "category": "safety",
-      "matched_keywords": [
-        "食品安全"
-      ],
+      "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-13T13:53:15+09:00"
+      "decided_by": "fallback",
+      "collected_at": "2026-12-14T05:19:11+09:00"
     },
     {
-      "id": "prtimes-1321ecafedc243b1",
-      "title": "アルドワークス、日報を作業の記録から自動で作る Windows アプリ「Alterna Desktop」を Microsoft Store で公開",
-      "link": "https://prtimes.jp/main/html/rd/p/000000006.000191193.html",
-      "published": "2026-12-13T13:40:44+09:00",
-      "summary": "[株式会社アルドワークス] 株式会社アルドワークス（本社：東京都渋谷区、代表取締役：田中 優児）は、2026年12月12日、PC での作業を自動で記録し、日報を Excel で作る Windows 用アプリ「Alterna Desktop」を Microsoft Store で公開し...",
+      "id": "prtimes-f548b1f285c390e3",
+      "title": "【男女300人調査】クリスマスの告白は嬉しい？42%が「とても嬉しい」、女性の31%は「断りにくい雰囲気になる」が不安",
+      "link": "https://prtimes.jp/main/html/rd/p/000000075.000044869.html",
+      "published": "2026-12-14T05:10:02+09:00",
+      "summary": "[株式会社ワクワクコミュニケーションズ] 国内最大級の恋愛マッチングサービス「ワクワクメール」（https://550909.com(https://550909.com/prtimes)/ 運営：株式会社ワクワクコミュニケーションズ｜本社：東京都港区｜代表取締役社長：大林 正広）は、会...",
       "source": "PR TIMES",
       "source_kind": "企業発表",
       "category": "corporate",
@@ -166,31 +164,31 @@
       "important": false,
       "important_reasons": [],
       "decided_by": "rule",
-      "collected_at": "2026-12-13T13:53:15+09:00"
+      "collected_at": "2026-12-14T05:19:11+09:00"
     },
     {
-      "id": "prtimes-e930eda23d908855",
-      "title": "【セレッソ大阪】ナルミヤキャラクターズ×セレッソ大阪 コラボグッズ販売！",
-      "link": "https://prtimes.jp/main/html/rd/p/000000302.000035196.html",
-      "published": "2026-12-13T13:40:44+09:00",
-      "summary": "[株式会社セレッソ大阪] [画像1: https://prcdn.freetls.fastly.net/release_image/35196/302/35196-302-e19d154c1af5b05ff9be5d39b32b851d-1920x1080.jpg?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&...",
+      "id": "prtimes-7d509394dd955818",
+      "title": "NMB48・板垣心和、岡腰星来、龍本弥生が「B.L.T.2027年2月号」セブンネットショッピング限定表紙版に登場！ 銭湯に出かけたり、布団を並べて眠ったり……仲良し3人の何気ない日常を切り取る！",
+      "link": "https://prtimes.jp/main/html/rd/p/000003626.000006568.html",
+      "published": "2026-12-14T05:10:02+09:00",
+      "summary": "[株式会社東京ニュース通信社] 東京ニュース通信社は、女性アイドルや女優、声優たちをハイクオリティーのグラビア＆ロングインタビューで紹介するエンタメ誌「B.L.T.2027年2月号セブンネットショッピング限定 NMB48表紙版」を12月25日（金）に...",
       "source": "PR TIMES",
       "source_kind": "企業発表",
       "category": "product",
       "matched_keywords": [
-        "コラボ"
+        "登場"
       ],
       "important": false,
       "important_reasons": [],
       "decided_by": "rule",
-      "collected_at": "2026-12-13T13:53:15+09:00"
+      "collected_at": "2026-12-14T05:19:11+09:00"
     },
     {
-      "id": "prtimes-717029132f467853",
-      "title": "「プロジェクトを成功に導く知恵を、平和のために」日本プロジェクトソリューションズ株式会社、日本赤十字社に14年連続で寄付",
-      "link": "https://prtimes.jp/main/html/rd/p/000000064.000149507.html",
-      "published": "2026-12-13T13:40:02+09:00",
-      "summary": "[日本プロジェクトソリューションズ株式会社 ／ JPS] プロジェクトマネジメントとPMOの専門会社である日本プロジェクトソリューションズ株式会社(https://www.japan-project-solutions.com/)（本社：東京都中央区、代表取締役社長 伊藤大輔）は、2026年12月4日、日...",
+      "id": "prtimes-f37b2b822a2ae0b9",
+      "title": "【開始27日で支援総額1億円突破】「やさしい帝王学」3周年記念クラウドファンディング、CAMPFIRE人気ランキングで総合・プロダクト部門の2冠を獲得",
+      "link": "https://prtimes.jp/main/html/rd/p/000000005.000141746.html",
+      "published": "2026-12-14T05:10:02+09:00",
+      "summary": "[株式会社多聞] 株式会社多聞（東京都中央区、代表取締役：島村仗志）が2026年11月15日よりクラウドファンディングサイト「CAMPFIRE」にて実施している「『やさしい帝王学』3周年 感謝祭。康仁寺子屋生 1万2000人を目指して」が...",
       "source": "PR TIMES",
       "source_kind": "企業発表",
       "category": "corporate",
@@ -200,14 +198,14 @@
       "important": false,
       "important_reasons": [],
       "decided_by": "rule",
-      "collected_at": "2026-12-13T13:53:15+09:00"
+      "collected_at": "2026-12-14T05:19:11+09:00"
     },
     {
-      "id": "prtimes-1c87647e18339f79",
-      "title": "2027年の運勢【突然ですが占ってもいいですか】大串ノリコが紫微斗数で占う、あなたの2027年の運勢と開運。公式サイトにて鑑定引換チケットが貰える「クリスマスキャンペーン」が開催中",
-      "link": "https://prtimes.jp/main/html/rd/p/000001398.000074768.html",
-      "published": "2026-12-13T13:10:02+09:00",
-      "summary": "[株式会社レンサ] 株式会社レンサ（本社：東京都渋谷区、代表取締役：武井哲也）は、2026年12月11日（金）より、運営する公式占いサイト「大串ノリコの占い」にて『クリスマスキャンペーン』の提供を開始いたしました。 ◆『大串ノ...",
+      "id": "prtimes-5902d502f1af899f",
+      "title": "『第18回 惣菜・べんとうグランプリ2027』受賞184商品が決定 最高金賞は浦和モモゾノ弁当「台湾夜市巡り弁当」",
+      "link": "https://prtimes.jp/main/html/rd/p/000000008.000121663.html",
+      "published": "2026-12-14T05:10:02+09:00",
+      "summary": "[株式会社日本食糧新聞社] 株式会社日本食糧新聞社（本社：東京都中央区、代表取締役社長：杉田尚）は、2026年12月8日に開催した「第18回 惣菜・べんとうグランプリ2027」の最終審査会において、受賞商品を決定しました。 惣菜・べんとう...",
       "source": "PR TIMES",
       "source_kind": "企業発表",
       "category": "corporate",
@@ -217,14 +215,67 @@
       "important": false,
       "important_reasons": [],
       "decided_by": "rule",
-      "collected_at": "2026-12-13T13:53:15+09:00"
+      "collected_at": "2026-12-14T05:19:11+09:00"
     },
     {
-      "id": "prtimes-be6349238a1d27ec",
-      "title": "防衛費5年間で66.3兆円へ 防衛産業を支える国内企業とサプライチェーンを33の業種分類で可視化 業界マップと関連企業1,220社のデータベースを提供中 - 株式会社Lister",
-      "link": "https://prtimes.jp/main/html/rd/p/000000077.000085091.html",
-      "published": "2026-12-13T12:15:17+09:00",
-      "summary": "[株式会社Lister] 製造業領域に特化した産業データベースの開発・提供を行う株式会社Lister(https://lister.jp/)（本社：東京都港区、代表取締役：永良慶太）は、2027年度から5年間の防衛費を約66.3兆円とする首相の方針表明を受け...",
+      "id": "prtimes-bb398bba48e96d1e",
+      "title": "中小企業の業況判断DIは、2期ぶりに低下～第186回中小企業景況調査（2026年10‐12月期）結果～",
+      "link": "https://prtimes.jp/main/html/rd/p/000002025.000021609.html",
+      "published": "2026-12-14T05:10:02+09:00",
+      "summary": "[中小機構] 独立行政法人中小企業基盤整備機構（理事長：宮川正 本部：東京都港区）は、中小企業の業況判断、売上額及び経常利益等の2026年10-12月期のDI（ディフュージョン・インデックス）について、調査結果（2026年11月...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "stats",
+      "matched_keywords": [
+        "調査結果"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-14T05:19:11+09:00"
+    },
+    {
+      "id": "prtimes-47d4f1177eae2909",
+      "title": "生成AIプラットフォーム「LINE WORKS AiStudio」が料金プランを刷新。利用規模に応じて選べる3つのプランを提供開始",
+      "link": "https://prtimes.jp/main/html/rd/p/000000571.000020202.html",
+      "published": "2026-12-14T05:10:02+09:00",
+      "summary": "[LINE WORKS] オールインワンビジネスチャット「LINE WORKS」や、各種AI製品を提供するLINE WORKS株式会社（本社：東京都渋谷区、代表取締役社長：島岡 岳史、以下 LINE WORKS）は、「LINE WORKS」と連携可能な生成AIプラット...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "提供開始"
+      ],
+      "important": true,
+      "important_reasons": [
+        "提供開始"
+      ],
+      "decided_by": "rule",
+      "collected_at": "2026-12-14T05:19:11+09:00"
+    },
+    {
+      "id": "prtimes-e7cdb955a76fdcc9",
+      "title": "文京学院大学 経営学部 中島真澄教授 米国会計研究学会（AAA）の日本代表アンバサダーに就任 国際的な会計研究・教育交流を通じ、グローバルな人材育成を目指す",
+      "link": "https://prtimes.jp/main/html/rd/p/000000470.000035644.html",
+      "published": "2026-12-14T05:10:02+09:00",
+      "summary": "[文京学院大学] 文京学院大学（学長：福井勉）は、経営学部の中島真澄教授が、世界最大規模の会計学術団体である米国会計研究学会（American Accounting Association：AAA）が実施する「AAA Global Ambassador Pilot」において、...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "policy",
+      "matched_keywords": [
+        "国会"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-14T05:19:11+09:00"
+    },
+    {
+      "id": "prtimes-b91eda8083ce5dee",
+      "title": "JR東日本スタートアップ、脳科学スタートアップの「VIE」へ出資",
+      "link": "https://prtimes.jp/main/html/rd/p/000000397.000034286.html",
+      "published": "2026-12-14T05:10:02+09:00",
+      "summary": "[JR東日本スタートアップ株式会社] JR東日本スタートアップ株式会社（本社：東京都渋谷区、代表取締役社長：柴田 裕、以下「JR東日本スタートアップ」）は、ニューロテクノロジーの社会実装を推進するVIE株式会社（本社：神奈川県鎌倉市、代表取締...",
       "source": "PR TIMES",
       "source_kind": "企業発表",
       "category": "corporate",
@@ -234,14 +285,376 @@
       "important": false,
       "important_reasons": [],
       "decided_by": "rule",
-      "collected_at": "2026-12-13T13:53:15+09:00"
+      "collected_at": "2026-12-14T05:19:11+09:00"
     },
     {
-      "id": "prtimes-6f2ca66dfe5f2ea8",
-      "title": "「自分たちが着たい！」スタッフの声から誕生。とき温泉 KAMABA×TOTONOW、美濃焼のまちを背負うコラボTシャツを発売",
-      "link": "https://prtimes.jp/main/html/rd/p/000000002.000177054.html",
-      "published": "2026-12-13T12:15:17+09:00",
-      "summary": "[DAIMARU Enterprise株式会社] 岐阜県土岐市の「とき温泉 KAMABA（カマバ）」と、長野県発のサウナアパレルブランド「TOTONOW（トトナウ）」が、半袖Tシャツと防水ステッカーを共同制作しました。 Tシャツは税込4,980円、防水ステッカーは税込5...",
+      "id": "prtimes-b4876d7d9589c008",
+      "title": "WARCとあおぞら企業投資が業務提携契約を締結、スタートアップ・ベンチャー企業を中心とする成長企業の成長最大化に向け連携",
+      "link": "https://prtimes.jp/main/html/rd/p/000000101.000038497.html",
+      "published": "2026-12-14T05:10:02+09:00",
+      "summary": "[WARC] [画像: https://prcdn.freetls.fastly.net/release_image/38497/101/38497-101-1bb4f17960cb525c8815011a23caa340-1920x1280.png?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&a...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "業務提携"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-14T05:19:11+09:00"
+    },
+    {
+      "id": "prtimes-57f456714555057c",
+      "title": "AIコンテキストプラットフォーム「Jitera」、会議の暗黙知を蓄積する『Meeting Note』と複数AIが協働する『エージェントチーム』を提供開始",
+      "link": "https://prtimes.jp/main/html/rd/p/000000087.000110428.html",
+      "published": "2026-12-14T05:10:02+09:00",
+      "summary": "[株式会社Jitera] [画像1: https://prcdn.freetls.fastly.net/release_image/110428/87/110428-87-1c58fff2d47e5010f5fad3e73ac93a53-2400x1260.png?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "提供開始"
+      ],
+      "important": true,
+      "important_reasons": [
+        "提供開始"
+      ],
+      "decided_by": "rule",
+      "collected_at": "2026-12-14T05:19:11+09:00"
+    },
+    {
+      "id": "prtimes-2bd0776bd506e9ba",
+      "title": "Colosoを運営する株式会社Day1Company Japan、株式会社サラマンダー代表取締役・櫻井大樹氏が顧問に就任",
+      "link": "https://prtimes.jp/main/html/rd/p/000000045.000144901.html",
+      "published": "2026-12-14T05:10:02+09:00",
+      "summary": "[DAY1 COMPANY Inc.] オンライン教育プラットフォーム「Coloso（コロソ）」を運営する株式会社Day1Company Japan（本社：東京都、以下「当社」）は、2026年12月1日付で、株式会社サラマンダー代表取締役であり、アニメプロデューサー...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-14T05:19:11+09:00"
+    },
+    {
+      "id": "prtimes-757cdb1e01a5ea56",
+      "title": "あおぞら企業投資とWARC、業務提携契約を締結",
+      "link": "https://prtimes.jp/main/html/rd/p/000000022.000131315.html",
+      "published": "2026-12-14T05:10:02+09:00",
+      "summary": "[あおぞら企業投資株式会社] [画像: https://prcdn.freetls.fastly.net/release_image/131315/22/131315-22-7224dfdb6bedd56a1f20ba108a87f3dc-822x100.png?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "業務提携"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-14T05:19:11+09:00"
+    },
+    {
+      "id": "prtimes-2b091d7cda6599c0",
+      "title": "被保険者間の公平性と個々の事情に応じた保障の両立を求める声",
+      "link": "https://prtimes.jp/main/html/rd/p/000000075.000046026.html",
+      "published": "2026-12-14T05:10:02+09:00",
+      "summary": "[全国社会保険労務士会連合会] 全国社会保険労務士会連合会社会保険労務士総合研究機構（以下「社労士総研」）は、「国民年金第３号被保険者制度の見直しに関する調査」を実施し、以下の通り結果を公表しました。 ＜概要＞ 調査期間：2026年10...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "policy",
+      "matched_keywords": [
+        "制度"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-14T05:19:11+09:00"
+    },
+    {
+      "id": "soumu-7ae08f3df4ea4c38",
+      "title": "令和8年12月14日付 総務省人事",
+      "link": "https://www.soumu.go.jp/menu_news/s-news/01kanbo01_02001191.html",
+      "published": "2026-12-14T05:00:00+09:00",
+      "summary": "令和8年12月14日付 総務省人事",
+      "source": "総務省",
+      "source_kind": "政府",
+      "category": "corporate",
+      "matched_keywords": [
+        "人事"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-14T05:19:11+09:00"
+    },
+    {
+      "id": "prtimes-abafa92b28f799e6",
+      "title": "アストリス・アドバイザリー・ジャパン株式会社が株式会社京都フィナンシャルグループ（証券コード:5844）に関する2027年3月期第2四半期決算アップデートレポートを発行",
+      "link": "https://prtimes.jp/main/html/rd/p/000000055.000181809.html",
+      "published": "2026-12-14T04:40:02+09:00",
+      "summary": "[アストリス・アドバイザリー・ジャパン株式会社] アストリス・アドバイザリー・ジャパン株式会社(本社:東京都中央区、代表取締役:デイヴィッド・シャート、以下「当社」)は、株式会社京都フィナンシャルグループ(以下「京都フィナンシャルグループ」)に関する202...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "決算",
+        "四半期",
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-14T05:19:11+09:00"
+    },
+    {
+      "id": "prtimes-ea675128c5c96230",
+      "title": "AIの回答からクリックされる記事、されない記事 ──「方法・手順」は平均より約2割高く、「～とは」は約3割低い【企業サイト15件調査】",
+      "link": "https://prtimes.jp/main/html/rd/p/000000009.000155944.html",
+      "published": "2026-12-14T04:40:02+09:00",
+      "summary": "[株式会社シンプリック] SEO・LLMO対策とWebサイトのコンサルティングを手がける株式会社シンプリック（本社：東京都渋谷区、代表取締役：谷口雅敏）は、当社が支援する企業サイト15件のGoogle Search Console（サーチコンソール）のデー...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-14T05:19:11+09:00"
+    },
+    {
+      "id": "prtimes-7aeb91850c21eb53",
+      "title": "「マーソ株主プレミアム」を新設、会員初年度に人間ドックで使える1万円分のギフト券を贈呈",
+      "link": "https://prtimes.jp/main/html/rd/p/000000064.000013522.html",
+      "published": "2026-12-14T04:10:02+09:00",
+      "summary": "[マーソ] 人間ドック・健診予約サイト「MRSO.jp」を運営するマーソ株式会社（東京都港区、代表取締役社長 西野 恒五郎、東証グロース 5619）は、2026年12月11日の取締役会で、株主向け会員制度「マーソ株主プレミアム」の...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "policy",
+      "matched_keywords": [
+        "制度"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-14T05:19:11+09:00"
+    },
+    {
+      "id": "prtimes-03d83df3a50ee0bd",
+      "title": "【想定年利18.0％・運用期間 約5.5ヶ月】国内外40種類以上のECモールを活用『ブランド品などの仕入れ・EC販売事業支援ファンド』12/14(月)募集開始",
+      "link": "https://prtimes.jp/main/html/rd/p/000000086.000170473.html",
+      "published": "2026-12-14T04:10:02+09:00",
+      "summary": "[ミラリタ株式会社] 事業投資型クラウドファンディングプラットフォーム「ミラリタ」を運営するミラリタ株式会社（本社：東京都港区／代表取締役社長：重田恭宏）は、「ブランド品などの仕入れ・EC販売事業支援ファンド（以下「本フ...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-14T05:19:11+09:00"
+    },
+    {
+      "id": "prtimes-6e95d87c5d4552bb",
+      "title": "『抜本的な法人税改革』馬場康郎・小林庸平 著 論文読書会開催のお知らせ",
+      "link": "https://prtimes.jp/main/html/rd/p/000000129.000183816.html",
+      "published": "2026-12-14T04:10:02+09:00",
+      "summary": "[AIマネー大学株式会社] AIマネー大学株式会社（本社：東京都練馬区、以下「当社」）は、馬場康郎氏・小林庸平氏の論文「抜本的な法人税改革――仕向地主義キャッシュフロー税と残余利潤の配分を中心とした新たな法人税制の可能性――」（財...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "policy",
+      "matched_keywords": [
+        "税制"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-14T05:19:11+09:00"
+    },
+    {
+      "id": "prtimes-60bfdd40fd3ceea4",
+      "title": "IHIインフラスクエア、製造業AIデータプラットフォームCADDiを導入し、橋梁架設計画における熟練技術者の知見を次世代へつなぐ基盤構築に着手",
+      "link": "https://prtimes.jp/main/html/rd/p/000000210.000039886.html",
+      "published": "2026-12-14T04:10:02+09:00",
+      "summary": "[キャディ株式会社] キャディ株式会社（本社：東京都台東区、代表取締役：加藤 勇志郎、以下「キャディ」）は、株式会社IHIインフラスクエア（本社：大阪府堺市、代表取締役社長：井上 学、以下「IHIインフラスクエア」）に製造業AI...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-14T05:19:11+09:00"
+    },
+    {
+      "id": "prtimes-e6e6340818c08bcd",
+      "title": "北欧ライフスタイルショップ「CONNECT」を展開する有限会社ロワール商事、顧客理解のためのAIエージェント「チャネルトーク」を導入",
+      "link": "https://prtimes.jp/main/html/rd/p/000000198.000029184.html",
+      "published": "2026-12-14T04:10:02+09:00",
+      "summary": "[株式会社 Channel Corporation] グローバルで25万チャネル以上が利用する、顧客理解のためのAIエージェント「チャネルトーク」を展開する株式会社Channel Corporation（本社：東京都千代田区、代表取締役CEO：崔 在鎔）は、北欧家具・雑貨・イン...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-14T05:19:11+09:00"
+    },
+    {
+      "id": "prtimes-6d5642425f5bcbf9",
+      "title": "サイボウズ災害支援チームリーダー 柴田哲史氏が「災害現場の情報共有とkintone等を活用したDX実例」を講演 第14回協働型災害訓練 in 杉戸（2027年2月5日・6日）",
+      "link": "https://prtimes.jp/main/html/rd/p/000000068.000052367.html",
+      "published": "2026-12-14T04:10:02+09:00",
+      "summary": "[CDT] 一般社団法人協働型災害訓練（CDT）は、特定非営利活動法人すぎとSOHOクラブ、埼玉県災害ボランティア団体ネットワーク「彩の国会議」と共同で、2027年2月5日（金）・6日（土）に「第14回 協働型災害訓練 in 杉戸...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "policy",
+      "matched_keywords": [
+        "国会"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-14T05:19:11+09:00"
+    },
+    {
+      "id": "prtimes-f1d53a25aa8e9b3a",
+      "title": "Imperial Nexus、日本記録の認定×SNS運用で企業のIPをつくる「バズハック -IP STUDIO-」の提供を開始",
+      "link": "https://prtimes.jp/main/html/rd/p/000000037.000189798.html",
+      "published": "2026-12-14T04:10:02+09:00",
+      "summary": "[Imperial Nexus株式会社] Imperial Nexus株式会社（代表取締役社長：上野亜揮）は、2026年12月1日、日本記録の認定とSNS運用を組み合わせた「バズハック -IP STUDIO-」の提供を開始しました。 会社や商品の強みから、UA日本記録（UA-JAPA...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-14T05:19:11+09:00"
+    },
+    {
+      "id": "prtimes-5e5f33eda580bb3d",
+      "title": "大型の蓄電所の稼働や着工の発表が続く中、蓄電所（系統用蓄電池）の売り案件は2～10MW未満が141件で最も多く、30MW以上は30件でした",
+      "link": "https://prtimes.jp/main/html/rd/p/000000028.000195288.html",
+      "published": "2026-12-14T04:10:02+09:00",
+      "summary": "[サイエンスエックス株式会社] サイエンスエックス株式会社（東京都中央区、代表取締役 中島晋也）は、系統用蓄電池（蓄電所）を買いたい会社と売りたい会社をつなぐ「蓄電所マーケット」に載っている売り案件252件を、出力の大きさで数えまし...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-14T05:19:11+09:00"
+    },
+    {
+      "id": "prtimes-d40f98ed3dccfe39",
+      "title": "ペイジェント、店舗・MOTO向け決済サービス「Smart TG」と連携開始",
+      "link": "https://prtimes.jp/main/html/rd/p/000000026.000005911.html",
+      "published": "2026-12-14T04:10:02+09:00",
+      "summary": "[株式会社ペイジェント] 株式会社ペイジェント（本社：東京都渋谷区、代表取締役社長：鈴木淳一、以下、ペイジェント）は、決済サービス「ADAPTIS e-Commerce オムニ決済ゲートウェイ」（以下ADAPTIS※）において、株式会社リンク（所在地...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-14T05:19:11+09:00"
+    },
+    {
+      "id": "prtimes-b82ebe2d8ce3a060",
+      "title": "今年のクリスマスは“思い出”を贈る。体験ギフトのソウ・エクスペリエンスがクリスマス限定パッケージを発売",
+      "link": "https://prtimes.jp/main/html/rd/p/000000026.000005258.html",
+      "published": "2026-12-14T04:10:02+09:00",
+      "summary": "[ソウ・エクスペリエンス株式会社] ソウ・エクスペリエンス株式会社（本社：東京都渋谷区、代表取締役：西村 琢）は、2026年11月1日（日）より順次、人気商品4種の「クリスマス限定パッケージ」（FOR2ギフト GREEN／RED、個室スパ＆エステチケット...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "発売"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-14T05:19:11+09:00"
+    },
+    {
+      "id": "prtimes-a9a28f7c67ade826",
+      "title": "ソラマテリアル、JALUXと月面輸送用緩衝材の開発に関する業務委託契約を締結",
+      "link": "https://prtimes.jp/main/html/rd/p/000000014.000153677.html",
+      "published": "2026-12-14T04:10:02+09:00",
+      "summary": "[株式会社ソラマテリアル] 株式会社ソラマテリアル（本社：愛知県名古屋市、代表取締役：大里 智樹、以下「ソラマテリアル」）は、株式会社JALUX（本社：東京都港区、代表取締役社長：河西 敏章、以下「JALUX」）と、月面輸送用緩衝材の開...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-14T05:19:11+09:00"
+    },
+    {
+      "id": "prtimes-11af79ab8fb884e3",
+      "title": "FOLIOの投資一任プラットフォーム「4RAP」を活用したファンドラップサービス 「岡三UBSファンドラップ」預り資産残高2,000億円突破のお知らせ",
+      "link": "https://prtimes.jp/main/html/rd/p/000000170.000022761.html",
+      "published": "2026-12-14T03:40:02+09:00",
+      "summary": "[株式会社FOLIO] SBIグループで革新的な金融ソリューションを提供する株式会社FOLIOホールディングスの子会社である株式会社FOLIO（本社：東京都千代田区、代表取締役社長：四元 盛文、以下：FOLIO）は、投資一任プラットフォー...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "子会社",
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-14T05:19:11+09:00"
+    },
+    {
+      "id": "prtimes-f5c7466c44ec3ae9",
+      "title": "ジャストファイン、会社分割（吸収分割）により株式会社サウンズグッドの保育士派遣・紹介事業を承継 2027年2月1日より東京・大阪・福岡で保育人材サービスを展開",
+      "link": "https://prtimes.jp/main/html/rd/p/000000007.000057018.html",
+      "published": "2026-12-14T03:40:02+09:00",
+      "summary": "[株式会社ジャストファイン] 株式会社ジャストファイン（本社：東京都新宿区、代表取締役：平島 孝則、以下「当社」）は、2027年2月1日を効力発生日として、グループ会社である株式会社サウンズグッドが営む保育士派遣・紹介事業を、会社分割...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-14T05:19:11+09:00"
+    },
+    {
+      "id": "prtimes-14861bea8bce9416",
+      "title": "登録者40万人のYouTubeチャンネル「あすなろ男子」と、お酒を飲む日のためのサプリ「天空隊長」のコラボ限定500セットが、発売当日に完売",
+      "link": "https://prtimes.jp/main/html/rd/p/000000006.000181416.html",
+      "published": "2026-12-14T03:40:02+09:00",
+      "summary": "[株式会社GeNEEメディカルケア] 株式会社GeNEEメディカルケア(本社：東京都港区)は、お酒を飲む日のためのサプリメント「天空隊長(てんくうたいちょー)」と、YouTubeチャンネル「あすなろ男子【社長は幼なじみ】」のコラボ限定セットが、完売し...",
       "source": "PR TIMES",
       "source_kind": "企業発表",
       "category": "product",
@@ -252,106 +665,13 @@
       "important": false,
       "important_reasons": [],
       "decided_by": "rule",
-      "collected_at": "2026-12-13T13:53:15+09:00"
+      "collected_at": "2026-12-14T05:19:11+09:00"
     },
     {
-      "id": "prtimes-3cecbecf1a923db2",
-      "title": "ゴムマリの専門業務AI-BPO、『バグ・不具合票の分析』など開発・品質の新メニュー5種を提供開始",
-      "link": "https://prtimes.jp/main/html/rd/p/000000210.000185093.html",
-      "published": "2026-12-13T11:40:40+09:00",
-      "summary": "[ゴムマリ] ゴムマリ株式会社（東京都、代表取締役: 村山悠太）は、データをお送りいただき成果物でお返しする専門業務AI-BPOで、開発・品質の新しいメニュー5種の提供を、2026年12月13日より開始します。5種は、『バグ・不...",
-      "source": "PR TIMES",
-      "source_kind": "企業発表",
-      "category": "product",
-      "matched_keywords": [
-        "新メニュー",
-        "提供開始"
-      ],
-      "important": true,
-      "important_reasons": [
-        "提供開始"
-      ],
-      "decided_by": "rule",
-      "collected_at": "2026-12-13T13:53:15+09:00"
-    },
-    {
-      "id": "prtimes-404bfa9c9ef9f476",
-      "title": "アベイル、12/14（月）より、「アベイルスーパーWeek Happy Holidays！Sale」を店舗・オンラインストアで開催！",
-      "link": "https://prtimes.jp/main/html/rd/p/000000516.000066095.html",
-      "published": "2026-12-13T11:40:40+09:00",
-      "summary": "[株式会社しまむら] 株式会社しまむら（本社所在地：埼玉県さいたま市大宮区北袋町1-602-1、代表取締役：高橋 維一郎）は、しまむらグループの全国のカジュアル＆シューズアベイル店舗およびオンラインストアにて、「アベイルスーパ...",
-      "source": "PR TIMES",
-      "source_kind": "企業発表",
-      "category": "corporate",
-      "matched_keywords": [
-        "代表取締役"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-13T13:53:15+09:00"
-    },
-    {
-      "id": "prtimes-b244d7c2edf95e5b",
-      "title": "ゴムマリの専門業務AI-BPO、『予実管理レポート』など経理・人事・購買などの新メニュー9種を提供開始",
-      "link": "https://prtimes.jp/main/html/rd/p/000000217.000185093.html",
-      "published": "2026-12-13T11:15:17+09:00",
-      "summary": "[ゴムマリ] ゴムマリ株式会社（東京都、代表取締役: 村山悠太）は、2026年12月13日より、専門業務AI-BPOの新メニュー9種の提供を開始します。経理の『予実管理レポート』『請求書発行データ作成』『売掛金管理』、人事・労務...",
-      "source": "PR TIMES",
-      "source_kind": "企業発表",
-      "category": "product",
-      "matched_keywords": [
-        "新メニュー",
-        "提供開始"
-      ],
-      "important": true,
-      "important_reasons": [
-        "提供開始"
-      ],
-      "decided_by": "rule",
-      "collected_at": "2026-12-13T13:53:15+09:00"
-    },
-    {
-      "id": "prtimes-d52099f17ca30b3f",
-      "title": "2027年の運勢【突然ですが占ってもいいですか】木下レオンが帝王占術で占う、あなたの2027年の総合運・仕事運・恋愛運。公式サイトにて、限定の特製開運画像がもらえる「クリスマスキャンペーン」を開催中",
-      "link": "https://prtimes.jp/main/html/rd/p/000001400.000074768.html",
-      "published": "2026-12-13T11:00:00+09:00",
-      "summary": "[株式会社レンサ] 株式会社レンサ（本社：東京都渋谷区、代表取締役：武井哲也）は、2026年12月11日（金）より、運営する公式占いサイト『木下レオンの占い』にて、「クリスマスキャンペーン」の提供を開始いたしました。 ◆『...",
-      "source": "PR TIMES",
-      "source_kind": "企業発表",
-      "category": "corporate",
-      "matched_keywords": [
-        "代表取締役"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-13T13:53:15+09:00"
-    },
-    {
-      "id": "maff-13453e643064bb3e",
-      "title": "山梨県における豚熱の患畜の確認（国内110例目）及び「農林水産省豚熱・アフリカ豚熱防疫対策本部」の持ち回り開催について",
-      "link": "https://www.maff.go.jp/j/press/syouan/douei/261213.html",
-      "published": "2026-12-13T08:00:00+09:00",
-      "summary": "",
-      "source": "農林水産省",
-      "source_kind": "政府",
-      "category": "safety",
-      "matched_keywords": [
-        "豚熱"
-      ],
-      "important": true,
-      "important_reasons": [
-        "豚熱"
-      ],
-      "decided_by": "rule",
-      "collected_at": "2026-12-13T13:53:15+09:00"
-    },
-    {
-      "id": "kantei-47222c9bdcb20ab3",
-      "title": "木原内閣官房長官は政府主催 拉致問題に関するシンポジウムを開催しました",
-      "link": "https://www.kantei.go.jp/jp/pages/20261212choukan_rachisymposium.html",
-      "published": "2026-12-12T23:30:00+09:00",
+      "id": "kantei-372487acbde77c8b",
+      "title": "高市総理はＧ２０マイアミ・サミット出席等についての会見を行いました",
+      "link": "https://www.kantei.go.jp/jp/105/statement/2026/1213kaiken.html",
+      "published": "2026-12-14T02:20:00+09:00",
       "summary": "",
       "source": "首相官邸",
       "source_kind": "政府",
@@ -360,26 +680,7 @@
       "important": false,
       "important_reasons": [],
       "decided_by": "fallback",
-      "collected_at": "2026-12-13T13:53:15+09:00"
-    },
-    {
-      "id": "prtimes-ed8af80a82ea0e95",
-      "title": "用地選定のその先へ。運転開始までの工程を管理できる、データセンター・再エネ開発向けの用地選定・案件管理クラウド「KADRA」提供開始",
-      "link": "https://prtimes.jp/main/html/rd/p/000000002.000195952.html",
-      "published": "2026-12-08T10:45:26+09:00",
-      "summary": "[株式会社RENASC] [画像1: https://prcdn.freetls.fastly.net/release_image/195952/2/195952-2-28ac91d87697a6f3eb79d0ac223ba218-2666x1500.jpg?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&am...",
-      "source": "PR TIMES",
-      "source_kind": "企業発表",
-      "category": "product",
-      "matched_keywords": [
-        "提供開始"
-      ],
-      "important": true,
-      "important_reasons": [
-        "提供開始"
-      ],
-      "decided_by": "rule",
-      "collected_at": "2026-12-13T13:53:15+09:00"
+      "collected_at": "2026-12-14T05:19:11+09:00"
     }
   ]
 }
