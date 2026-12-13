@@ -1,8 +1,44 @@
 {
   "category": "safety",
   "label": "安全・リスク・行政処分",
-  "updated_at": "2026-12-12T07:22:34+09:00",
+  "updated_at": "2026-12-13T13:53:15+09:00",
   "items": [
+    {
+      "id": "fsc-200ee9e5810d9904",
+      "title": "食品安全委員会（第1045回）の開催について【開催】",
+      "link": "https://www.fsc.go.jp/iinkai_annai/annai/annai1045.html",
+      "published": "2026-12-15T00:00:00+09:00",
+      "summary": "",
+      "source": "食品安全委員会",
+      "source_kind": "政府",
+      "category": "safety",
+      "matched_keywords": [
+        "食品安全"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-13T13:53:15+09:00"
+    },
+    {
+      "id": "maff-13453e643064bb3e",
+      "title": "山梨県における豚熱の患畜の確認（国内110例目）及び「農林水産省豚熱・アフリカ豚熱防疫対策本部」の持ち回り開催について",
+      "link": "https://www.maff.go.jp/j/press/syouan/douei/261213.html",
+      "published": "2026-12-13T08:00:00+09:00",
+      "summary": "",
+      "source": "農林水産省",
+      "source_kind": "政府",
+      "category": "safety",
+      "matched_keywords": [
+        "豚熱"
+      ],
+      "important": true,
+      "important_reasons": [
+        "豚熱"
+      ],
+      "decided_by": "rule",
+      "collected_at": "2026-12-13T13:53:15+09:00"
+    },
     {
       "id": "prtimes-a2d2f09654169455",
       "title": "家庭の使用済み食用油を回収しています",
