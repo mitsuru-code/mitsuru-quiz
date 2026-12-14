@@ -1,8 +1,145 @@
 {
   "category": "stats",
   "label": "統計・経済指標",
-  "updated_at": "2026-12-14T05:19:11+09:00",
+  "updated_at": "2026-12-14T18:09:16+09:00",
   "items": [
+    {
+      "id": "mof-24ece8836f388669",
+      "title": "片山大臣と国際金融公社（IFC）のディオップ長官との面会（令和8年12月14日）",
+      "link": "https://www.mof.go.jp/policy/international_policy/convention/dialogue/20261113.html",
+      "published": "2026-12-14T17:00:00+09:00",
+      "summary": "",
+      "source": "財務省",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-14T18:09:16+09:00"
+    },
+    {
+      "id": "boj-28da587f0f79de1b",
+      "title": "日本銀行が保有する国債の銘柄別残高",
+      "link": "http://www.boj.or.jp/statistics/boj/other/mei/release/2026/mei261210.xlsx",
+      "published": "2026-12-14T17:00:00+09:00",
+      "summary": "",
+      "source": "日本銀行",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "国債"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-14T18:09:16+09:00"
+    },
+    {
+      "id": "tdnet-a0c3081820b84f2a",
+      "title": "ひらまつ:ひらまつＩＲレポート（月次売上速報）",
+      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261214596384.pdf=",
+      "published": "2026-12-14T17:00:00+09:00",
+      "summary": "ひらまつＩＲレポート（月次売上速報）",
+      "source": "TDnet適時開示",
+      "source_kind": "決算・開示",
+      "category": "stats",
+      "matched_keywords": [
+        "速報"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-14T18:09:16+09:00"
+    },
+    {
+      "id": "prtimes-d3d936948edbe41f",
+      "title": "D2C：Direct to Cell × 次世代ウェアラブル／インプラント型デバイス／次世代スマートフォン白書2027』 発刊のお知らせ",
+      "link": "https://prtimes.jp/main/html/rd/p/000000116.000115680.html",
+      "published": "2026-12-14T15:41:00+09:00",
+      "summary": "[INGS] 一般社団法人 次世代社会システム研究開発機構（INGS）は2026年12月10日、『D2C：Direct to Cell × 次世代ウェアラブル／インプラント型デバイス／次世代スマートフォン』の発刊ならびにその概要を発表した。 [...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "stats",
+      "matched_keywords": [
+        "白書"
+      ],
+      "important": true,
+      "important_reasons": [
+        "白書"
+      ],
+      "decided_by": "rule",
+      "collected_at": "2026-12-14T18:09:16+09:00"
+    },
+    {
+      "id": "mhlw-44a54458a636becb",
+      "title": "統計専門職（毎月勤労統計調査（特別調査））の募集について",
+      "link": "https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/ninkituki/ninki-toukeisenmon.html",
+      "published": "2026-12-14T11:30:00+09:00",
+      "summary": "",
+      "source": "厚生労働省",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "統計"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-14T18:09:16+09:00"
+    },
+    {
+      "id": "mhlw-25d126f469e81252",
+      "title": "薬事工業生産動態統計令和8年9月分月報について",
+      "link": "https://www.mhlw.go.jp/toukei/list/105-1c.html",
+      "published": "2026-12-14T11:00:00+09:00",
+      "summary": "",
+      "source": "厚生労働省",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "統計",
+        "月報"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-14T18:09:16+09:00"
+    },
+    {
+      "id": "boj-80895d587023096b",
+      "title": "営業毎旬報告（12月10日現在）",
+      "link": "http://www.boj.or.jp/statistics/boj/other/acmai/release/2026/ac261210.htm",
+      "published": "2026-12-14T10:00:00+09:00",
+      "summary": "",
+      "source": "日本銀行",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-14T18:09:16+09:00"
+    },
+    {
+      "id": "boj-22da38fad76581b5",
+      "title": "短観（12月）＜概要、要旨＞",
+      "link": "http://www.boj.or.jp/statistics/tk/tankan12a.htm",
+      "published": "2026-12-14T08:50:00+09:00",
+      "summary": "",
+      "source": "日本銀行",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "短観"
+      ],
+      "important": true,
+      "important_reasons": [
+        "短観"
+      ],
+      "decided_by": "rule",
+      "collected_at": "2026-12-14T18:09:16+09:00"
+    },
     {
       "id": "prtimes-bb398bba48e96d1e",
       "title": "中小企業の業況判断DIは、2期ぶりに低下～第186回中小企業景況調査（2026年10‐12月期）結果～",
@@ -19,6 +156,57 @@
       "important_reasons": [],
       "decided_by": "rule",
       "collected_at": "2026-12-14T05:19:11+09:00"
+    },
+    {
+      "id": "estat-2e7e9082924829fa",
+      "title": "鉱工業生産・出荷・在庫指数",
+      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00550300",
+      "published": "2026-12-14T00:00:00+09:00",
+      "summary": "",
+      "source": "e-Stat 新着統計",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "指数"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-14T18:09:16+09:00"
+    },
+    {
+      "id": "estat-22e10609c0739f45",
+      "title": "製造工業生産能力・稼働率指数",
+      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00550320",
+      "published": "2026-12-14T00:00:00+09:00",
+      "summary": "",
+      "source": "e-Stat 新着統計",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "指数"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-14T18:09:16+09:00"
+    },
+    {
+      "id": "estat-053824322ecb0e9e",
+      "title": "薬事工業生産動態統計調査",
+      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00450151",
+      "published": "2026-12-14T00:00:00+09:00",
+      "summary": "",
+      "source": "e-Stat 新着統計",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "統計"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-14T18:09:16+09:00"
     },
     {
       "id": "prtimes-ab04e20a9a55b040",
@@ -1277,6 +1465,21 @@
       "important_reasons": [],
       "decided_by": "fallback",
       "collected_at": "2026-12-09T16:07:37+09:00"
+    },
+    {
+      "id": "estat-0a8a6ee9b920435f",
+      "title": "国民経済計算",
+      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00100409",
+      "published": "2026-12-08T00:00:00+09:00",
+      "summary": "",
+      "source": "e-Stat 新着統計",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-14T18:09:16+09:00"
     },
     {
       "id": "prtimes-48d21674211d55e3",
