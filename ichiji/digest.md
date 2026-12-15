@@ -1,10 +1,10 @@
 # 一次情報ダイジェスト
 
-最終更新: 2026-12-14 18:09 JST　／　今回の新着 143 件
+最終更新: 2026-12-15 09:23 JST　／　今回の新着 21 件
 
 政府機関・企業の発表元から直接集めた情報です。⭐は重要（法律の成立・施行、業績修正、M&A、リコール等）。
 
-## 政策・法令（新着 22 件／保存 424 件）
+## 政策・法令（新着 4 件／保存 427 件）
 
 **重要**
 
@@ -37,7 +37,7 @@
 - 2026-12-14 [周波数再編アクションプラン（令和8年度版）の公表](https://www.soumu.go.jp/menu_news/s-news/01kiban09_02000607.html)（総務省）
 - 2026-12-14 [情報通信行政・郵政行政審議会 電気通信事業部会（第176回）配布資料・議事概要・議事録](https://www.soumu.go.jp/main_sosiki/joho_tsusin/policyreports/joho_tsusin/yusei/denki_tsusin/02ryutsu01_04000529.html)（総務省）
 
-## 新商品・サービス（新着 14 件／保存 173 件）
+## 新商品・サービス（新着 0 件／保存 173 件）
 
 **重要**
 
@@ -70,7 +70,7 @@
 - 2026-12-14 [NMB48・板垣心和、岡腰星来、龍本弥生が「B.L.T.2027年2月号」セブンネットショッピング限定表紙版に登場！ 銭湯に出かけたり、布団を並べて眠ったり……仲良し3人の何気ない日常を切り取る！](https://prtimes.jp/main/html/rd/p/000003626.000006568.html)（PR TIMES）
 - ⭐ 2026-12-14 [生成AIプラットフォーム「LINE WORKS AiStudio」が料金プランを刷新。利用規模に応じて選べる3つのプランを提供開始](https://prtimes.jp/main/html/rd/p/000000571.000020202.html)（PR TIMES）
 
-## 企業情報（決算・IR）（新着 91 件／保存 785 件）
+## 企業情報（決算・IR）（新着 0 件／保存 785 件）
 
 **重要**
 
@@ -103,7 +103,7 @@
 - 2026-12-14 [ジョイフル:子会社の異動を伴う株式の取得に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261214595750.pdf=)（TDnet適時開示）
 - 2026-12-14 [ジョイフル:譲渡制限付株式報酬としての自己株式の処分に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261214595755.pdf=)（TDnet適時開示）
 
-## 統計・経済指標（新着 12 件／保存 244 件）
+## 統計・経済指標（新着 0 件／保存 244 件）
 
 **重要**
 
@@ -131,36 +131,36 @@
 - 2026-12-12 [片山大臣と南アフリカ共和国のゴドングワナ財務大臣との面会（令和8年12月12日（土））](https://www.mof.go.jp/policy/international_policy/convention/UHC/20261211155009.html)（財務省）
 - 2026-12-12 [片山大臣と世界銀行ドナフー専務理事との面会（令和8年12月12日（土））](https://www.mof.go.jp/policy/international_policy/convention/UHC/20261211150851.html)（財務省）
 
-## 安全・リスク・行政処分（新着 4 件／保存 107 件）
+## 安全・リスク・行政処分（新着 17 件／保存 116 件）
 
 **重要**
 
+- ⭐ 2026-12-14 [CSF(豚熱)に関する情報(2026年12月14日更新)](https://www.caa.go.jp/notice/entry/048497/)（消費者庁）
 - ⭐ 2026-12-13 [山梨県における豚熱の患畜の確認（国内110例目）及び「農林水産省豚熱・アフリカ豚熱防疫対策本部」の持ち回り開催について](https://www.maff.go.jp/j/press/syouan/douei/261213.html)（農林水産省）
 - ⭐ 2026-12-11 [宮崎県で確認された高病原性鳥インフルエンザ（国内7例目）の遺伝子解析結果並びに患畜及びNA亜型の確定について](https://www.maff.go.jp/j/press/syouan/douei/261211.html)（農林水産省）
+- ⭐ 2026-12-11 [消費生活用製品の重大製品事故:電気シェーバーで火災等(12月11日)](https://www.caa.go.jp/notice/entry/048476/)（消費者庁）
 - ⭐ 2026-12-10 [東邦亜鉛（株）従業員による内部者取引に対する課徴金納付命令の決定について公表しました。](https://www.fsa.go.jp/news/r8/shouken/20261210/20261210-04.html)（金融庁）
 - ⭐ 2026-12-10 [（株）エコミック株式に係る相場操縦に対する課徴金納付命令の決定について公表しました。](https://www.fsa.go.jp/news/r8/shouken/20261210/20261210-02.html)（金融庁）
 - ⭐ 2026-12-09 [「日EU間での高病原性鳥インフルエンザに係る地域主義適用に関する相互認証」の合意について](https://www.maff.go.jp/j/press/syouan/douei/261209_2.html)（農林水産省）
 - ⭐ 2026-12-09 [京都府亀岡市で発生した高病原性鳥インフルエンザ（国内1例目）に係る移動制限の解除について](https://www.maff.go.jp/j/press/syouan/douei/261209_1.html)（農林水産省）
 - ⭐ 2026-12-09 [千葉県旭市で発生した高病原性鳥インフルエンザ（国内2例目）に係る移動制限の解除について](https://www.maff.go.jp/j/press/syouan/douei/261209.html)（農林水産省）
-- ⭐ 2026-12-08 [埼玉県で確認された高病原性鳥インフルエンザ（国内6例目）の遺伝子解析結果並びに患畜及びNA亜型の確定について](https://www.maff.go.jp/j/press/syouan/douei/261208.html)（農林水産省）
-- ⭐ 2026-12-07 [愛知県で確認された高病原性鳥インフルエンザ（国内4例目）の遺伝子解析結果並びに患畜及びNA亜型の確定について](https://www.maff.go.jp/j/press/syouan/douei/261207_1.html)（農林水産省）
-- ⭐ 2026-12-07 [新潟県で確認された高病原性鳥インフルエンザ（国内5例目）の遺伝子解析結果並びに患畜及びNA亜型の確定について](https://www.maff.go.jp/j/press/syouan/douei/261207.html)（農林水産省）
+- ⭐ 2026-12-08 [消費生活用製品の重大製品事故:リコール製品で火災等(リチウム電池内蔵充電器)(12月8日)](https://www.caa.go.jp/notice/entry/048435/)（消費者庁）
 
 **最新**
 
+- 2026-12-17 [農薬第一専門調査会（第56回）の開催について（非公開）【開催】](https://www.fsc.go.jp/senmon/nouyaku/annai/nouyaku_annai_dai1_senmon_56.html)（食品安全委員会）
 - 2026-12-16 [農薬第四専門調査会（第54回）の開催について（非公開）【開催】](https://www.fsc.go.jp/senmon/nouyaku/annai/nouyaku_annai_dai4_senmon_54.html)（食品安全委員会）
 - 2026-12-15 [食品安全委員会（第1045回）の開催について【開催】](https://www.fsc.go.jp/iinkai_annai/annai/annai1045.html)（食品安全委員会）
+- 2026-12-14 [消費者教育の取組事例(2026年度)を更新しました(大和証券グループ、八戸市)](https://www.caa.go.jp/notice/entry/048462/)（消費者庁）
+- ⭐ 2026-12-14 [CSF(豚熱)に関する情報(2026年12月14日更新)](https://www.caa.go.jp/notice/entry/048497/)（消費者庁）
 - 2026-12-14 [「農林水産省が優先的にリスク管理を行うべき有害微生物のリスト（案）」及び「食品の安全性に関する有害微生物のサーベイランス・モニタリング中期計画（令和９年度～令和13年度）（案）」についての意見・情報の募集について](https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=550004450&Mode=0)（e-Gov パブリックコメント）
-- 2026-12-14 [() 公正取引委員会広報動画「それ、独禁法上の違反行為です」を公開しました※クリックするとYouTube動画に遷移します。](https://www.youtube.com/watch?v=-ZikWiALSec)（公正取引委員会）
-- 2026-12-14 [()北海道事務所における庁舎訪問学習の開催について](https://www.jftc.go.jp/houdou/pressrelease/2026/dec/261214_hokkaido_chosyahomon.html)（公正取引委員会）
-- 2026-12-14 [()甲南大学における「独占禁止法教室」の開催について](https://www.jftc.go.jp/houdou/pressrelease/2026/dec/261214_kinki_soumu.html)（公正取引委員会）
+- 2026-12-14 [北海道事務所における庁舎訪問学習の開催について](https://www.jftc.go.jp/houdou/pressrelease/2026/dec/261214_hokkaido_chosyahomon.html)（公正取引委員会）
+- 2026-12-14 [甲南大学における「独占禁止法教室」の開催について](https://www.jftc.go.jp/houdou/pressrelease/2026/dec/261214_kinki_soumu.html)（公正取引委員会）
 - ⭐ 2026-12-13 [山梨県における豚熱の患畜の確認（国内110例目）及び「農林水産省豚熱・アフリカ豚熱防疫対策本部」の持ち回り開催について](https://www.maff.go.jp/j/press/syouan/douei/261213.html)（農林水産省）
 - 2026-12-12 [家庭の使用済み食用油を回収しています](https://prtimes.jp/main/html/rd/p/000000006.000171637.html)（PR TIMES）
 - ⭐ 2026-12-11 [宮崎県で確認された高病原性鳥インフルエンザ（国内7例目）の遺伝子解析結果並びに患畜及びNA亜型の確定について](https://www.maff.go.jp/j/press/syouan/douei/261211.html)（農林水産省）
+- 2026-12-11 [第9回食物アレルギー表示に関するアドバイザー会議の開催について](https://www.caa.go.jp/notice/entry/048373/)（消費者庁）
+- ⭐ 2026-12-11 [消費生活用製品の重大製品事故:電気シェーバーで火災等(12月11日)](https://www.caa.go.jp/notice/entry/048476/)（消費者庁）
 - 2026-12-11 [「海外に所在する無登録業者によるＦＸ取引等の勧誘にご注意ください！」について注意喚起文等を更新しました。](https://www.fsa.go.jp/ordinary/kanyu/20090731.html)（金融庁）
-- 2026-12-11 [()フリーランス法解説動画を公開しました(知らないでは済まされない！仕事のキャンセル発生 どんな金銭負担が正解？)※クリックするとYouTube動画に遷移します。](https://youtu.be/Xb1S2rzZzFQ?si=tWmUMLpUarugJf-V)（公正取引委員会）
-- 2026-12-11 [()株式会社東京インテリア家具に対する勧告について](https://www.jftc.go.jp/houdou/pressrelease/2026/dec/261211_tokyointerior.html)（公正取引委員会）
-- 2026-12-11 [()第３回デジタル競争グローバルフォーラムの申込受付開始について](https://www.jftc.go.jp/dk/digital/globalforum2027)（公正取引委員会）
-- 2026-12-11 [()北星学園大学における「独占禁止法教室」の開催について](https://www.jftc.go.jp/houdou/pressrelease/2026/dec/261211_hokkaido_hokuseigakuen.html)（公正取引委員会）
-- 2026-12-11 [過去の報道発表資料](https://www.jftc.go.jp/houdou/pressrelease/index.html)（公正取引委員会）
+- 2026-12-11 [株式会社東京インテリア家具に対する勧告について](https://www.jftc.go.jp/houdou/pressrelease/2026/dec/261211_tokyointerior.html)（公正取引委員会）
 

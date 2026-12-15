@@ -1,8 +1,23 @@
 {
   "category": "safety",
   "label": "安全・リスク・行政処分",
-  "updated_at": "2026-12-14T18:09:16+09:00",
+  "updated_at": "2026-12-15T09:23:08+09:00",
   "items": [
+    {
+      "id": "fsc-d48f7ad1c1b56f99",
+      "title": "農薬第一専門調査会（第56回）の開催について（非公開）【開催】",
+      "link": "https://www.fsc.go.jp/senmon/nouyaku/annai/nouyaku_annai_dai1_senmon_56.html",
+      "published": "2026-12-17T00:00:00+09:00",
+      "summary": "",
+      "source": "食品安全委員会",
+      "source_kind": "政府",
+      "category": "safety",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-15T09:23:08+09:00"
+    },
     {
       "id": "fsc-2a80a33576b309ef",
       "title": "農薬第四専門調査会（第54回）の開催について（非公開）【開催】",
@@ -36,6 +51,41 @@
       "collected_at": "2026-12-13T13:53:15+09:00"
     },
     {
+      "id": "caa-a7d17c5590f355d7",
+      "title": "消費者教育の取組事例(2026年度)を更新しました(大和証券グループ、八戸市)",
+      "link": "https://www.caa.go.jp/notice/entry/048462/",
+      "published": "2026-12-14T15:15:00+09:00",
+      "summary": "消費者教育の取組事例(2026年度)を更新しました(大和証券グループ、八戸市)",
+      "source": "消費者庁",
+      "source_kind": "政府",
+      "category": "safety",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-15T09:23:08+09:00"
+    },
+    {
+      "id": "caa-1ceca1a597729fa8",
+      "title": "CSF(豚熱)に関する情報(2026年12月14日更新)",
+      "link": "https://www.caa.go.jp/notice/entry/048497/",
+      "published": "2026-12-14T13:00:00+09:00",
+      "summary": "CSF(豚熱)に関する情報(2026年12月14日更新)",
+      "source": "消費者庁",
+      "source_kind": "政府",
+      "category": "safety",
+      "matched_keywords": [
+        "豚熱",
+        "CSF"
+      ],
+      "important": true,
+      "important_reasons": [
+        "豚熱"
+      ],
+      "decided_by": "rule",
+      "collected_at": "2026-12-15T09:23:08+09:00"
+    },
+    {
       "id": "egov_pcm-6723d26cfd5c9316",
       "title": "「農林水産省が優先的にリスク管理を行うべき有害微生物のリスト（案）」及び「食品の安全性に関する有害微生物のサーベイランス・モニタリング中期計画（令和９年度～令和13年度）（案）」についての意見・情報の募集について",
       "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=550004450&Mode=0",
@@ -53,23 +103,8 @@
       "collected_at": "2026-12-14T18:09:16+09:00"
     },
     {
-      "id": "jftc-3f10106f5d70a30a",
-      "title": "() 公正取引委員会広報動画「それ、独禁法上の違反行為です」を公開しました※クリックするとYouTube動画に遷移します。",
-      "link": "https://www.youtube.com/watch?v=-ZikWiALSec",
-      "published": "2026-12-14T00:00:00+09:00",
-      "summary": "",
-      "source": "公正取引委員会",
-      "source_kind": "政府",
-      "category": "safety",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-14T18:09:16+09:00"
-    },
-    {
       "id": "jftc-edadcfac540faadf",
-      "title": "()北海道事務所における庁舎訪問学習の開催について",
+      "title": "北海道事務所における庁舎訪問学習の開催について",
       "link": "https://www.jftc.go.jp/houdou/pressrelease/2026/dec/261214_hokkaido_chosyahomon.html",
       "published": "2026-12-14T00:00:00+09:00",
       "summary": "",
@@ -84,7 +119,7 @@
     },
     {
       "id": "jftc-b38dbce1818daa20",
-      "title": "()甲南大学における「独占禁止法教室」の開催について",
+      "title": "甲南大学における「独占禁止法教室」の開催について",
       "link": "https://www.jftc.go.jp/houdou/pressrelease/2026/dec/261214_kinki_soumu.html",
       "published": "2026-12-14T00:00:00+09:00",
       "summary": "",
@@ -153,6 +188,44 @@
       "collected_at": "2026-12-12T07:22:34+09:00"
     },
     {
+      "id": "caa-6b2fc13500d9c390",
+      "title": "第9回食物アレルギー表示に関するアドバイザー会議の開催について",
+      "link": "https://www.caa.go.jp/notice/entry/048373/",
+      "published": "2026-12-11T16:15:00+09:00",
+      "summary": "第9回食物アレルギー表示に関するアドバイザー会議の開催について",
+      "source": "消費者庁",
+      "source_kind": "政府",
+      "category": "safety",
+      "matched_keywords": [
+        "アレルギー"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-15T09:23:08+09:00"
+    },
+    {
+      "id": "caa-4e2ca191a70a6f46",
+      "title": "消費生活用製品の重大製品事故:電気シェーバーで火災等(12月11日)",
+      "link": "https://www.caa.go.jp/notice/entry/048476/",
+      "published": "2026-12-11T15:30:00+09:00",
+      "summary": "消費生活用製品の重大製品事故:電気シェーバーで火災等(12月11日)",
+      "source": "消費者庁",
+      "source_kind": "政府",
+      "category": "safety",
+      "matched_keywords": [
+        "重大製品事故",
+        "製品事故",
+        "事故"
+      ],
+      "important": true,
+      "important_reasons": [
+        "重大製品事故"
+      ],
+      "decided_by": "rule",
+      "collected_at": "2026-12-15T09:23:08+09:00"
+    },
+    {
       "id": "fsa-b801f443ba006c9c",
       "title": "「海外に所在する無登録業者によるＦＸ取引等の勧誘にご注意ください！」について注意喚起文等を更新しました。",
       "link": "https://www.fsa.go.jp/ordinary/kanyu/20090731.html",
@@ -170,23 +243,8 @@
       "collected_at": "2026-12-11T13:43:37+09:00"
     },
     {
-      "id": "jftc-293055bb6755d763",
-      "title": "()フリーランス法解説動画を公開しました(知らないでは済まされない！仕事のキャンセル発生 どんな金銭負担が正解？)※クリックするとYouTube動画に遷移します。",
-      "link": "https://youtu.be/Xb1S2rzZzFQ?si=tWmUMLpUarugJf-V",
-      "published": "2026-12-11T00:00:00+09:00",
-      "summary": "",
-      "source": "公正取引委員会",
-      "source_kind": "政府",
-      "category": "safety",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-12T07:22:34+09:00"
-    },
-    {
       "id": "jftc-8495111630bb4234",
-      "title": "()株式会社東京インテリア家具に対する勧告について",
+      "title": "株式会社東京インテリア家具に対する勧告について",
       "link": "https://www.jftc.go.jp/houdou/pressrelease/2026/dec/261211_tokyointerior.html",
       "published": "2026-12-11T00:00:00+09:00",
       "summary": "",
@@ -200,39 +258,9 @@
       "collected_at": "2026-12-12T07:22:34+09:00"
     },
     {
-      "id": "jftc-9719eac26519d927",
-      "title": "()第３回デジタル競争グローバルフォーラムの申込受付開始について",
-      "link": "https://www.jftc.go.jp/dk/digital/globalforum2027",
-      "published": "2026-12-11T00:00:00+09:00",
-      "summary": "",
-      "source": "公正取引委員会",
-      "source_kind": "政府",
-      "category": "safety",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-12T07:22:34+09:00"
-    },
-    {
       "id": "jftc-f1456ddcc19344c2",
-      "title": "()北星学園大学における「独占禁止法教室」の開催について",
+      "title": "北星学園大学における「独占禁止法教室」の開催について",
       "link": "https://www.jftc.go.jp/houdou/pressrelease/2026/dec/261211_hokkaido_hokuseigakuen.html",
-      "published": "2026-12-11T00:00:00+09:00",
-      "summary": "",
-      "source": "公正取引委員会",
-      "source_kind": "政府",
-      "category": "safety",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-12T07:22:34+09:00"
-    },
-    {
-      "id": "jftc-f9cee14c6ba344cf",
-      "title": "過去の報道発表資料",
-      "link": "https://www.jftc.go.jp/houdou/pressrelease/index.html",
       "published": "2026-12-11T00:00:00+09:00",
       "summary": "",
       "source": "公正取引委員会",
@@ -300,8 +328,87 @@
       "collected_at": "2026-12-10T20:32:40+09:00"
     },
     {
+      "id": "caa-2e57a971434a1f9a",
+      "title": "「消費者庁 昭和100年シンポジウム」～消費生活の100年を振り返り、これからを考える～の動画及び年表等を公開しました。​",
+      "link": "https://www.caa.go.jp/notice/entry/048452/",
+      "published": "2026-12-10T16:00:00+09:00",
+      "summary": "「消費者庁 昭和100年シンポジウム」～消費生活の100年を振り返り、これからを考える～の動画及び年表等を公開しました。​",
+      "source": "消費者庁",
+      "source_kind": "政府",
+      "category": "safety",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-15T09:23:08+09:00"
+    },
+    {
+      "id": "caa-0722c99041f19d53",
+      "title": "北朝鮮人権侵害問題啓発週間について",
+      "link": "https://www.caa.go.jp/notice/entry/044440/",
+      "published": "2026-12-10T16:00:00+09:00",
+      "summary": "北朝鮮人権侵害問題啓発週間について",
+      "source": "消費者庁",
+      "source_kind": "政府",
+      "category": "safety",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-15T09:23:08+09:00"
+    },
+    {
+      "id": "caa-3de89247143f1977",
+      "title": "消費者安全法の重大事故等に係る公表について(12月10日)",
+      "link": "https://www.caa.go.jp/notice/entry/048470/",
+      "published": "2026-12-10T15:30:00+09:00",
+      "summary": "消費者安全法の重大事故等に係る公表について(12月10日)",
+      "source": "消費者庁",
+      "source_kind": "政府",
+      "category": "safety",
+      "matched_keywords": [
+        "事故"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-15T09:23:08+09:00"
+    },
+    {
+      "id": "caa-3c5b8e295abf6f45",
+      "title": "スクイーズによる事故に注意 ! ―電子レンジで加熱しないで!口に入れないで!―",
+      "link": "https://www.caa.go.jp/notice/entry/048428/",
+      "published": "2026-12-10T11:00:00+09:00",
+      "summary": "スクイーズによる事故に注意 ! ―電子レンジで加熱しないで!口に入れないで!―",
+      "source": "消費者庁",
+      "source_kind": "政府",
+      "category": "safety",
+      "matched_keywords": [
+        "事故"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-15T09:23:08+09:00"
+    },
+    {
+      "id": "caa-620ce697c81f5e80",
+      "title": "令和8年度国際消費者政策研究センターに関する研究運営懇談会(第2回)議事要旨の公表について",
+      "link": "https://www.caa.go.jp/notice/entry/048366/",
+      "published": "2026-12-10T10:15:00+09:00",
+      "summary": "令和8年度国際消費者政策研究センターに関する研究運営懇談会(第2回)議事要旨の公表について",
+      "source": "消費者庁",
+      "source_kind": "政府",
+      "category": "safety",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-15T09:23:08+09:00"
+    },
+    {
       "id": "jftc-1973318732f0d4f2",
-      "title": "()株式会社湖光に対する勧告について",
+      "title": "株式会社湖光に対する勧告について",
       "link": "https://www.jftc.go.jp/houdou/pressrelease/2026/dec/261210_kinki_toriteki.html",
       "published": "2026-12-10T00:00:00+09:00",
       "summary": "",
@@ -316,7 +423,7 @@
     },
     {
       "id": "jftc-8f94621286e8df62",
-      "title": "() 沖縄県うるま市における有識者との懇談会の開催について",
+      "title": "沖縄県うるま市における有識者との懇談会の開催について",
       "link": "https://www.jftc.go.jp/houdou/pressrelease/2026/dec/261210_okinawa_minimini.html",
       "published": "2026-12-10T00:00:00+09:00",
       "summary": "",
@@ -331,7 +438,7 @@
     },
     {
       "id": "jftc-4ac5c2440ecfe63f",
-      "title": "()早稲田大学大学院における「独占禁止法教室」の開催について",
+      "title": "早稲田大学大学院における「独占禁止法教室」の開催について",
       "link": "https://www.jftc.go.jp/houdou/pressrelease/2026/dec/261210_waseda_univ.html",
       "published": "2026-12-10T00:00:00+09:00",
       "summary": "",
@@ -346,7 +453,7 @@
     },
     {
       "id": "jftc-e5689a07defb5468",
-      "title": "()島根県浜田市における「中学生向け独占禁止法教室」の開催について",
+      "title": "島根県浜田市における「中学生向け独占禁止法教室」の開催について",
       "link": "https://www.jftc.go.jp/houdou/pressrelease/2026/dec/261210_chugoku_kyositsu_hamada.html",
       "published": "2026-12-10T00:00:00+09:00",
       "summary": "",
@@ -361,7 +468,7 @@
     },
     {
       "id": "jftc-d5c33675ac3fddd0",
-      "title": "() 広島経済大学における「独占禁止法教室」の開催について",
+      "title": "広島経済大学における「独占禁止法教室」の開催について",
       "link": "https://www.jftc.go.jp/houdou/pressrelease/2026/dec/261210_chugoku_kyositsu_hirokei.html",
       "published": "2026-12-10T00:00:00+09:00",
       "summary": "",
@@ -432,8 +539,23 @@
       "collected_at": "2026-12-09T16:07:37+09:00"
     },
     {
+      "id": "caa-cf690dc36e992d12",
+      "title": "えひめ消費者ネットと株式会社ファンファレとの間の差止請求に関する協議が調ったことについて",
+      "link": "https://www.caa.go.jp/notice/entry/048381/",
+      "published": "2026-12-09T10:00:00+09:00",
+      "summary": "えひめ消費者ネットと株式会社ファンファレとの間の差止請求に関する協議が調ったことについて",
+      "source": "消費者庁",
+      "source_kind": "政府",
+      "category": "safety",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-15T09:23:08+09:00"
+    },
+    {
       "id": "jftc-d62fa50cde07bd18",
-      "title": "()日本精工株式会社及びＮＴＮ株式会社による共同株式移転に関する報告等の要請（第２次審査の開始）並びに第三者からの意見聴取について",
+      "title": "日本精工株式会社及びＮＴＮ株式会社による共同株式移転に関する報告等の要請（第２次審査の開始）並びに第三者からの意見聴取について",
       "link": "https://www.jftc.go.jp/houdou/pressrelease/2026/dec/261209_kiketsu_nn.html",
       "published": "2026-12-09T00:00:00+09:00",
       "summary": "",
@@ -448,7 +570,7 @@
     },
     {
       "id": "jftc-e90655a2493e7f92",
-      "title": "()「企業結合審査に関する独占禁止法の運用指針」の改定について",
+      "title": "「企業結合審査に関する独占禁止法の運用指針」の改定について",
       "link": "https://www.jftc.go.jp/houdou/pressrelease/2026/dec/261209_kiketsu_kouhyou.html",
       "published": "2026-12-09T00:00:00+09:00",
       "summary": "",
@@ -463,7 +585,7 @@
     },
     {
       "id": "jftc-cfe01d3c9fc43af8",
-      "title": "()早稲田大学における「独占禁止法教室」の開催について",
+      "title": "早稲田大学における「独占禁止法教室」の開催について",
       "link": "https://www.jftc.go.jp/houdou/pressrelease/2026/dec/261209_waseda_univ.html",
       "published": "2026-12-09T00:00:00+09:00",
       "summary": "",
@@ -475,6 +597,49 @@
       "important_reasons": [],
       "decided_by": "fallback",
       "collected_at": "2026-12-12T07:22:34+09:00"
+    },
+    {
+      "id": "caa-b1eddcd5c352dd16",
+      "title": "消費生活用製品の重大製品事故:リコール製品で火災等(リチウム電池内蔵充電器)(12月8日)",
+      "link": "https://www.caa.go.jp/notice/entry/048435/",
+      "published": "2026-12-08T15:30:00+09:00",
+      "summary": "消費生活用製品の重大製品事故:リコール製品で火災等(リチウム電池内蔵充電器)(12月8日)",
+      "source": "消費者庁",
+      "source_kind": "政府",
+      "category": "safety",
+      "matched_keywords": [
+        "リコール",
+        "重大製品事故",
+        "製品事故",
+        "事故"
+      ],
+      "important": true,
+      "important_reasons": [
+        "リコール",
+        "重大製品事故"
+      ],
+      "decided_by": "rule",
+      "collected_at": "2026-12-15T09:23:08+09:00"
+    },
+    {
+      "id": "caa-834b288262e0a786",
+      "title": "SB C&S株式会社に対する景品表示法に基づく課徴金納付命令について",
+      "link": "https://www.caa.go.jp/notice/entry/048378/",
+      "published": "2026-12-08T15:30:00+09:00",
+      "summary": "SB C&S株式会社に対する景品表示法に基づく課徴金納付命令について",
+      "source": "消費者庁",
+      "source_kind": "政府",
+      "category": "safety",
+      "matched_keywords": [
+        "景品表示法",
+        "課徴金"
+      ],
+      "important": true,
+      "important_reasons": [
+        "課徴金"
+      ],
+      "decided_by": "rule",
+      "collected_at": "2026-12-15T09:23:08+09:00"
     },
     {
       "id": "maff-cf0d28e1284520f5",
@@ -514,7 +679,7 @@
     },
     {
       "id": "jftc-60679ca1eb6afd2a",
-      "title": "()沖縄県石垣市における「高校生向け独占禁止法教室」の開催について",
+      "title": "沖縄県石垣市における「高校生向け独占禁止法教室」の開催について",
       "link": "https://www.jftc.go.jp/houdou/pressrelease/2026/dec/261208_okinawa_kyoshitsu.html",
       "published": "2026-12-08T00:00:00+09:00",
       "summary": "",
@@ -635,7 +800,7 @@
     },
     {
       "id": "jftc-38596b4437af0fef",
-      "title": "()Ｇ７競争サミットの開催結果について",
+      "title": "Ｇ７競争サミットの開催結果について",
       "link": "https://www.jftc.go.jp/houdou/pressrelease/2026/dec/261204_G7summitf_result.html",
       "published": "2026-12-07T00:00:00+09:00",
       "summary": "",
@@ -650,7 +815,7 @@
     },
     {
       "id": "jftc-ae507a6d4d742668",
-      "title": "()岩手県紫波郡紫波町における「高校生向け独占禁止法教室」の開催について",
+      "title": "岩手県紫波郡紫波町における「高校生向け独占禁止法教室」の開催について",
       "link": "https://www.jftc.go.jp/houdou/pressrelease/2026/dec/261207_tohoku_kyoshitsu_shiwasogo.html",
       "published": "2026-12-07T00:00:00+09:00",
       "summary": "",
@@ -665,23 +830,8 @@
     },
     {
       "id": "jftc-a249d8aa066bd3b8",
-      "title": "()日本大学における「独占禁止法教室」の開催について",
+      "title": "日本大学における「独占禁止法教室」の開催について",
       "link": "https://www.jftc.go.jp/houdou/pressrelease/2026/dec/261207_nihon_univ.html",
-      "published": "2026-12-07T00:00:00+09:00",
-      "summary": "",
-      "source": "公正取引委員会",
-      "source_kind": "政府",
-      "category": "safety",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-12T07:22:34+09:00"
-    },
-    {
-      "id": "jftc-7235794f42552abe",
-      "title": "海外当局の動き",
-      "link": "https://www.jftc.go.jp/kokusai/kaigaiugoki/index.html",
       "published": "2026-12-07T00:00:00+09:00",
       "summary": "",
       "source": "公正取引委員会",
@@ -931,7 +1081,7 @@
     },
     {
       "id": "jftc-b59c087fb5f2caad",
-      "title": "()北海道室蘭市における「中学生向け独占禁止法教室」の開催について",
+      "title": "北海道室蘭市における「中学生向け独占禁止法教室」の開催について",
       "link": "https://www.jftc.go.jp/houdou/pressrelease/2026/dec/261203_hokkaido_muroran.html",
       "published": "2026-12-03T00:00:00+09:00",
       "summary": "",
@@ -946,7 +1096,7 @@
     },
     {
       "id": "jftc-8bb8ad534cce9cb9",
-      "title": "()東海大学における「独占禁止法教室」の開催について",
+      "title": "東海大学における「独占禁止法教室」の開催について",
       "link": "https://www.jftc.go.jp/houdou/pressrelease/2026/dec/261203_tokai_univ.html",
       "published": "2026-12-03T00:00:00+09:00",
       "summary": "",
@@ -976,7 +1126,7 @@
     },
     {
       "id": "jftc-e379b7e290aba2c9",
-      "title": "() サプライチェーン全体での取引適正化に関する事業者団体への要請について",
+      "title": "サプライチェーン全体での取引適正化に関する事業者団体への要請について",
       "link": "https://www.jftc.go.jp/houdou/pressrelease/2026/dec/261202_nenmatuyousei.html",
       "published": "2026-12-02T00:00:00+09:00",
       "summary": "",
@@ -991,7 +1141,7 @@
     },
     {
       "id": "jftc-92c27ddd212c1011",
-      "title": "() 岡山地区における有識者との懇談会について",
+      "title": "岡山地区における有識者との懇談会について",
       "link": "https://www.jftc.go.jp/houdou/pressrelease/2026/dec/261202_chugoku_minikon.html",
       "published": "2026-12-02T00:00:00+09:00",
       "summary": "",
@@ -1006,7 +1156,7 @@
     },
     {
       "id": "jftc-df1d21da451a9cd2",
-      "title": "付け 事務総長定例会見記録",
+      "title": "事務総長定例会見記録",
       "link": "https://www.jftc.go.jp/houdou/teirei/2026/261202.html",
       "published": "2026-12-02T00:00:00+09:00",
       "summary": "",
@@ -1182,7 +1332,7 @@
     },
     {
       "id": "jftc-e0730320ec658d48",
-      "title": "()マーレジャパン株式会社に対する勧告について",
+      "title": "マーレジャパン株式会社に対する勧告について",
       "link": "https://www.jftc.go.jp/houdou/pressrelease/2026/dec/261201_mahlejapan.html",
       "published": "2026-12-01T00:00:00+09:00",
       "summary": "",
@@ -1197,7 +1347,7 @@
     },
     {
       "id": "jftc-33b48794e374fdd1",
-      "title": "() マーレエレクトリックドライブズジャパン株式会社に対する勧告について",
+      "title": "マーレエレクトリックドライブズジャパン株式会社に対する勧告について",
       "link": "https://www.jftc.go.jp/houdou/pressrelease/2026/dec/261201_chubu_toriteki.html",
       "published": "2026-12-01T00:00:00+09:00",
       "summary": "",
@@ -1320,7 +1470,7 @@
     },
     {
       "id": "jftc-c5753313dd46b09b",
-      "title": "()セーレン株式会社によるフジパック株式会社の株式取得に関する審査結果について",
+      "title": "セーレン株式会社によるフジパック株式会社の株式取得に関する審査結果について",
       "link": "https://www.jftc.go.jp/houdou/pressrelease/2026/nov/261127_kiketsu_sf.html",
       "published": "2026-11-27T00:00:00+09:00",
       "summary": "",
@@ -1335,7 +1485,7 @@
     },
     {
       "id": "jftc-7d9519f53736a1ef",
-      "title": "付け 事務総長定例会見記録",
+      "title": "事務総長定例会見記録",
       "link": "https://www.jftc.go.jp/houdou/teirei/2026/261125.html",
       "published": "2026-11-25T00:00:00+09:00",
       "summary": "",
@@ -1369,21 +1519,6 @@
       "collected_at": "2026-12-06T11:26:02+09:00"
     },
     {
-      "id": "jftc-5331c18a8486ddea",
-      "title": "()フリーランス法解説動画を公開しました(値下げしてないのに違反？報酬据え置きが「買いたたき」になる理由とは)※クリックするとYouTube動画に遷移します。",
-      "link": "https://youtu.be/KWAvtzZwB1Q?si=576D1MmB2fo29cQm",
-      "published": "2026-11-20T00:00:00+09:00",
-      "summary": "",
-      "source": "公正取引委員会",
-      "source_kind": "政府",
-      "category": "safety",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-12T07:22:34+09:00"
-    },
-    {
       "id": "fsc-2f1f4189905a3f6f",
       "title": "農薬「イソフェンホス」に係る食品健康影響評価を公表しました",
       "link": "https://www.fsc.go.jp/fsciis/evaluationDocument/show/kya20261111175",
@@ -1414,23 +1549,8 @@
       "collected_at": "2026-12-06T11:26:02+09:00"
     },
     {
-      "id": "jftc-831a43d802d3493c",
-      "title": "()第25回国際シンポジウムの参加募集開始について",
-      "link": "https://www.jftc.go.jp/cprc/events/symposium/r8/25_notice.html",
-      "published": "2026-11-18T00:00:00+09:00",
-      "summary": "",
-      "source": "公正取引委員会",
-      "source_kind": "政府",
-      "category": "safety",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-12T07:22:34+09:00"
-    },
-    {
       "id": "jftc-98c547d670eb554d",
-      "title": "付け 事務総長定例会見記録",
+      "title": "事務総長定例会見記録",
       "link": "https://www.jftc.go.jp/houdou/teirei/2026/261118.html",
       "published": "2026-11-18T00:00:00+09:00",
       "summary": "",
@@ -1445,7 +1565,7 @@
     },
     {
       "id": "jftc-d1b0bd97df911724",
-      "title": "()株式会社ひらせいホームセンターに対する警告等について",
+      "title": "株式会社ひらせいホームセンターに対する警告等について",
       "link": "https://www.jftc.go.jp/houdou/pressrelease/2026/nov/261117_yuuetsuTF.html",
       "published": "2026-11-17T00:00:00+09:00",
       "summary": "",
@@ -1476,23 +1596,8 @@
       "collected_at": "2026-12-06T11:26:02+09:00"
     },
     {
-      "id": "jftc-b4a242e20ebac97c",
-      "title": "() Microsoft365の大規模障害に伴うメールシステムの不具合について【復旧しました】",
-      "link": "https://www.jftc.go.jp/261113_oshirase.html",
-      "published": "2026-11-13T00:00:00+09:00",
-      "summary": "",
-      "source": "公正取引委員会",
-      "source_kind": "政府",
-      "category": "safety",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-12T07:22:34+09:00"
-    },
-    {
       "id": "jftc-f30231378e622708",
-      "title": "()株式会社ニシムラに対する勧告について",
+      "title": "株式会社ニシムラに対する勧告について",
       "link": "https://www.jftc.go.jp/houdou/pressrelease/2026/nov/261113_kinki_toriteki.html",
       "published": "2026-11-13T00:00:00+09:00",
       "summary": "",
@@ -1599,7 +1704,7 @@
     },
     {
       "id": "jftc-d94209d51fc099d3",
-      "title": "()アマゾンジャパン合同会社から申請があった確約計画の認定について",
+      "title": "アマゾンジャパン合同会社から申請があった確約計画の認定について",
       "link": "https://www.jftc.go.jp/houdou/pressrelease/2026/nov/261111_daigo.amazon.html",
       "published": "2026-11-11T00:00:00+09:00",
       "summary": "",
@@ -1614,7 +1719,7 @@
     },
     {
       "id": "jftc-ab2134ea6add002d",
-      "title": "付け 事務総長定例会見記録",
+      "title": "事務総長定例会見記録",
       "link": "https://www.jftc.go.jp/houdou/teirei/2026/261111.html",
       "published": "2026-11-11T00:00:00+09:00",
       "summary": "",
@@ -1629,7 +1734,7 @@
     },
     {
       "id": "jftc-76afe1ba6c6f825b",
-      "title": "()「令和８年度支払の適正化に関する調査」の結果について",
+      "title": "「令和８年度支払の適正化に関する調査」の結果について",
       "link": "https://www.jftc.go.jp/houdou/pressrelease/2026/nov/261110_shiharai_chosa.html",
       "published": "2026-11-10T00:00:00+09:00",
       "summary": "",
@@ -1644,7 +1749,7 @@
     },
     {
       "id": "jftc-a41f61c6ec172f8c",
-      "title": "()「物流取引に関する調査」の開始について",
+      "title": "「物流取引に関する調査」の開始について",
       "link": "https://www.jftc.go.jp/houdou/pressrelease/2026/nov/261109_butsuryuchosa.html",
       "published": "2026-11-09T00:00:00+09:00",
       "summary": "",
@@ -1659,7 +1764,7 @@
     },
     {
       "id": "jftc-1f6a9c2d6d7c85ac",
-      "title": "付け 事務総長定例会見記録",
+      "title": "事務総長定例会見記録",
       "link": "https://www.jftc.go.jp/houdou/teirei/2026/261104.html",
       "published": "2026-11-04T00:00:00+09:00",
       "summary": "",
@@ -1674,7 +1779,7 @@
     },
     {
       "id": "jftc-c39c5b1f083ce44b",
-      "title": "付け 事務総長定例会見記録",
+      "title": "事務総長定例会見記録",
       "link": "https://www.jftc.go.jp/houdou/teirei/2026/261028.html",
       "published": "2026-10-28T00:00:00+09:00",
       "summary": "",
@@ -1686,6 +1791,21 @@
       "important_reasons": [],
       "decided_by": "fallback",
       "collected_at": "2026-12-12T07:22:34+09:00"
+    },
+    {
+      "id": "jftc-ec9503705fab1984",
+      "title": "事務総長定例会見記録",
+      "link": "https://www.jftc.go.jp/houdou/teirei/2026/261021.html",
+      "published": "2026-10-21T00:00:00+09:00",
+      "summary": "",
+      "source": "公正取引委員会",
+      "source_kind": "政府",
+      "category": "safety",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-15T09:23:08+09:00"
     },
     {
       "id": "fsc-d0b8a80bc5594043",
@@ -1718,6 +1838,21 @@
       "collected_at": "2026-12-06T11:26:02+09:00"
     },
     {
+      "id": "jftc-344bbf4854828885",
+      "title": "事務総長定例会見記録",
+      "link": "https://www.jftc.go.jp/houdou/teirei/2026/261014.html",
+      "published": "2026-10-14T00:00:00+09:00",
+      "summary": "",
+      "source": "公正取引委員会",
+      "source_kind": "政府",
+      "category": "safety",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-15T09:23:08+09:00"
+    },
+    {
       "id": "fsc-2e8815cd9ce526ff",
       "title": "遺伝子組換え食品等「JPBL014株を利用して生産されたキシラナーゼ」に係る食品健康影響評価を公表しました",
       "link": "https://www.fsc.go.jp/fsciis/evaluationDocument/show/kya20260108003",
@@ -1731,6 +1866,36 @@
       "important_reasons": [],
       "decided_by": "fallback",
       "collected_at": "2026-12-06T11:26:02+09:00"
+    },
+    {
+      "id": "jftc-ba295bb1484b596e",
+      "title": "事務総長定例会見記録",
+      "link": "https://www.jftc.go.jp/houdou/teirei/2026/261007.html",
+      "published": "2026-10-07T00:00:00+09:00",
+      "summary": "",
+      "source": "公正取引委員会",
+      "source_kind": "政府",
+      "category": "safety",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-15T09:23:08+09:00"
+    },
+    {
+      "id": "jftc-18183de793300256",
+      "title": "事務総長定例会見記録",
+      "link": "https://www.jftc.go.jp/houdou/teirei/2026/260930.html",
+      "published": "2026-09-30T00:00:00+09:00",
+      "summary": "",
+      "source": "公正取引委員会",
+      "source_kind": "政府",
+      "category": "safety",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-15T09:23:08+09:00"
     },
     {
       "id": "fsc-1e2c25b8fd8fed4b",
