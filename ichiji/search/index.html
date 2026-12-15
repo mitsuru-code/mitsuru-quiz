@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>一次情報センター</title>
-<script type="application/json" id="claude-artifacts-manifest">{"permissions": ["notifications"]}</script>
+<script type="application/json" id="claude-artifacts-manifest">{"permissions": ["notifications", "menu-bar", "shortcuts"]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@500;800&family=Noto+Sans+JP:wght@400;700&display=swap" rel="stylesheet">
 <style>
@@ -223,7 +223,13 @@ details summary{cursor:pointer;font-size:14px;min-height:32px}
   <div class="pink">
     <h2>アプリと通知</h2>
     <p style="margin-top:0">Claude デスクトップアプリから、この画面を自分のウィンドウとアイコンを持つアプリとして入れられます。スマホでは Claude アプリでこのページを開けます。</p>
-    <div class="row"><button type="button" class="btn" id="install2" hidden>アプリとしてインストール</button><button type="button" class="btn ghost" id="notif" hidden>通知をオンにする</button></div>
+    <ul class="meta" style="font-size:14px;margin:0 0 10px;padding-left:20px">
+      <li>アイコンのバッジ：未回答の相談の件数</li>
+      <li>タスクトレイ（Mac はメニューバー）：未回答・PC起動待ちの件数。押すと各画面へ移動・今すぐ再読み込み</li>
+      <li>ショートカット <b>Alt+Shift+I</b>：どの画面からでも呼び出して検索欄へ</li>
+      <li>通知：未回答の相談が増えたとき。開いている間は15分ごとに自動で読み直します</li>
+    </ul>
+    <div class="row"><button type="button" class="btn" id="install2" hidden>アプリとしてインストール</button><button type="button" class="btn ghost" id="notif" hidden>通知・トレイ・ショートカットをオンにする</button></div>
     <div class="note" id="appnote"></div>
     <h2 style="margin-top:24px">PC を毎朝起こすには（任意）</h2>
     <p class="meta" style="font-size:14px">Antigravity の作業も毎朝動かしたい場合は、PC を 7:10 に自動で起こします。Windows はタスクスケジューラの「タスクを実行するためにスリープを解除する」、Mac はシステム設定のスケジュールで「起動またはスリープ解除」。詳しくはドライブの CLOUD_WORKER.md。</p>
@@ -438,7 +444,7 @@ function renderLists(){
   $('tasks').innerHTML=tasks.slice(0,20).map(f=>{const done=res.has(stem(f.title)),u=safeUrl(f.url);return `<li><div class="meta"><span class="tag ${done?'ok':'wait'}">${done?'結果あり':'PC起動待ち'}</span>${esc(when(f.mod))}</div><div>${u?`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(f.title)}</a>`:esc(f.title)}</div></li>`}).join('')||'<li class="empty">指示はまだありません。</li>';
   const results=inF('結果').sort((a,b)=>b.mod.localeCompare(a.mod));
   $('results').innerHTML=results.slice(0,20).map(f=>`<li><div class="meta">${esc(when(f.mod))}</div><details data-res="${esc(f.id)}"><summary>${esc(f.title)}</summary><pre class="doc">開くと読み込みます…</pre></details></li>`).join('')||'<li class="empty">結果はまだありません。</li>';
-  notify(pendE);
+  notify(pendE,pendT);
 }
 async function refreshLists(){try{await loadDrive();renderLists();status(SUMMARY)}catch(e){status(errText(e))}}
 const ANS_RULES=`あなたは ichiji（一次情報コレクター）のサブ担当の Claude です。メインの Google Antigravity のエージェントからの相談資料に回答します。
@@ -494,14 +500,43 @@ async function loadState(){const f=FILES.filter(x=>x.title==='状態.md'&&x.pare
 function icon(){const c=document.createElement('canvas');c.width=c.height=256;const g=c.getContext('2d');g.fillStyle='#00a86b';g.fillRect(0,0,256,256);g.fillStyle='#ffd6e0';g.fillRect(150,0,106,256);g.fillStyle='#fff';g.fillRect(52,64,128,150);g.fillStyle='#0b0b0b';for(let i=0;i<5;i++)g.fillRect(72,92+i*22,i===4?56:88,8);g.beginPath();g.arc(176,170,34,0,7);g.lineWidth=14;g.strokeStyle='#0b0b0b';g.stroke();g.fillRect(196,192,16,46);return c.toDataURL('image/png')}
 async function setupApp(){
   desk=await claude.use('desktop');
-  if(desk&&desk.app){desk.app.dock.setIcon(icon()).catch(()=>{});try{const s=await desk.permissions.state('notifications');$('notif').hidden=s==='granted'||s==='unavailable';$('appnote').textContent=s==='granted'?'通知はオンです（未回答の相談が増えたら知らせます）。':''}catch{}return}
+  if(desk&&desk.app){desk.app.dock.setIcon(icon()).catch(()=>{});await appExtras();return}
   const st=await desk?.install?.state().catch(()=>'unavailable');
   for(const b of [$('install'),$('install2')]){b.hidden=!(st==='available'||(st==='installed'&&desk.install.open));b.textContent=st==='installed'?'アプリで開く':'アプリとしてインストール'}
   if(st==='unavailable')$('appnote').textContent='インストールは Claude デスクトップアプリでこのページを開くとできます。';
 }
+// トレイ（Windows は通知領域、Mac はメニューバー）・ショートカット・定期読み直し。インストールしたアプリの中だけ
+const APP_PERMS=['notifications','menu-bar','shortcuts'],KEY='Alt+Shift+I';let PEND={e:0,t:0},TIMER=null,KEYON=false,TRAYON=false;
+function trayIcon(){const c=document.createElement('canvas');c.width=c.height=64;const g=c.getContext('2d');g.fillStyle='#00a86b';g.fillRect(0,0,64,64);g.fillStyle='#fff';g.fillRect(14,12,30,38);g.fillStyle='#0b0b0b';for(let i=0;i<4;i++)g.fillRect(19,19+i*7,i===3?12:20,3);g.beginPath();g.arc(43,41,9,0,7);g.lineWidth=4;g.strokeStyle='#0b0b0b';g.stroke();g.fillRect(48,47,4,12);return c.toDataURL('image/png')}
+function goView(v){desk.window.show().catch(()=>{});location.hash=v;if(v==='search')setTimeout(()=>$('q').focus(),50)}
+async function setTray(){
+  if(!TRAYON||!desk?.tray)return;  // 許可前に呼ぶと読み込み時に許可の確認が出るため
+  const tip=`未回答の相談 ${PEND.e} 件・PC起動待ちの指示 ${PEND.t} 件`;
+  await desk.tray.set({icon:trayIcon(),iconIsTemplate:false,title:PEND.e?`ichiji ${PEND.e}`:'',toolTip:tip,menu:[
+    {label:tip,enabled:false},{type:'separator'},
+    {label:'検索・質問',click:()=>goView('search')},{label:'指示を出す',click:()=>goView('order')},
+    {label:`相談・結果${PEND.e?`（未回答 ${PEND.e}）`:''}`,click:()=>goView('consult')},{label:'状態',click:()=>goView('status')},
+    {type:'separator'},{label:'今すぐ読み直す',click:()=>refreshLists()}]}).catch(()=>{});
+}
+async function appExtras(){
+  let st={};try{st=await desk.permissions.state()}catch{}
+  const need=APP_PERMS.filter(n=>st[n]==='prompt'||st[n]==='denied');
+  $('notif').hidden=!need.length;
+  const on=[st.notifications==='granted'&&'通知',st['menu-bar']==='granted'&&'トレイ',st.shortcuts==='granted'&&`ショートカット ${KEY}`].filter(Boolean);
+  $('appnote').textContent=on.length?`オン：${on.join('・')}。`+(need.some(n=>st[n]==='denied')?'許可しなかったものは「通知・トレイ・ショートカットをオンにする」から変えられます。':''):'';
+  TRAYON=st['menu-bar']==='granted';if(TRAYON)setTray();
+  if(st.shortcuts==='granted'&&!KEYON)KEYON=await desk.globalShortcut.register(KEY,()=>goView('search')).catch(()=>false);
+  if(!TIMER)TIMER=setInterval(()=>{if(mcp&&ROOT)refreshLists()},15*60*1000);
+}
+async function appPerms(){
+  try{const st=await desk.permissions.state();
+    if(APP_PERMS.some(n=>st[n]==='denied'))await desk.permissions.manage();else await desk.permissions.request(APP_PERMS);
+    await appExtras()}catch(e){$('appnote').textContent='設定できませんでした（'+String(e.message||e).slice(0,60)+'）。'}
+}
 async function installApp(){const st=await desk.install.state();const r=await (st==='installed'&&desk.install.open?desk.install.open():desk.install.request()).catch(()=> 'failed');$('appnote').textContent=r==='installed'?'インストールしました。アプリ一覧から開けます。':r==='opened'?'':r==='cancelled'?'キャンセルしました。':'インストールできませんでした。'}
-async function notify(pending){
+async function notify(pending,waiting=0){
   if(!desk||!desk.app)return;desk.app.dock.setBadge(pending?String(pending):'').catch(()=>{});
+  PEND={e:pending,t:waiting};setTray();
   try{if(pending>(pref.notified||0)&&await desk.permissions.state('notifications')==='granted')await desk.notification.show({body:`ichiji: 未回答の相談が ${pending} 件あります`});pref.notified=pending;savePref()}catch{}
 }
 
@@ -528,7 +563,7 @@ $('draft').addEventListener('input',()=>{$('dsave').disabled=!$('draft').value.t
 $('results').addEventListener('toggle',async e=>{const d=e.target;if(d.open&&d.dataset.res&&!d.dataset.loaded){d.dataset.loaded='1';try{d.querySelector('pre').textContent=await readText(d.dataset.res)}catch(err){d.querySelector('pre').textContent=errText(err)}}},true);
 $('fire').addEventListener('click',fire);$('pause').addEventListener('click',pause);
 for(const b of [$('install'),$('install2')])b.addEventListener('click',installApp);
-$('notif').addEventListener('click',async()=>{try{const s=await desk.permissions.request(['notifications']);$('notif').hidden=s.notifications==='granted';$('appnote').textContent=s.notifications==='granted'?'通知をオンにしました。':'通知は許可されませんでした。'}catch(e){$('appnote').textContent='通知を設定できませんでした。'}});
+$('notif').addEventListener('click',appPerms);
 
 cat=pref.cat||'';if(pref.imp==='true')$('imp').setAttribute('aria-pressed','true');if(pref.days)$('days').value=pref.days;
 orderUi();render();
