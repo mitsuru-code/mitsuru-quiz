@@ -387,6 +387,55 @@ class CollectorTest(unittest.TestCase):
         self.assertNotIn("http://www.maff.go.jp/j/tokei/", links)  # 条件に合わない2つ目のリンクは拾わない
         self.assertNotIn("http://www.maff.go.jp/old", links)  # 保存済みの合わない記事も外れる
 
+    def test_broken_feed_sanitized_or_loose(self):
+        bad = ('<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel>'
+               '<item><title>食品表示 Q&A を更新&nbsp;しました\x0b</title><link>https://www.caa.go.jp/a?x=1&y=2</link>'
+               '<pubDate>Mon, 14 Dec 2026 10:00:00 +0900</pubDate></item></channel></rss>').encode("utf-8")
+        items = collect.parse_feed(bad)  # 裸の & ・HTML 実体参照・制御文字を直して読む
+        self.assertEqual(items[0]["title"], "食品表示 Q&A を更新 しました")
+        self.assertEqual(items[0]["link"], "https://www.caa.go.jp/a?x=1&y=2")
+        self.assertEqual(items[0]["published"], "2026-12-14T10:00:00+09:00")
+        worse = ('<rss><channel><item><title><![CDATA[リコール情報 <b>回収</b>]]></title>'
+                 '<link>https://www.caa.go.jp/b</link><description>a < b</description>'
+                 '<pubDate>Mon, 14 Dec 2026 11:00:00 +0900</pubDate></item><item><title>x</item></channel>').encode("utf-8")
+        loose = collect.parse_feed(worse)  # それでも読めなければ正規表現で拾う
+        self.assertEqual([(x["title"], x["link"]) for x in loose], [("リコール情報 回収", "https://www.caa.go.jp/b")])
+        with self.assertRaises(Exception):
+            collect.parse_feed(b"<rss><channel><oops")
+
+    def test_unreadable_feed_saved_for_debug(self):
+        self.urls["https://example.invalid/x.xml"] = b"<rss><channel><oops"
+        collect.run(self.args(), fetch=self.fetch, now=NOW)
+        st = json.loads(collect.LATEST_PATH.read_text(encoding="utf-8"))["sources"]
+        self.assertFalse(st["broken"]["ok"])
+        self.assertIn("debug/broken.xml", st["broken"]["error"])
+        self.assertEqual((self.tmp / "debug" / "broken.xml").read_bytes(), b"<rss><channel><oops")
+        self.urls["https://example.invalid/x.xml"] = RSS2
+        collect.run(self.args(), fetch=self.fetch, now=NOW)
+        self.assertFalse((self.tmp / "debug" / "broken.xml").exists())  # 読めたら消す
+
+    def test_html_titles_tidied_and_stored_fixed(self):
+        page = ("<ul><li><span>2026年12月4日</span><a href='/houdou/pressrelease/2026/dec/261204_a.html'>"
+                "<span></span>()株式会社テスト商事に対する勧告について</a></li>"
+                "<li>2026年12月2日<a href='/houdou/teirei/2026/261202.html'>付け 事務総長定例会見記録</a></li></ul>")
+        items = collect.parse_html_list(page, "https://www.jftc.go.jp/", NOW)
+        self.assertEqual([x["title"] for x in items], ["株式会社テスト商事に対する勧告について", "事務総長定例会見記録"])
+        cfg = json.loads(collect.CONFIG_PATH.read_text(encoding="utf-8"))
+        cfg["sources"].append({"key": "jftc", "name": "公正取引委員会", "kind": "政府", "type": "html",
+                               "url": "https://www.jftc.go.jp/x", "link_include": "jftc\\.go\\.jp/houdou/(pressrelease|teirei)/20\\d\\d/",
+                               "default_category": "safety", "how": "報道発表"})
+        collect.CONFIG_PATH.write_text(json.dumps(cfg, ensure_ascii=False), encoding="utf-8")
+        collect.DATA_DIR.mkdir(parents=True, exist_ok=True)
+        day = NOW.isoformat(timespec="seconds")
+        old = [{"id": "jftc-1", "title": "() 古い勧告について", "link": "https://www.jftc.go.jp/houdou/pressrelease/2026/dec/261201_b.html", "published": day, "category": "safety", "source": "公正取引委員会"},
+               {"id": "jftc-2", "title": "()広報動画を公開しました", "link": "https://www.youtube.com/watch?v=x", "published": day, "category": "safety", "source": "公正取引委員会"},
+               {"id": "jftc-3", "title": "過去の報道発表資料", "link": "https://www.jftc.go.jp/houdou/pressrelease/index.html", "published": day, "category": "safety", "source": "公正取引委員会"}]
+        (collect.DATA_DIR / "safety.json").write_text(json.dumps({"items": old}, ensure_ascii=False), encoding="utf-8")
+        self.urls["https://www.jftc.go.jp/x"] = b"<html><body><p>moved</p></body></html>"  # 新着が無い回でも保存済みを直す
+        collect.run(self.args(), fetch=self.fetch, now=NOW)
+        kept = {x["id"]: x["title"] for x in json.loads((collect.DATA_DIR / "safety.json").read_text(encoding="utf-8"))["items"] if x["id"].startswith("jftc-")}
+        self.assertEqual(kept, {"jftc-1": "古い勧告について"})
+
     def test_prune_drops_future_dates(self):
         cfg = json.loads(collect.CONFIG_PATH.read_text(encoding="utf-8"))
         items = [{"published": "2027-01-29T00:00:00+09:00"}, {"published": NOW.isoformat(timespec="seconds")}]
