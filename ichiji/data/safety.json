@@ -1,8 +1,38 @@
 {
   "category": "safety",
   "label": "安全・リスク・行政処分",
-  "updated_at": "2026-12-15T09:23:08+09:00",
+  "updated_at": "2026-12-16T04:50:44+09:00",
   "items": [
+    {
+      "id": "fsc-b49a5ade9a249a4f",
+      "title": "動物用医薬品専門調査会（第294回）の開催について【開催】",
+      "link": "https://www.fsc.go.jp/senmon/doubutu/annai/doubutu_annai_294.html",
+      "published": "2026-12-18T00:00:00+09:00",
+      "summary": "",
+      "source": "食品安全委員会",
+      "source_kind": "政府",
+      "category": "safety",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-16T04:50:44+09:00"
+    },
+    {
+      "id": "fsc-6a4a7687504f14f3",
+      "title": "動物用医薬品専門調査会（第293回）の開催について（非公開）【開催】",
+      "link": "https://www.fsc.go.jp/senmon/doubutu/annai/doubutu_annai_293.html",
+      "published": "2026-12-18T00:00:00+09:00",
+      "summary": "",
+      "source": "食品安全委員会",
+      "source_kind": "政府",
+      "category": "safety",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-16T04:50:44+09:00"
+    },
     {
       "id": "fsc-d48f7ad1c1b56f99",
       "title": "農薬第一専門調査会（第56回）の開催について（非公開）【開催】",
@@ -34,6 +64,42 @@
       "collected_at": "2026-12-14T05:19:11+09:00"
     },
     {
+      "id": "caa-cc6c1cade32ea50b",
+      "title": "坂本政務官の「消費者庁 昭和100年シンポジウム」～消費生活の100年を振り返り、これからを考える～に出席した様子を掲載しました。",
+      "link": "https://www.caa.go.jp/notice/entry/048525/",
+      "published": "2026-12-15T16:50:00+09:00",
+      "summary": "坂本政務官の「消費者庁 昭和100年シンポジウム」～消費生活の100年を振り返り、これからを考える～に出席した様子を掲載しました。",
+      "source": "消費者庁",
+      "source_kind": "政府",
+      "category": "safety",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-16T04:50:44+09:00"
+    },
+    {
+      "id": "caa-736839a6e2740be3",
+      "title": "消費生活用製品の重大製品事故:リチウム電池内蔵充電器で火災等(12月15日)",
+      "link": "https://www.caa.go.jp/notice/entry/048506/",
+      "published": "2026-12-15T15:30:00+09:00",
+      "summary": "消費生活用製品の重大製品事故:リチウム電池内蔵充電器で火災等(12月15日)",
+      "source": "消費者庁",
+      "source_kind": "政府",
+      "category": "safety",
+      "matched_keywords": [
+        "重大製品事故",
+        "製品事故",
+        "事故"
+      ],
+      "important": true,
+      "important_reasons": [
+        "重大製品事故"
+      ],
+      "decided_by": "rule",
+      "collected_at": "2026-12-16T04:50:44+09:00"
+    },
+    {
       "id": "fsc-200ee9e5810d9904",
       "title": "食品安全委員会（第1045回）の開催について【開催】",
       "link": "https://www.fsc.go.jp/iinkai_annai/annai/annai1045.html",
@@ -49,6 +115,36 @@
       "important_reasons": [],
       "decided_by": "rule",
       "collected_at": "2026-12-13T13:53:15+09:00"
+    },
+    {
+      "id": "jftc-dd01ef9e4e9ffcb9",
+      "title": "即席麺市場における再販売価格拘束行為に対する警告及び確約計画認定に係る事後検証報告書について",
+      "link": "https://www.jftc.go.jp/houdou/pressrelease/2026/dec/261215sokusekimen.html",
+      "published": "2026-12-15T00:00:00+09:00",
+      "summary": "",
+      "source": "公正取引委員会",
+      "source_kind": "政府",
+      "category": "safety",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-16T04:50:44+09:00"
+    },
+    {
+      "id": "jftc-ada0529df6840b44",
+      "title": "高知市における「一日公正取引委員会」の開催について",
+      "link": "https://www.jftc.go.jp/houdou/pressrelease/2026/dec/261215_shikoku_onedaykoutori.html",
+      "published": "2026-12-15T00:00:00+09:00",
+      "summary": "",
+      "source": "公正取引委員会",
+      "source_kind": "政府",
+      "category": "safety",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-16T04:50:44+09:00"
     },
     {
       "id": "caa-a7d17c5590f355d7",

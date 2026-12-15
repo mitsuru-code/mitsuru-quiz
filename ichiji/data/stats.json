@@ -1,8 +1,288 @@
 {
   "category": "stats",
   "label": "統計・経済指標",
-  "updated_at": "2026-12-14T18:09:16+09:00",
+  "updated_at": "2026-12-16T04:50:44+09:00",
   "items": [
+    {
+      "id": "prtimes-c794b29c8898c77f",
+      "title": "QUICK、11月の賃金指標「QPI」を公表",
+      "link": "https://prtimes.jp/main/html/rd/p/000000057.000152643.html",
+      "published": "2026-12-16T04:40:02+09:00",
+      "summary": "[株式会社QUICK] 株式会社QUICKと株式会社ペイロールが共同で開発した賃金指標「QPI（QUICKペイロール賃金インデックス）」の2026年11月確報値が公表されました。 11月の算出結果では、所定内給与QPIが前年同月比+3.32%となり、...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "stats",
+      "matched_keywords": [
+        "賃金",
+        "確報"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-16T04:50:44+09:00"
+    },
+    {
+      "id": "fsa-cf49ffb567182dbd",
+      "title": "国際関係,金融安定理事会による市中協議文書「国債市場におけるノンバンクのレバレッジ取引戦略：金融安定モニタリングのための指標」について公表しました。",
+      "link": "https://www.fsa.go.jp/inter/fsf/20261215/20261215.html",
+      "published": "2026-12-15T17:00:00+09:00",
+      "summary": "",
+      "source": "金融庁",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "国債"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-16T04:50:44+09:00"
+    },
+    {
+      "id": "boj-0532ef15e352b607",
+      "title": "金融安定理事会による市中協議文書「国債市場におけるノンバンクのレバレッジ取引戦略：金融安定モニタリングのための指標」の公表について",
+      "link": "http://www.boj.or.jp/intl_finance/meeting/group/gro261215a.htm",
+      "published": "2026-12-15T17:00:00+09:00",
+      "summary": "",
+      "source": "日本銀行",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "国債"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-16T04:50:44+09:00"
+    },
+    {
+      "id": "boj-a3efc2ba9931e384",
+      "title": "バーゼル銀行監督委員会による市中協議文書「『健全な流動性リスク管理及びその監督のための諸原則』の的を絞った改訂」の公表について",
+      "link": "http://www.boj.or.jp/finsys/intlact_fs/kisei/kis261215a.htm",
+      "published": "2026-12-15T17:00:00+09:00",
+      "summary": "",
+      "source": "日本銀行",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-16T04:50:44+09:00"
+    },
+    {
+      "id": "tdnet-82bcc1f7c2218073",
+      "title": "ヒロセ通商:2026年11月度 月次概況（速報）に関するお知らせ",
+      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261211595593.pdf=",
+      "published": "2026-12-15T16:30:00+09:00",
+      "summary": "2026年11月度 月次概況（速報）に関するお知らせ",
+      "source": "TDnet適時開示",
+      "source_kind": "決算・開示",
+      "category": "stats",
+      "matched_keywords": [
+        "速報"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-16T04:50:44+09:00"
+    },
+    {
+      "id": "mof-96ab3a7f4776117b",
+      "title": "「AI時代の人材・組織開発に関するワークショップ」第３回会合を開催しました",
+      "link": "https://www.mof.go.jp/insideLink/20261214115329.html",
+      "published": "2026-12-15T15:00:00+09:00",
+      "summary": "",
+      "source": "財務省",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-16T04:50:44+09:00"
+    },
+    {
+      "id": "mof-30ea2c1d25c8d4e0",
+      "title": "日米政府の戦略的投資イニシアティブに関する協議委員会の会合を開催（令和8年12月15日）",
+      "link": "https://www.mof.go.jp/policy/international_policy/convention/dialogue/20261214223437.html",
+      "published": "2026-12-15T13:00:00+09:00",
+      "summary": "",
+      "source": "財務省",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-16T04:50:44+09:00"
+    },
+    {
+      "id": "boj-40019733d7371ab0",
+      "title": "短観（12月）＜調査全容＞",
+      "link": "http://www.boj.or.jp/statistics/tk/tankan12b.htm",
+      "published": "2026-12-15T08:50:00+09:00",
+      "summary": "",
+      "source": "日本銀行",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "短観"
+      ],
+      "important": true,
+      "important_reasons": [
+        "短観"
+      ],
+      "decided_by": "rule",
+      "collected_at": "2026-12-16T04:50:44+09:00"
+    },
+    {
+      "id": "mof-b56b9c0463f73f2a",
+      "title": "国債市場特別参加者会合（第122回）議事の要点",
+      "link": "https://www.mof.go.jp/about_mof/councils/meeting_of_jgbsp/proceedings/261214pd.html",
+      "published": "2026-12-15T08:00:00+09:00",
+      "summary": "",
+      "source": "財務省",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "国債"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-16T04:50:44+09:00"
+    },
+    {
+      "id": "soumu-f2506ffe356320ca",
+      "title": "2026年（令和8年）科学技術研究調査結果",
+      "link": "https://www.soumu.go.jp/menu_news/s-news/01toukei05_01000351.html",
+      "published": "2026-12-15T05:00:00+09:00",
+      "summary": "2026年（令和8年）科学技術研究調査結果",
+      "source": "総務省",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "調査結果"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-16T04:50:44+09:00"
+    },
+    {
+      "id": "stat-61e2d43186d5442c",
+      "title": "2026年（令和8年）科学技術研究調査結果",
+      "link": "https://www.stat.go.jp/data/kagaku/kekka/index.html",
+      "published": "2026-12-15T00:00:00+09:00",
+      "summary": "",
+      "source": "総務省統計局",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "調査結果"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-16T04:50:44+09:00"
+    },
+    {
+      "id": "stat-465edc1cb77468f5",
+      "title": "「ビジネスパーソン向け統計データ利活用セミナー」の受講者募集中！",
+      "link": "https://www.stat.go.jp/rikatsuyou/training/index.html",
+      "published": "2026-12-15T00:00:00+09:00",
+      "summary": "",
+      "source": "総務省統計局",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "統計"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-16T04:50:44+09:00"
+    },
+    {
+      "id": "estat-0e93c314e6871861",
+      "title": "科学技術研究調査",
+      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00200543",
+      "published": "2026-12-15T00:00:00+09:00",
+      "summary": "",
+      "source": "e-Stat 新着統計",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-16T04:50:44+09:00"
+    },
+    {
+      "id": "estat-d6119b0851452714",
+      "title": "健康保険・船員保険事業状況報告",
+      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00450483",
+      "published": "2026-12-15T00:00:00+09:00",
+      "summary": "",
+      "source": "e-Stat 新着統計",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-16T04:50:44+09:00"
+    },
+    {
+      "id": "estat-3812c5d4402ad386",
+      "title": "石油備蓄の現況",
+      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00551140",
+      "published": "2026-12-15T00:00:00+09:00",
+      "summary": "",
+      "source": "e-Stat 新着統計",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-16T04:50:44+09:00"
+    },
+    {
+      "id": "estat-abc650bf2b7a74f3",
+      "title": "商業動態統計調査",
+      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00550030",
+      "published": "2026-12-15T00:00:00+09:00",
+      "summary": "",
+      "source": "e-Stat 新着統計",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "統計"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-16T04:50:44+09:00"
+    },
+    {
+      "id": "estat-73b082f556d457f4",
+      "title": "出入国管理統計",
+      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00250011",
+      "published": "2026-12-15T00:00:00+09:00",
+      "summary": "",
+      "source": "e-Stat 新着統計",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "統計"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-16T04:50:44+09:00"
+    },
     {
       "id": "mof-24ece8836f388669",
       "title": "片山大臣と国際金融公社（IFC）のディオップ長官との面会（令和8年12月14日）",
@@ -51,6 +331,21 @@
       "important_reasons": [],
       "decided_by": "rule",
       "collected_at": "2026-12-14T18:09:16+09:00"
+    },
+    {
+      "id": "mof-8fb2401eb33f4efb",
+      "title": "片山大臣と国際金融公社（IFC）のディオップ長官との面会（令和8年12月14日）",
+      "link": "https://www.mof.go.jp/policy/international_policy/convention/dialogue/20261215145626.html",
+      "published": "2026-12-14T17:00:00+09:00",
+      "summary": "",
+      "source": "財務省",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-16T04:50:44+09:00"
     },
     {
       "id": "prtimes-d3d936948edbe41f",
@@ -207,6 +502,40 @@
       "important_reasons": [],
       "decided_by": "rule",
       "collected_at": "2026-12-14T18:09:16+09:00"
+    },
+    {
+      "id": "estat-6d01c9c4bad00f13",
+      "title": "経済産業省生産動態統計調査",
+      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00550200",
+      "published": "2026-12-14T00:00:00+09:00",
+      "summary": "",
+      "source": "e-Stat 新着統計",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "統計"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-16T04:50:44+09:00"
+    },
+    {
+      "id": "estat-25b06728cfc75a67",
+      "title": "生産動態統計",
+      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00550205",
+      "published": "2026-12-14T00:00:00+09:00",
+      "summary": "",
+      "source": "e-Stat 新着統計",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "統計"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-16T04:50:44+09:00"
     },
     {
       "id": "prtimes-ab04e20a9a55b040",
