@@ -131,9 +131,69 @@ def parse_date(s):
     return dt.astimezone(JST).isoformat(timespec="seconds")
 
 
+XML_ENTITIES = {"amp", "lt", "gt", "quot", "apos"}
+
+
+def sanitize_xml(text):
+    """官公庁のフィードに混じる XML として不正な文字を直す（制御文字・裸の & ・HTML 名前付き実体参照）。"""
+    text = re.sub(r"[\x00-\x08\x0b\x0c\x0e-\x1f]", "", text)
+
+    def ent(m):
+        name = m.group(1)
+        if name in XML_ENTITIES:
+            return m.group(0)
+        ch = html.unescape(m.group(0))
+        return html.escape(ch, quote=False) if ch != m.group(0) else "&amp;" + m.group(0)[1:]
+    text = re.sub(r"&([A-Za-z][A-Za-z0-9]*);", ent, text)
+    return re.sub(r"&(?!(?:[A-Za-z][A-Za-z0-9]*|#\d+|#[xX][0-9A-Fa-f]+);)", "&amp;", text)
+
+
+def _rx_text(s):
+    s = re.sub(r"<!\[CDATA\[(.*?)\]\]>", r"\1", s or "", flags=re.S)
+    return clean_text(s)
+
+
+def parse_feed_loose(text):
+    """XML として読めないフィードから、item / entry ごとに見出し・リンク・日付を正規表現で拾う（最後の手段）。"""
+    out = []
+    for m in re.finditer(r"<(item|entry)\b([^>]*)>(.*?)</\1\s*>", text, re.S | re.I):
+        attrs, body = m.group(2), m.group(3)
+        t = re.search(r"<title\b[^>]*>(.*?)</title\s*>", body, re.S | re.I)
+        title = _rx_text(t.group(1)) if t else ""
+        link = None
+        for lm in re.finditer(r"<link\b([^>]*?)/?>(?:(.*?)</link\s*>)?", body, re.S | re.I):
+            href = re.search(r'href=["\']([^"\']+)', lm.group(1))
+            rel = re.search(r'rel=["\']([^"\']+)', lm.group(1))
+            if href and (not rel or rel.group(1) == "alternate"):
+                link = html.unescape(href.group(1))
+                break
+            if lm.group(2) and lm.group(2).strip() and not link:
+                link = html.unescape(_rx_text(lm.group(2)))
+        if not link:
+            about = re.search(r'rdf:about=["\']([^"\']+)', attrs)
+            link = html.unescape(about.group(1)) if about else None
+        d = re.search(r"<(?:pubDate|dc:date|published|updated|issued)\b[^>]*>(.*?)</", body, re.S | re.I)
+        s = re.search(r"<(?:description|summary|content)\b[^>]*>(.*?)</(?:description|summary|content)\s*>", body, re.S | re.I)
+        if title and link:
+            out.append({"title": title, "link": clean_link(link), "published": parse_date(_rx_text(d.group(1))) if d else None,
+                        "summary": clean_text(html.unescape(_rx_text(s.group(1))), 200) if s else ""})
+    return out
+
+
 def parse_feed(raw):
-    """RSS 1.0 / RSS 2.0 / Atom を共通形式 [{title, link, published, summary}] にする。"""
-    root = ET.fromstring(decode_xml(raw))
+    """RSS 1.0 / RSS 2.0 / Atom を共通形式 [{title, link, published, summary}] にする。
+    XML として壊れていれば、不正な文字を直して読み直し、それでもだめなら正規表現で拾う。"""
+    text = decode_xml(raw)
+    try:
+        root = ET.fromstring(text)
+    except ET.ParseError as first:
+        try:
+            root = ET.fromstring(sanitize_xml(text))
+        except ET.ParseError:
+            out = parse_feed_loose(text)
+            if not out:
+                raise first
+            return out
     out = []
     for node in root.iter():
         if local(node.tag) not in ("item", "entry"):
@@ -310,6 +370,30 @@ def fetch_html_source(src, fetch, now):
     raise ValueError(f"日付付きのリンクが{need}件に届かない（{' / '.join(tried)}）。Antigravity のブラウザ収集で補う")
 
 
+def fetch_feed_source(src, fetch):
+    """RSS 型の情報源を読む。読めなかったときは元のフィードを debug/<key>.xml に残す（直ったら消える）。"""
+    raw = fetch(src["url"])
+    try:
+        entries = parse_feed(raw)
+    except Exception as e:
+        DEBUG_DIR.mkdir(exist_ok=True)
+        (DEBUG_DIR / f"{src['key']}.xml").write_bytes(raw[:2_000_000] if isinstance(raw, bytes) else raw.encode("utf-8"))
+        raise ValueError(f"フィードを読めない（{e}）。元のフィードを ichiji/debug/{src['key']}.xml に保存") from e
+    (DEBUG_DIR / f"{src['key']}.xml").unlink(missing_ok=True)
+    return entries
+
+
+TITLE_JUNK_RE = re.compile(r"^[\s　]*(?:[（(][\s　]*[）)]|付け|付)[\s　]*")
+
+
+def tidy_title(title):
+    """一覧ページの見出しに残る「()」（中身の無い分野ラベル）や、日付を外した後の「付け」を除く"""
+    prev = None
+    while prev != title:
+        prev, title = title, TITLE_JUNK_RE.sub("", title, count=1)
+    return title
+
+
 def parse_html_list(raw, base_url, now, include=None):
     """新着一覧のHTMLから [{title, link, published, summary}] を作る。
     日付が「リンクと同じブロック」か「直前のブロック（dt→dd 等）」にあるリンクだけを記事とみなす（メニュー等を除くため）。"""
@@ -347,7 +431,7 @@ def parse_html_list(raw, base_url, now, include=None):
                     if ot and len(ot) < 6:
                         title = title.replace(ot, "")
                 title = clean_text(title).strip(" 　:：-－|｜")
-            title = re.sub(r"\s*[（(]\s*(PDF|pdf)[^）)]*[）)]\s*$", "", title)
+            title = tidy_title(re.sub(r"\s*[（(]\s*(PDF|pdf)[^）)]*[）)]\s*$", "", title))
             if len(title) < 6:
                 continue
             seen.add(link)
@@ -669,7 +753,7 @@ def run(args, fetch=http_get, now=None):
                 if src.get("type") == "html":
                     entries = fetch_html_source(src, fetch, now)
                 else:
-                    entries = parse_feed(fetch(src["url"]))
+                    entries = fetch_feed_source(src, fetch)
                 batches.append((src, entries))
             except Exception as e:  # 1つの情報源の失敗で全体を止めない
                 status[src["key"]] = {"name": src["name"], "ok": False, "error": str(e)[:200]}
@@ -725,9 +809,18 @@ def run(args, fetch=http_get, now=None):
         run_new[it["category"]] += 1
     # link_include を後から付けた情報源は、条件に合わない保存済みの記事も外す
     incs = {f"{src['key']}-": re.compile(src["link_include"]) for src in cfg["sources"] if src.get("link_include")}
+    html_keys = [src["key"] for src in cfg["sources"] if src.get("type") == "html"]
+    before = {k: len(store[k]) for k in store}
+    tidied = set()
     for k in store:
         store[k] = [it for it in store[k]
                     if not any(it.get("id", "").startswith(pre) and not rx.search(it.get("link", "")) for pre, rx in incs.items())]
+        for it in store[k]:  # 見出しの整え方を直す前に保存した HTML 型の記事も直す
+            if any(it.get("id", "").startswith(f"{key}-") for key in html_keys):
+                fixed = tidy_title(it.get("title", ""))
+                if fixed != it.get("title") and len(fixed) >= 6:
+                    it["title"] = fixed
+                    tidied.add(k)
         store[k] = prune(store[k], cfg, k, now)
     state["seen"] = seen_list[-SEEN_LIMIT:]
 
@@ -745,7 +838,8 @@ def run(args, fetch=http_get, now=None):
         print("[error] 取得した情報源がすべて失敗。保存しない", file=sys.stderr)
         return 1 if len(status) >= 2 else 0
 
-    save_store(store, cfg, now, changed={k for k, v in run_new.items() if v})
+    changed = {k for k, v in run_new.items() if v} | tidied | {k for k in store if len(store[k]) != before[k]}
+    save_store(store, cfg, now, changed=changed)
     write_json(STATE_PATH, state)
     new_items.sort(key=sort_key, reverse=True)
     write_json(LATEST_PATH, {
