@@ -153,7 +153,7 @@ HTML 型（`"type": "html"`）は、一覧ページの中で「日付（令和8�
 1. 前提を確認する: `python3 --version`（3.10以上）、`git status`（ルートが `mitsuru-quiz`）、`git remote -v`（GitHubにpushできる認証があること。`git push --dry-run` で確認）
 2. `.agents/rules/ichiji.md` と `.agents/skills/` の2つのスキルが読み込まれていることを確認する（Customizations の一覧に出る）
 3. 作業フォルダを用意する: `mkdir -p ichiji/inbox`（`.gitignore` 済み）
-4. 試験を実行する: `python -m unittest discover -s ichiji -p "test_*.py"` → 全件合格（2026-12-16 時点で29件）
+4. 試験を実行する: `python -m unittest discover -s ichiji -p "test_*.py"` → 全件合格（2026-12-17 時点で30件）
 5. 書き込みなしで実際に取得してみる: `python ichiji/collect.py --force --dry-run` → 失敗した情報源があれば名前を控える
 6. §5-B をユーザーに案内し、完了を待つ
 7. §7 の受け入れ試験を実行する
@@ -248,7 +248,7 @@ git add ichiji/ && git commit -m "ichiji: 一次情報を更新（Antigravity）
 
 | # | 確認内容 | 合格条件 |
 |---|---|---|
-| 1 | `python -m unittest discover -s ichiji -p "test_*.py"` | 全件合格（2026-12-16 時点で29件） |
+| 1 | `python -m unittest discover -s ichiji -p "test_*.py"` | 全件合格（2026-12-17 時点で30件） |
 | 2 | `python ichiji/collect.py --force --dry-run` | 情報源の成功が18件中16件以上。失敗した情報源の名前を報告 |
 | 2b | `python ichiji/collect.py --validate` | 「問題なし（RSS 14 / HTML 4 / ブラウザ 0 / …）」 |
 | 2c | HTML 型の取得 | #2 の結果で 経済産業省・e-Stat 新着統計・食品安全委員会・公正取引委員会 がそれぞれ min_items 件以上。0件の情報源は名前を報告（ブラウザ補完の対象になる） |

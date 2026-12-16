@@ -531,6 +531,30 @@ class CollectorTest(unittest.TestCase):
         self.assertEqual(collect.run(self.args(apply_review=str(decisions)), now=NOW), 0)
         self.assertNotIn("令和8年度物流パートナーシップ優良事業者を募集します", self.load("policy"))
 
+    def test_review_move_updates_category(self):
+        import io
+        from contextlib import redirect_stdout
+        collect.run(self.args(), fetch=self.fetch, now=NOW)
+        buf = io.StringIO()
+        with redirect_stdout(buf):
+            collect.run(self.args(review=True), now=NOW)
+        row = json.loads(buf.getvalue())[0]
+        target = "stats" if row["category"] != "stats" else "policy"
+        decisions = self.tmp / "review.json"
+        decisions.write_text(json.dumps([{"id": row["id"], "category": target, "important": False}]), encoding="utf-8")
+        self.assertEqual(collect.run(self.args(apply_review=str(decisions)), now=NOW), 0)
+        path = collect.DATA_DIR / f"{target}.json"
+        data = json.loads(path.read_text(encoding="utf-8"))
+        moved = [it for it in data["items"] if it["id"] == row["id"]]
+        self.assertEqual(len(moved), 1)
+        self.assertEqual(moved[0]["category"], target)
+        # 以前の版で食い違ったまま保存された記事も、読み込み時にファイルの分類へ直る
+        moved[0]["category"] = row["category"]
+        path.write_text(json.dumps(data, ensure_ascii=False), encoding="utf-8")
+        cfg = json.loads(collect.CONFIG_PATH.read_text(encoding="utf-8"))
+        store = collect.load_store(cfg)
+        self.assertTrue(all(it["category"] == target for it in store[target]))
+
 
 if __name__ == "__main__":
     unittest.main()
