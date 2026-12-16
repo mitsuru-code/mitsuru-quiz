@@ -1,26 +1,19 @@
 {
-  "fetched_at": "2026-12-16T18:21:51+09:00",
+  "fetched_at": "2026-12-16T19:10:27+09:00",
   "sources": {
-    "stat": {
-      "name": "総務省統計局",
+    "caa": {
+      "name": "消費者庁",
       "ok": true,
-      "fetched": 3,
+      "fetched": 20,
       "new": 0,
       "skipped": 0
     },
-    "fsc": {
-      "name": "食品安全委員会",
+    "tdnet": {
+      "name": "TDnet適時開示",
       "ok": true,
-      "fetched": 2,
+      "fetched": 399,
       "new": 0,
-      "skipped": 0
-    },
-    "jftc": {
-      "name": "公正取引委員会",
-      "ok": true,
-      "fetched": 3,
-      "new": 0,
-      "skipped": 0
+      "skipped": 107
     }
   },
   "new_counts": {
