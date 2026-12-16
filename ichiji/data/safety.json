@@ -1,7 +1,7 @@
 {
   "category": "safety",
   "label": "安全・リスク・行政処分",
-  "updated_at": "2026-12-16T12:15:10+09:00",
+  "updated_at": "2026-12-16T18:11:02+09:00",
   "items": [
     {
       "id": "fsc-b49a5ade9a249a4f",
@@ -49,6 +49,23 @@
       "collected_at": "2026-12-15T09:23:08+09:00"
     },
     {
+      "id": "caa-dbe66c0197fb443b",
+      "title": "電話勧誘販売業者【 株式会社WinGrow及び株式会社ConnectEarth 】に対する行政処分について",
+      "link": "https://www.caa.go.jp/notice/entry/048305/",
+      "published": "2026-12-16T15:30:00+09:00",
+      "summary": "電話勧誘販売業者【 株式会社WinGrow及び株式会社ConnectEarth 】に対する行政処分について",
+      "source": "消費者庁",
+      "source_kind": "政府",
+      "category": "safety",
+      "matched_keywords": [
+        "行政処分"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-16T18:11:02+09:00"
+    },
+    {
       "id": "caa-e39920693ee29fd5",
       "title": "特定任期付職員(取引対策課取引デジタルプラットフォーム消費者保護室課長補佐)の募集について",
       "link": "https://www.caa.go.jp/notice/entry/048531/",
@@ -77,6 +94,36 @@
       "important_reasons": [],
       "decided_by": "fallback",
       "collected_at": "2026-12-14T05:19:11+09:00"
+    },
+    {
+      "id": "jftc-bfb8e7240a805507",
+      "title": "三菱重工業株式会社に対する勧告について",
+      "link": "https://www.jftc.go.jp/houdou/pressrelease/2026/dec/261216_mhi.html",
+      "published": "2026-12-16T00:00:00+09:00",
+      "summary": "",
+      "source": "公正取引委員会",
+      "source_kind": "政府",
+      "category": "safety",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-16T18:11:02+09:00"
+    },
+    {
+      "id": "jftc-0ee61611bd6e52cf",
+      "title": "第234回 独占禁止懇話会の議事概要の公表について",
+      "link": "https://www.jftc.go.jp/houdou/pressrelease/2026/dec/261216_234dokkinkon.sample.html",
+      "published": "2026-12-16T00:00:00+09:00",
+      "summary": "",
+      "source": "公正取引委員会",
+      "source_kind": "政府",
+      "category": "safety",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-16T18:11:02+09:00"
     },
     {
       "id": "caa-cc6c1cade32ea50b",

@@ -1,8 +1,40 @@
 {
   "category": "stats",
   "label": "統計・経済指標",
-  "updated_at": "2026-12-16T12:15:10+09:00",
+  "updated_at": "2026-12-16T18:11:02+09:00",
   "items": [
+    {
+      "id": "prtimes-877cea1b2d64d429",
+      "title": "約9割が今年のクリスマスや年末年始で「おうちディナー」を選択。一方、約8割が準備・後片付けに負担を感じ、「キッチンにつきっきりで全員で楽しめない」思いも＜秋冬に向けた家庭での調理事情調査＞",
+      "link": "https://prtimes.jp/main/html/rd/p/000001274.000024101.html",
+      "published": "2026-12-16T15:40:36+09:00",
+      "summary": "[パナソニック株式会社] パナソニック株式会社は、日常的に調理習慣があり、子どもを持つ800人の親を対象に、秋冬に向けた家庭での調理事情調査を実施しました。 12月は年間でも特に支出が増えやすい時期です。物価高の影響も重なる中...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "stats",
+      "matched_keywords": [
+        "物価"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-16T18:11:02+09:00"
+    },
+    {
+      "id": "boj-408d1f076d01219c",
+      "title": "中学生・高校生等を対象とするコンクールの日本銀行総裁賞が決まりました",
+      "link": "http://www.boj.or.jp/about/release_2026/rel261216a.htm",
+      "published": "2026-12-16T14:05:00+09:00",
+      "summary": "",
+      "source": "日本銀行",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-16T18:11:02+09:00"
+    },
     {
       "id": "boj-6d8d69282fc341fd",
       "title": "本店見学案内担当者の募集について",
@@ -101,6 +133,136 @@
       "important_reasons": [],
       "decided_by": "rule",
       "collected_at": "2026-12-16T12:15:10+09:00"
+    },
+    {
+      "id": "estat-9ae88e327da22079",
+      "title": "学校基本調査",
+      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00400001",
+      "published": "2026-12-16T00:00:00+09:00",
+      "summary": "",
+      "source": "e-Stat 新着統計",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-16T18:11:02+09:00"
+    },
+    {
+      "id": "estat-ed9feb46de1fde5b",
+      "title": "児童生徒の問題行動・不登校等生徒指導上の諸課題に関する調査",
+      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00400304",
+      "published": "2026-12-16T00:00:00+09:00",
+      "summary": "",
+      "source": "e-Stat 新着統計",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-16T18:11:02+09:00"
+    },
+    {
+      "id": "estat-f77ce32a301d2501",
+      "title": "労災保険事業月報",
+      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00450581",
+      "published": "2026-12-16T00:00:00+09:00",
+      "summary": "",
+      "source": "e-Stat 新着統計",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "月報"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-16T18:11:02+09:00"
+    },
+    {
+      "id": "estat-6c30c9183789f3c7",
+      "title": "農業経営統計調査",
+      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00500201",
+      "published": "2026-12-16T00:00:00+09:00",
+      "summary": "",
+      "source": "e-Stat 新着統計",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "統計"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-16T18:11:02+09:00"
+    },
+    {
+      "id": "estat-7b1a3e53e750fd78",
+      "title": "新着 警察庁",
+      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00130001",
+      "published": "2026-12-16T00:00:00+09:00",
+      "summary": "",
+      "source": "e-Stat 新着統計",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-16T18:11:02+09:00"
+    },
+    {
+      "id": "estat-098fdc9b40c8f916",
+      "title": "道路の交通に関する統計",
+      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00130002",
+      "published": "2026-12-16T00:00:00+09:00",
+      "summary": "",
+      "source": "e-Stat 新着統計",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "統計"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-16T18:11:02+09:00"
+    },
+    {
+      "id": "estat-c8fb5c71b5007802",
+      "title": "水害統計調査",
+      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00600590",
+      "published": "2026-12-16T00:00:00+09:00",
+      "summary": "",
+      "source": "e-Stat 新着統計",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "統計"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-16T18:11:02+09:00"
+    },
+    {
+      "id": "estat-3adb50935ebb9615",
+      "title": "第3次産業活動指数",
+      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00550360",
+      "published": "2026-12-16T00:00:00+09:00",
+      "summary": "",
+      "source": "e-Stat 新着統計",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "指数"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-16T18:11:02+09:00"
     },
     {
       "id": "fsa-cf49ffb567182dbd",
