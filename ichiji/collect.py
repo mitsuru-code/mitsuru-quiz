@@ -752,7 +752,8 @@ def run(args, fetch=http_get, now=None):
         return 1
     now = now or datetime.now(JST)
     state = load_json(STATE_PATH, {"last_fetch": {}})
-    store = load_store(cfg)
+    renormed = set()
+    store = load_store(cfg, renormed)
 
     if getattr(args, "review", False):
         return print_review(store, now)
@@ -866,7 +867,7 @@ def run(args, fetch=http_get, now=None):
         print("[error] 取得した情報源がすべて失敗。保存しない", file=sys.stderr)
         return 1 if len(status) >= 2 else 0
 
-    changed = {k for k, v in run_new.items() if v} | tidied | {k for k in store if len(store[k]) != before[k]}
+    changed = {k for k, v in run_new.items() if v} | tidied | renormed | {k for k in store if len(store[k]) != before[k]}
     save_store(store, cfg, now, changed=changed)
     write_json(STATE_PATH, state)
     new_items.sort(key=sort_key, reverse=True)
@@ -908,13 +909,17 @@ def copy_to_drive(store, cfg, target=None):
         print(f"[warn] Google ドライブへの写しの保存に失敗: {e}", file=sys.stderr)
 
 
-def load_store(cfg):
-    """保存済みの記事を分類ごとに読む。記事の category はファイルの分類に合わせる（見直しで移した記事の食い違いを直す）。"""
+def load_store(cfg, fixed=None):
+    """保存済みの記事を分類ごとに読む。記事の category はファイルの分類に合わせる（見直しで移した記事の食い違いを直す）。
+    fixed に集合を渡すと、食い違いを直した分類を入れる（新着が無くても保存し直すため）。"""
     store = {}
     for k in cfg["categories"]:
         items = load_json(DATA_DIR / f"{k}.json", {}).get("items", [])
         for it in items:
-            it["category"] = k
+            if it.get("category") != k:
+                it["category"] = k
+                if fixed is not None:
+                    fixed.add(k)
         store[k] = items
     return store
 
