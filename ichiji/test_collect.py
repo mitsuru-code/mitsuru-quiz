@@ -552,8 +552,14 @@ class CollectorTest(unittest.TestCase):
         moved[0]["category"] = row["category"]
         path.write_text(json.dumps(data, ensure_ascii=False), encoding="utf-8")
         cfg = json.loads(collect.CONFIG_PATH.read_text(encoding="utf-8"))
-        store = collect.load_store(cfg)
+        fixed = set()
+        store = collect.load_store(cfg, fixed)
         self.assertTrue(all(it["category"] == target for it in store[target]))
+        self.assertEqual(fixed, {target})
+        # 新着が無い回でも、直した分類はファイルに保存し直される
+        collect.run(self.args(), fetch=self.fetch, now=NOW)
+        saved = json.loads(path.read_text(encoding="utf-8"))["items"]
+        self.assertTrue(all(it["category"] == target for it in saved))
 
 
 if __name__ == "__main__":
