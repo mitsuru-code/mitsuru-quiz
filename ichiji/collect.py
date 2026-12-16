@@ -336,10 +336,16 @@ def _pub_date(text, now):
     return d, dtext
 
 
+def fill_url(u, now):
+    """URL の {year}/{prev_year}（今年・前年）、{mm}（今月 2 桁）、{ymd}/{prev_ymd}（今日・前日、日本時間 YYYYMMDD）を置き換える"""
+    prev = now - timedelta(days=1)
+    return (u.replace("{year}", str(now.year)).replace("{prev_year}", str(now.year - 1)).replace("{mm}", f"{now.month:02d}")
+             .replace("{ymd}", now.strftime("%Y%m%d")).replace("{prev_ymd}", prev.strftime("%Y%m%d")))
+
+
 def html_source_urls(src, now):
-    """url と alt_urls（予備）を順に。{year} は今年、{prev_year} は前年に置き換える"""
-    urls = [src["url"]] + list(src.get("alt_urls", []))
-    return [u.replace("{year}", str(now.year)).replace("{prev_year}", str(now.year - 1)) for u in urls]
+    """url と alt_urls（予備）を順に。{year} などは fill_url で置き換える"""
+    return [fill_url(u, now) for u in [src["url"]] + list(src.get("alt_urls", []))]
 
 
 def fetch_html_source(src, fetch, now):
@@ -370,17 +376,39 @@ def fetch_html_source(src, fetch, now):
     raise ValueError(f"日付付きのリンクが{need}件に届かない（{' / '.join(tried)}）。Antigravity のブラウザ収集で補う")
 
 
-def fetch_feed_source(src, fetch):
-    """RSS 型の情報源を読む。読めなかったときは元のフィードを debug/<key>.xml に残す（直ったら消える）。"""
-    raw = fetch(src["url"])
-    try:
-        entries = parse_feed(raw)
-    except Exception as e:
-        DEBUG_DIR.mkdir(exist_ok=True)
-        (DEBUG_DIR / f"{src['key']}.xml").write_bytes(raw[:2_000_000] if isinstance(raw, bytes) else raw.encode("utf-8"))
-        raise ValueError(f"フィードを読めない（{e}）。元のフィードを ichiji/debug/{src['key']}.xml に保存") from e
+def fetch_feed_source(src, fetch, now=None):
+    """RSS 型の情報源を読む。url に加えて extra_urls（日付指定の一覧など）も読み、リンクの重複を除いて合わせる。
+    1つも読めなかったときは最後に受け取ったフィードを debug/<key>.xml に残す（直ったら消える）。"""
+    now = now or datetime.now(JST)
+    urls = [fill_url(u, now) for u in [src["url"]] + list(src.get("extra_urls", []))]
+    out, seen, errors, bad_raw = [], set(), [], None
+    for url in urls:
+        try:
+            raw = fetch(url)
+        except Exception as e:
+            errors.append(f"{url} → {str(e)[:80]}")
+            continue
+        try:
+            entries = parse_feed(raw)
+        except Exception as e:
+            errors.append(f"{url} → 読めない（{str(e)[:80]}）")
+            bad_raw = raw
+            continue
+        for e in entries:
+            if e["link"] not in seen:
+                seen.add(e["link"])
+                out.append(e)
+    if not out and errors:
+        if bad_raw is not None:
+            DEBUG_DIR.mkdir(exist_ok=True)
+            (DEBUG_DIR / f"{src['key']}.xml").write_bytes(bad_raw[:2_000_000] if isinstance(bad_raw, bytes) else bad_raw.encode("utf-8"))
+            raise ValueError(f"フィードを読めない（{' / '.join(errors)}）。元のフィードを ichiji/debug/{src['key']}.xml に保存")
+        raise ValueError(" / ".join(errors))
+    if errors:
+        print(f"[warn] {src['name']}: 一部の URL を読めない（{' / '.join(errors)}）", file=sys.stderr)
     (DEBUG_DIR / f"{src['key']}.xml").unlink(missing_ok=True)
-    return entries
+    out.sort(key=lambda e: e["published"] or "", reverse=True)
+    return out
 
 
 TITLE_JUNK_RE = re.compile(r"^[\s　]*(?:[（(][\s　]*[）)]|付け|付)[\s　]*")
@@ -753,7 +781,7 @@ def run(args, fetch=http_get, now=None):
                 if src.get("type") == "html":
                     entries = fetch_html_source(src, fetch, now)
                 else:
-                    entries = fetch_feed_source(src, fetch)
+                    entries = fetch_feed_source(src, fetch, now)
                 batches.append((src, entries))
             except Exception as e:  # 1つの情報源の失敗で全体を止めない
                 status[src["key"]] = {"name": src["name"], "ok": False, "error": str(e)[:200]}
