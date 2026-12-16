@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-16T19:10:27+09:00",
+  "fetched_at": "2026-12-16T20:09:32+09:00",
   "sources": {
     "caa": {
       "name": "消費者庁",
@@ -14,6 +14,20 @@
       "fetched": 399,
       "new": 0,
       "skipped": 107
+    },
+    "fsc": {
+      "name": "食品安全委員会",
+      "ok": true,
+      "fetched": 15,
+      "new": 0,
+      "skipped": 0
+    },
+    "jftc": {
+      "name": "公正取引委員会",
+      "ok": true,
+      "fetched": 40,
+      "new": 0,
+      "skipped": 3
     }
   },
   "new_counts": {
