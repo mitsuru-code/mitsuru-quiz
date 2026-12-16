@@ -752,7 +752,7 @@ def run(args, fetch=http_get, now=None):
         return 1
     now = now or datetime.now(JST)
     state = load_json(STATE_PATH, {"last_fetch": {}})
-    store = {k: load_json(DATA_DIR / f"{k}.json", {}).get("items", []) for k in cfg["categories"]}
+    store = load_store(cfg)
 
     if getattr(args, "review", False):
         return print_review(store, now)
@@ -908,6 +908,17 @@ def copy_to_drive(store, cfg, target=None):
         print(f"[warn] Google ドライブへの写しの保存に失敗: {e}", file=sys.stderr)
 
 
+def load_store(cfg):
+    """保存済みの記事を分類ごとに読む。記事の category はファイルの分類に合わせる（見直しで移した記事の食い違いを直す）。"""
+    store = {}
+    for k in cfg["categories"]:
+        items = load_json(DATA_DIR / f"{k}.json", {}).get("items", [])
+        for it in items:
+            it["category"] = k
+        store[k] = items
+    return store
+
+
 def save_store(store, cfg, now, changed):
     DATA_DIR.mkdir(exist_ok=True)
     for k, cat in cfg["categories"].items():
@@ -959,6 +970,7 @@ def apply_review(path, store, cfg, now, dry_run=False):
             it["important_reasons"] = ["エージェント判定"]
             marked += 1
         it["decided_by"] = "agent"
+        it["category"] = cat
         store[cat].append(it)
         changed.add(cat)
         moved += old != cat
@@ -1034,7 +1046,7 @@ def main(argv=None):
     args = p.parse_args(argv)
     if args.export:
         cfg = load_json(CONFIG_PATH, None)
-        store = {k: load_json(DATA_DIR / f"{k}.json", {}).get("items", []) for k in cfg["categories"]}
+        store = load_store(cfg)
         copy_to_drive(store, cfg, args.export)
         n = sum(len(v) for v in store.values())
         print(f"書き出し: {args.export}（記事 {n} 件、ダイジェスト {'あり' if DIGEST_PATH.exists() else 'なし'}）")
