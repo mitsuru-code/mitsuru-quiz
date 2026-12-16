@@ -1,7 +1,7 @@
 {
   "category": "stats",
   "label": "統計・経済指標",
-  "updated_at": "2026-12-16T18:21:51+09:00",
+  "updated_at": "2026-12-17T04:26:46+09:00",
   "items": [
     {
       "id": "prtimes-877cea1b2d64d429",
@@ -34,6 +34,23 @@
       "important_reasons": [],
       "decided_by": "fallback",
       "collected_at": "2026-12-16T18:11:02+09:00"
+    },
+    {
+      "id": "tdnet-6e05f4d629985f44",
+      "title": "Ｅ－ＳＳＧＡ－ＳＩＮ:アジア国債・公債ＥＴＦ（正式名称：ＡＢＦ汎アジア債券インデックス・ファンド）に関する日々の開示事項",
+      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261216597620.pdf=",
+      "published": "2026-12-16T12:35:00+09:00",
+      "summary": "アジア国債・公債ＥＴＦ（正式名称：ＡＢＦ汎アジア債券インデックス・ファンド）に関する日々の開示事項",
+      "source": "TDnet適時開示",
+      "source_kind": "決算・開示",
+      "category": "stats",
+      "matched_keywords": [
+        "国債"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-17T04:26:46+09:00"
     },
     {
       "id": "mof-2779e45e22dc86f8",
@@ -233,6 +250,36 @@
       "important_reasons": [],
       "decided_by": "rule",
       "collected_at": "2026-12-16T18:11:02+09:00"
+    },
+    {
+      "id": "estat-bcd58a9ada5f5445",
+      "title": "障害福祉サービス等従事者処遇状況等調査",
+      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00450346",
+      "published": "2026-12-16T00:00:00+09:00",
+      "summary": "",
+      "source": "e-Stat 新着統計",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-17T04:26:46+09:00"
+    },
+    {
+      "id": "estat-117d93484a2188d6",
+      "title": "障害福祉サービス等経営実態調査",
+      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00450344",
+      "published": "2026-12-16T00:00:00+09:00",
+      "summary": "",
+      "source": "e-Stat 新着統計",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-17T04:26:46+09:00"
     },
     {
       "id": "fsa-cf49ffb567182dbd",
