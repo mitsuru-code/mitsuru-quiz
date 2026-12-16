@@ -1,7 +1,7 @@
 {
   "category": "corporate",
   "label": "企業情報（決算・IR）",
-  "updated_at": "2026-12-16T18:11:02+09:00",
+  "updated_at": "2026-12-16T18:21:51+09:00",
   "items": [
     {
       "id": "prtimes-740ee84c9528f8f4",
@@ -14562,6 +14562,23 @@
       "important_reasons": [],
       "decided_by": "rule",
       "collected_at": "2026-12-09T07:37:27+09:00"
+    },
+    {
+      "id": "jftc-d62fa50cde07bd18",
+      "title": "日本精工株式会社及びＮＴＮ株式会社による共同株式移転に関する報告等の要請（第２次審査の開始）並びに第三者からの意見聴取について",
+      "link": "https://www.jftc.go.jp/houdou/pressrelease/2026/dec/261209_kiketsu_nn.html",
+      "published": "2026-12-09T00:00:00+09:00",
+      "summary": "",
+      "source": "公正取引委員会",
+      "source_kind": "政府",
+      "category": "safety",
+      "matched_keywords": [],
+      "important": true,
+      "important_reasons": [
+        "エージェント判定"
+      ],
+      "decided_by": "agent",
+      "collected_at": "2026-12-12T07:22:34+09:00"
     },
     {
       "id": "prtimes-d0031c370b0504ee",

@@ -1,10 +1,10 @@
 # 一次情報ダイジェスト
 
-最終更新: 2026-12-16 18:11 JST　／　今回の新着 65 件
+最終更新: 2026-12-16 18:21 JST　／　今回の新着 0 件
 
 政府機関・企業の発表元から直接集めた情報です。⭐は重要（法律の成立・施行、業績修正、M&A、リコール等）。
 
-## 政策・法令（新着 25 件／保存 500 件）
+## 政策・法令（新着 0 件／保存 463 件）
 
 **重要**
 
@@ -37,7 +37,7 @@
 - 2026-12-16 [第190回労働政策審議会安全衛生分科会（開催案内）](https://www.mhlw.go.jp/stf/newpage_77884.html)（厚生労働省）
 - 2026-12-16 [第５９回特定石綿被害建設業務労働者等認定審査会 開催案内](https://www.mhlw.go.jp/stf/newpage_77752.html)（厚生労働省）
 
-## 新商品・サービス（新着 11 件／保存 208 件）
+## 新商品・サービス（新着 0 件／保存 208 件）
 
 **重要**
 
@@ -70,7 +70,7 @@
 - ⭐ 2026-12-16 [Unitree G1をどう使えばいいか分からない企業へ、二足歩行ロボットの実機で開発まで進む研修を国内で提供開始](https://prtimes.jp/main/html/rd/p/000000023.000170120.html)（PR TIMES）
 - ⭐ 2026-12-16 [外国人の日本語学習を企業でまとめて支える「JPEdLab Biz」提供開始 12月16日・17日のスタートアップエキスポで体験展示](https://prtimes.jp/main/html/rd/p/000000004.000195799.html)（PR TIMES）
 
-## 企業情報（決算・IR）（新着 16 件／保存 1127 件）
+## 企業情報（決算・IR）（新着 0 件／保存 1128 件）
 
 **重要**
 
@@ -103,7 +103,7 @@
 - 2026-12-16 [プロジェクト管理SaaS「My Redmine」2027 新春アップデート完了！祝日の休業日登録やガントチャートの列幅調整、Mermaid作図、アバター直接登録などに対応](https://prtimes.jp/main/html/rd/p/000000047.000019168.html)（PR TIMES）
 - 2026-12-16 [イグアス、令和８年度 厚生労働大臣表彰「輝くテレワーク賞」特別奨励賞を受賞](https://prtimes.jp/main/html/rd/p/000000067.000035198.html)（PR TIMES）
 
-## 統計・経済指標（新着 10 件／保存 286 件）
+## 統計・経済指標（新着 0 件／保存 274 件）
 
 **重要**
 
@@ -118,9 +118,7 @@
 
 - 2026-12-16 [約9割が今年のクリスマスや年末年始で「おうちディナー」を選択。一方、約8割が準備・後片付けに負担を感じ、「キッチンにつきっきりで全員で楽しめない」思いも＜秋冬に向けた家庭での調理事情調査＞](https://prtimes.jp/main/html/rd/p/000001274.000024101.html)（PR TIMES）
 - 2026-12-16 [中学生・高校生等を対象とするコンクールの日本銀行総裁賞が決まりました](http://www.boj.or.jp/about/release_2026/rel261216a.htm)（日本銀行）
-- 2026-12-16 [本店見学案内担当者の募集について](http://www.boj.or.jp/about/recruit/rec261216a.htm)（日本銀行）
 - 2026-12-16 [財政投融資分科会（令和8年11月17日開催）議事要旨](https://www.mof.go.jp/about_mof/councils/fiscal_system_council/sub-of_filp/proceedings/outline/zaitoa20261117.html)（財務省）
-- 2026-12-16 [企画競争情報](https://www.mof.go.jp/application-contact/procurement/kikaku/index.htm)（財務省）
 - 2026-12-16 [貿易統計(令和8年11月分速報)【税関ホームページ】](https://www.mof.go.jp/outside_link/20261215101304.html)（財務省）
 - 2026-12-16 [QUICK、11月の賃金指標「QPI」を公表](https://prtimes.jp/main/html/rd/p/000000057.000152643.html)（PR TIMES）
 - 2026-12-16 [機械受注統計調査](https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00100401)（e-Stat 新着統計）
@@ -131,21 +129,23 @@
 - 2026-12-16 [新着 警察庁](https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00130001)（e-Stat 新着統計）
 - 2026-12-16 [道路の交通に関する統計](https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00130002)（e-Stat 新着統計）
 - 2026-12-16 [水害統計調査](https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00600590)（e-Stat 新着統計）
+- 2026-12-16 [第3次産業活動指数](https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00550360)（e-Stat 新着統計）
+- 2026-12-15 [国際関係,金融安定理事会による市中協議文書「国債市場におけるノンバンクのレバレッジ取引戦略：金融安定モニタリングのための指標」について公表しました。](https://www.fsa.go.jp/inter/fsf/20261215/20261215.html)（金融庁）
 
-## 安全・リスク・行政処分（新着 3 件／保存 127 件）
+## 安全・リスク・行政処分（新着 0 件／保存 103 件）
 
 **重要**
 
+- ⭐ 2026-12-16 [三菱重工業株式会社に対する勧告について](https://www.jftc.go.jp/houdou/pressrelease/2026/dec/261216_mhi.html)（公正取引委員会）
 - ⭐ 2026-12-15 [消費生活用製品の重大製品事故:リチウム電池内蔵充電器で火災等(12月15日)](https://www.caa.go.jp/notice/entry/048506/)（消費者庁）
 - ⭐ 2026-12-14 [CSF(豚熱)に関する情報(2026年12月14日更新)](https://www.caa.go.jp/notice/entry/048497/)（消費者庁）
 - ⭐ 2026-12-13 [山梨県における豚熱の患畜の確認（国内110例目）及び「農林水産省豚熱・アフリカ豚熱防疫対策本部」の持ち回り開催について](https://www.maff.go.jp/j/press/syouan/douei/261213.html)（農林水産省）
 - ⭐ 2026-12-11 [宮崎県で確認された高病原性鳥インフルエンザ（国内7例目）の遺伝子解析結果並びに患畜及びNA亜型の確定について](https://www.maff.go.jp/j/press/syouan/douei/261211.html)（農林水産省）
 - ⭐ 2026-12-11 [消費生活用製品の重大製品事故:電気シェーバーで火災等(12月11日)](https://www.caa.go.jp/notice/entry/048476/)（消費者庁）
+- ⭐ 2026-12-11 [株式会社東京インテリア家具に対する勧告について](https://www.jftc.go.jp/houdou/pressrelease/2026/dec/261211_tokyointerior.html)（公正取引委員会）
 - ⭐ 2026-12-10 [東邦亜鉛（株）従業員による内部者取引に対する課徴金納付命令の決定について公表しました。](https://www.fsa.go.jp/news/r8/shouken/20261210/20261210-04.html)（金融庁）
 - ⭐ 2026-12-10 [（株）エコミック株式に係る相場操縦に対する課徴金納付命令の決定について公表しました。](https://www.fsa.go.jp/news/r8/shouken/20261210/20261210-02.html)（金融庁）
-- ⭐ 2026-12-09 [「日EU間での高病原性鳥インフルエンザに係る地域主義適用に関する相互認証」の合意について](https://www.maff.go.jp/j/press/syouan/douei/261209_2.html)（農林水産省）
-- ⭐ 2026-12-09 [京都府亀岡市で発生した高病原性鳥インフルエンザ（国内1例目）に係る移動制限の解除について](https://www.maff.go.jp/j/press/syouan/douei/261209_1.html)（農林水産省）
-- ⭐ 2026-12-09 [千葉県旭市で発生した高病原性鳥インフルエンザ（国内2例目）に係る移動制限の解除について](https://www.maff.go.jp/j/press/syouan/douei/261209.html)（農林水産省）
+- ⭐ 2026-12-10 [株式会社湖光に対する勧告について](https://www.jftc.go.jp/houdou/pressrelease/2026/dec/261210_kinki_toriteki.html)（公正取引委員会）
 
 **最新**
 
@@ -153,15 +153,15 @@
 - 2026-12-18 [動物用医薬品専門調査会（第293回）の開催について（非公開）【開催】](https://www.fsc.go.jp/senmon/doubutu/annai/doubutu_annai_293.html)（食品安全委員会）
 - 2026-12-17 [農薬第一専門調査会（第56回）の開催について（非公開）【開催】](https://www.fsc.go.jp/senmon/nouyaku/annai/nouyaku_annai_dai1_senmon_56.html)（食品安全委員会）
 - 2026-12-16 [電話勧誘販売業者【 株式会社WinGrow及び株式会社ConnectEarth 】に対する行政処分について](https://www.caa.go.jp/notice/entry/048305/)（消費者庁）
-- 2026-12-16 [特定任期付職員(取引対策課取引デジタルプラットフォーム消費者保護室課長補佐)の募集について](https://www.caa.go.jp/notice/entry/048531/)（消費者庁）
 - 2026-12-16 [農薬第四専門調査会（第54回）の開催について（非公開）【開催】](https://www.fsc.go.jp/senmon/nouyaku/annai/nouyaku_annai_dai4_senmon_54.html)（食品安全委員会）
-- 2026-12-16 [三菱重工業株式会社に対する勧告について](https://www.jftc.go.jp/houdou/pressrelease/2026/dec/261216_mhi.html)（公正取引委員会）
+- ⭐ 2026-12-16 [三菱重工業株式会社に対する勧告について](https://www.jftc.go.jp/houdou/pressrelease/2026/dec/261216_mhi.html)（公正取引委員会）
 - 2026-12-16 [第234回 独占禁止懇話会の議事概要の公表について](https://www.jftc.go.jp/houdou/pressrelease/2026/dec/261216_234dokkinkon.sample.html)（公正取引委員会）
-- 2026-12-15 [坂本政務官の「消費者庁 昭和100年シンポジウム」～消費生活の100年を振り返り、これからを考える～に出席した様子を掲載しました。](https://www.caa.go.jp/notice/entry/048525/)（消費者庁）
 - ⭐ 2026-12-15 [消費生活用製品の重大製品事故:リチウム電池内蔵充電器で火災等(12月15日)](https://www.caa.go.jp/notice/entry/048506/)（消費者庁）
 - 2026-12-15 [食品安全委員会（第1045回）の開催について【開催】](https://www.fsc.go.jp/iinkai_annai/annai/annai1045.html)（食品安全委員会）
 - 2026-12-15 [即席麺市場における再販売価格拘束行為に対する警告及び確約計画認定に係る事後検証報告書について](https://www.jftc.go.jp/houdou/pressrelease/2026/dec/261215sokusekimen.html)（公正取引委員会）
-- 2026-12-15 [高知市における「一日公正取引委員会」の開催について](https://www.jftc.go.jp/houdou/pressrelease/2026/dec/261215_shikoku_onedaykoutori.html)（公正取引委員会）
 - 2026-12-14 [消費者教育の取組事例(2026年度)を更新しました(大和証券グループ、八戸市)](https://www.caa.go.jp/notice/entry/048462/)（消費者庁）
 - ⭐ 2026-12-14 [CSF(豚熱)に関する情報(2026年12月14日更新)](https://www.caa.go.jp/notice/entry/048497/)（消費者庁）
+- 2026-12-14 [「農林水産省が優先的にリスク管理を行うべき有害微生物のリスト（案）」及び「食品の安全性に関する有害微生物のサーベイランス・モニタリング中期計画（令和９年度～令和13年度）（案）」についての意見・情報の募集について](https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=550004450&Mode=0)（e-Gov パブリックコメント）
+- ⭐ 2026-12-13 [山梨県における豚熱の患畜の確認（国内110例目）及び「農林水産省豚熱・アフリカ豚熱防疫対策本部」の持ち回り開催について](https://www.maff.go.jp/j/press/syouan/douei/261213.html)（農林水産省）
+- 2026-12-12 [家庭の使用済み食用油を回収しています](https://prtimes.jp/main/html/rd/p/000000006.000171637.html)（PR TIMES）
 

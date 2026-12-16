@@ -1,7 +1,7 @@
 {
   "category": "policy",
   "label": "政策・法令",
-  "updated_at": "2026-12-16T18:11:02+09:00",
+  "updated_at": "2026-12-16T18:21:51+09:00",
   "items": [
     {
       "id": "prtimes-6145c75915c3a812",
@@ -284,21 +284,6 @@
       "collected_at": "2026-12-16T12:15:10+09:00"
     },
     {
-      "id": "mhlw-517a87939c77ac56",
-      "title": "第４８回がん検診のあり方に関する検討会（資料）",
-      "link": "https://www.mhlw.go.jp/stf/newpage_78090.html",
-      "published": "2026-12-16T10:00:00+09:00",
-      "summary": "",
-      "source": "厚生労働省",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-16T12:15:10+09:00"
-    },
-    {
       "id": "caa-b9edc5ff2b2d679c",
       "title": "「公益通報者保護法別表第八号の法律を定める政令の一部を改正する政令(案)」に関する御意見募集の結果を公表しました",
       "link": "https://www.caa.go.jp/notice/entry/048486/",
@@ -316,6 +301,21 @@
       "important": false,
       "important_reasons": [],
       "decided_by": "rule",
+      "collected_at": "2026-12-16T12:15:10+09:00"
+    },
+    {
+      "id": "mhlw-517a87939c77ac56",
+      "title": "第４８回がん検診のあり方に関する検討会（資料）",
+      "link": "https://www.mhlw.go.jp/stf/newpage_78090.html",
+      "published": "2026-12-16T10:00:00+09:00",
+      "summary": "",
+      "source": "厚生労働省",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "agent",
       "collected_at": "2026-12-16T12:15:10+09:00"
     },
     {
@@ -519,21 +519,6 @@
       "collected_at": "2026-12-16T12:15:10+09:00"
     },
     {
-      "id": "kantei-70105c46f421e73d",
-      "title": "中西内閣官房副長官は令和８年度産業標準化事業の表彰式を行いました",
-      "link": "https://www.kantei.go.jp/jp/pages/15fukuchoukan_hyoushousiki.html",
-      "published": "2026-12-16T01:30:00+09:00",
-      "summary": "",
-      "source": "首相官邸",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-16T04:50:44+09:00"
-    },
-    {
       "id": "egov_pcm-01cf450bb36d46e7",
       "title": "産業競争力強化法施行規則の一部を改正する命令（案）等に対する意見公募について",
       "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=640230106&Mode=0",
@@ -620,36 +605,6 @@
       "collected_at": "2026-12-16T04:50:44+09:00"
     },
     {
-      "id": "mhlw-3f0d5663520bc49b",
-      "title": "令和８年度キャリア教育推進連携シンポジウムを1月26日に開催します",
-      "link": "https://www.mhlw.go.jp/stf/newpage_77944.html",
-      "published": "2026-12-15T17:00:00+09:00",
-      "summary": "",
-      "source": "厚生労働省",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-16T04:50:44+09:00"
-    },
-    {
-      "id": "fsa-66bb7e051eee36e0",
-      "title": "「令和８年度金融庁政策評価実施計画」の策定について公表しました。",
-      "link": "https://www.fsa.go.jp/news/r8/20261215/20261215.html",
-      "published": "2026-12-15T17:00:00+09:00",
-      "summary": "",
-      "source": "金融庁",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-16T04:50:44+09:00"
-    },
-    {
       "id": "fsa-e726cf9092060b39",
       "title": "金融審議会「成長企業への資金供給の在り方等に関するワーキング・グループ」報告について公表しました。",
       "link": "https://www.fsa.go.jp/singi/singi_kinyu/tosin/20261215.html",
@@ -685,6 +640,21 @@
       "collected_at": "2026-12-16T04:50:44+09:00"
     },
     {
+      "id": "fsa-66bb7e051eee36e0",
+      "title": "「令和８年度金融庁政策評価実施計画」の策定について公表しました。",
+      "link": "https://www.fsa.go.jp/news/r8/20261215/20261215.html",
+      "published": "2026-12-15T17:00:00+09:00",
+      "summary": "",
+      "source": "金融庁",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "agent",
+      "collected_at": "2026-12-16T04:50:44+09:00"
+    },
+    {
       "id": "fsa-4881c4f5ca06688b",
       "title": "国際関係,バーゼル銀行監督委員会による市中協議文書「『健全な流動性リスク管理及びその監督のための諸原則』の的を絞った改訂」について公表しました。",
       "link": "https://www.fsa.go.jp/inter/bis/20261215/20261215.html",
@@ -696,7 +666,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-16T04:50:44+09:00"
     },
     {
@@ -853,51 +823,6 @@
       "collected_at": "2026-12-16T04:50:44+09:00"
     },
     {
-      "id": "digital-7ea20524622145c2",
-      "title": "【詳細案内】アドレス・ベース・レジストリシステム更改に伴う町字データのCSVフォーマット変更について掲載しました",
-      "link": "https://www.digital.go.jp/policies/base_registry_address/csv-format-change",
-      "published": "2026-12-15T15:00:00+09:00",
-      "summary": "",
-      "source": "デジタル庁",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-16T04:50:44+09:00"
-    },
-    {
-      "id": "digital-e3c7c5cbb9c1e606",
-      "title": "第4回 日EUデジタルパートナーシップ閣僚級会合の結果",
-      "link": "https://www.digital.go.jp/news/d37c295a-17eb-4ca9-87dd-6f0ee87146ae",
-      "published": "2026-12-15T15:00:00+09:00",
-      "summary": "",
-      "source": "デジタル庁",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-16T04:50:44+09:00"
-    },
-    {
-      "id": "digital-1166f832bab4f7a6",
-      "title": "三角デジタル監が2026年OECD閣僚理事会に出席しました",
-      "link": "https://www.digital.go.jp/news/1261eec6-7ea5-4e5f-8935-b867a49d3d52",
-      "published": "2026-12-15T15:00:00+09:00",
-      "summary": "",
-      "source": "デジタル庁",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-16T04:50:44+09:00"
-    },
-    {
       "id": "caa-f2156be3819bd8c8",
       "title": "機能性表示食品制度届出データベース届出情報の更新 (12月15日)",
       "link": "https://www.caa.go.jp/notice/entry/048502/",
@@ -912,6 +837,51 @@
       "important": false,
       "important_reasons": [],
       "decided_by": "rule",
+      "collected_at": "2026-12-16T04:50:44+09:00"
+    },
+    {
+      "id": "digital-7ea20524622145c2",
+      "title": "【詳細案内】アドレス・ベース・レジストリシステム更改に伴う町字データのCSVフォーマット変更について掲載しました",
+      "link": "https://www.digital.go.jp/policies/base_registry_address/csv-format-change",
+      "published": "2026-12-15T15:00:00+09:00",
+      "summary": "",
+      "source": "デジタル庁",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "agent",
+      "collected_at": "2026-12-16T04:50:44+09:00"
+    },
+    {
+      "id": "digital-e3c7c5cbb9c1e606",
+      "title": "第4回 日EUデジタルパートナーシップ閣僚級会合の結果",
+      "link": "https://www.digital.go.jp/news/d37c295a-17eb-4ca9-87dd-6f0ee87146ae",
+      "published": "2026-12-15T15:00:00+09:00",
+      "summary": "",
+      "source": "デジタル庁",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "agent",
+      "collected_at": "2026-12-16T04:50:44+09:00"
+    },
+    {
+      "id": "digital-1166f832bab4f7a6",
+      "title": "三角デジタル監が2026年OECD閣僚理事会に出席しました",
+      "link": "https://www.digital.go.jp/news/1261eec6-7ea5-4e5f-8935-b867a49d3d52",
+      "published": "2026-12-15T15:00:00+09:00",
+      "summary": "",
+      "source": "デジタル庁",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "agent",
       "collected_at": "2026-12-16T04:50:44+09:00"
     },
     {
@@ -977,52 +947,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-16T04:50:44+09:00"
-    },
-    {
-      "id": "maff-3203083730c4688d",
-      "title": "「第4回高校生とつながる！つなげる！ ジーニアス農業遺産ふーどコンテスト」の表彰式を開催します",
-      "link": "https://www.maff.go.jp/j/press/nousin/kantai/261215.html",
-      "published": "2026-12-15T14:00:00+09:00",
-      "summary": "",
-      "source": "農林水産省",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-16T04:50:44+09:00"
-    },
-    {
-      "id": "mhlw-3de28601fdb4aadf",
-      "title": "「医療用医薬品の流通改善に関する懇談会」第43回会合の開催について",
-      "link": "https://www.mhlw.go.jp/stf/newpage_78077.html",
-      "published": "2026-12-15T12:00:00+09:00",
-      "summary": "",
-      "source": "厚生労働省",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-16T04:50:44+09:00"
-    },
-    {
-      "id": "mhlw-322db02338c83f69",
-      "title": "医療用医薬品の流通の改善に関する懇談会",
-      "link": "https://www.mhlw.go.jp/stf/shingi/other-isei_127251.html",
-      "published": "2026-12-15T12:00:00+09:00",
-      "summary": "",
-      "source": "厚生労働省",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-16T04:50:44+09:00"
     },
     {
@@ -1044,6 +969,36 @@
       "collected_at": "2026-12-16T04:50:44+09:00"
     },
     {
+      "id": "mhlw-3de28601fdb4aadf",
+      "title": "「医療用医薬品の流通改善に関する懇談会」第43回会合の開催について",
+      "link": "https://www.mhlw.go.jp/stf/newpage_78077.html",
+      "published": "2026-12-15T12:00:00+09:00",
+      "summary": "",
+      "source": "厚生労働省",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "agent",
+      "collected_at": "2026-12-16T04:50:44+09:00"
+    },
+    {
+      "id": "mhlw-322db02338c83f69",
+      "title": "医療用医薬品の流通の改善に関する懇談会",
+      "link": "https://www.mhlw.go.jp/stf/shingi/other-isei_127251.html",
+      "published": "2026-12-15T12:00:00+09:00",
+      "summary": "",
+      "source": "厚生労働省",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "agent",
+      "collected_at": "2026-12-16T04:50:44+09:00"
+    },
+    {
       "id": "mhlw-a3430ba605ab2508",
       "title": "令和７年度債権に係る情報開示",
       "link": "https://www.mhlw.go.jp/wp/yosan/kessan/kaiji/r07.html",
@@ -1055,7 +1010,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-16T04:50:44+09:00"
     },
     {
@@ -1070,7 +1025,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-16T04:50:44+09:00"
     },
     {
@@ -1085,7 +1040,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-16T04:50:44+09:00"
     },
     {
@@ -1100,7 +1055,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-16T04:50:44+09:00"
     },
     {
@@ -1115,7 +1070,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-16T04:50:44+09:00"
     },
     {
@@ -1130,7 +1085,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-16T04:50:44+09:00"
     },
     {
@@ -1145,7 +1100,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-16T04:50:44+09:00"
     },
     {
@@ -1232,21 +1187,6 @@
       "important": false,
       "important_reasons": [],
       "decided_by": "rule",
-      "collected_at": "2026-12-16T04:50:44+09:00"
-    },
-    {
-      "id": "soumu-7b619c5dc3e1b118",
-      "title": "アジア・太平洋電気通信共同体（APT）事務局次長選挙の結果",
-      "link": "https://www.soumu.go.jp/menu_news/s-news/01tsushin06_02000367.html",
-      "published": "2026-12-15T05:00:00+09:00",
-      "summary": "アジア・太平洋電気通信共同体（APT）事務局次長選挙の結果",
-      "source": "総務省",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
       "collected_at": "2026-12-16T04:50:44+09:00"
     },
     {
@@ -1390,21 +1330,6 @@
       "collected_at": "2026-12-16T04:50:44+09:00"
     },
     {
-      "id": "soumu-b8e56d1e2c0ee5e0",
-      "title": "没入型技術の利活用促進に向けたマルチステークホルダー連携会合（第5回）開催案内",
-      "link": "https://www.soumu.go.jp/main_sosiki/kenkyu/immersive_technology/05_kaisai.html",
-      "published": "2026-12-15T05:00:00+09:00",
-      "summary": "没入型技術の利活用促進に向けたマルチステークホルダー連携会合（第5回）開催案内",
-      "source": "総務省",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-16T04:50:44+09:00"
-    },
-    {
       "id": "soumu-475a42374630deb7",
       "title": "情報通信審議会 情報通信技術分科会 IPネットワーク設備委員会（第97回）開催案内",
       "link": "https://www.soumu.go.jp/main_sosiki/joho_tsusin/policyreports/joho_tsusin/kaisai/02kiban05_04000807.html",
@@ -1456,6 +1381,36 @@
       "collected_at": "2026-12-16T04:50:44+09:00"
     },
     {
+      "id": "soumu-7b619c5dc3e1b118",
+      "title": "アジア・太平洋電気通信共同体（APT）事務局次長選挙の結果",
+      "link": "https://www.soumu.go.jp/menu_news/s-news/01tsushin06_02000367.html",
+      "published": "2026-12-15T05:00:00+09:00",
+      "summary": "アジア・太平洋電気通信共同体（APT）事務局次長選挙の結果",
+      "source": "総務省",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "agent",
+      "collected_at": "2026-12-16T04:50:44+09:00"
+    },
+    {
+      "id": "soumu-b8e56d1e2c0ee5e0",
+      "title": "没入型技術の利活用促進に向けたマルチステークホルダー連携会合（第5回）開催案内",
+      "link": "https://www.soumu.go.jp/main_sosiki/kenkyu/immersive_technology/05_kaisai.html",
+      "published": "2026-12-15T05:00:00+09:00",
+      "summary": "没入型技術の利活用促進に向けたマルチステークホルダー連携会合（第5回）開催案内",
+      "source": "総務省",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "agent",
+      "collected_at": "2026-12-16T04:50:44+09:00"
+    },
+    {
       "id": "soumu-cfe1659e4a0c99d9",
       "title": "巧妙化・複雑化するサイバー攻撃への対策の在り方に関する検討会（第6回）",
       "link": "https://www.soumu.go.jp/main_sosiki/kenkyu/komyoka_fukuzatsukasuru/02cyber01_04000001_00361.html",
@@ -1467,7 +1422,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-16T04:50:44+09:00"
     },
     {
@@ -1482,7 +1437,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-16T04:50:44+09:00"
     },
     {
@@ -1497,7 +1452,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-16T04:50:44+09:00"
     },
     {
@@ -1691,66 +1646,6 @@
       "collected_at": "2026-12-16T12:15:10+09:00"
     },
     {
-      "id": "meti-c3d66d25fb5df830",
-      "title": "令和8年度産業標準化事業表彰 内閣総理大臣表彰・経済産業大臣表彰 表彰式を行いました",
-      "link": "https://www.meti.go.jp/press/2026/12/20261215008.html",
-      "published": "2026-12-15T00:00:00+09:00",
-      "summary": "",
-      "source": "経済産業省",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-16T12:15:10+09:00"
-    },
-    {
-      "id": "meti-172e0c6e2c7b9295",
-      "title": "赤澤経済産業大臣がジョージアのパプアシヴィリ議会議長と会談を行いました",
-      "link": "https://www.meti.go.jp/press/2026/12/20261215004.html",
-      "published": "2026-12-15T00:00:00+09:00",
-      "summary": "",
-      "source": "経済産業省",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-16T12:15:10+09:00"
-    },
-    {
-      "id": "meti-29bef81b1b33612c",
-      "title": "赤澤経済産業大臣がフリース=マスン駐日デンマーク王国大使と会談を行いました",
-      "link": "https://www.meti.go.jp/press/2026/12/20261215005.html",
-      "published": "2026-12-15T00:00:00+09:00",
-      "summary": "",
-      "source": "経済産業省",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-16T12:15:10+09:00"
-    },
-    {
-      "id": "meti-bae9f9f5f3297997",
-      "title": "髙木経済産業副大臣が在日米国商工会議所（ACCJ）から表敬を受けました",
-      "link": "https://www.meti.go.jp/press/2026/12/20261215007.html",
-      "published": "2026-12-15T00:00:00+09:00",
-      "summary": "",
-      "source": "経済産業省",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-16T12:15:10+09:00"
-    },
-    {
       "id": "meti-a21f3d755c0957c5",
       "title": "外国為替令及び輸出貿易管理令の一部を改正する政令が閣議決定されました",
       "link": "https://www.meti.go.jp/press/2026/12/20261215003.html",
@@ -1770,21 +1665,6 @@
         "閣議決定"
       ],
       "decided_by": "rule",
-      "collected_at": "2026-12-16T12:15:10+09:00"
-    },
-    {
-      "id": "meti-9758e2972a6c4a55",
-      "title": "日米政府の戦略的投資イニシアティブに関する協議委員会の会合を開催しました",
-      "link": "https://www.meti.go.jp/press/2026/12/20261215006.html",
-      "published": "2026-12-15T00:00:00+09:00",
-      "summary": "",
-      "source": "経済産業省",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
       "collected_at": "2026-12-16T12:15:10+09:00"
     },
     {
@@ -1836,6 +1716,21 @@
       "collected_at": "2026-12-16T12:15:10+09:00"
     },
     {
+      "id": "meti-9758e2972a6c4a55",
+      "title": "日米政府の戦略的投資イニシアティブに関する協議委員会の会合を開催しました",
+      "link": "https://www.meti.go.jp/press/2026/12/20261215006.html",
+      "published": "2026-12-15T00:00:00+09:00",
+      "summary": "",
+      "source": "経済産業省",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "agent",
+      "collected_at": "2026-12-16T12:15:10+09:00"
+    },
+    {
       "id": "kantei-fc0f0d128d5d8f10",
       "title": "高市総理はＧ２０マイアミ・サミット出席のためアメリカ合衆国のマイアミを訪問しました-１日目-（２）",
       "link": "https://www.kantei.go.jp/jp/105/actions/202612/14g20summit2.html",
@@ -1847,22 +1742,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-16T04:50:44+09:00"
-    },
-    {
-      "id": "kantei-c6943006b4a2e337",
-      "title": "高市総理はＧ２０マイアミ・サミット出席のためアメリカ合衆国のマイアミを訪問しました-１日目-（１）",
-      "link": "https://www.kantei.go.jp/jp/105/actions/202612/14g20summit1.html",
-      "published": "2026-12-14T19:00:00+09:00",
-      "summary": "",
-      "source": "首相官邸",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-16T04:50:44+09:00"
     },
     {
@@ -1877,7 +1757,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-16T04:50:44+09:00"
     },
     {
@@ -1967,36 +1847,6 @@
       "collected_at": "2026-12-14T18:09:16+09:00"
     },
     {
-      "id": "fsa-958fccaf65df7144",
-      "title": "金融経済教育イベント「ワニーサと学ぶ 未来のためのお金の教室 in宮崎」の開催について公表しました。",
-      "link": "https://www.fsa.go.jp/news/r8/sonota/20261214/20261214.html",
-      "published": "2026-12-14T16:00:00+09:00",
-      "summary": "金融経済教育イベント「ワニーサと学ぶ 未来のためのお金の教室 in宮崎」の開催について公表しました。詳しくは特設サイトをご覧ください。",
-      "source": "金融庁",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-16T04:50:44+09:00"
-    },
-    {
-      "id": "digital-49c4672da10b9730",
-      "title": "デジタル推進委員の取組について「ご協力いただいている企業・団体等の一覧」を更新しました",
-      "link": "https://www.digital.go.jp/policies/digital_promotion_staff",
-      "published": "2026-12-14T15:00:00+09:00",
-      "summary": "",
-      "source": "デジタル庁",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-14T18:09:16+09:00"
-    },
-    {
       "id": "digital-ec63876f6da8bf91",
       "title": "古川大臣記者会見（令和8年12月11日）要旨を掲載しました",
       "link": "https://www.digital.go.jp/speech/minister-261211-01",
@@ -2014,19 +1864,19 @@
       "collected_at": "2026-12-14T18:09:16+09:00"
     },
     {
-      "id": "mhlw-5fc05f853e946194",
-      "title": "「第７６回障害者自立更生等厚生労働大臣表彰」について",
-      "link": "https://www.mhlw.go.jp/stf/newpage_77991.html",
-      "published": "2026-12-14T14:35:00+09:00",
+      "id": "digital-49c4672da10b9730",
+      "title": "デジタル推進委員の取組について「ご協力いただいている企業・団体等の一覧」を更新しました",
+      "link": "https://www.digital.go.jp/policies/digital_promotion_staff",
+      "published": "2026-12-14T15:00:00+09:00",
       "summary": "",
-      "source": "厚生労働省",
+      "source": "デジタル庁",
       "source_kind": "政府",
       "category": "policy",
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-16T04:50:44+09:00"
+      "decided_by": "agent",
+      "collected_at": "2026-12-14T18:09:16+09:00"
     },
     {
       "id": "mhlw-b352fb3c50dc86f2",
@@ -2074,7 +1924,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-14T18:09:16+09:00"
     },
     {
@@ -2181,21 +2031,6 @@
       "collected_at": "2026-12-14T05:19:11+09:00"
     },
     {
-      "id": "soumu-286f74eb31abacf2",
-      "title": "周波数再編アクションプラン（令和8年度版）の公表",
-      "link": "https://www.soumu.go.jp/menu_news/s-news/01kiban09_02000607.html",
-      "published": "2026-12-14T05:00:00+09:00",
-      "summary": "周波数再編アクションプラン（令和8年度版）の公表",
-      "source": "総務省",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-14T18:09:16+09:00"
-    },
-    {
       "id": "soumu-b07460a7befbca9f",
       "title": "情報通信行政・郵政行政審議会 電気通信事業部会（第176回）配布資料・議事概要・議事録",
       "link": "https://www.soumu.go.jp/main_sosiki/joho_tsusin/policyreports/joho_tsusin/yusei/denki_tsusin/02ryutsu01_04000529.html",
@@ -2286,6 +2121,21 @@
       "collected_at": "2026-12-14T18:09:16+09:00"
     },
     {
+      "id": "soumu-286f74eb31abacf2",
+      "title": "周波数再編アクションプラン（令和8年度版）の公表",
+      "link": "https://www.soumu.go.jp/menu_news/s-news/01kiban09_02000607.html",
+      "published": "2026-12-14T05:00:00+09:00",
+      "summary": "周波数再編アクションプラン（令和8年度版）の公表",
+      "source": "総務省",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "agent",
+      "collected_at": "2026-12-14T18:09:16+09:00"
+    },
+    {
       "id": "soumu-f2f1fb6bbc26ac88",
       "title": "通信事業者によるサイバー攻撃防御としてのアクセス抑止策の在り方に関する検討ワーキング（第2回）",
       "link": "https://www.soumu.go.jp/main_sosiki/kenkyu/data_protection/02kiban18_02000533.html",
@@ -2297,7 +2147,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-14T18:09:16+09:00"
     },
     {
@@ -2363,7 +2213,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-14T05:19:11+09:00"
     },
     {
@@ -2441,21 +2291,6 @@
       "collected_at": "2026-12-16T04:50:44+09:00"
     },
     {
-      "id": "egov_pcm-912499fa2283a386",
-      "title": "産業競争力・研究力中核大学群に関するワーキンググループとりまとめ（案）に対する意見公募",
-      "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=595320134&Mode=0",
-      "published": "2026-12-14T00:00:00+09:00",
-      "summary": "案の公示日：2026/12/14 受付締切日時：2027/01/12 23:59 カテゴリー：産業一般 問合せ先（所管省庁・部局名等）：経済産業省イノベーション・環境局イノベーション政策課大学連携推進室 文部科学省科学技術・学術政策局産業連携・地域振興課",
-      "source": "e-Gov パブリックコメント",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-16T04:50:44+09:00"
-    },
-    {
       "id": "egov_pcm-5ffc4b47e521e3b3",
       "title": "臓器の移植に関する法律施行規則の一部を改正する省令案に関する御意見の募集について",
       "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260305&Mode=0",
@@ -2478,19 +2313,19 @@
       "collected_at": "2026-12-16T04:50:44+09:00"
     },
     {
-      "id": "kantei-47222c9bdcb20ab3",
-      "title": "木原内閣官房長官は政府主催 拉致問題に関するシンポジウムを開催しました",
-      "link": "https://www.kantei.go.jp/jp/pages/20261212choukan_rachisymposium.html",
-      "published": "2026-12-12T23:30:00+09:00",
-      "summary": "",
-      "source": "首相官邸",
+      "id": "egov_pcm-912499fa2283a386",
+      "title": "産業競争力・研究力中核大学群に関するワーキンググループとりまとめ（案）に対する意見公募",
+      "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=595320134&Mode=0",
+      "published": "2026-12-14T00:00:00+09:00",
+      "summary": "案の公示日：2026/12/14 受付締切日時：2027/01/12 23:59 カテゴリー：産業一般 問合せ先（所管省庁・部局名等）：経済産業省イノベーション・環境局イノベーション政策課大学連携推進室 文部科学省科学技術・学術政策局産業連携・地域振興課",
+      "source": "e-Gov パブリックコメント",
       "source_kind": "政府",
       "category": "policy",
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-13T13:53:15+09:00"
+      "decided_by": "agent",
+      "collected_at": "2026-12-16T04:50:44+09:00"
     },
     {
       "id": "prtimes-eff73fe521442a27",
@@ -2521,7 +2356,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-12T20:58:43+09:00"
     },
     {
@@ -2553,7 +2388,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-12T07:22:34+09:00"
     },
     {
@@ -2568,22 +2403,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-12T07:22:34+09:00"
-    },
-    {
-      "id": "kantei-abcbf2e32e93bc6e",
-      "title": "高市総理大臣発ガディ・アイゼンコット・イスラエル首相宛祝辞の発出",
-      "link": "https://www.kantei.go.jp/jp/105/discourse/20261211message2.html",
-      "published": "2026-12-12T06:50:00+09:00",
-      "summary": "",
-      "source": "首相官邸",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-12T07:22:34+09:00"
     },
     {
@@ -2615,22 +2435,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-12T07:22:34+09:00"
-    },
-    {
-      "id": "kantei-f07c0266867372d2",
-      "title": "クリステション・スウェーデン首相に対する高市総理大臣からの祝意の伝達",
-      "link": "https://www.kantei.go.jp/jp/105/discourse/20261211message.html",
-      "published": "2026-12-12T01:30:00+09:00",
-      "summary": "",
-      "source": "首相官邸",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-12T07:22:34+09:00"
     },
     {
@@ -2755,7 +2560,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-12T07:22:34+09:00"
     },
     {
@@ -2770,7 +2575,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-12T07:22:34+09:00"
     },
     {
@@ -2785,7 +2590,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-12T07:22:34+09:00"
     },
     {
@@ -2800,7 +2605,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-12T07:22:34+09:00"
     },
     {
@@ -2815,7 +2620,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-12T07:22:34+09:00"
     },
     {
@@ -2830,7 +2635,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-12T07:22:34+09:00"
     },
     {
@@ -2845,7 +2650,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-12T07:22:34+09:00"
     },
     {
@@ -2860,22 +2665,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-12T07:22:34+09:00"
-    },
-    {
-      "id": "digital-0b44da9469c8af62",
-      "title": "JPHACKS 2026において、デジタル大臣奨励賞を交付しました",
-      "link": "https://www.digital.go.jp/policies/digital_human_resources/award/20261115",
-      "published": "2026-12-11T15:00:00+09:00",
-      "summary": "",
-      "source": "デジタル庁",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-12T07:22:34+09:00"
     },
     {
@@ -2890,7 +2680,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-12T07:22:34+09:00"
     },
     {
@@ -2905,52 +2695,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-12T07:22:34+09:00"
-    },
-    {
-      "id": "mhlw-1aa5213ab4ddd759",
-      "title": "一人親方の特別加入団体の保険関係消滅について",
-      "link": "https://www.mhlw.go.jp/stf/newpage_77987.html",
-      "published": "2026-12-11T14:00:00+09:00",
-      "summary": "",
-      "source": "厚生労働省",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-12T07:22:34+09:00"
-    },
-    {
-      "id": "mhlw-9f7cd55231c6bb55",
-      "title": "令和８年度リスクコミュニケーション「ゼロから始める！化学物質管理セミナー」の開催について",
-      "link": "https://www.mhlw.go.jp/stf/newpage_77424.html",
-      "published": "2026-12-11T14:00:00+09:00",
-      "summary": "",
-      "source": "厚生労働省",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-12T07:22:34+09:00"
-    },
-    {
-      "id": "maff-2324a5affe0b6d26",
-      "title": "「アス→ノウ プラットフォーム」の会員募集を開始します",
-      "link": "https://www.maff.go.jp/j/press/keiei/zinzai/261211.html",
-      "published": "2026-12-11T14:00:00+09:00",
-      "summary": "",
-      "source": "農林水産省",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-12T07:22:34+09:00"
     },
     {
@@ -2971,6 +2716,36 @@
       "collected_at": "2026-12-12T07:22:34+09:00"
     },
     {
+      "id": "mhlw-1aa5213ab4ddd759",
+      "title": "一人親方の特別加入団体の保険関係消滅について",
+      "link": "https://www.mhlw.go.jp/stf/newpage_77987.html",
+      "published": "2026-12-11T14:00:00+09:00",
+      "summary": "",
+      "source": "厚生労働省",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "agent",
+      "collected_at": "2026-12-12T07:22:34+09:00"
+    },
+    {
+      "id": "maff-2324a5affe0b6d26",
+      "title": "「アス→ノウ プラットフォーム」の会員募集を開始します",
+      "link": "https://www.maff.go.jp/j/press/keiei/zinzai/261211.html",
+      "published": "2026-12-11T14:00:00+09:00",
+      "summary": "",
+      "source": "農林水産省",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "agent",
+      "collected_at": "2026-12-12T07:22:34+09:00"
+    },
+    {
       "id": "maff-2f6791514cbed4d1",
       "title": "令和8年度我が国周辺水域の水産資源に関する評価結果が公表されました（スルメイカ）",
       "link": "https://www.jfa.maff.go.jp/j/press/sigen/261211.html",
@@ -2982,7 +2757,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-12T07:22:34+09:00"
     },
     {
@@ -3082,7 +2857,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-11T13:43:37+09:00"
     },
     {
@@ -3097,7 +2872,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-12T07:22:34+09:00"
     },
     {
@@ -3149,36 +2924,6 @@
       "important": false,
       "important_reasons": [],
       "decided_by": "rule",
-      "collected_at": "2026-12-12T07:22:34+09:00"
-    },
-    {
-      "id": "soumu-fae75a1633f524e5",
-      "title": "情報通信法学研究会通信法分科会(令和8年度第1回)",
-      "link": "https://www.soumu.go.jp/main_sosiki/kenkyu/hougakuken/R08_tsuushin_01_shiryou.html",
-      "published": "2026-12-11T05:00:00+09:00",
-      "summary": "情報通信法学研究会通信法分科会(令和8年度第1回)",
-      "source": "総務省",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-12T07:22:34+09:00"
-    },
-    {
-      "id": "soumu-71a6f7ef0acffc70",
-      "title": "太陽光発電設備等の導入に関する調査 ＜勧告に対する改善措置状況（2回目のフォローアップ）＞",
-      "link": "https://www.soumu.go.jp/menu_news/s-news/hyouka_261211000194240.html",
-      "published": "2026-12-11T05:00:00+09:00",
-      "summary": "太陽光発電設備等の導入に関する調査 ＜勧告に対する改善措置状況（2回目のフォローアップ）＞",
-      "source": "総務省",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
       "collected_at": "2026-12-12T07:22:34+09:00"
     },
     {
@@ -3268,6 +3013,36 @@
       "collected_at": "2026-12-12T07:22:34+09:00"
     },
     {
+      "id": "soumu-fae75a1633f524e5",
+      "title": "情報通信法学研究会通信法分科会(令和8年度第1回)",
+      "link": "https://www.soumu.go.jp/main_sosiki/kenkyu/hougakuken/R08_tsuushin_01_shiryou.html",
+      "published": "2026-12-11T05:00:00+09:00",
+      "summary": "情報通信法学研究会通信法分科会(令和8年度第1回)",
+      "source": "総務省",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "agent",
+      "collected_at": "2026-12-12T07:22:34+09:00"
+    },
+    {
+      "id": "soumu-71a6f7ef0acffc70",
+      "title": "太陽光発電設備等の導入に関する調査 ＜勧告に対する改善措置状況（2回目のフォローアップ）＞",
+      "link": "https://www.soumu.go.jp/menu_news/s-news/hyouka_261211000194240.html",
+      "published": "2026-12-11T05:00:00+09:00",
+      "summary": "太陽光発電設備等の導入に関する調査 ＜勧告に対する改善措置状況（2回目のフォローアップ）＞",
+      "source": "総務省",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "agent",
+      "collected_at": "2026-12-12T07:22:34+09:00"
+    },
+    {
       "id": "kantei-815aac47cc4c86fa",
       "title": "高市総理はロシアにおける邦人拘束事案についての会見を行いました",
       "link": "https://www.kantei.go.jp/jp/105/statement/2026/1210kaiken.html",
@@ -3279,7 +3054,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-10T20:32:40+09:00"
     },
     {
@@ -3294,7 +3069,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-10T20:32:40+09:00"
     },
     {
@@ -3309,7 +3084,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-10T20:32:40+09:00"
     },
     {
@@ -3324,7 +3099,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-10T20:32:40+09:00"
     },
     {
@@ -3339,7 +3114,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-10T20:32:40+09:00"
     },
     {
@@ -3571,7 +3346,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-12T20:58:43+09:00"
     },
     {
@@ -3586,7 +3361,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-16T12:15:10+09:00"
     },
     {
@@ -3601,7 +3376,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-16T12:15:10+09:00"
     },
     {
@@ -3616,7 +3391,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-16T12:15:10+09:00"
     },
     {
@@ -3631,7 +3406,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-16T12:15:10+09:00"
     },
     {
@@ -3646,22 +3421,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-10T20:32:40+09:00"
-    },
-    {
-      "id": "kantei-f7828757a0d81ace",
-      "title": "セミコン・ジャパン２０２６ 高市総理ビデオメッセージ",
-      "link": "https://www.kantei.go.jp/jp/105/discourse/20261210message.html",
-      "published": "2026-12-10T18:00:00+09:00",
-      "summary": "",
-      "source": "首相官邸",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-10T20:32:40+09:00"
     },
     {
@@ -3710,7 +3470,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-10T20:32:40+09:00"
     },
     {
@@ -3725,7 +3485,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-10T20:32:40+09:00"
     },
     {
@@ -3746,21 +3506,6 @@
       "collected_at": "2026-12-10T20:32:40+09:00"
     },
     {
-      "id": "digital-ad0564788de5400a",
-      "title": "令和9年度ガバメントクラウドにおける地方公共団体への窓口DXSaaS提供事業者の募集を開始しました",
-      "link": "https://www.digital.go.jp/policies/cs-dx/dxsaas/13c03906-b2ac-48e3-ab2d-e529bcd4e722",
-      "published": "2026-12-10T15:00:00+09:00",
-      "summary": "",
-      "source": "デジタル庁",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-10T20:32:40+09:00"
-    },
-    {
       "id": "caa-6358e2fa36117f57",
       "title": "機能性表示食品制度届出データベース届出情報の更新 (12月10日)",
       "link": "https://www.caa.go.jp/notice/entry/048463/",
@@ -3776,6 +3521,21 @@
       "important_reasons": [],
       "decided_by": "rule",
       "collected_at": "2026-12-15T09:23:08+09:00"
+    },
+    {
+      "id": "digital-ad0564788de5400a",
+      "title": "令和9年度ガバメントクラウドにおける地方公共団体への窓口DXSaaS提供事業者の募集を開始しました",
+      "link": "https://www.digital.go.jp/policies/cs-dx/dxsaas/13c03906-b2ac-48e3-ab2d-e529bcd4e722",
+      "published": "2026-12-10T15:00:00+09:00",
+      "summary": "",
+      "source": "デジタル庁",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "agent",
+      "collected_at": "2026-12-10T20:32:40+09:00"
     },
     {
       "id": "mhlw-40d0e41f1fab5d49",
@@ -3823,7 +3583,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-10T20:32:40+09:00"
     },
     {
@@ -3838,7 +3598,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-10T20:32:40+09:00"
     },
     {
@@ -3853,7 +3613,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-10T20:32:40+09:00"
     },
     {
@@ -3868,7 +3628,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-14T18:09:16+09:00"
     },
     {
@@ -3883,7 +3643,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-10T20:32:40+09:00"
     },
     {
@@ -3898,7 +3658,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-10T20:32:40+09:00"
     },
     {
@@ -3913,38 +3673,8 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-10T20:32:40+09:00"
-    },
-    {
-      "id": "fsa-0a9b27c066012c5b",
-      "title": "その他,北朝鮮人権侵害問題啓発週間（12月10日～12月16日）について公表しました。",
-      "link": "https://www.fsa.go.jp/common/20251204.html",
-      "published": "2026-12-10T10:00:00+09:00",
-      "summary": "",
-      "source": "金融庁",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-10T20:32:40+09:00"
-    },
-    {
-      "id": "soumu-aeda9f032de6f76d",
-      "title": "毎年12月10日から16日は北朝鮮人権侵害問題啓発週間です。（内閣官房拉致問題対策本部事務局）",
-      "link": "https://www.soumu.go.jp/menu_kyotsuu/important/kinkyu02_000689.html",
-      "published": "2026-12-10T05:00:00+09:00",
-      "summary": "毎年12月10日から16日は北朝鮮人権侵害問題啓発週間です。（内閣官房拉致問題対策本部事務局）",
-      "source": "総務省",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-10T07:45:02+09:00"
     },
     {
       "id": "soumu-2a75ae5e6053b7ef",
@@ -3964,21 +3694,6 @@
       "collected_at": "2026-12-10T20:32:40+09:00"
     },
     {
-      "id": "soumu-f85a4b1874cabaec",
-      "title": "地域における外国人との秩序ある共生社会の実現のための研究会（第5回）",
-      "link": "https://www.soumu.go.jp/main_sosiki/kenkyu/chiikiniokerugaikokujintonochitsujoaru/02gyosei05_04000121.html",
-      "published": "2026-12-10T05:00:00+09:00",
-      "summary": "地域における外国人との秩序ある共生社会の実現のための研究会（第5回）",
-      "source": "総務省",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-10T20:32:40+09:00"
-    },
-    {
       "id": "soumu-c574006896405399",
       "title": "情報通信審議会 郵政政策部会 郵便局活性化委員会（第23回）開催案内",
       "link": "https://www.soumu.go.jp/main_sosiki/joho_tsusin/policyreports/joho_tsusin/kaisai/02ryutsu18_04000001_00019.html",
@@ -3993,36 +3708,6 @@
       "important": false,
       "important_reasons": [],
       "decided_by": "rule",
-      "collected_at": "2026-12-10T20:32:40+09:00"
-    },
-    {
-      "id": "soumu-26e09b9a253c546c",
-      "title": "フロンティアAI時代の通信事業におけるデータの保護・セキュリティの在り方に関する検討会（第5回）",
-      "link": "https://www.soumu.go.jp/main_sosiki/kenkyu/data_protection/02kiban18_02000532.html",
-      "published": "2026-12-10T05:00:00+09:00",
-      "summary": "フロンティアAI時代の通信事業におけるデータの保護・セキュリティの在り方に関する検討会（第5回）",
-      "source": "総務省",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-10T20:32:40+09:00"
-    },
-    {
-      "id": "soumu-87e832fd5ff56bc4",
-      "title": "第7回緊急消防援助隊全国合同訓練〔北海道〕実動訓練（進出・宿営等）",
-      "link": "https://www.soumu.go.jp/menu_news/s-news/01shoubo01_02001322.html",
-      "published": "2026-12-10T05:00:00+09:00",
-      "summary": "第7回緊急消防援助隊全国合同訓練〔北海道〕実動訓練（進出・宿営等）",
-      "source": "総務省",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
       "collected_at": "2026-12-10T20:32:40+09:00"
     },
     {
@@ -4078,21 +3763,6 @@
       "collected_at": "2026-12-10T20:32:40+09:00"
     },
     {
-      "id": "soumu-7e71d2c16216f6cc",
-      "title": "公的要請に応える郵便局データ活用に関するアドバイザリーボード（第3回）の開催について",
-      "link": "https://www.soumu.go.jp/main_sosiki/kenkyu/kotekiyoseinikotaeruyubindatatakatsuyo/02ryutsu14_04000232.html",
-      "published": "2026-12-10T05:00:00+09:00",
-      "summary": "公的要請に応える郵便局データ活用に関するアドバイザリーボード（第3回）の開催について",
-      "source": "総務省",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-10T20:32:40+09:00"
-    },
-    {
       "id": "soumu-dd1053767b765d6e",
       "title": "令和8年度地方財政審議会（10月20日）議事要旨",
       "link": "https://www.soumu.go.jp/main_sosiki/singi/chizai/02zaisei02_04001397_00989.html",
@@ -4110,6 +3780,66 @@
       "collected_at": "2026-12-10T20:32:40+09:00"
     },
     {
+      "id": "soumu-f85a4b1874cabaec",
+      "title": "地域における外国人との秩序ある共生社会の実現のための研究会（第5回）",
+      "link": "https://www.soumu.go.jp/main_sosiki/kenkyu/chiikiniokerugaikokujintonochitsujoaru/02gyosei05_04000121.html",
+      "published": "2026-12-10T05:00:00+09:00",
+      "summary": "地域における外国人との秩序ある共生社会の実現のための研究会（第5回）",
+      "source": "総務省",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "agent",
+      "collected_at": "2026-12-10T20:32:40+09:00"
+    },
+    {
+      "id": "soumu-26e09b9a253c546c",
+      "title": "フロンティアAI時代の通信事業におけるデータの保護・セキュリティの在り方に関する検討会（第5回）",
+      "link": "https://www.soumu.go.jp/main_sosiki/kenkyu/data_protection/02kiban18_02000532.html",
+      "published": "2026-12-10T05:00:00+09:00",
+      "summary": "フロンティアAI時代の通信事業におけるデータの保護・セキュリティの在り方に関する検討会（第5回）",
+      "source": "総務省",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "agent",
+      "collected_at": "2026-12-10T20:32:40+09:00"
+    },
+    {
+      "id": "soumu-87e832fd5ff56bc4",
+      "title": "第7回緊急消防援助隊全国合同訓練〔北海道〕実動訓練（進出・宿営等）",
+      "link": "https://www.soumu.go.jp/menu_news/s-news/01shoubo01_02001322.html",
+      "published": "2026-12-10T05:00:00+09:00",
+      "summary": "第7回緊急消防援助隊全国合同訓練〔北海道〕実動訓練（進出・宿営等）",
+      "source": "総務省",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "agent",
+      "collected_at": "2026-12-10T20:32:40+09:00"
+    },
+    {
+      "id": "soumu-7e71d2c16216f6cc",
+      "title": "公的要請に応える郵便局データ活用に関するアドバイザリーボード（第3回）の開催について",
+      "link": "https://www.soumu.go.jp/main_sosiki/kenkyu/kotekiyoseinikotaeruyubindatatakatsuyo/02ryutsu14_04000232.html",
+      "published": "2026-12-10T05:00:00+09:00",
+      "summary": "公的要請に応える郵便局データ活用に関するアドバイザリーボード（第3回）の開催について",
+      "source": "総務省",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "agent",
+      "collected_at": "2026-12-10T20:32:40+09:00"
+    },
+    {
       "id": "soumu-f9905dbc766e343f",
       "title": "「今後目指すべき地方財政の姿と令和9年度の地方財政への対応等についての意見」の提出",
       "link": "https://www.soumu.go.jp/menu_news/s-news/01zaisei02_02000429.html",
@@ -4121,7 +3851,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-10T20:32:40+09:00"
     },
     {
@@ -4136,7 +3866,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-10T07:45:02+09:00"
     },
     {
@@ -4151,7 +3881,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-10T07:45:02+09:00"
     },
     {
@@ -4189,21 +3919,6 @@
       "important": false,
       "important_reasons": [],
       "decided_by": "rule",
-      "collected_at": "2026-12-10T20:32:40+09:00"
-    },
-    {
-      "id": "egov_pcm-98e23d3cd71c5975",
-      "title": "候補成分のスイッチOTC化に関する御意見の募集について",
-      "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260285&Mode=0",
-      "published": "2026-12-10T00:00:00+09:00",
-      "summary": "案の公示日：2026/12/10 受付締切日時：2027/01/09 00:00 カテゴリー：厚生 問合せ先（所管省庁・部局名等）：厚生労働省医薬局医薬品審査管理課 電話：０３－５２５３－１１１１（内線２７３８）",
-      "source": "e-Gov パブリックコメント",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
       "collected_at": "2026-12-10T20:32:40+09:00"
     },
     {
@@ -4324,6 +4039,21 @@
       "collected_at": "2026-12-11T13:43:37+09:00"
     },
     {
+      "id": "egov_pcm-98e23d3cd71c5975",
+      "title": "候補成分のスイッチOTC化に関する御意見の募集について",
+      "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260285&Mode=0",
+      "published": "2026-12-10T00:00:00+09:00",
+      "summary": "案の公示日：2026/12/10 受付締切日時：2027/01/09 00:00 カテゴリー：厚生 問合せ先（所管省庁・部局名等）：厚生労働省医薬局医薬品審査管理課 電話：０３－５２５３－１１１１（内線２７３８）",
+      "source": "e-Gov パブリックコメント",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "agent",
+      "collected_at": "2026-12-10T20:32:40+09:00"
+    },
+    {
       "id": "mhlw-659a85ba3c7328ed",
       "title": "第108回労働政策審議会職業安定分科会雇用対策基本問題部会を開催します",
       "link": "https://www.mhlw.go.jp/stf/newpage_77965.html",
@@ -4352,7 +4082,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-10T07:45:02+09:00"
     },
     {
@@ -4373,36 +4103,6 @@
       "collected_at": "2026-12-10T07:45:02+09:00"
     },
     {
-      "id": "digital-b31d7183ba2faa0a",
-      "title": "自治体窓口DX「書かないワンストップ窓口」：窓口DXSaaSを導入した自治体に向けて特定個人情報保護評価の情報提供に関する資料を掲載しました",
-      "link": "https://www.digital.go.jp/policies/cs-dx",
-      "published": "2026-12-09T15:00:00+09:00",
-      "summary": "",
-      "source": "デジタル庁",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-09T16:07:37+09:00"
-    },
-    {
-      "id": "digital-e0e00ded99977c15",
-      "title": "民間事業者向けのマイナンバーカード活用を検討するための基礎資料を更新しました",
-      "link": "https://www.digital.go.jp/policies/mynumber/private-business",
-      "published": "2026-12-09T15:00:00+09:00",
-      "summary": "",
-      "source": "デジタル庁",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-09T16:07:37+09:00"
-    },
-    {
       "id": "caa-f1db2e9e335b409d",
       "title": "機能性表示食品制度届出データベース届出情報の更新 (12月9日)",
       "link": "https://www.caa.go.jp/notice/entry/048453/",
@@ -4420,33 +4120,33 @@
       "collected_at": "2026-12-15T09:23:08+09:00"
     },
     {
-      "id": "mhlw-ee7d96b31ca25923",
-      "title": "第24回匿名介護情報等の提供に関する専門委員会",
-      "link": "https://www.mhlw.go.jp/stf/newpage_77940.html",
-      "published": "2026-12-09T14:00:00+09:00",
+      "id": "digital-b31d7183ba2faa0a",
+      "title": "自治体窓口DX「書かないワンストップ窓口」：窓口DXSaaSを導入した自治体に向けて特定個人情報保護評価の情報提供に関する資料を掲載しました",
+      "link": "https://www.digital.go.jp/policies/cs-dx",
+      "published": "2026-12-09T15:00:00+09:00",
       "summary": "",
-      "source": "厚生労働省",
+      "source": "デジタル庁",
       "source_kind": "政府",
       "category": "policy",
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-09T16:07:37+09:00"
     },
     {
-      "id": "mhlw-273a581e3ec9f252",
-      "title": "ソロモン諸島戦没者遺骨引渡式の開催（令和８年12月）",
-      "link": "https://www.mhlw.go.jp/stf/newpage_77896.html",
-      "published": "2026-12-09T14:00:00+09:00",
+      "id": "digital-e0e00ded99977c15",
+      "title": "民間事業者向けのマイナンバーカード活用を検討するための基礎資料を更新しました",
+      "link": "https://www.digital.go.jp/policies/mynumber/private-business",
+      "published": "2026-12-09T15:00:00+09:00",
       "summary": "",
-      "source": "厚生労働省",
+      "source": "デジタル庁",
       "source_kind": "政府",
       "category": "policy",
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-09T16:07:37+09:00"
     },
     {
@@ -4484,6 +4184,21 @@
       "collected_at": "2026-12-09T16:07:37+09:00"
     },
     {
+      "id": "mhlw-ee7d96b31ca25923",
+      "title": "第24回匿名介護情報等の提供に関する専門委員会",
+      "link": "https://www.mhlw.go.jp/stf/newpage_77940.html",
+      "published": "2026-12-09T14:00:00+09:00",
+      "summary": "",
+      "source": "厚生労働省",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "agent",
+      "collected_at": "2026-12-09T16:07:37+09:00"
+    },
+    {
       "id": "maff-29a9e7fac6861289",
       "title": "農作業中の熱中症等対策を呼び掛ける「令和8年度熱中症等対策声かけ隊」の活動結果について",
       "link": "https://www.maff.go.jp/j/press/nousan/sizai/261209.html",
@@ -4495,7 +4210,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-09T16:07:37+09:00"
     },
     {
@@ -4516,21 +4231,6 @@
       "collected_at": "2026-12-09T16:07:37+09:00"
     },
     {
-      "id": "maff-6212c91938a95600",
-      "title": "GREEN×EXPO 2027での有機農業に関するイベントに協力いただける企業等を募集します!",
-      "link": "https://www.maff.go.jp/j/press/nousan/kankyo/261209.html",
-      "published": "2026-12-09T10:30:00+09:00",
-      "summary": "",
-      "source": "農林水産省",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-09T16:07:37+09:00"
-    },
-    {
       "id": "maff-6ce3a8bb4245a834",
       "title": "「海業の推進に取り組む地区」を募集します！",
       "link": "https://www.jfa.maff.go.jp/j/press/keikaku/261209.html",
@@ -4542,7 +4242,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-09T16:07:37+09:00"
     },
     {
@@ -4633,51 +4333,6 @@
       "collected_at": "2026-12-09T16:07:37+09:00"
     },
     {
-      "id": "soumu-97919a90ce9cbc6c",
-      "title": "「第11回JET地域国際化塾」の開催",
-      "link": "https://www.soumu.go.jp/menu_news/s-news/01gyosei05_02000258.html",
-      "published": "2026-12-09T05:00:00+09:00",
-      "summary": "「第11回JET地域国際化塾」の開催",
-      "source": "総務省",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-09T16:07:37+09:00"
-    },
-    {
-      "id": "soumu-b4d68e9eab206e4b",
-      "title": "太平洋島嶼国向けデジタルインフラ研修の開催結果",
-      "link": "https://www.soumu.go.jp/menu_news/s-news/01tsushin07_02000009.html",
-      "published": "2026-12-09T05:00:00+09:00",
-      "summary": "太平洋島嶼国向けデジタルインフラ研修の開催結果",
-      "source": "総務省",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-09T16:07:37+09:00"
-    },
-    {
-      "id": "soumu-af924339c455db8c",
-      "title": "電気通信紛争処理委員会（第266回）",
-      "link": "https://www.soumu.go.jp/main_sosiki/hunso/case/iinkai/02shingi02_04000289.html",
-      "published": "2026-12-09T05:00:00+09:00",
-      "summary": "電気通信紛争処理委員会（第266回）",
-      "source": "総務省",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-09T16:07:37+09:00"
-    },
-    {
       "id": "soumu-b30523c8dff67932",
       "title": "情報通信審議会 情報通信技術分科会 ITU部会 電気通信システム委員会（第23回） 会議資料",
       "link": "https://www.soumu.go.jp/main_sosiki/joho_tsusin/policyreports/joho_tsusin/denki_tsusin/02tsushin04_04000272.html",
@@ -4695,19 +4350,34 @@
       "collected_at": "2026-12-09T16:07:37+09:00"
     },
     {
-      "id": "kantei-a56916b30fac3266",
-      "title": "ＧＺＥＲＯサミット 高市総理ビデオメッセージ",
-      "link": "https://www.kantei.go.jp/jp/105/discourse/20261208message.html",
-      "published": "2026-12-09T04:00:00+09:00",
-      "summary": "",
-      "source": "首相官邸",
+      "id": "soumu-b4d68e9eab206e4b",
+      "title": "太平洋島嶼国向けデジタルインフラ研修の開催結果",
+      "link": "https://www.soumu.go.jp/menu_news/s-news/01tsushin07_02000009.html",
+      "published": "2026-12-09T05:00:00+09:00",
+      "summary": "太平洋島嶼国向けデジタルインフラ研修の開催結果",
+      "source": "総務省",
       "source_kind": "政府",
       "category": "policy",
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-08T20:15:25+09:00"
+      "decided_by": "agent",
+      "collected_at": "2026-12-09T16:07:37+09:00"
+    },
+    {
+      "id": "soumu-af924339c455db8c",
+      "title": "電気通信紛争処理委員会（第266回）",
+      "link": "https://www.soumu.go.jp/main_sosiki/hunso/case/iinkai/02shingi02_04000289.html",
+      "published": "2026-12-09T05:00:00+09:00",
+      "summary": "電気通信紛争処理委員会（第266回）",
+      "source": "総務省",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "agent",
+      "collected_at": "2026-12-09T16:07:37+09:00"
     },
     {
       "id": "kantei-a93310f22b7084c8",
@@ -4721,23 +4391,8 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-08T20:15:25+09:00"
-    },
-    {
-      "id": "egov_pcm-b75decbd28e0fe8e",
-      "title": "デジタルガバナンス・コード4.0～AI時代における企業価値向上に向けて～（案）に対する意見公募要領について",
-      "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=595320129&Mode=0",
-      "published": "2026-12-09T00:00:00+09:00",
-      "summary": "案の公示日：2026/12/09 受付締切日時：2027/01/12 23:59 カテゴリー：IT社会化推進 問合せ先（所管省庁・部局名等）：経済産業省商務情報政策局情報経済課情報技術利用促進室（Tel:03-3501-1511）",
-      "source": "e-Gov パブリックコメント",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-10T20:32:40+09:00"
     },
     {
       "id": "egov_pcm-84476735a1089295",
@@ -4758,6 +4413,21 @@
       "collected_at": "2026-12-10T20:32:40+09:00"
     },
     {
+      "id": "egov_pcm-b75decbd28e0fe8e",
+      "title": "デジタルガバナンス・コード4.0～AI時代における企業価値向上に向けて～（案）に対する意見公募要領について",
+      "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=595320129&Mode=0",
+      "published": "2026-12-09T00:00:00+09:00",
+      "summary": "案の公示日：2026/12/09 受付締切日時：2027/01/12 23:59 カテゴリー：IT社会化推進 問合せ先（所管省庁・部局名等）：経済産業省商務情報政策局情報経済課情報技術利用促進室（Tel:03-3501-1511）",
+      "source": "e-Gov パブリックコメント",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "agent",
+      "collected_at": "2026-12-10T20:32:40+09:00"
+    },
+    {
       "id": "meti-3c22c360661bd749",
       "title": "赤澤経済産業大臣がG7重要鉱物閣僚会合（オンライン）に出席しました",
       "link": "https://www.meti.go.jp/press/2026/12/20261209004.html",
@@ -4769,7 +4439,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-16T12:15:10+09:00"
     },
     {
@@ -4784,22 +4454,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-16T12:15:10+09:00"
-    },
-    {
-      "id": "meti-1210d5988d3643ea",
-      "title": "髙木経済産業副大臣がインド共和国のシャルマ アッサム州首相による表敬を受けました",
-      "link": "https://www.meti.go.jp/press/2026/12/20261209002.html",
-      "published": "2026-12-09T00:00:00+09:00",
-      "summary": "",
-      "source": "経済産業省",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-16T12:15:10+09:00"
     },
     {
@@ -4814,7 +4469,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-16T12:15:10+09:00"
     },
     {
@@ -4829,7 +4484,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-09T07:37:27+09:00"
     },
     {
@@ -4932,7 +4587,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-10T20:32:40+09:00"
     },
     {
@@ -4953,21 +4608,6 @@
       "collected_at": "2026-12-08T20:15:25+09:00"
     },
     {
-      "id": "mhlw-7ed6a805204d466d",
-      "title": "第１回高齢者の活躍促進と年齢区分等に関するプロジェクトチーム 資料",
-      "link": "https://www.mhlw.go.jp/stf/newpage_77888.html",
-      "published": "2026-12-08T16:00:00+09:00",
-      "summary": "",
-      "source": "厚生労働省",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-08T20:15:25+09:00"
-    },
-    {
       "id": "fsa-0a32d83039d0665f",
       "title": "その他,「海外における再保険キャプティブ制度に関する調査」報告書について公表しました。",
       "link": "https://www.fsa.go.jp/common/about/research/20261208/20261208.html",
@@ -4985,18 +4625,18 @@
       "collected_at": "2026-12-10T20:32:40+09:00"
     },
     {
-      "id": "digital-d412bb69ee8d505c",
-      "title": "「ガバメントAI 源内 ガバナンス・セキュリティ・セーフティに関する基準（「源内基準」）」を更新しました",
-      "link": "https://www.digital.go.jp/policies/genai",
-      "published": "2026-12-08T15:00:00+09:00",
+      "id": "mhlw-7ed6a805204d466d",
+      "title": "第１回高齢者の活躍促進と年齢区分等に関するプロジェクトチーム 資料",
+      "link": "https://www.mhlw.go.jp/stf/newpage_77888.html",
+      "published": "2026-12-08T16:00:00+09:00",
       "summary": "",
-      "source": "デジタル庁",
+      "source": "厚生労働省",
       "source_kind": "政府",
       "category": "policy",
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-08T20:15:25+09:00"
     },
     {
@@ -5036,6 +4676,21 @@
       "collected_at": "2026-12-15T09:23:08+09:00"
     },
     {
+      "id": "digital-d412bb69ee8d505c",
+      "title": "「ガバメントAI 源内 ガバナンス・セキュリティ・セーフティに関する基準（「源内基準」）」を更新しました",
+      "link": "https://www.digital.go.jp/policies/genai",
+      "published": "2026-12-08T15:00:00+09:00",
+      "summary": "",
+      "source": "デジタル庁",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "agent",
+      "collected_at": "2026-12-08T20:15:25+09:00"
+    },
+    {
       "id": "mhlw-1918c0a8f017643a",
       "title": "「第38回 労働政策審議会勤労者生活分科会」を開催します（開催案内）",
       "link": "https://www.mhlw.go.jp/stf/newpage_77863.html",
@@ -5067,21 +4722,6 @@
       "important": false,
       "important_reasons": [],
       "decided_by": "rule",
-      "collected_at": "2026-12-08T20:15:25+09:00"
-    },
-    {
-      "id": "mhlw-205a0f3d32c9f726",
-      "title": "病院報告（令和８(2026)年9月分概数）",
-      "link": "https://www.mhlw.go.jp/toukei/saikin/hw/byouin/m26/09.html",
-      "published": "2026-12-08T14:00:00+09:00",
-      "summary": "",
-      "source": "厚生労働省",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
       "collected_at": "2026-12-08T20:15:25+09:00"
     },
     {
@@ -5170,6 +4810,21 @@
       "collected_at": "2026-12-08T20:15:25+09:00"
     },
     {
+      "id": "mhlw-205a0f3d32c9f726",
+      "title": "病院報告（令和８(2026)年9月分概数）",
+      "link": "https://www.mhlw.go.jp/toukei/saikin/hw/byouin/m26/09.html",
+      "published": "2026-12-08T14:00:00+09:00",
+      "summary": "",
+      "source": "厚生労働省",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "agent",
+      "collected_at": "2026-12-08T20:15:25+09:00"
+    },
+    {
       "id": "mhlw-ab09461f6be3d1c5",
       "title": "2026年11月13日 第42回労働政策審議会労働政策基本部会議事録",
       "link": "https://www.mhlw.go.jp/stf/newpage_77880.html",
@@ -5198,7 +4853,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-08T20:15:25+09:00"
     },
     {
@@ -5213,7 +4868,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-08T20:15:25+09:00"
     },
     {
@@ -5320,81 +4975,6 @@
       "collected_at": "2026-12-08T20:15:25+09:00"
     },
     {
-      "id": "soumu-49de18551c8edf01",
-      "title": "デジタル空間における情報流通の諸課題への対処に関する検討会（第17回）・発信者情報開示ワーキンググループ（第11回）合同会合開催案内",
-      "link": "https://www.soumu.go.jp/main_sosiki/kenkyu/digital_shokadai/02ryutsu02_04000618.html",
-      "published": "2026-12-08T05:00:00+09:00",
-      "summary": "デジタル空間における情報流通の諸課題への対処に関する検討会（第17回）・発信者情報開示ワーキンググループ（第11回）合同会合開催案内",
-      "source": "総務省",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-08T20:15:25+09:00"
-    },
-    {
-      "id": "soumu-fbe4bcbb82af9ef7",
-      "title": "令和7年（1～12月）における火災の状況（確定値）",
-      "link": "https://www.soumu.go.jp/menu_news/s-news/01shoubo01_02001323.html",
-      "published": "2026-12-08T05:00:00+09:00",
-      "summary": "令和7年（1～12月）における火災の状況（確定値）",
-      "source": "総務省",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-08T20:15:25+09:00"
-    },
-    {
-      "id": "soumu-eb1f8f4f1643ab72",
-      "title": "利用者情報に関するワーキンググループ（第45回）開催案内",
-      "link": "https://www.soumu.go.jp/main_sosiki/kenkyu/ICT_services/02kiban18_02000531.html",
-      "published": "2026-12-08T05:00:00+09:00",
-      "summary": "利用者情報に関するワーキンググループ（第45回）開催案内",
-      "source": "総務省",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-08T20:15:25+09:00"
-    },
-    {
-      "id": "soumu-08fefb236d8977aa",
-      "title": "電気通信紛争処理委員会（第266回）の開催について",
-      "link": "https://www.soumu.go.jp/main_sosiki/hunso/info/02shingi02_04000290.html",
-      "published": "2026-12-08T05:00:00+09:00",
-      "summary": "電気通信紛争処理委員会（第266回）の開催について",
-      "source": "総務省",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-08T20:15:25+09:00"
-    },
-    {
-      "id": "soumu-e938d7e25d14600f",
-      "title": "夕張市財政再生計画の変更の同意",
-      "link": "https://www.soumu.go.jp/menu_news/s-news/01zaisei07_02000468.html",
-      "published": "2026-12-08T05:00:00+09:00",
-      "summary": "夕張市財政再生計画の変更の同意",
-      "source": "総務省",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-08T20:15:25+09:00"
-    },
-    {
       "id": "soumu-3984cccb0f4e4555",
       "title": "情報通信審議会 情報通信技術分科会（第201回）の開催について",
       "link": "https://www.soumu.go.jp/main_sosiki/joho_tsusin/policyreports/joho_tsusin/kaisai/02tsushin10_04000742.html",
@@ -5447,6 +5027,81 @@
       "collected_at": "2026-12-08T20:15:25+09:00"
     },
     {
+      "id": "soumu-49de18551c8edf01",
+      "title": "デジタル空間における情報流通の諸課題への対処に関する検討会（第17回）・発信者情報開示ワーキンググループ（第11回）合同会合開催案内",
+      "link": "https://www.soumu.go.jp/main_sosiki/kenkyu/digital_shokadai/02ryutsu02_04000618.html",
+      "published": "2026-12-08T05:00:00+09:00",
+      "summary": "デジタル空間における情報流通の諸課題への対処に関する検討会（第17回）・発信者情報開示ワーキンググループ（第11回）合同会合開催案内",
+      "source": "総務省",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "agent",
+      "collected_at": "2026-12-08T20:15:25+09:00"
+    },
+    {
+      "id": "soumu-fbe4bcbb82af9ef7",
+      "title": "令和7年（1～12月）における火災の状況（確定値）",
+      "link": "https://www.soumu.go.jp/menu_news/s-news/01shoubo01_02001323.html",
+      "published": "2026-12-08T05:00:00+09:00",
+      "summary": "令和7年（1～12月）における火災の状況（確定値）",
+      "source": "総務省",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "agent",
+      "collected_at": "2026-12-08T20:15:25+09:00"
+    },
+    {
+      "id": "soumu-eb1f8f4f1643ab72",
+      "title": "利用者情報に関するワーキンググループ（第45回）開催案内",
+      "link": "https://www.soumu.go.jp/main_sosiki/kenkyu/ICT_services/02kiban18_02000531.html",
+      "published": "2026-12-08T05:00:00+09:00",
+      "summary": "利用者情報に関するワーキンググループ（第45回）開催案内",
+      "source": "総務省",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "agent",
+      "collected_at": "2026-12-08T20:15:25+09:00"
+    },
+    {
+      "id": "soumu-08fefb236d8977aa",
+      "title": "電気通信紛争処理委員会（第266回）の開催について",
+      "link": "https://www.soumu.go.jp/main_sosiki/hunso/info/02shingi02_04000290.html",
+      "published": "2026-12-08T05:00:00+09:00",
+      "summary": "電気通信紛争処理委員会（第266回）の開催について",
+      "source": "総務省",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "agent",
+      "collected_at": "2026-12-08T20:15:25+09:00"
+    },
+    {
+      "id": "soumu-e938d7e25d14600f",
+      "title": "夕張市財政再生計画の変更の同意",
+      "link": "https://www.soumu.go.jp/menu_news/s-news/01zaisei07_02000468.html",
+      "published": "2026-12-08T05:00:00+09:00",
+      "summary": "夕張市財政再生計画の変更の同意",
+      "source": "総務省",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "agent",
+      "collected_at": "2026-12-08T20:15:25+09:00"
+    },
+    {
       "id": "kantei-67c023b39f2283c9",
       "title": "木原内閣官房長官は第２回ＡＩ・デジタル改革推進会議を開催しました",
       "link": "https://www.kantei.go.jp/jp/pages/20261207choukan_aidigital.html",
@@ -5458,7 +5113,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-07T19:30:17+09:00"
     },
     {
@@ -5551,7 +5206,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-16T12:15:10+09:00"
     },
     {
@@ -5566,22 +5221,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-16T12:15:10+09:00"
-    },
-    {
-      "id": "meti-8bfb0e08f61c436f",
-      "title": "令和8年度「火薬類保安経済産業大臣表彰」の受賞者が決定しました",
-      "link": "https://www.meti.go.jp/press/2026/12/20261208004.html",
-      "published": "2026-12-08T00:00:00+09:00",
-      "summary": "",
-      "source": "経済産業省",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-16T12:15:10+09:00"
     },
     {
@@ -5596,7 +5236,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-07T19:30:17+09:00"
     },
     {
@@ -5628,7 +5268,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-10T20:32:40+09:00"
     },
     {
@@ -5661,7 +5301,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-07T19:30:17+09:00"
     },
     {
@@ -5733,21 +5373,6 @@
       "collected_at": "2026-12-07T19:30:17+09:00"
     },
     {
-      "id": "digital-56fab14d88574170",
-      "title": "公金受取口座として登録可能な口座の金融機関（信用組合）の一覧を更新しました",
-      "link": "https://www.digital.go.jp/policies/account_registration/list-registerable-account/shinkumi",
-      "published": "2026-12-07T15:00:00+09:00",
-      "summary": "",
-      "source": "デジタル庁",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-07T19:30:17+09:00"
-    },
-    {
       "id": "caa-a4fbc9cf0e14c7d0",
       "title": "機能性表示食品制度届出データベース届出情報の更新 (12月7日)",
       "link": "https://www.caa.go.jp/notice/entry/048398/",
@@ -5765,33 +5390,18 @@
       "collected_at": "2026-12-07T19:30:17+09:00"
     },
     {
-      "id": "mhlw-d8dd3d485aecabe8",
-      "title": "「第46回全国障害者技能競技大会（アビリンピック）」が閉幕しました",
-      "link": "https://www.mhlw.go.jp/stf/newpage_77146.html",
-      "published": "2026-12-07T14:07:00+09:00",
+      "id": "digital-56fab14d88574170",
+      "title": "公金受取口座として登録可能な口座の金融機関（信用組合）の一覧を更新しました",
+      "link": "https://www.digital.go.jp/policies/account_registration/list-registerable-account/shinkumi",
+      "published": "2026-12-07T15:00:00+09:00",
       "summary": "",
-      "source": "厚生労働省",
+      "source": "デジタル庁",
       "source_kind": "政府",
       "category": "policy",
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-07T19:30:17+09:00"
-    },
-    {
-      "id": "mhlw-244f70f11cc312a4",
-      "title": "第６回ゲノム編集技術等を用いたヒト受精胚等の取扱い等に関する合同会議（第14回ゲノム編集技術等を用いたヒト受精胚等の臨床利用のあり方に関する専門委員会、第27回ヒト受精胚を用いる遺伝性・先天性疾患研究に関する専門委員会）の開催について",
-      "link": "https://www.mhlw.go.jp/stf/newpage_77836.html",
-      "published": "2026-12-07T14:00:00+09:00",
-      "summary": "",
-      "source": "厚生労働省",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-07T19:30:17+09:00"
     },
     {
@@ -5826,21 +5436,6 @@
       "important": false,
       "important_reasons": [],
       "decided_by": "rule",
-      "collected_at": "2026-12-07T19:30:17+09:00"
-    },
-    {
-      "id": "mhlw-55c50c40f36ca0e6",
-      "title": "「第64回技能五輪全国大会」が閉幕しました",
-      "link": "https://www.mhlw.go.jp/stf/newpage_77550.html",
-      "published": "2026-12-07T14:00:00+09:00",
-      "summary": "",
-      "source": "厚生労働省",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
       "collected_at": "2026-12-07T19:30:17+09:00"
     },
     {
@@ -5879,6 +5474,21 @@
       "collected_at": "2026-12-07T19:30:17+09:00"
     },
     {
+      "id": "mhlw-244f70f11cc312a4",
+      "title": "第６回ゲノム編集技術等を用いたヒト受精胚等の取扱い等に関する合同会議（第14回ゲノム編集技術等を用いたヒト受精胚等の臨床利用のあり方に関する専門委員会、第27回ヒト受精胚を用いる遺伝性・先天性疾患研究に関する専門委員会）の開催について",
+      "link": "https://www.mhlw.go.jp/stf/newpage_77836.html",
+      "published": "2026-12-07T14:00:00+09:00",
+      "summary": "",
+      "source": "厚生労働省",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "agent",
+      "collected_at": "2026-12-07T19:30:17+09:00"
+    },
+    {
       "id": "mhlw-88d217b5b7eba189",
       "title": "第24回年金広報検討会",
       "link": "https://www.mhlw.go.jp/stf/newpage_77567.html",
@@ -5890,37 +5500,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-07T19:30:17+09:00"
-    },
-    {
-      "id": "fsa-10918dc2730e6924",
-      "title": "採用,職員を募集しています。（金融機関のシステムリスクに関する企画業務等に従事する職員）",
-      "link": "https://www.fsa.go.jp/common/recruit/r8/ginnsyou-15/ginnsyou-15.html",
-      "published": "2026-12-07T11:00:00+09:00",
-      "summary": "",
-      "source": "金融庁",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-07T19:30:17+09:00"
-    },
-    {
-      "id": "fsa-e5f36c090d94111a",
-      "title": "採用,職員を募集しています。（金融機関のシステムリスクに関する企画業務等に従事する専門調査員（非常勤職員））",
-      "link": "https://www.fsa.go.jp/common/recruit/r8/ginnsyou-16/ginnsyou-16.html",
-      "published": "2026-12-07T11:00:00+09:00",
-      "summary": "",
-      "source": "金融庁",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-07T19:30:17+09:00"
     },
     {
@@ -5935,7 +5515,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-07T10:28:27+09:00"
     },
     {
@@ -6026,36 +5606,6 @@
       "collected_at": "2026-12-07T19:30:17+09:00"
     },
     {
-      "id": "soumu-772609366c607158",
-      "title": "不適正利用対策に関するワーキンググループ（第18回）",
-      "link": "https://www.soumu.go.jp/main_sosiki/kenkyu/ICT_services/02kiban18_02000530.html",
-      "published": "2026-12-07T05:00:00+09:00",
-      "summary": "不適正利用対策に関するワーキンググループ（第18回）",
-      "source": "総務省",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-07T19:30:17+09:00"
-    },
-    {
-      "id": "soumu-24bab9de60deb523",
-      "title": "地方公共団体における人材育成に関する研究会（第3回）",
-      "link": "https://www.soumu.go.jp/main_sosiki/kenkyu/chiho_jinzai_ikusei_r08/dai03kai.html",
-      "published": "2026-12-07T05:00:00+09:00",
-      "summary": "地方公共団体における人材育成に関する研究会（第3回）",
-      "source": "総務省",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-07T19:30:17+09:00"
-    },
-    {
       "id": "soumu-f2df2edadb90942d",
       "title": "情報通信審議会 情報通信技術分科会 陸上無線通信委員会 特定ラジオマイク作業班（第10回）",
       "link": "https://www.soumu.go.jp/main_sosiki/joho_tsusin/policyreports/joho_tsusin/rikujou/02kiban14_04001384.html",
@@ -6071,6 +5621,36 @@
       "important_reasons": [],
       "decided_by": "rule",
       "collected_at": "2026-12-08T09:00:29+09:00"
+    },
+    {
+      "id": "soumu-772609366c607158",
+      "title": "不適正利用対策に関するワーキンググループ（第18回）",
+      "link": "https://www.soumu.go.jp/main_sosiki/kenkyu/ICT_services/02kiban18_02000530.html",
+      "published": "2026-12-07T05:00:00+09:00",
+      "summary": "不適正利用対策に関するワーキンググループ（第18回）",
+      "source": "総務省",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "agent",
+      "collected_at": "2026-12-07T19:30:17+09:00"
+    },
+    {
+      "id": "soumu-24bab9de60deb523",
+      "title": "地方公共団体における人材育成に関する研究会（第3回）",
+      "link": "https://www.soumu.go.jp/main_sosiki/kenkyu/chiho_jinzai_ikusei_r08/dai03kai.html",
+      "published": "2026-12-07T05:00:00+09:00",
+      "summary": "地方公共団体における人材育成に関する研究会（第3回）",
+      "source": "総務省",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "agent",
+      "collected_at": "2026-12-07T19:30:17+09:00"
     },
     {
       "id": "prtimes-9399b0347dd31231",
@@ -6122,21 +5702,6 @@
       "important": false,
       "important_reasons": [],
       "decided_by": "rule",
-      "collected_at": "2026-12-07T10:28:27+09:00"
-    },
-    {
-      "id": "egov_pcm-db8b02058210b86e",
-      "title": "サプリメント食品に係る規格基準の策定等に関する御意見の募集について",
-      "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=235110036&Mode=0",
-      "published": "2026-12-07T00:00:00+09:00",
-      "summary": "案の公示日：2026/12/07 受付締切日時：2027/01/12 23:59 カテゴリー：国民生活の安全・安心の確保 問合せ先（所管省庁・部局名等）：消費者庁 食品衛生基準審査課 電話：03-3507-9351",
-      "source": "e-Gov パブリックコメント",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
       "collected_at": "2026-12-07T10:28:27+09:00"
     },
     {
@@ -6215,6 +5780,21 @@
       "collected_at": "2026-12-08T20:15:25+09:00"
     },
     {
+      "id": "egov_pcm-db8b02058210b86e",
+      "title": "サプリメント食品に係る規格基準の策定等に関する御意見の募集について",
+      "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=235110036&Mode=0",
+      "published": "2026-12-07T00:00:00+09:00",
+      "summary": "案の公示日：2026/12/07 受付締切日時：2027/01/12 23:59 カテゴリー：国民生活の安全・安心の確保 問合せ先（所管省庁・部局名等）：消費者庁 食品衛生基準審査課 電話：03-3507-9351",
+      "source": "e-Gov パブリックコメント",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "agent",
+      "collected_at": "2026-12-07T10:28:27+09:00"
+    },
+    {
       "id": "prtimes-a62afaca9dda8a47",
       "title": "【12/4より】「【値引きせずに売上アップ！？】補助金で商談が動く！営業担当者・経営者のための自社商材拡販セミナー」の無料配信を開始します！【助成金なう】",
       "link": "https://prtimes.jp/main/html/rd/p/000002294.000080271.html",
@@ -6280,7 +5860,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-07T19:30:17+09:00"
     },
     {
@@ -6420,7 +6000,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-06T11:26:02+09:00"
     },
     {
@@ -6455,21 +6035,6 @@
       "important": false,
       "important_reasons": [],
       "decided_by": "rule",
-      "collected_at": "2026-12-06T11:26:02+09:00"
-    },
-    {
-      "id": "fsa-7f6b9e6032a89e7b",
-      "title": "監査法人及び公認会計士の懲戒処分等について公表しました。",
-      "link": "https://www.fsa.go.jp/news/r8/sonota/20261204-1/20261204.html",
-      "published": "2026-12-04T17:00:00+09:00",
-      "summary": "",
-      "source": "金融庁",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
       "collected_at": "2026-12-06T11:26:02+09:00"
     },
     {
@@ -6621,112 +6186,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-06T11:26:02+09:00"
-    },
-    {
-      "id": "digital-5e91c8813fcb4180",
-      "title": "電子委任状取扱業務の認定について「認定電子委任状取扱業務」の資料を更新しました",
-      "link": "https://www.digital.go.jp/policies/digitalpoa_certification",
-      "published": "2026-12-04T15:00:00+09:00",
-      "summary": "",
-      "source": "デジタル庁",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-06T11:26:02+09:00"
-    },
-    {
-      "id": "digital-76446ff31a7620c1",
-      "title": "委託調査成果物一覧に、令和7年度「地方公共団体の保有するデータの流通の活性化に関する調査研究」「地方創生・社会課題解決型のデータ連携基盤の在り方に関する調査研究」を掲載しました",
-      "link": "https://www.digital.go.jp/budget/entrustment_deliverables",
-      "published": "2026-12-04T15:00:00+09:00",
-      "summary": "",
-      "source": "デジタル庁",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-06T11:26:02+09:00"
-    },
-    {
-      "id": "digital-21959897dfce4428",
-      "title": "マイナンバーカード・インフォ（自治体向け情報）Vol.137を掲載しました",
-      "link": "https://www.digital.go.jp/policies/mynumber/local-government/info",
-      "published": "2026-12-04T15:00:00+09:00",
-      "summary": "",
-      "source": "デジタル庁",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-06T11:26:02+09:00"
-    },
-    {
-      "id": "digital-bf2ae4b67817f277",
-      "title": "マイナンバーカード・インフォ（民間事業者向け情報）Vol.168を掲載しました",
-      "link": "https://www.digital.go.jp/policies/mynumber/private-business/info",
-      "published": "2026-12-04T15:00:00+09:00",
-      "summary": "",
-      "source": "デジタル庁",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-06T11:26:02+09:00"
-    },
-    {
-      "id": "digital-317d9d7015af4163",
-      "title": "デジタル推進委員向けのデジタル情報をまとめて案内するページ「教える人のためのデジタル情報ひろば」を更新しました",
-      "link": "https://www.digital.go.jp/policies/digital_promotion_staff/curation",
-      "published": "2026-12-04T15:00:00+09:00",
-      "summary": "",
-      "source": "デジタル庁",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-06T11:26:02+09:00"
-    },
-    {
-      "id": "digital-d73f8b83aa40db8a",
-      "title": "マイナンバーカードの普及と利活用に関するダッシュボードを更新しました",
-      "link": "https://www.digital.go.jp/resources/govdashboard/mynumber_card_penetration_usage",
-      "published": "2026-12-04T15:00:00+09:00",
-      "summary": "",
-      "source": "デジタル庁",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-06T11:26:02+09:00"
-    },
-    {
-      "id": "fsa-7d1023797e43a6a6",
-      "title": "「金融サービス利用者相談室」における相談等の受付状況等（期間：令和８年７月１日～同年９月30日）について公表しました。",
-      "link": "https://www.fsa.go.jp/soudan/2026soudan07-09/2026_07-09.html",
-      "published": "2026-12-04T15:00:00+09:00",
-      "summary": "",
-      "source": "金融庁",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-06T11:26:02+09:00"
     },
     {
@@ -6748,63 +6208,93 @@
       "collected_at": "2026-12-06T11:26:02+09:00"
     },
     {
-      "id": "mhlw-64f68747b0ba3582",
-      "title": "「第１回高齢者の活躍促進と年齢区分等に関するプロジェクトチーム」を開催します（開催案内）",
-      "link": "https://www.mhlw.go.jp/stf/shingi/0001210262_00107.html",
-      "published": "2026-12-04T14:00:00+09:00",
+      "id": "digital-5e91c8813fcb4180",
+      "title": "電子委任状取扱業務の認定について「認定電子委任状取扱業務」の資料を更新しました",
+      "link": "https://www.digital.go.jp/policies/digitalpoa_certification",
+      "published": "2026-12-04T15:00:00+09:00",
       "summary": "",
-      "source": "厚生労働省",
+      "source": "デジタル庁",
       "source_kind": "政府",
       "category": "policy",
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-06T11:26:02+09:00"
     },
     {
-      "id": "mhlw-c38fef6e9995902c",
-      "title": "「グッドキャリア企業アワード2026」受賞企業の取組内容掲載",
-      "link": "https://www.mhlw.go.jp/career-award/",
-      "published": "2026-12-04T14:00:00+09:00",
+      "id": "digital-76446ff31a7620c1",
+      "title": "委託調査成果物一覧に、令和7年度「地方公共団体の保有するデータの流通の活性化に関する調査研究」「地方創生・社会課題解決型のデータ連携基盤の在り方に関する調査研究」を掲載しました",
+      "link": "https://www.digital.go.jp/budget/entrustment_deliverables",
+      "published": "2026-12-04T15:00:00+09:00",
       "summary": "",
-      "source": "厚生労働省",
+      "source": "デジタル庁",
       "source_kind": "政府",
       "category": "policy",
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-06T11:26:02+09:00"
     },
     {
-      "id": "mhlw-af5438897f38c3f7",
-      "title": "第30回所属集団判定会議の開催",
-      "link": "https://www.mhlw.go.jp/stf/newpage_77708.html",
-      "published": "2026-12-04T14:00:00+09:00",
+      "id": "digital-21959897dfce4428",
+      "title": "マイナンバーカード・インフォ（自治体向け情報）Vol.137を掲載しました",
+      "link": "https://www.digital.go.jp/policies/mynumber/local-government/info",
+      "published": "2026-12-04T15:00:00+09:00",
       "summary": "",
-      "source": "厚生労働省",
+      "source": "デジタル庁",
       "source_kind": "政府",
       "category": "policy",
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-06T11:26:02+09:00"
     },
     {
-      "id": "mhlw-99a06e5ca1c8037c",
-      "title": "ロシア連邦政府等から提供された抑留者に関する資料を日本側の資料と照合し、抑留中に死亡した者の個人を特定しました",
-      "link": "https://www.mhlw.go.jp/stf/newpage_77693.html",
-      "published": "2026-12-04T14:00:00+09:00",
+      "id": "digital-bf2ae4b67817f277",
+      "title": "マイナンバーカード・インフォ（民間事業者向け情報）Vol.168を掲載しました",
+      "link": "https://www.digital.go.jp/policies/mynumber/private-business/info",
+      "published": "2026-12-04T15:00:00+09:00",
       "summary": "",
-      "source": "厚生労働省",
+      "source": "デジタル庁",
       "source_kind": "政府",
       "category": "policy",
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
+      "collected_at": "2026-12-06T11:26:02+09:00"
+    },
+    {
+      "id": "digital-d73f8b83aa40db8a",
+      "title": "マイナンバーカードの普及と利活用に関するダッシュボードを更新しました",
+      "link": "https://www.digital.go.jp/resources/govdashboard/mynumber_card_penetration_usage",
+      "published": "2026-12-04T15:00:00+09:00",
+      "summary": "",
+      "source": "デジタル庁",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "agent",
+      "collected_at": "2026-12-06T11:26:02+09:00"
+    },
+    {
+      "id": "fsa-7d1023797e43a6a6",
+      "title": "「金融サービス利用者相談室」における相談等の受付状況等（期間：令和８年７月１日～同年９月30日）について公表しました。",
+      "link": "https://www.fsa.go.jp/soudan/2026soudan07-09/2026_07-09.html",
+      "published": "2026-12-04T15:00:00+09:00",
+      "summary": "",
+      "source": "金融庁",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "agent",
       "collected_at": "2026-12-06T11:26:02+09:00"
     },
     {
@@ -6825,6 +6315,51 @@
       "collected_at": "2026-12-06T11:26:02+09:00"
     },
     {
+      "id": "mhlw-64f68747b0ba3582",
+      "title": "「第１回高齢者の活躍促進と年齢区分等に関するプロジェクトチーム」を開催します（開催案内）",
+      "link": "https://www.mhlw.go.jp/stf/shingi/0001210262_00107.html",
+      "published": "2026-12-04T14:00:00+09:00",
+      "summary": "",
+      "source": "厚生労働省",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "agent",
+      "collected_at": "2026-12-06T11:26:02+09:00"
+    },
+    {
+      "id": "mhlw-af5438897f38c3f7",
+      "title": "第30回所属集団判定会議の開催",
+      "link": "https://www.mhlw.go.jp/stf/newpage_77708.html",
+      "published": "2026-12-04T14:00:00+09:00",
+      "summary": "",
+      "source": "厚生労働省",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "agent",
+      "collected_at": "2026-12-06T11:26:02+09:00"
+    },
+    {
+      "id": "mhlw-99a06e5ca1c8037c",
+      "title": "ロシア連邦政府等から提供された抑留者に関する資料を日本側の資料と照合し、抑留中に死亡した者の個人を特定しました",
+      "link": "https://www.mhlw.go.jp/stf/newpage_77693.html",
+      "published": "2026-12-04T14:00:00+09:00",
+      "summary": "",
+      "source": "厚生労働省",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "agent",
+      "collected_at": "2026-12-06T11:26:02+09:00"
+    },
+    {
       "id": "mhlw-a930640d34c4ba8f",
       "title": "ロシア連邦政府等から提供された抑留者に関する資料について（資料の一覧や死亡者名簿が閲覧できます）",
       "link": "https://www.mhlw.go.jp/topics/bukyoku/syakai/soren/index.html",
@@ -6836,22 +6371,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-06T11:26:02+09:00"
-    },
-    {
-      "id": "mhlw-e5f47e65602599b8",
-      "title": "「グッドキャリア企業アワード2026」受賞企業の好事例集を掲載しました",
-      "link": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/c_award_jirei.html",
-      "published": "2026-12-04T14:00:00+09:00",
-      "summary": "",
-      "source": "厚生労働省",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-06T11:26:02+09:00"
     },
     {
@@ -6866,7 +6386,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-06T11:26:02+09:00"
     },
     {
@@ -6881,7 +6401,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-06T11:26:02+09:00"
     },
     {
@@ -6896,7 +6416,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-06T11:26:02+09:00"
     },
     {
@@ -6911,7 +6431,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-06T11:26:02+09:00"
     },
     {
@@ -6949,21 +6469,6 @@
       "collected_at": "2026-12-06T11:26:02+09:00"
     },
     {
-      "id": "soumu-15fdfd8f184397c1",
-      "title": "放送コンテンツの製作取引及び製作環境の適正化に関する検証・検討会議(第34回)・放送コンテンツ適正製作取引推進ワーキンググループ（第31回）",
-      "link": "https://www.soumu.go.jp/main_sosiki/kenkyu/broadcast_contents/02ryutsu04_04000297.html",
-      "published": "2026-12-04T05:00:00+09:00",
-      "summary": "放送コンテンツの製作取引及び製作環境の適正化に関する検証・検討会議(第34回)・放送コンテンツ適正製作取引推進ワーキンググループ（第31回）",
-      "source": "総務省",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-06T11:26:02+09:00"
-    },
-    {
       "id": "soumu-989a0ddc6fe6e1bb",
       "title": "情報通信審議会 情報通信技術分科会 陸上無線通信委員会 公共業務用無線システム作業班（第3回）の開催について",
       "link": "https://www.soumu.go.jp/main_sosiki/joho_tsusin/policyreports/joho_tsusin/kaisai/02kiban13_04000107.html",
@@ -6978,36 +6483,6 @@
       "important": false,
       "important_reasons": [],
       "decided_by": "rule",
-      "collected_at": "2026-12-06T11:26:02+09:00"
-    },
-    {
-      "id": "soumu-51744d42b202b3d6",
-      "title": "「CES 2027」プレイベントにおける日本発ICTスタートアップの出展支援の決定",
-      "link": "https://www.soumu.go.jp/menu_news/s-news/01tsushin08_02000217.html",
-      "published": "2026-12-04T05:00:00+09:00",
-      "summary": "「CES 2027」プレイベントにおける日本発ICTスタートアップの出展支援の決定",
-      "source": "総務省",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-06T11:26:02+09:00"
-    },
-    {
-      "id": "soumu-7b2200fcca7e9bd0",
-      "title": "被災地方公共団体への地方公務員の中長期派遣状況調査等の結果の公表（令和8年4月1日時点）",
-      "link": "https://www.soumu.go.jp/menu_news/s-news/01gyosei11_02000264.html",
-      "published": "2026-12-04T05:00:00+09:00",
-      "summary": "被災地方公共団体への地方公務員の中長期派遣状況調査等の結果の公表（令和8年4月1日時点）",
-      "source": "総務省",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
       "collected_at": "2026-12-06T11:26:02+09:00"
     },
     {
@@ -7063,6 +6538,51 @@
       "collected_at": "2026-12-06T11:26:02+09:00"
     },
     {
+      "id": "soumu-15fdfd8f184397c1",
+      "title": "放送コンテンツの製作取引及び製作環境の適正化に関する検証・検討会議(第34回)・放送コンテンツ適正製作取引推進ワーキンググループ（第31回）",
+      "link": "https://www.soumu.go.jp/main_sosiki/kenkyu/broadcast_contents/02ryutsu04_04000297.html",
+      "published": "2026-12-04T05:00:00+09:00",
+      "summary": "放送コンテンツの製作取引及び製作環境の適正化に関する検証・検討会議(第34回)・放送コンテンツ適正製作取引推進ワーキンググループ（第31回）",
+      "source": "総務省",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "agent",
+      "collected_at": "2026-12-06T11:26:02+09:00"
+    },
+    {
+      "id": "soumu-51744d42b202b3d6",
+      "title": "「CES 2027」プレイベントにおける日本発ICTスタートアップの出展支援の決定",
+      "link": "https://www.soumu.go.jp/menu_news/s-news/01tsushin08_02000217.html",
+      "published": "2026-12-04T05:00:00+09:00",
+      "summary": "「CES 2027」プレイベントにおける日本発ICTスタートアップの出展支援の決定",
+      "source": "総務省",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "agent",
+      "collected_at": "2026-12-06T11:26:02+09:00"
+    },
+    {
+      "id": "soumu-7b2200fcca7e9bd0",
+      "title": "被災地方公共団体への地方公務員の中長期派遣状況調査等の結果の公表（令和8年4月1日時点）",
+      "link": "https://www.soumu.go.jp/menu_news/s-news/01gyosei11_02000264.html",
+      "published": "2026-12-04T05:00:00+09:00",
+      "summary": "被災地方公共団体への地方公務員の中長期派遣状況調査等の結果の公表（令和8年4月1日時点）",
+      "source": "総務省",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "agent",
+      "collected_at": "2026-12-06T11:26:02+09:00"
+    },
+    {
       "id": "kantei-6a712b4ab708b39e",
       "title": "高市総理は令和８年第１８回経済財政諮問会議を開催しました",
       "link": "https://www.kantei.go.jp/jp/105/actions/202612/03keizai.html",
@@ -7074,22 +6594,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-06T11:26:02+09:00"
-    },
-    {
-      "id": "kantei-e73dff6bf7f34280",
-      "title": "高市総理はニューレジリエンスフォーラムによる申入れを受けました",
-      "link": "https://www.kantei.go.jp/jp/105/actions/202612/03moushiire.html",
-      "published": "2026-12-04T00:00:00+09:00",
-      "summary": "",
-      "source": "首相官邸",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-06T11:26:02+09:00"
     },
     {
@@ -7111,21 +6616,6 @@
       "collected_at": "2026-12-06T11:26:02+09:00"
     },
     {
-      "id": "egov_pcm-c84e9842cacdfc95",
-      "title": "「特定個人情報保護評価書（全項目評価書）（案）」に関する御意見の募集について",
-      "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260281&Mode=0",
-      "published": "2026-12-04T00:00:00+09:00",
-      "summary": "案の公示日：2026/12/04 受付締切日時：2027/01/04 00:00 カテゴリー：厚生 問合せ先（所管省庁・部局名等）：厚生労働省健康・生活衛生局生活衛生課指導係",
-      "source": "e-Gov パブリックコメント",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-06T11:26:02+09:00"
-    },
-    {
       "id": "egov_pcm-d453eb5b6bfa33ee",
       "title": "元自衛官の再任用に関する訓令の一部を改正する訓令案に関する意見の募集について",
       "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=170000252&Mode=0",
@@ -7140,51 +6630,6 @@
       "important": false,
       "important_reasons": [],
       "decided_by": "rule",
-      "collected_at": "2026-12-06T11:26:02+09:00"
-    },
-    {
-      "id": "egov_pcm-d74e7dc6b121a653",
-      "title": "「令和８年度「干しのり」「無糖の味付けのり」及び「のりの調製品（無糖の味付けのりを除く。）」の輸入割当てについて（案）」に対する意見公募について",
-      "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=595320125&Mode=0",
-      "published": "2026-12-04T00:00:00+09:00",
-      "summary": "案の公示日：2026/12/04 受付締切日時：2027/01/04 00:00 カテゴリー：外国為替、貿易 問合せ先（所管省庁・部局名等）：経済産業省貿易経済安全保障局貿易管理部農水産室",
-      "source": "e-Gov パブリックコメント",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-06T11:26:02+09:00"
-    },
-    {
-      "id": "egov_pcm-d84ad711f41b4b94",
-      "title": "「セキュア・ソフトウェア開発フレームワーク導入ガイダンス（案）」等に対する意見公募について",
-      "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=595320126&Mode=0",
-      "published": "2026-12-04T00:00:00+09:00",
-      "summary": "案の公示日：2026/12/04 受付締切日時：2027/01/17 23:59 カテゴリー：IT社会化推進 問合せ先（所管省庁・部局名等）：経済産業省商務情報政策局サイバーセキュリティ課",
-      "source": "e-Gov パブリックコメント",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-06T11:26:02+09:00"
-    },
-    {
-      "id": "egov_pcm-fbe344631941e2c9",
-      "title": "「スタートアップ企業向け融資の持続的・安定的な発展に向けた考え方」（案）の公表について",
-      "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=225026073&Mode=0",
-      "published": "2026-12-04T00:00:00+09:00",
-      "summary": "案の公示日：2026/12/04 受付締切日時：2027/01/03 17:00 カテゴリー：金融、保険 問合せ先（所管省庁・部局名等）：金融庁 Tel：03-3506-6000（代表） 銀行証券・監督局総務課事業性融資推進室（庁内用5433、2937）",
-      "source": "e-Gov パブリックコメント",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
       "collected_at": "2026-12-06T11:26:02+09:00"
     },
     {
@@ -7226,6 +6671,81 @@
       "collected_at": "2026-12-06T11:26:02+09:00"
     },
     {
+      "id": "kantei-e73dff6bf7f34280",
+      "title": "高市総理はニューレジリエンスフォーラムによる申入れを受けました",
+      "link": "https://www.kantei.go.jp/jp/105/actions/202612/03moushiire.html",
+      "published": "2026-12-04T00:00:00+09:00",
+      "summary": "",
+      "source": "首相官邸",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "agent",
+      "collected_at": "2026-12-06T11:26:02+09:00"
+    },
+    {
+      "id": "egov_pcm-c84e9842cacdfc95",
+      "title": "「特定個人情報保護評価書（全項目評価書）（案）」に関する御意見の募集について",
+      "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260281&Mode=0",
+      "published": "2026-12-04T00:00:00+09:00",
+      "summary": "案の公示日：2026/12/04 受付締切日時：2027/01/04 00:00 カテゴリー：厚生 問合せ先（所管省庁・部局名等）：厚生労働省健康・生活衛生局生活衛生課指導係",
+      "source": "e-Gov パブリックコメント",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "agent",
+      "collected_at": "2026-12-06T11:26:02+09:00"
+    },
+    {
+      "id": "egov_pcm-d74e7dc6b121a653",
+      "title": "「令和８年度「干しのり」「無糖の味付けのり」及び「のりの調製品（無糖の味付けのりを除く。）」の輸入割当てについて（案）」に対する意見公募について",
+      "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=595320125&Mode=0",
+      "published": "2026-12-04T00:00:00+09:00",
+      "summary": "案の公示日：2026/12/04 受付締切日時：2027/01/04 00:00 カテゴリー：外国為替、貿易 問合せ先（所管省庁・部局名等）：経済産業省貿易経済安全保障局貿易管理部農水産室",
+      "source": "e-Gov パブリックコメント",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "agent",
+      "collected_at": "2026-12-06T11:26:02+09:00"
+    },
+    {
+      "id": "egov_pcm-d84ad711f41b4b94",
+      "title": "「セキュア・ソフトウェア開発フレームワーク導入ガイダンス（案）」等に対する意見公募について",
+      "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=595320126&Mode=0",
+      "published": "2026-12-04T00:00:00+09:00",
+      "summary": "案の公示日：2026/12/04 受付締切日時：2027/01/17 23:59 カテゴリー：IT社会化推進 問合せ先（所管省庁・部局名等）：経済産業省商務情報政策局サイバーセキュリティ課",
+      "source": "e-Gov パブリックコメント",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "agent",
+      "collected_at": "2026-12-06T11:26:02+09:00"
+    },
+    {
+      "id": "egov_pcm-fbe344631941e2c9",
+      "title": "「スタートアップ企業向け融資の持続的・安定的な発展に向けた考え方」（案）の公表について",
+      "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=225026073&Mode=0",
+      "published": "2026-12-04T00:00:00+09:00",
+      "summary": "案の公示日：2026/12/04 受付締切日時：2027/01/03 17:00 カテゴリー：金融、保険 問合せ先（所管省庁・部局名等）：金融庁 Tel：03-3506-6000（代表） 銀行証券・監督局総務課事業性融資推進室（庁内用5433、2937）",
+      "source": "e-Gov パブリックコメント",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "agent",
+      "collected_at": "2026-12-06T11:26:02+09:00"
+    },
+    {
       "id": "kantei-cf1b74ae80df8fb6",
       "title": "高市総理は自由民主党・地域包括ケアシステム・介護推進議員連盟による提言を受け取りました",
       "link": "https://www.kantei.go.jp/jp/105/actions/202612/03teigen2.html",
@@ -7237,7 +6757,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-06T11:26:02+09:00"
     },
     {
@@ -7252,7 +6772,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-06T11:26:02+09:00"
     },
     {
@@ -7319,22 +6839,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-06T11:26:02+09:00"
-    },
-    {
-      "id": "fsa-d83ba0b20e4d74b6",
-      "title": "その他,令和８年10月に開催された業界団体との意見交換会において、金融庁が提起した主な論点を公表しました。",
-      "link": "https://www.fsa.go.jp/common/ronten/index.html",
-      "published": "2026-12-03T17:00:00+09:00",
-      "summary": "",
-      "source": "金融庁",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-06T11:26:02+09:00"
     },
     {
@@ -7355,6 +6860,21 @@
       "collected_at": "2026-12-06T11:26:02+09:00"
     },
     {
+      "id": "fsa-d83ba0b20e4d74b6",
+      "title": "その他,令和８年10月に開催された業界団体との意見交換会において、金融庁が提起した主な論点を公表しました。",
+      "link": "https://www.fsa.go.jp/common/ronten/index.html",
+      "published": "2026-12-03T17:00:00+09:00",
+      "summary": "",
+      "source": "金融庁",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "agent",
+      "collected_at": "2026-12-06T11:26:02+09:00"
+    },
+    {
       "id": "mhlw-d63b8da1743e01a9",
       "title": "第33回過労死等防止対策推進協議会（開催案内）",
       "link": "https://www.mhlw.go.jp/stf/newpage_77789.html",
@@ -7366,7 +6886,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-06T11:26:02+09:00"
     },
     {
@@ -7381,22 +6901,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-06T11:26:02+09:00"
-    },
-    {
-      "id": "soumu-97ebfffa6d4861a7",
-      "title": "フロンティアAI時代の通信事業におけるデータの保護・セキュリティの在り方に関する検討会（第4回）",
-      "link": "https://www.soumu.go.jp/main_sosiki/kenkyu/data_protection/02kiban18_02000529.html",
-      "published": "2026-12-03T05:00:00+09:00",
-      "summary": "フロンティアAI時代の通信事業におけるデータの保護・セキュリティの在り方に関する検討会（第4回）",
-      "source": "総務省",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-06T11:26:02+09:00"
     },
     {
@@ -7417,6 +6922,21 @@
       "collected_at": "2026-12-06T11:26:02+09:00"
     },
     {
+      "id": "soumu-97ebfffa6d4861a7",
+      "title": "フロンティアAI時代の通信事業におけるデータの保護・セキュリティの在り方に関する検討会（第4回）",
+      "link": "https://www.soumu.go.jp/main_sosiki/kenkyu/data_protection/02kiban18_02000529.html",
+      "published": "2026-12-03T05:00:00+09:00",
+      "summary": "フロンティアAI時代の通信事業におけるデータの保護・セキュリティの在り方に関する検討会（第4回）",
+      "source": "総務省",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "agent",
+      "collected_at": "2026-12-06T11:26:02+09:00"
+    },
+    {
       "id": "soumu-a7e4962b7f957c70",
       "title": "デジタル空間における情報流通の諸課題への対処に関する検討会 発信者情報開示ワーキンググループ（第10回）配付資料",
       "link": "https://www.soumu.go.jp/main_sosiki/kenkyu/digital_shokadai/02ryutsu02_04000615.html",
@@ -7428,23 +6948,8 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-07T19:30:17+09:00"
-    },
-    {
-      "id": "kantei-0418294dca3329b8",
-      "title": "高市総理は第１８回ＧＸ（グリーン・トランスフォーメーション）実行会議を開催しました",
-      "link": "https://www.kantei.go.jp/jp/105/actions/202612/02gx.html",
-      "published": "2026-12-03T00:00:00+09:00",
-      "summary": "",
-      "source": "首相官邸",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-06T11:26:02+09:00"
     },
     {
       "id": "egov_pcm-b1ec919efd33150b",
@@ -7502,6 +7007,21 @@
       "collected_at": "2026-12-06T11:26:02+09:00"
     },
     {
+      "id": "kantei-0418294dca3329b8",
+      "title": "高市総理は第１８回ＧＸ（グリーン・トランスフォーメーション）実行会議を開催しました",
+      "link": "https://www.kantei.go.jp/jp/105/actions/202612/02gx.html",
+      "published": "2026-12-03T00:00:00+09:00",
+      "summary": "",
+      "source": "首相官邸",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "agent",
+      "collected_at": "2026-12-06T11:26:02+09:00"
+    },
+    {
       "id": "mhlw-7930d60f00d6692c",
       "title": "医療関係職種の安定的な養成・確保に関する検討会",
       "link": "https://www.mhlw.go.jp/stf/shingi/other-isei_436723_00024.html",
@@ -7513,7 +7033,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-06T11:26:02+09:00"
     },
     {
@@ -7563,7 +7083,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-06T11:26:02+09:00"
     },
     {
@@ -7581,36 +7101,6 @@
       "important": false,
       "important_reasons": [],
       "decided_by": "rule",
-      "collected_at": "2026-12-06T11:26:02+09:00"
-    },
-    {
-      "id": "mhlw-5fdcc724713da209",
-      "title": "第14回自殺総合対策の推進に関する有識者会議を開催します",
-      "link": "https://www.mhlw.go.jp/stf/newpage_77779.html",
-      "published": "2026-12-02T14:00:00+09:00",
-      "summary": "",
-      "source": "厚生労働省",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-06T11:26:02+09:00"
-    },
-    {
-      "id": "mhlw-256de44e640d1f9a",
-      "title": "第９回医療扶助・健康管理支援等に関する検討会の開催について（報道発表）",
-      "link": "https://www.mhlw.go.jp/stf/newpage_77755.html",
-      "published": "2026-12-02T14:00:00+09:00",
-      "summary": "",
-      "source": "厚生労働省",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
       "collected_at": "2026-12-06T11:26:02+09:00"
     },
     {
@@ -7666,21 +7156,6 @@
       "collected_at": "2026-12-06T11:26:02+09:00"
     },
     {
-      "id": "mhlw-cb57e4a4794cd721",
-      "title": "令和８年度医療機関等の経営状況に係る臨時調査について",
-      "link": "https://www.mhlw.go.jp/topics/2026/12/tp1202-1.html",
-      "published": "2026-12-02T14:00:00+09:00",
-      "summary": "",
-      "source": "厚生労働省",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-06T11:26:02+09:00"
-    },
-    {
       "id": "mhlw-cc9aea3c0f9c1b5e",
       "title": "第140回社会保障審議会介護保険部会の開催について",
       "link": "https://www.mhlw.go.jp/stf/newpage_77677.html",
@@ -7695,21 +7170,6 @@
       "important": false,
       "important_reasons": [],
       "decided_by": "rule",
-      "collected_at": "2026-12-06T11:26:02+09:00"
-    },
-    {
-      "id": "mhlw-ab1cc43c3cd77619",
-      "title": "第40回特定石綿被害建設業務労働者等認定審査会専門委員会 開催案内",
-      "link": "https://www.mhlw.go.jp/stf/newpage_77667.html",
-      "published": "2026-12-02T14:00:00+09:00",
-      "summary": "",
-      "source": "厚生労働省",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
       "collected_at": "2026-12-06T11:26:02+09:00"
     },
     {
@@ -7730,6 +7190,66 @@
       "collected_at": "2026-12-06T11:26:02+09:00"
     },
     {
+      "id": "mhlw-5fdcc724713da209",
+      "title": "第14回自殺総合対策の推進に関する有識者会議を開催します",
+      "link": "https://www.mhlw.go.jp/stf/newpage_77779.html",
+      "published": "2026-12-02T14:00:00+09:00",
+      "summary": "",
+      "source": "厚生労働省",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "agent",
+      "collected_at": "2026-12-06T11:26:02+09:00"
+    },
+    {
+      "id": "mhlw-256de44e640d1f9a",
+      "title": "第９回医療扶助・健康管理支援等に関する検討会の開催について（報道発表）",
+      "link": "https://www.mhlw.go.jp/stf/newpage_77755.html",
+      "published": "2026-12-02T14:00:00+09:00",
+      "summary": "",
+      "source": "厚生労働省",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "agent",
+      "collected_at": "2026-12-06T11:26:02+09:00"
+    },
+    {
+      "id": "mhlw-cb57e4a4794cd721",
+      "title": "令和８年度医療機関等の経営状況に係る臨時調査について",
+      "link": "https://www.mhlw.go.jp/topics/2026/12/tp1202-1.html",
+      "published": "2026-12-02T14:00:00+09:00",
+      "summary": "",
+      "source": "厚生労働省",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "agent",
+      "collected_at": "2026-12-06T11:26:02+09:00"
+    },
+    {
+      "id": "mhlw-ab1cc43c3cd77619",
+      "title": "第40回特定石綿被害建設業務労働者等認定審査会専門委員会 開催案内",
+      "link": "https://www.mhlw.go.jp/stf/newpage_77667.html",
+      "published": "2026-12-02T14:00:00+09:00",
+      "summary": "",
+      "source": "厚生労働省",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "agent",
+      "collected_at": "2026-12-06T11:26:02+09:00"
+    },
+    {
       "id": "mhlw-9e4469f57e469a96",
       "title": "第34回身元特定ＤＮＡ鑑定会議の開催",
       "link": "https://www.mhlw.go.jp/stf/newpage_76853.html",
@@ -7741,7 +7261,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-06T11:26:02+09:00"
     },
     {
@@ -7756,7 +7276,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-06T11:26:02+09:00"
     },
     {
@@ -7780,21 +7300,6 @@
       "collected_at": "2026-12-06T11:26:02+09:00"
     },
     {
-      "id": "mhlw-7f16c3d14fb4840f",
-      "title": "調査対象の皆様へ（中高年者縦断調査について）",
-      "link": "https://www.mhlw.go.jp/toukei/saikin/hw/judan/taishousha/tn_00.html",
-      "published": "2026-12-02T11:00:00+09:00",
-      "summary": "",
-      "source": "厚生労働省",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-06T11:26:02+09:00"
-    },
-    {
       "id": "fsa-2744ad625a061ddc",
       "title": "記者会見,片山財務大臣兼内閣府特命担当大臣閣議後記者会見の概要（令和８年11月27日）について掲載しました。",
       "link": "https://www.fsa.go.jp/common/conference/minister/2026b/20261127-1.html",
@@ -7813,6 +7318,21 @@
       "collected_at": "2026-12-06T11:26:02+09:00"
     },
     {
+      "id": "mhlw-7f16c3d14fb4840f",
+      "title": "調査対象の皆様へ（中高年者縦断調査について）",
+      "link": "https://www.mhlw.go.jp/toukei/saikin/hw/judan/taishousha/tn_00.html",
+      "published": "2026-12-02T11:00:00+09:00",
+      "summary": "",
+      "source": "厚生労働省",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "agent",
+      "collected_at": "2026-12-06T11:26:02+09:00"
+    },
+    {
       "id": "mhlw-704985e1344e463a",
       "title": "被保護者調査（令和８年９月分概数）",
       "link": "https://www.mhlw.go.jp/toukei/saikin/hw/hihogosya/m2026/09.html",
@@ -7824,7 +7344,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-06T11:26:02+09:00"
     },
     {
@@ -7839,7 +7359,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-06T11:26:02+09:00"
     },
     {
@@ -7895,21 +7415,6 @@
       "collected_at": "2026-12-06T11:26:02+09:00"
     },
     {
-      "id": "soumu-6b823191df84f5d8",
-      "title": "日本郵政株式会社の剰余金の処分に係る決議に対する認可",
-      "link": "https://www.soumu.go.jp/menu_news/s-news/01ryutsu13_02000162.html",
-      "published": "2026-12-02T05:00:00+09:00",
-      "summary": "日本郵政株式会社の剰余金の処分に係る決議に対する認可",
-      "source": "総務省",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-06T11:26:02+09:00"
-    },
-    {
       "id": "soumu-20502f887e1342ea",
       "title": "令和8年度地方財政審議会（10月30日）議事要旨",
       "link": "https://www.soumu.go.jp/main_sosiki/singi/chizai/02zaisei02_04001397_00984.html",
@@ -7924,21 +7429,6 @@
       "important": false,
       "important_reasons": [],
       "decided_by": "rule",
-      "collected_at": "2026-12-06T11:26:02+09:00"
-    },
-    {
-      "id": "soumu-2e52d0f507ac16eb",
-      "title": "不適正利用対策に関するワーキンググループ（第18回）",
-      "link": "https://www.soumu.go.jp/main_sosiki/kenkyu/ICT_services/02kiban18_02000528.html",
-      "published": "2026-12-02T05:00:00+09:00",
-      "summary": "不適正利用対策に関するワーキンググループ（第18回）",
-      "source": "総務省",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
       "collected_at": "2026-12-06T11:26:02+09:00"
     },
     {
@@ -7959,6 +7449,36 @@
       "collected_at": "2026-12-06T11:26:02+09:00"
     },
     {
+      "id": "soumu-6b823191df84f5d8",
+      "title": "日本郵政株式会社の剰余金の処分に係る決議に対する認可",
+      "link": "https://www.soumu.go.jp/menu_news/s-news/01ryutsu13_02000162.html",
+      "published": "2026-12-02T05:00:00+09:00",
+      "summary": "日本郵政株式会社の剰余金の処分に係る決議に対する認可",
+      "source": "総務省",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "agent",
+      "collected_at": "2026-12-06T11:26:02+09:00"
+    },
+    {
+      "id": "soumu-2e52d0f507ac16eb",
+      "title": "不適正利用対策に関するワーキンググループ（第18回）",
+      "link": "https://www.soumu.go.jp/main_sosiki/kenkyu/ICT_services/02kiban18_02000528.html",
+      "published": "2026-12-02T05:00:00+09:00",
+      "summary": "不適正利用対策に関するワーキンググループ（第18回）",
+      "source": "総務省",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "agent",
+      "collected_at": "2026-12-06T11:26:02+09:00"
+    },
+    {
       "id": "soumu-f6f61f49287063c8",
       "title": "救急業務のAX・DX推進に係る技術カタログに掲載するシステムの公募",
       "link": "https://www.soumu.go.jp/menu_news/s-news/01shoubo01_02001320.html",
@@ -7970,37 +7490,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-06T11:26:02+09:00"
-    },
-    {
-      "id": "soumu-1528326ca9e8c4f2",
-      "title": "合同会社アシストライズに対する電気通信番号使用計画の認定の取消し",
-      "link": "https://www.soumu.go.jp/menu_news/s-news/01kiban06_02000146.html",
-      "published": "2026-12-02T05:00:00+09:00",
-      "summary": "合同会社アシストライズに対する電気通信番号使用計画の認定の取消し",
-      "source": "総務省",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-06T11:26:02+09:00"
-    },
-    {
-      "id": "kantei-85e79a418cd89081",
-      "title": "「書道」のユネスコ無形文化遺産登録に当たっての内閣総理大臣メッセージ",
-      "link": "https://www.kantei.go.jp/jp/105/discourse/20261201message.html",
-      "published": "2026-12-02T02:00:00+09:00",
-      "summary": "",
-      "source": "首相官邸",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-06T11:26:02+09:00"
     },
     {
@@ -8015,22 +7505,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-06T11:26:02+09:00"
-    },
-    {
-      "id": "kantei-36ab8abcfde260e6",
-      "title": "高市総理は北方領土隣接地域振興対策根室管内市町連絡協議会による表敬を受けました",
-      "link": "https://www.kantei.go.jp/jp/105/actions/202612/01hyoukei.html",
-      "published": "2026-12-02T01:20:00+09:00",
-      "summary": "",
-      "source": "首相官邸",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-06T11:26:02+09:00"
     },
     {
@@ -8045,7 +7520,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-06T11:26:02+09:00"
     },
     {
@@ -8063,21 +7538,6 @@
       "important": false,
       "important_reasons": [],
       "decided_by": "rule",
-      "collected_at": "2026-12-06T11:26:02+09:00"
-    },
-    {
-      "id": "kantei-6101dd5a4fe6e444",
-      "title": "アジア・アフリカ・アラブ５５総会 高市総理ビデオメッセージ",
-      "link": "https://www.kantei.go.jp/jp/105/discourse/20261201message02.html",
-      "published": "2026-12-01T19:00:00+09:00",
-      "summary": "",
-      "source": "首相官邸",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
       "collected_at": "2026-12-06T11:26:02+09:00"
     },
     {
@@ -8116,66 +7576,6 @@
       "collected_at": "2026-12-06T11:26:02+09:00"
     },
     {
-      "id": "digital-5ab1f0dc840be790",
-      "title": "アドレス・ベース・レジストリの利用促進の取組に「ABRジオコーダーとは」を掲載しました",
-      "link": "https://www.digital.go.jp/policies/base_registry_address",
-      "published": "2026-12-01T15:00:00+09:00",
-      "summary": "",
-      "source": "デジタル庁",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-06T11:26:02+09:00"
-    },
-    {
-      "id": "digital-010276ea668bdd08",
-      "title": "「国家資格等のオンライン・デジタル化」の現在手続が可能な資格に「管理栄養士」を追加しました",
-      "link": "https://www.digital.go.jp/policies/government-certification",
-      "published": "2026-12-01T15:00:00+09:00",
-      "summary": "",
-      "source": "デジタル庁",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-06T11:26:02+09:00"
-    },
-    {
-      "id": "digital-1e95b01f9cf169f1",
-      "title": "公金受取口座として登録可能な口座の金融機関・店舗一覧（銀行）を更新しました",
-      "link": "https://www.digital.go.jp/policies/account_registration/list-registerable-account/bank",
-      "published": "2026-12-01T15:00:00+09:00",
-      "summary": "",
-      "source": "デジタル庁",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-06T11:26:02+09:00"
-    },
-    {
-      "id": "digital-0a46c472e54eceea",
-      "title": "公金受取口座として登録可能な口座の金融機関の一覧を更新しました",
-      "link": "https://www.digital.go.jp/policies/account_registration/list-registerable-account",
-      "published": "2026-12-01T15:00:00+09:00",
-      "summary": "",
-      "source": "デジタル庁",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-06T11:26:02+09:00"
-    },
-    {
       "id": "digital-3611e466d1cc8f89",
       "title": "預貯金口座付番制度に係る一部手続きの対象外となる金融機関を更新しました",
       "link": "https://www.digital.go.jp/policies/numbering-on-accounts/designate",
@@ -8193,51 +7593,6 @@
       "collected_at": "2026-12-06T11:26:02+09:00"
     },
     {
-      "id": "digital-a1011897d7724127",
-      "title": "令和8年度（2026年度）デジタル庁情報システム調達改革検討会（第3回） の開催情報と資料を掲載しました",
-      "link": "https://www.digital.go.jp/councils/procurement-reform/FY2026/35785e8e-40a4-4ee5-a4d2-77b27d476375",
-      "published": "2026-12-01T15:00:00+09:00",
-      "summary": "",
-      "source": "デジタル庁",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-06T11:26:02+09:00"
-    },
-    {
-      "id": "digital-2cecb437158dad5e",
-      "title": "期間業務職員（事務補助、秘書、自動車運転手）の募集について掲載しました",
-      "link": "https://www.digital.go.jp/recruitment/other",
-      "published": "2026-12-01T15:00:00+09:00",
-      "summary": "",
-      "source": "デジタル庁",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-06T11:26:02+09:00"
-    },
-    {
-      "id": "digital-0d547d0702770037",
-      "title": "デジタル庁における公益通報等の方法や通報先を更新しました",
-      "link": "https://www.digital.go.jp/applications/whistle-blowing",
-      "published": "2026-12-01T15:00:00+09:00",
-      "summary": "",
-      "source": "デジタル庁",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-06T11:26:02+09:00"
-    },
-    {
       "id": "caa-795a1e14159afb59",
       "title": "機能性表示食品制度届出データベース届出情報の更新 (12月1日)",
       "link": "https://www.caa.go.jp/notice/entry/048338/",
@@ -8252,6 +7607,96 @@
       "important": false,
       "important_reasons": [],
       "decided_by": "rule",
+      "collected_at": "2026-12-06T11:26:02+09:00"
+    },
+    {
+      "id": "digital-5ab1f0dc840be790",
+      "title": "アドレス・ベース・レジストリの利用促進の取組に「ABRジオコーダーとは」を掲載しました",
+      "link": "https://www.digital.go.jp/policies/base_registry_address",
+      "published": "2026-12-01T15:00:00+09:00",
+      "summary": "",
+      "source": "デジタル庁",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "agent",
+      "collected_at": "2026-12-06T11:26:02+09:00"
+    },
+    {
+      "id": "digital-010276ea668bdd08",
+      "title": "「国家資格等のオンライン・デジタル化」の現在手続が可能な資格に「管理栄養士」を追加しました",
+      "link": "https://www.digital.go.jp/policies/government-certification",
+      "published": "2026-12-01T15:00:00+09:00",
+      "summary": "",
+      "source": "デジタル庁",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "agent",
+      "collected_at": "2026-12-06T11:26:02+09:00"
+    },
+    {
+      "id": "digital-1e95b01f9cf169f1",
+      "title": "公金受取口座として登録可能な口座の金融機関・店舗一覧（銀行）を更新しました",
+      "link": "https://www.digital.go.jp/policies/account_registration/list-registerable-account/bank",
+      "published": "2026-12-01T15:00:00+09:00",
+      "summary": "",
+      "source": "デジタル庁",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "agent",
+      "collected_at": "2026-12-06T11:26:02+09:00"
+    },
+    {
+      "id": "digital-0a46c472e54eceea",
+      "title": "公金受取口座として登録可能な口座の金融機関の一覧を更新しました",
+      "link": "https://www.digital.go.jp/policies/account_registration/list-registerable-account",
+      "published": "2026-12-01T15:00:00+09:00",
+      "summary": "",
+      "source": "デジタル庁",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "agent",
+      "collected_at": "2026-12-06T11:26:02+09:00"
+    },
+    {
+      "id": "digital-a1011897d7724127",
+      "title": "令和8年度（2026年度）デジタル庁情報システム調達改革検討会（第3回） の開催情報と資料を掲載しました",
+      "link": "https://www.digital.go.jp/councils/procurement-reform/FY2026/35785e8e-40a4-4ee5-a4d2-77b27d476375",
+      "published": "2026-12-01T15:00:00+09:00",
+      "summary": "",
+      "source": "デジタル庁",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "agent",
+      "collected_at": "2026-12-06T11:26:02+09:00"
+    },
+    {
+      "id": "digital-0d547d0702770037",
+      "title": "デジタル庁における公益通報等の方法や通報先を更新しました",
+      "link": "https://www.digital.go.jp/applications/whistle-blowing",
+      "published": "2026-12-01T15:00:00+09:00",
+      "summary": "",
+      "source": "デジタル庁",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "agent",
       "collected_at": "2026-12-06T11:26:02+09:00"
     }
   ]

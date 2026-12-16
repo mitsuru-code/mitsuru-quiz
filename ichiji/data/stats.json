@@ -1,7 +1,7 @@
 {
   "category": "stats",
   "label": "統計・経済指標",
-  "updated_at": "2026-12-16T18:11:02+09:00",
+  "updated_at": "2026-12-16T18:21:51+09:00",
   "items": [
     {
       "id": "prtimes-877cea1b2d64d429",
@@ -36,21 +36,6 @@
       "collected_at": "2026-12-16T18:11:02+09:00"
     },
     {
-      "id": "boj-6d8d69282fc341fd",
-      "title": "本店見学案内担当者の募集について",
-      "link": "http://www.boj.or.jp/about/recruit/rec261216a.htm",
-      "published": "2026-12-16T11:00:00+09:00",
-      "summary": "",
-      "source": "日本銀行",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-16T12:15:10+09:00"
-    },
-    {
       "id": "mof-2779e45e22dc86f8",
       "title": "財政投融資分科会（令和8年11月17日開催）議事要旨",
       "link": "https://www.mof.go.jp/about_mof/councils/fiscal_system_council/sub-of_filp/proceedings/outline/zaitoa20261117.html",
@@ -62,22 +47,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-16T12:15:10+09:00"
-    },
-    {
-      "id": "mof-3ebe4dbe43e6c41b",
-      "title": "企画競争情報",
-      "link": "https://www.mof.go.jp/application-contact/procurement/kikaku/index.htm",
-      "published": "2026-12-16T10:00:00+09:00",
-      "summary": "",
-      "source": "財務省",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-16T12:15:10+09:00"
     },
     {
@@ -310,7 +280,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-16T04:50:44+09:00"
     },
     {
@@ -427,7 +397,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-16T04:50:44+09:00"
     },
     {
@@ -442,7 +412,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-16T04:50:44+09:00"
     },
     {
@@ -567,51 +537,6 @@
       "collected_at": "2026-12-16T04:50:44+09:00"
     },
     {
-      "id": "estat-0e93c314e6871861",
-      "title": "科学技術研究調査",
-      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00200543",
-      "published": "2026-12-15T00:00:00+09:00",
-      "summary": "",
-      "source": "e-Stat 新着統計",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-16T04:50:44+09:00"
-    },
-    {
-      "id": "estat-d6119b0851452714",
-      "title": "健康保険・船員保険事業状況報告",
-      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00450483",
-      "published": "2026-12-15T00:00:00+09:00",
-      "summary": "",
-      "source": "e-Stat 新着統計",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-16T04:50:44+09:00"
-    },
-    {
-      "id": "estat-3812c5d4402ad386",
-      "title": "石油備蓄の現況",
-      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00551140",
-      "published": "2026-12-15T00:00:00+09:00",
-      "summary": "",
-      "source": "e-Stat 新着統計",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-16T04:50:44+09:00"
-    },
-    {
       "id": "estat-abc650bf2b7a74f3",
       "title": "商業動態統計調査",
       "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00550030",
@@ -646,19 +571,49 @@
       "collected_at": "2026-12-16T04:50:44+09:00"
     },
     {
-      "id": "mof-24ece8836f388669",
-      "title": "片山大臣と国際金融公社（IFC）のディオップ長官との面会（令和8年12月14日）",
-      "link": "https://www.mof.go.jp/policy/international_policy/convention/dialogue/20261113.html",
-      "published": "2026-12-14T17:00:00+09:00",
+      "id": "estat-0e93c314e6871861",
+      "title": "科学技術研究調査",
+      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00200543",
+      "published": "2026-12-15T00:00:00+09:00",
       "summary": "",
-      "source": "財務省",
+      "source": "e-Stat 新着統計",
       "source_kind": "政府",
       "category": "stats",
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-14T18:09:16+09:00"
+      "decided_by": "agent",
+      "collected_at": "2026-12-16T04:50:44+09:00"
+    },
+    {
+      "id": "estat-d6119b0851452714",
+      "title": "健康保険・船員保険事業状況報告",
+      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00450483",
+      "published": "2026-12-15T00:00:00+09:00",
+      "summary": "",
+      "source": "e-Stat 新着統計",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "agent",
+      "collected_at": "2026-12-16T04:50:44+09:00"
+    },
+    {
+      "id": "estat-3812c5d4402ad386",
+      "title": "石油備蓄の現況",
+      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00551140",
+      "published": "2026-12-15T00:00:00+09:00",
+      "summary": "",
+      "source": "e-Stat 新着統計",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "agent",
+      "collected_at": "2026-12-16T04:50:44+09:00"
     },
     {
       "id": "boj-28da587f0f79de1b",
@@ -693,21 +648,6 @@
       "important_reasons": [],
       "decided_by": "rule",
       "collected_at": "2026-12-14T18:09:16+09:00"
-    },
-    {
-      "id": "mof-8fb2401eb33f4efb",
-      "title": "片山大臣と国際金融公社（IFC）のディオップ長官との面会（令和8年12月14日）",
-      "link": "https://www.mof.go.jp/policy/international_policy/convention/dialogue/20261215145626.html",
-      "published": "2026-12-14T17:00:00+09:00",
-      "summary": "",
-      "source": "財務省",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-16T04:50:44+09:00"
     },
     {
       "id": "prtimes-d3d936948edbe41f",
@@ -775,7 +715,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-14T18:09:16+09:00"
     },
     {
@@ -917,36 +857,6 @@
       "collected_at": "2026-12-12T20:58:43+09:00"
     },
     {
-      "id": "mof-1bf2a286b32dd689",
-      "title": "片山大臣と南アフリカ共和国のゴドングワナ財務大臣との面会（令和8年12月12日（土））",
-      "link": "https://www.mof.go.jp/policy/international_policy/convention/UHC/20261211155009.html",
-      "published": "2026-12-12T09:58:00+09:00",
-      "summary": "",
-      "source": "財務省",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-12T20:58:43+09:00"
-    },
-    {
-      "id": "mof-992937dd76f3aea3",
-      "title": "片山大臣と世界銀行ドナフー専務理事との面会（令和8年12月12日（土））",
-      "link": "https://www.mof.go.jp/policy/international_policy/convention/UHC/20261211150851.html",
-      "published": "2026-12-12T09:58:00+09:00",
-      "summary": "",
-      "source": "財務省",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-12T20:58:43+09:00"
-    },
-    {
       "id": "tdnet-ff0dd3dc52bbca49",
       "title": "フェスタリアＨＤ:【フェスタリアHD】国内事業月次売上速報（11月速報）",
       "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261211595378.pdf=",
@@ -992,7 +902,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-12T07:22:34+09:00"
     },
     {
@@ -1007,7 +917,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-12T07:22:34+09:00"
     },
     {
@@ -1022,7 +932,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-12T07:22:34+09:00"
     },
     {
@@ -1088,7 +998,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-11T13:43:37+09:00"
     },
     {
@@ -1103,7 +1013,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-11T13:43:37+09:00"
     },
     {
@@ -1118,7 +1028,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-11T13:43:37+09:00"
     },
     {
@@ -1156,21 +1066,6 @@
       "collected_at": "2026-12-11T13:43:37+09:00"
     },
     {
-      "id": "estat-be0021189ee59388",
-      "title": "更新 法務省",
-      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00250002",
-      "published": "2026-12-11T00:00:00+09:00",
-      "summary": "",
-      "source": "e-Stat 新着統計",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-11T13:43:37+09:00"
-    },
-    {
       "id": "estat-58aeffe89f7b11c6",
       "title": "在留外国人統計（旧登録外国人統計）",
       "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00250012",
@@ -1205,6 +1100,21 @@
       "collected_at": "2026-12-12T07:22:34+09:00"
     },
     {
+      "id": "estat-be0021189ee59388",
+      "title": "更新 法務省",
+      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00250002",
+      "published": "2026-12-11T00:00:00+09:00",
+      "summary": "",
+      "source": "e-Stat 新着統計",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "agent",
+      "collected_at": "2026-12-11T13:43:37+09:00"
+    },
+    {
       "id": "estat-2ac483ace1de3e55",
       "title": "水産物流通調査",
       "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00500228",
@@ -1216,7 +1126,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-12T07:22:34+09:00"
     },
     {
@@ -1231,7 +1141,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-10T20:32:40+09:00"
     },
     {
@@ -1331,7 +1241,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-10T20:32:40+09:00"
     },
     {
@@ -1473,36 +1383,6 @@
       "collected_at": "2026-12-10T20:32:40+09:00"
     },
     {
-      "id": "estat-3fc22a286d813e0a",
-      "title": "食肉検査等情報還元調査",
-      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00450192",
-      "published": "2026-12-10T00:00:00+09:00",
-      "summary": "",
-      "source": "e-Stat 新着統計",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-10T20:32:40+09:00"
-    },
-    {
-      "id": "estat-03d1878538fe0a85",
-      "title": "自動車保有車両数",
-      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00600700",
-      "published": "2026-12-10T00:00:00+09:00",
-      "summary": "",
-      "source": "e-Stat 新着統計",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-10T20:32:40+09:00"
-    },
-    {
       "id": "estat-0b5e3584572a0257",
       "title": "法人企業景気予測調査",
       "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00350610",
@@ -1517,6 +1397,36 @@
       "important": false,
       "important_reasons": [],
       "decided_by": "rule",
+      "collected_at": "2026-12-10T20:32:40+09:00"
+    },
+    {
+      "id": "estat-3fc22a286d813e0a",
+      "title": "食肉検査等情報還元調査",
+      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00450192",
+      "published": "2026-12-10T00:00:00+09:00",
+      "summary": "",
+      "source": "e-Stat 新着統計",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "agent",
+      "collected_at": "2026-12-10T20:32:40+09:00"
+    },
+    {
+      "id": "estat-03d1878538fe0a85",
+      "title": "自動車保有車両数",
+      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00600700",
+      "published": "2026-12-10T00:00:00+09:00",
+      "summary": "",
+      "source": "e-Stat 新着統計",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "agent",
       "collected_at": "2026-12-10T20:32:40+09:00"
     },
     {
@@ -1588,21 +1498,6 @@
       "collected_at": "2026-12-09T16:07:37+09:00"
     },
     {
-      "id": "mof-69faaec0c52f4292",
-      "title": "企画官級ポストの公募について（国際局為替市場課資金管理専門官）",
-      "link": "https://www.mof.go.jp/about_mof/recruit/mof/20261201151457.html",
-      "published": "2026-12-09T10:00:00+09:00",
-      "summary": "",
-      "source": "財務省",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-09T16:07:37+09:00"
-    },
-    {
       "id": "boj-6adc6f16ac3cbc26",
       "title": "マネーストック（11月）",
       "link": "https://www.boj.or.jp/statistics/money/ms/ms2611.pdf",
@@ -1614,7 +1509,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-09T16:07:37+09:00"
     },
     {
@@ -1629,7 +1524,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-10T07:45:02+09:00"
     },
     {
@@ -1644,7 +1539,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-08T20:15:25+09:00"
     },
     {
@@ -1659,7 +1554,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-08T20:15:25+09:00"
     },
     {
@@ -1674,7 +1569,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-08T20:15:25+09:00"
     },
     {
@@ -1689,7 +1584,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-09T16:07:37+09:00"
     },
     {
@@ -1793,7 +1688,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-08T20:15:25+09:00"
     },
     {
@@ -1808,7 +1703,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-08T20:15:25+09:00"
     },
     {
@@ -1823,7 +1718,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-09T16:07:37+09:00"
     },
     {
@@ -1846,21 +1741,6 @@
       "collected_at": "2026-12-08T09:00:29+09:00"
     },
     {
-      "id": "mof-573fbb2327fb588b",
-      "title": "対外及び対内証券売買契約等の状況(月次・指定報告機関ベース)",
-      "link": "https://www.mof.go.jp/policy/international_policy/reference/itn_transactions_in_securities/month.pdf",
-      "published": "2026-12-08T08:50:00+09:00",
-      "summary": "",
-      "source": "財務省",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-08T09:00:29+09:00"
-    },
-    {
       "id": "mof-bfafce231f6db7ed",
       "title": "令和8年10月中 国際収支状況（速報）の概要",
       "link": "https://www.mof.go.jp/policy/international_policy/reference/balance_of_payments/preliminary/pg202610.htm",
@@ -1878,6 +1758,21 @@
       "collected_at": "2026-12-08T09:00:29+09:00"
     },
     {
+      "id": "mof-573fbb2327fb588b",
+      "title": "対外及び対内証券売買契約等の状況(月次・指定報告機関ベース)",
+      "link": "https://www.mof.go.jp/policy/international_policy/reference/itn_transactions_in_securities/month.pdf",
+      "published": "2026-12-08T08:50:00+09:00",
+      "summary": "",
+      "source": "財務省",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "agent",
+      "collected_at": "2026-12-08T09:00:29+09:00"
+    },
+    {
       "id": "boj-78f4f441a78c6e97",
       "title": "貸出・預金動向（11月）",
       "link": "http://www.boj.or.jp/statistics/dl/depo/kashi/kasi2611.pdf",
@@ -1889,7 +1784,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-08T09:00:29+09:00"
     },
     {
@@ -1904,7 +1799,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-09T16:07:37+09:00"
     },
     {
@@ -2013,36 +1908,6 @@
       "collected_at": "2026-12-08T09:00:29+09:00"
     },
     {
-      "id": "estat-385e4ad64a5d0b59",
-      "title": "対外及び対内証券売買契約等の状況",
-      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00350505",
-      "published": "2026-12-08T00:00:00+09:00",
-      "summary": "",
-      "source": "e-Stat 新着統計",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-08T09:00:29+09:00"
-    },
-    {
-      "id": "estat-d204354439525117",
-      "title": "新着 総務省",
-      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00200561",
-      "published": "2026-12-08T00:00:00+09:00",
-      "summary": "",
-      "source": "e-Stat 新着統計",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-08T09:00:29+09:00"
-    },
-    {
       "id": "estat-c5d8b257fc5c4be2",
       "title": "家計消費状況調査",
       "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00200565",
@@ -2111,21 +1976,6 @@
       "collected_at": "2026-12-08T20:15:25+09:00"
     },
     {
-      "id": "estat-324edeb26b931e9f",
-      "title": "新着 厚生労働省",
-      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00450023",
-      "published": "2026-12-08T00:00:00+09:00",
-      "summary": "",
-      "source": "e-Stat 新着統計",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-08T20:15:25+09:00"
-    },
-    {
       "id": "estat-f1f7c7019e1377fa",
       "title": "介護給付費等実態統計（旧：介護給付費等実態調査）",
       "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00450049",
@@ -2143,6 +1993,51 @@
       "collected_at": "2026-12-08T20:15:25+09:00"
     },
     {
+      "id": "estat-385e4ad64a5d0b59",
+      "title": "対外及び対内証券売買契約等の状況",
+      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00350505",
+      "published": "2026-12-08T00:00:00+09:00",
+      "summary": "",
+      "source": "e-Stat 新着統計",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "agent",
+      "collected_at": "2026-12-08T09:00:29+09:00"
+    },
+    {
+      "id": "estat-d204354439525117",
+      "title": "新着 総務省",
+      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00200561",
+      "published": "2026-12-08T00:00:00+09:00",
+      "summary": "",
+      "source": "e-Stat 新着統計",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "agent",
+      "collected_at": "2026-12-08T09:00:29+09:00"
+    },
+    {
+      "id": "estat-324edeb26b931e9f",
+      "title": "新着 厚生労働省",
+      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00450023",
+      "published": "2026-12-08T00:00:00+09:00",
+      "summary": "",
+      "source": "e-Stat 新着統計",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "agent",
+      "collected_at": "2026-12-08T20:15:25+09:00"
+    },
+    {
       "id": "estat-d5ab4c5db2d4c8ea",
       "title": "大都市交通センサス",
       "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00600020",
@@ -2154,7 +2049,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-09T16:07:37+09:00"
     },
     {
@@ -2169,7 +2064,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-14T18:09:16+09:00"
     },
     {
@@ -2180,6 +2075,23 @@
       "summary": "[株式会社カプコン] [画像1: https://prcdn.freetls.fastly.net/release_image/13450/6206/13450-6206-75b1e5f305a673c967da994c9b73f73e-1920x1080.png?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bound...",
       "source": "PR TIMES",
       "source_kind": "企業発表",
+      "category": "stats",
+      "matched_keywords": [
+        "速報"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-07T19:30:17+09:00"
+    },
+    {
+      "id": "tdnet-ea93873a00067344",
+      "title": "Ｇ－ＩＮＧＳ:2027年８月期11月度 直営店売上高速報、店舗数推移について",
+      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261207592753.pdf=",
+      "published": "2026-12-07T17:00:00+09:00",
+      "summary": "2027年８月期11月度 直営店売上高速報、店舗数推移について",
+      "source": "TDnet適時開示",
+      "source_kind": "決算・開示",
       "category": "stats",
       "matched_keywords": [
         "速報"
@@ -2201,24 +2113,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-07T19:30:17+09:00"
-    },
-    {
-      "id": "tdnet-ea93873a00067344",
-      "title": "Ｇ－ＩＮＧＳ:2027年８月期11月度 直営店売上高速報、店舗数推移について",
-      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261207592753.pdf=",
-      "published": "2026-12-07T17:00:00+09:00",
-      "summary": "2027年８月期11月度 直営店売上高速報、店舗数推移について",
-      "source": "TDnet適時開示",
-      "source_kind": "決算・開示",
-      "category": "stats",
-      "matched_keywords": [
-        "速報"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
+      "decided_by": "agent",
       "collected_at": "2026-12-07T19:30:17+09:00"
     },
     {
@@ -2233,7 +2128,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-09T16:07:37+09:00"
     },
     {
@@ -2367,7 +2262,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-07T19:30:17+09:00"
     },
     {
@@ -2382,7 +2277,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-09T16:07:37+09:00"
     },
     {
@@ -2420,21 +2315,6 @@
       "collected_at": "2026-12-09T16:07:37+09:00"
     },
     {
-      "id": "mof-a78836f596b0cd54",
-      "title": "障害のある方を対象とした募集について",
-      "link": "https://www.mof.go.jp/about_mof/recruit/mof/shougai/index.html",
-      "published": "2026-12-07T10:30:00+09:00",
-      "summary": "",
-      "source": "財務省",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-07T19:30:17+09:00"
-    },
-    {
       "id": "mof-a4b364bba295b73c",
       "title": "モンゴルとの租税条約の締結交渉を開始します",
       "link": "https://www.mof.go.jp/tax_policy/summary/international/tax_convention/press_release/261207mn.html",
@@ -2446,7 +2326,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-07T10:28:27+09:00"
     },
     {
@@ -2461,7 +2341,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-07T10:28:27+09:00"
     },
     {
@@ -2476,7 +2356,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-07T10:28:27+09:00"
     },
     {
@@ -2491,7 +2371,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-07T10:28:27+09:00"
     },
     {
@@ -2506,7 +2386,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-07T10:28:27+09:00"
     },
     {
@@ -2521,7 +2401,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-09T16:07:37+09:00"
     },
     {
@@ -2536,7 +2416,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-09T16:07:37+09:00"
     },
     {
@@ -2551,23 +2431,8 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-09T16:07:37+09:00"
-    },
-    {
-      "id": "estat-09fa777afc2ef1fd",
-      "title": "外貨準備等の状況",
-      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00350500",
-      "published": "2026-12-07T00:00:00+09:00",
-      "summary": "",
-      "source": "e-Stat 新着統計",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-07T10:28:27+09:00"
     },
     {
       "id": "estat-301d7b9f144acf0e",
@@ -2620,6 +2485,21 @@
       "important_reasons": [],
       "decided_by": "rule",
       "collected_at": "2026-12-07T19:30:17+09:00"
+    },
+    {
+      "id": "estat-09fa777afc2ef1fd",
+      "title": "外貨準備等の状況",
+      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00350500",
+      "published": "2026-12-07T00:00:00+09:00",
+      "summary": "",
+      "source": "e-Stat 新着統計",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "agent",
+      "collected_at": "2026-12-07T10:28:27+09:00"
     },
     {
       "id": "prtimes-65b1ba73fae75969",
@@ -2838,7 +2718,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-06T11:26:02+09:00"
     },
     {
@@ -2853,7 +2733,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-06T11:26:02+09:00"
     },
     {
@@ -2936,13 +2816,47 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-06T11:26:02+09:00"
     },
     {
       "id": "estat-2811b2ce6b3dc398",
       "title": "農林水産物輸出入統計",
       "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00500100",
+      "published": "2026-12-04T00:00:00+09:00",
+      "summary": "",
+      "source": "e-Stat 新着統計",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "統計"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-06T11:59:24+09:00"
+    },
+    {
+      "id": "estat-0efcbca17d3c89d8",
+      "title": "国庫の状況報告書",
+      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00350461",
+      "published": "2026-12-04T00:00:00+09:00",
+      "summary": "",
+      "source": "e-Stat 新着統計",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "国庫"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-06T11:59:24+09:00"
+    },
+    {
+      "id": "estat-0d9b989832a8239d",
+      "title": "鉄道輸送統計調査",
+      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00600350",
       "published": "2026-12-04T00:00:00+09:00",
       "summary": "",
       "source": "e-Stat 新着統計",
@@ -2968,7 +2882,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-06T11:59:24+09:00"
     },
     {
@@ -2983,7 +2897,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-06T11:59:24+09:00"
     },
     {
@@ -2998,24 +2912,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-06T11:59:24+09:00"
-    },
-    {
-      "id": "estat-0efcbca17d3c89d8",
-      "title": "国庫の状況報告書",
-      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00350461",
-      "published": "2026-12-04T00:00:00+09:00",
-      "summary": "",
-      "source": "e-Stat 新着統計",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [
-        "国庫"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
+      "decided_by": "agent",
       "collected_at": "2026-12-06T11:59:24+09:00"
     },
     {
@@ -3030,7 +2927,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-06T11:59:24+09:00"
     },
     {
@@ -3045,24 +2942,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-06T11:59:24+09:00"
-    },
-    {
-      "id": "estat-0d9b989832a8239d",
-      "title": "鉄道輸送統計調査",
-      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00600350",
-      "published": "2026-12-04T00:00:00+09:00",
-      "summary": "",
-      "source": "e-Stat 新着統計",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [
-        "統計"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
+      "decided_by": "agent",
       "collected_at": "2026-12-06T11:59:24+09:00"
     },
     {
@@ -3111,7 +2991,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-06T11:26:02+09:00"
     },
     {
@@ -3126,7 +3006,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-06T11:26:02+09:00"
     },
     {
@@ -3141,7 +3021,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-06T11:26:02+09:00"
     },
     {
@@ -3156,7 +3036,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-09T16:07:37+09:00"
     },
     {
@@ -3194,21 +3074,6 @@
       "collected_at": "2026-12-06T11:26:02+09:00"
     },
     {
-      "id": "boj-73111059bd38eda5",
-      "title": "日本銀行が受入れている担保の残高（11月末）",
-      "link": "http://www.boj.or.jp/statistics/boj/other/col/col2611.xlsx",
-      "published": "2026-12-02T17:00:00+09:00",
-      "summary": "",
-      "source": "日本銀行",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-06T11:26:02+09:00"
-    },
-    {
       "id": "boj-ae89cf62e7a60eac",
       "title": "日本銀行が保有する国債の銘柄別残高",
       "link": "https://www.boj.or.jp/statistics/boj/other/mei/release/2026/mei261130.xlsx",
@@ -3226,6 +3091,21 @@
       "collected_at": "2026-12-09T16:07:37+09:00"
     },
     {
+      "id": "boj-73111059bd38eda5",
+      "title": "日本銀行が受入れている担保の残高（11月末）",
+      "link": "http://www.boj.or.jp/statistics/boj/other/col/col2611.xlsx",
+      "published": "2026-12-02T17:00:00+09:00",
+      "summary": "",
+      "source": "日本銀行",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "agent",
+      "collected_at": "2026-12-06T11:26:02+09:00"
+    },
+    {
       "id": "boj-67da860eef05a5d9",
       "title": "日本銀行が受入れている担保の残高（11月末）",
       "link": "https://www.boj.or.jp/statistics/boj/other/col/col2611.xlsx",
@@ -3237,7 +3117,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-09T16:07:37+09:00"
     },
     {
@@ -3252,7 +3132,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-06T11:26:02+09:00"
     },
     {
@@ -3267,7 +3147,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-06T11:26:02+09:00"
     },
     {
@@ -3317,7 +3197,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-06T11:26:02+09:00"
     },
     {
@@ -3332,7 +3212,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-09T16:07:37+09:00"
     },
     {
@@ -3347,7 +3227,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-06T11:26:02+09:00"
     },
     {
@@ -3362,7 +3242,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-06T11:26:02+09:00"
     },
     {
@@ -3377,7 +3257,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-09T16:07:37+09:00"
     },
     {
@@ -3392,23 +3272,8 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-09T16:07:37+09:00"
-    },
-    {
-      "id": "estat-801be6c0e5e52417",
-      "title": "畜産物流通調査",
-      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00500227",
-      "published": "2026-12-02T00:00:00+09:00",
-      "summary": "",
-      "source": "e-Stat 新着統計",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-06T11:59:24+09:00"
     },
     {
       "id": "estat-92a2e3d66f51ef8c",
@@ -3429,6 +3294,21 @@
       "collected_at": "2026-12-06T11:59:24+09:00"
     },
     {
+      "id": "estat-801be6c0e5e52417",
+      "title": "畜産物流通調査",
+      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00500227",
+      "published": "2026-12-02T00:00:00+09:00",
+      "summary": "",
+      "source": "e-Stat 新着統計",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "agent",
+      "collected_at": "2026-12-06T11:59:24+09:00"
+    },
+    {
       "id": "estat-69ca89a2d6615659",
       "title": "医療経済実態調査（医療機関等調査）",
       "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00450381",
@@ -3440,7 +3320,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-06T11:59:24+09:00"
     },
     {
@@ -3455,23 +3335,8 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-06T11:59:24+09:00"
-    },
-    {
-      "id": "mof-5437b320a232b60e",
-      "title": "片山大臣と渡部AMRO事務局長兼CEOの面会（令和8年12月1日（火））",
-      "link": "https://www.mof.go.jp/policy/international_policy/convention/dialogue/20261130195021.html",
-      "published": "2026-12-01T19:00:00+09:00",
-      "summary": "",
-      "source": "財務省",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-06T11:26:02+09:00"
     },
     {
       "id": "mof-fb2d785bf51437fc",
@@ -3485,7 +3350,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-06T11:26:02+09:00"
     },
     {
@@ -3500,7 +3365,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-06T11:26:02+09:00"
     },
     {
@@ -3515,7 +3380,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-09T16:07:37+09:00"
     },
     {
@@ -3530,7 +3395,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-06T11:26:02+09:00"
     },
     {
@@ -3545,7 +3410,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-06T11:26:02+09:00"
     },
     {
@@ -3560,7 +3425,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-06T11:26:02+09:00"
     },
     {
@@ -3575,7 +3440,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-06T11:26:02+09:00"
     },
     {
@@ -3590,7 +3455,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-09T16:07:37+09:00"
     },
     {
@@ -3605,7 +3470,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-06T11:26:02+09:00"
     },
     {
@@ -3620,38 +3485,8 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-09T16:07:37+09:00"
-    },
-    {
-      "id": "estat-ee4f5c07a6655d98",
-      "title": "新着 総務省",
-      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00200521",
-      "published": "2026-12-01T00:00:00+09:00",
-      "summary": "",
-      "source": "e-Stat 新着統計",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-06T11:59:24+09:00"
-    },
-    {
-      "id": "estat-e3187aa92ea3c823",
-      "title": "衛生行政報告例",
-      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00450027",
-      "published": "2026-12-01T00:00:00+09:00",
-      "summary": "",
-      "source": "e-Stat 新着統計",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-06T11:59:24+09:00"
     },
     {
       "id": "estat-6f32b6ade2d7b7cd",
@@ -3668,21 +3503,6 @@
       "important": false,
       "important_reasons": [],
       "decided_by": "rule",
-      "collected_at": "2026-12-06T11:59:24+09:00"
-    },
-    {
-      "id": "estat-63312ef261c26a74",
-      "title": "新着 総務省",
-      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00200531",
-      "published": "2026-12-01T00:00:00+09:00",
-      "summary": "",
-      "source": "e-Stat 新着統計",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
       "collected_at": "2026-12-06T11:59:24+09:00"
     },
     {
@@ -3721,6 +3541,51 @@
       "collected_at": "2026-12-06T11:59:24+09:00"
     },
     {
+      "id": "estat-ee4f5c07a6655d98",
+      "title": "新着 総務省",
+      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00200521",
+      "published": "2026-12-01T00:00:00+09:00",
+      "summary": "",
+      "source": "e-Stat 新着統計",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "agent",
+      "collected_at": "2026-12-06T11:59:24+09:00"
+    },
+    {
+      "id": "estat-e3187aa92ea3c823",
+      "title": "衛生行政報告例",
+      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00450027",
+      "published": "2026-12-01T00:00:00+09:00",
+      "summary": "",
+      "source": "e-Stat 新着統計",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "agent",
+      "collected_at": "2026-12-06T11:59:24+09:00"
+    },
+    {
+      "id": "estat-63312ef261c26a74",
+      "title": "新着 総務省",
+      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00200531",
+      "published": "2026-12-01T00:00:00+09:00",
+      "summary": "",
+      "source": "e-Stat 新着統計",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "agent",
+      "collected_at": "2026-12-06T11:59:24+09:00"
+    },
+    {
       "id": "stat-5720cc68cdb79807",
       "title": "令和7年国勢調査 小地域集計（人口等基本集計に関する集計）結果",
       "link": "https://www.stat.go.jp/data/kokusei/2025/kekka.html",
@@ -3732,7 +3597,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-06T12:32:00+09:00"
     },
     {
@@ -3747,7 +3612,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-06T12:32:00+09:00"
     },
     {
@@ -3762,22 +3627,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-06T11:26:02+09:00"
-    },
-    {
-      "id": "boj-0f8d7c65384911c9",
-      "title": "学生向けコンテスト「第22回 日銀グランプリ」決勝大会の結果について",
-      "link": "http://www.boj.or.jp/about/nichigin_gp/ngp_release/ngp261130.htm",
-      "published": "2026-11-30T11:00:00+09:00",
-      "summary": "",
-      "source": "日本銀行",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-06T11:26:02+09:00"
     },
     {
@@ -3792,7 +3642,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-09T16:07:37+09:00"
     },
     {
@@ -3883,7 +3733,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-06T11:26:02+09:00"
     },
     {
@@ -3898,7 +3748,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-09T16:07:37+09:00"
     },
     {
@@ -3913,7 +3763,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-06T11:26:02+09:00"
     },
     {
@@ -3928,7 +3778,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-09T16:07:37+09:00"
     },
     {
@@ -3961,7 +3811,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-06T12:32:00+09:00"
     },
     {
@@ -4046,7 +3896,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-06T11:26:02+09:00"
     },
     {
@@ -4061,23 +3911,8 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-09T16:07:37+09:00"
-    },
-    {
-      "id": "boj-50ad5c8741351a39",
-      "title": "貸出約定平均金利（9月）",
-      "link": "http://www.boj.or.jp/statistics/dl/loan/yaku/yaku2609.pdf",
-      "published": "2026-11-25T08:50:00+09:00",
-      "summary": "",
-      "source": "日本銀行",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-06T11:26:02+09:00"
     },
     {
       "id": "boj-2fe8d5897428b2a3",
@@ -4097,21 +3932,6 @@
       "collected_at": "2026-12-06T11:26:02+09:00"
     },
     {
-      "id": "boj-67ca44f516f10438",
-      "title": "貸出約定平均金利（9月）",
-      "link": "https://www.boj.or.jp/statistics/dl/loan/yaku/yaku2609.pdf",
-      "published": "2026-11-25T08:50:00+09:00",
-      "summary": "",
-      "source": "日本銀行",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-09T16:07:37+09:00"
-    },
-    {
       "id": "boj-f0be1c9fab8baffc",
       "title": "企業向けサービス価格指数（10月）",
       "link": "https://www.boj.or.jp/statistics/pi/cspi_release/sppi2610.pdf",
@@ -4129,6 +3949,36 @@
       "collected_at": "2026-12-09T16:07:37+09:00"
     },
     {
+      "id": "boj-50ad5c8741351a39",
+      "title": "貸出約定平均金利（9月）",
+      "link": "http://www.boj.or.jp/statistics/dl/loan/yaku/yaku2609.pdf",
+      "published": "2026-11-25T08:50:00+09:00",
+      "summary": "",
+      "source": "日本銀行",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "agent",
+      "collected_at": "2026-12-06T11:26:02+09:00"
+    },
+    {
+      "id": "boj-67ca44f516f10438",
+      "title": "貸出約定平均金利（9月）",
+      "link": "https://www.boj.or.jp/statistics/dl/loan/yaku/yaku2609.pdf",
+      "published": "2026-11-25T08:50:00+09:00",
+      "summary": "",
+      "source": "日本銀行",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "agent",
+      "collected_at": "2026-12-09T16:07:37+09:00"
+    },
+    {
       "id": "boj-4975c5de3faac7a3",
       "title": "バーゼル銀行監督委員会による議事要旨の公表について",
       "link": "http://www.boj.or.jp/finsys/intlact_fs/kisei/kis261124a.htm",
@@ -4140,7 +3990,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-06T11:26:02+09:00"
     },
     {
@@ -4155,7 +4005,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-09T16:07:37+09:00"
     },
     {
@@ -4204,7 +4054,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-06T11:26:02+09:00"
     },
     {
@@ -4219,7 +4069,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-09T16:07:37+09:00"
     },
     {
@@ -4276,36 +4126,6 @@
       "collected_at": "2026-12-06T12:32:00+09:00"
     },
     {
-      "id": "boj-6c1a5ab001497e37",
-      "title": "情報セキュリティ・セミナー「モノをどう見分け、どう認証するか」開催のお知らせ",
-      "link": "http://www.boj.or.jp/about/release_2026/rel261120a.htm",
-      "published": "2026-11-20T13:00:00+09:00",
-      "summary": "",
-      "source": "日本銀行",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-06T11:26:02+09:00"
-    },
-    {
-      "id": "boj-42292d07be21befb",
-      "title": "情報セキュリティ・セミナー「モノをどう見分け、どう認証するか」開催のお知らせ",
-      "link": "https://www.boj.or.jp/about/release_2026/rel261120a.htm",
-      "published": "2026-11-20T13:00:00+09:00",
-      "summary": "",
-      "source": "日本銀行",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-09T16:07:37+09:00"
-    },
-    {
       "id": "boj-709a374aa6dbd295",
       "title": "金融研究所 英文機関誌 Monetary and Economic Studies（第44巻）",
       "link": "http://www.boj.or.jp/research/imes/mes/mes_261120.htm",
@@ -4317,7 +4137,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-06T11:26:02+09:00"
     },
     {
@@ -4332,7 +4152,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-09T16:07:37+09:00"
     },
     {
@@ -4347,7 +4167,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-06T11:26:02+09:00"
     },
     {
@@ -4362,7 +4182,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-09T16:07:37+09:00"
     },
     {
@@ -4466,7 +4286,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-06T11:26:02+09:00"
     },
     {
@@ -4481,7 +4301,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-09T16:07:37+09:00"
     },
     {
@@ -4496,7 +4316,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-06T11:26:02+09:00"
     },
     {
@@ -4511,7 +4331,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-06T11:26:02+09:00"
     },
     {
@@ -4526,7 +4346,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-06T11:26:02+09:00"
     },
     {
@@ -4541,7 +4361,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-06T11:26:02+09:00"
     },
     {
@@ -4556,7 +4376,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-06T11:26:02+09:00"
     },
     {
@@ -4571,7 +4391,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-06T11:26:02+09:00"
     },
     {
@@ -4586,23 +4406,8 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-06T11:26:02+09:00"
-    },
-    {
-      "id": "stat-71fb0dd8175c36b0",
-      "title": "労働力調査（詳細集計）2026年（令和8年）7～9月期平均",
-      "link": "https://www.stat.go.jp/data/roudou/2.html",
-      "published": "2026-11-10T00:00:00+09:00",
-      "summary": "",
-      "source": "総務省統計局",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-06T12:32:00+09:00"
     },
     {
       "id": "stat-10c1fdb7d2aa5689",
@@ -4622,6 +4427,21 @@
       "collected_at": "2026-12-06T12:32:00+09:00"
     },
     {
+      "id": "stat-71fb0dd8175c36b0",
+      "title": "労働力調査（詳細集計）2026年（令和8年）7～9月期平均",
+      "link": "https://www.stat.go.jp/data/roudou/2.html",
+      "published": "2026-11-10T00:00:00+09:00",
+      "summary": "",
+      "source": "総務省統計局",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "agent",
+      "collected_at": "2026-12-06T12:32:00+09:00"
+    },
+    {
       "id": "stat-a9e6efc729480b63",
       "title": "日本の人口 1億2243万人",
       "link": "https://www.stat.go.jp/data/jinsui/new.html",
@@ -4633,7 +4453,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-06T11:26:02+09:00"
     }
   ]
