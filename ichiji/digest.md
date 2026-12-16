@@ -1,10 +1,10 @@
 # 一次情報ダイジェスト
 
-最終更新: 2026-12-16 18:21 JST　／　今回の新着 0 件
+最終更新: 2026-12-16 21:08 JST　／　今回の新着 32 件
 
 政府機関・企業の発表元から直接集めた情報です。⭐は重要（法律の成立・施行、業績修正、M&A、リコール等）。
 
-## 政策・法令（新着 0 件／保存 463 件）
+## 政策・法令（新着 3 件／保存 466 件）
 
 **重要**
 
@@ -21,6 +21,8 @@
 
 **最新**
 
+- 2026-12-16 [「補助金Manager(R)」、採択後手続きの期限をAIで管理する社内システムを導入。6年間の報告まで見落としを防ぐ体制に](https://prtimes.jp/main/html/rd/p/000000002.000196623.html)（PR TIMES）
+- 2026-12-16 [松本日本医師会長、医療機関の窮状を説明し、令和９年度予算等における必要な措置をあらためて求める](https://prtimes.jp/main/html/rd/p/000000292.000128707.html)（PR TIMES）
 - ⭐ 2026-12-16 [ハラスメント対策の情報サイト「コンプラガイド」、法改正の“施行後点検”を支援する新企画「施行後チェック」を開始](https://prtimes.jp/main/html/rd/p/000000003.000196623.html)（PR TIMES）
 - 2026-12-16 [第26回医薬品等行政評価・監視委員会を開催します](https://www.mhlw.go.jp/stf/newpage_78056.html)（厚生労働省）
 - 2026-12-16 [JP PINTの「民間事業者の取組（企業間取引編）―令和8年度」を更新しました](https://www.digital.go.jp/policies/electronic_invoice/3c928a7b-780d-4b2a-b309-f48fd32f83b8)（デジタル庁）
@@ -34,13 +36,14 @@
 - 2026-12-16 [令和８年度「テレワーク推進企業等厚生労働大臣表彰（輝くテレワーク賞)」の受賞者を決定しました～令和９年１月８日（金）に総務大臣表彰と併せて表彰式を開催～](https://www.mhlw.go.jp/stf/newpage_78017.html)（厚生労働省）
 - 2026-12-16 [薬の情報管理に関する記事を公開しました～電子処方箋で薬の情報管理・共有をもっと便利に～](https://www.mhlw.go.jp/stf/newpage_78010.html)（厚生労働省）
 - 2026-12-16 [令和８年度第３回 厚生科学審議会医薬品医療機器制度部会の開催について（Web併用）](https://www.mhlw.go.jp/stf/newpage_77962.html)（厚生労働省）
-- 2026-12-16 [第190回労働政策審議会安全衛生分科会（開催案内）](https://www.mhlw.go.jp/stf/newpage_77884.html)（厚生労働省）
-- 2026-12-16 [第５９回特定石綿被害建設業務労働者等認定審査会 開催案内](https://www.mhlw.go.jp/stf/newpage_77752.html)（厚生労働省）
 
-## 新商品・サービス（新着 0 件／保存 208 件）
+## 新商品・サービス（新着 14 件／保存 222 件）
 
 **重要**
 
+- ⭐ 2026-12-16 [エクサベース AI、Googleの最新画像生成モデル「Nano Banana 3」を提供開始](https://prtimes.jp/main/html/rd/p/000000535.000030192.html)（PR TIMES）
+- ⭐ 2026-12-16 [【2026年11月提供開始】譲渡価格1億円以下ならM&A報酬一律500万円。着手金無料で売り手・買い手どちらにも対応する「スペシャルオファー」を開始](https://prtimes.jp/main/html/rd/p/000000086.000122927.html)（PR TIMES）
+- ⭐ 2026-12-16 [【公営競技初】 LINEミニアプリで競輪の車券購入が可能になる新サービス「RACE CMNS（レースコモンズ）」提供開始](https://prtimes.jp/main/html/rd/p/000000054.000060398.html)（PR TIMES）
 - ⭐ 2026-12-16 [年末年始の帰省を前に、実家の将来の“親子ズレ”を確かめる無料Webツール「実家の相続答え合わせシート」β版を提供開始](https://prtimes.jp/main/html/rd/p/000000011.000163293.html)（PR TIMES）
 - ⭐ 2026-12-16 [【ＤＴＳ】ServiceNowを活用した「Simple Start Pack for セキュリティ」提供開始](https://prtimes.jp/main/html/rd/p/000000224.000081622.html)（PR TIMES）
 - ⭐ 2026-12-16 [オフラインでも議事録ができる。議事録が使い放題のローカルAIノート「ノートルAI」Mac版を提供開始](https://prtimes.jp/main/html/rd/p/000000001.000193112.html)（PR TIMES）
@@ -48,29 +51,26 @@
 - ⭐ 2026-12-16 [Unitree G1をどう使えばいいか分からない企業へ、二足歩行ロボットの実機で開発まで進む研修を国内で提供開始](https://prtimes.jp/main/html/rd/p/000000023.000170120.html)（PR TIMES）
 - ⭐ 2026-12-16 [外国人の日本語学習を企業でまとめて支える「JPEdLab Biz」提供開始 12月16日・17日のスタートアップエキスポで体験展示](https://prtimes.jp/main/html/rd/p/000000004.000195799.html)（PR TIMES）
 - ⭐ 2026-12-16 [株式会社HelloCloud、プロンプトを保存しないLLM推論API「ZDR router」で、拒否応答を抑えた「DeepSeek V4.1 Flash 1214 Uncensored」を提供開始](https://prtimes.jp/main/html/rd/p/000000054.000098195.html)（PR TIMES）
-- ⭐ 2026-12-16 [社内ナレッジの「足りない・古い・見つけにくい・分かりにくい」をAIが毎月検知、Qalessがナレッジギャップ検知機能を提供開始](https://prtimes.jp/main/html/rd/p/000000011.000194450.html)（PR TIMES）
-- ⭐ 2026-12-16 [業務別AIアプリ1,001本から“ぴったりの1本”を選べる「INDX One」、公開ベータ版を提供開始](https://prtimes.jp/main/html/rd/p/000000004.000161923.html)（PR TIMES）
-- ⭐ 2026-12-16 [忘れない AI アシスト「NMai」、5アカウントから使える法人プランを提供開始](https://prtimes.jp/main/html/rd/p/000000004.000193564.html)（PR TIMES）
 
 **最新**
 
+- ⭐ 2026-12-16 [エクサベース AI、Googleの最新画像生成モデル「Nano Banana 3」を提供開始](https://prtimes.jp/main/html/rd/p/000000535.000030192.html)（PR TIMES）
+- 2026-12-16 [iVEXLで人気のオンライン展示会「医薬品分析展」、本日リニューアル公開](https://prtimes.jp/main/html/rd/p/000000027.000152349.html)（PR TIMES）
+- 2026-12-16 [〈予測不能！「声」文学の饗宴〉話題沸騰の「真夜中のほん」シリーズ第三弾、『真夜中のほん 声』が12月17日発売！ ジャンルを超えた豪華執筆陣＆「紙と印刷にできること」を表現した一冊。](https://prtimes.jp/main/html/rd/p/000001412.000012754.html)（PR TIMES）
+- ⭐ 2026-12-16 [【2026年11月提供開始】譲渡価格1億円以下ならM&A報酬一律500万円。着手金無料で売り手・買い手どちらにも対応する「スペシャルオファー」を開始](https://prtimes.jp/main/html/rd/p/000000086.000122927.html)（PR TIMES）
+- ⭐ 2026-12-16 [【公営競技初】 LINEミニアプリで競輪の車券購入が可能になる新サービス「RACE CMNS（レースコモンズ）」提供開始](https://prtimes.jp/main/html/rd/p/000000054.000060398.html)（PR TIMES）
+- 2026-12-16 [煮込んでもシャキシャキ 博多のもつ鍋に、放置竹林の国産メンマ 竹乃屋32店舗で使う水煮から、下味付き「国産下味めんま」1月発売](https://prtimes.jp/main/html/rd/p/000000008.000184626.html)（PR TIMES）
+- 2026-12-16 [Bigme、B6 Proモノクロ電子ペーパーリーダーを発売、充実した製品ラインアップで市場をリード](https://prtimes.jp/main/html/rd/p/000000017.000179671.html)（PR TIMES）
+- 2026-12-16 [住所を知らなくても贈れる！「らぽっぽファーム」のおいもスイーツがカタログギフトに登場](https://prtimes.jp/main/html/rd/p/000000073.000034424.html)（PR TIMES）
+- 2026-12-16 [映画解説1700本！ デジタルTVガイド新春特大号は「第77回NHK紅白歌合戦」司会の芦田愛菜＆堺雅人＆二宮和也が表紙！冬ドラマ＆年末年始特番を見るならこの１冊！ 地上波・BS・CS掲載最強番組表！](https://prtimes.jp/main/html/rd/p/000003632.000006568.html)（PR TIMES）
+- 2026-12-16 [『Fate/Grand Order』よりセイバー/ロード・ログレスたちの新作アパレル等が二次元コスパから登場！コミックマーケット109先行販売も決定！【株式会社コスパ】](https://prtimes.jp/main/html/rd/p/000001748.000099047.html)（PR TIMES）
+- 2026-12-16 [新年も“タチバナ家”の笑いあふれる日常を！『あたしンちNEXT』待望の新エピソードが登場2027年1月1日（金）よりABEMAで無料配信決定！](https://prtimes.jp/main/html/rd/p/000004457.000064643.html)（PR TIMES）
+- 2026-12-16 [12/24(木)～《トリッカル・もちもちほっぺ大作戦×キュアメイドカフェ》テイクアウトコラボ開催！【タブリエ・マーケティング株式会社】](https://prtimes.jp/main/html/rd/p/000001747.000099047.html)（PR TIMES）
+- 2026-12-16 [繁殖引退猫から、かけがえのない家族へ。16歳まで懸命に生きた愛猫「まなつ」の実話をもとにした絵本『星になった まなつちゃん ～あるお母さんねこのおはなし～』を発売](https://prtimes.jp/main/html/rd/p/000000003.000179290.html)（PR TIMES）
 - 2026-12-16 [GIGABYTEから、80Plus Bronze 750W電源「GP-P750B PG5」、GeForce RTX 5060 Ti搭載グラフィックボード「GV-N506TWF2MAX-8GD」を発売](https://prtimes.jp/main/html/rd/p/000001199.000032645.html)（PR TIMES）
 - 2026-12-16 [フェンディ、新作バッグ「バーティカル フェンディ マジック」を発売](https://prtimes.jp/main/html/rd/p/000000674.000003876.html)（PR TIMES）
-- 2026-12-16 [韓国の名作ラブコメディ映画『猟奇的な彼女 4K完全版』と「人生4カット」のコラボレーションが決定！12月19日(土)より限定コラボフレームが登場！](https://prtimes.jp/main/html/rd/p/000000233.000107950.html)（PR TIMES）
-- 2026-12-16 [イー・エージェンシー、12月16日発売の「週刊ダイヤモンド」および「ダイヤモンド・オンライン」に記事タイアップ広告を掲載](https://prtimes.jp/main/html/rd/p/000000029.000181368.html)（PR TIMES）
-- 2026-12-16 [『テイルズ オブ』シリーズと「ROUND1」全国コラボキャンペーン オリジナルグッズ販売のお知らせ](https://prtimes.jp/main/html/rd/p/000000323.000074967.html)（PR TIMES）
-- 2026-12-16 [PCで複数拠点の温湿度をモニタリング、Wi-Fi温湿度センサー「RS-WFTH1」発売](https://prtimes.jp/main/html/rd/p/000000401.000023921.html)（PR TIMES）
-- 2026-12-16 [包むだけで温める！新発想の「持ち運べるレンジ」【EZ Wrapper 8】がMakuakeに登場](https://prtimes.jp/main/html/rd/p/000000010.000148239.html)（PR TIMES）
-- ⭐ 2026-12-16 [年末年始の帰省を前に、実家の将来の“親子ズレ”を確かめる無料Webツール「実家の相続答え合わせシート」β版を提供開始](https://prtimes.jp/main/html/rd/p/000000011.000163293.html)（PR TIMES）
-- 2026-12-16 [シンカ、営業時間外にAIが電話応答、記録、要約する新サービス「カイクラAI電話番」の提供を開始](https://prtimes.jp/main/html/rd/p/000000341.000016795.html)（PR TIMES）
-- 2026-12-16 [2ndfocus取扱いブランド商品が「Amazonクリスマスセール2026」にて期間限定価格で販売](https://prtimes.jp/main/html/rd/p/000000163.000135883.html)（PR TIMES）
-- ⭐ 2026-12-16 [【ＤＴＳ】ServiceNowを活用した「Simple Start Pack for セキュリティ」提供開始](https://prtimes.jp/main/html/rd/p/000000224.000081622.html)（PR TIMES）
-- ⭐ 2026-12-16 [オフラインでも議事録ができる。議事録が使い放題のローカルAIノート「ノートルAI」Mac版を提供開始](https://prtimes.jp/main/html/rd/p/000000001.000193112.html)（PR TIMES）
-- ⭐ 2026-12-16 [「これ何？」から出品まで。オークションサイト「マニオク」、詳しい人に教えてもらえる「ショーケース」と、出品説明を下書きする「AI出品アシスト」を提供開始](https://prtimes.jp/main/html/rd/p/000000001.000196749.html)（PR TIMES）
-- ⭐ 2026-12-16 [Unitree G1をどう使えばいいか分からない企業へ、二足歩行ロボットの実機で開発まで進む研修を国内で提供開始](https://prtimes.jp/main/html/rd/p/000000023.000170120.html)（PR TIMES）
-- ⭐ 2026-12-16 [外国人の日本語学習を企業でまとめて支える「JPEdLab Biz」提供開始 12月16日・17日のスタートアップエキスポで体験展示](https://prtimes.jp/main/html/rd/p/000000004.000195799.html)（PR TIMES）
 
-## 企業情報（決算・IR）（新着 0 件／保存 1128 件）
+## 企業情報（決算・IR）（新着 15 件／保存 1143 件）
 
 **重要**
 
@@ -87,21 +87,21 @@
 
 **最新**
 
+- 2026-12-16 [n8n公認クリエイター（Verified Creator）を目指す無料講座に「申請編」を公開。審査に出せる形への仕上げから3本そろえるまでを、公認クリエイター在籍の当社が解説](https://prtimes.jp/main/html/rd/p/000000109.000087427.html)（PR TIMES）
+- 2026-12-16 [新規事業”立ち上げ後”の担当者が集う共創の場「NEXT Growth Summit」2027年1月28日（木）開催 コンテンツ決定・お申し込み開始](https://prtimes.jp/main/html/rd/p/000000105.000040560.html)（PR TIMES）
+- 2026-12-16 [民泊支援に、運営当事者の視点を ― YKFCが直営民泊の第2号「Sakura Tram House」を北区王子に開業（2027年1月予定）](https://prtimes.jp/main/html/rd/p/000000083.000122927.html)（PR TIMES）
+- 2026-12-16 [【ラキャルプ】2026年12月 イベント開催レポート「森田敦子の森羅塾」第9回 開催](https://prtimes.jp/main/html/rd/p/000000073.000034999.html)（PR TIMES）
+- 2026-12-16 [【現役女子高生リアル調査×YouTube実データ初公開】SNS総フォロワー50万人超・榊󠄀原清一がシブジョで「SNSシンクタンク構想」第一弾レポート発表！第7回講義ではテータ活用の施策を生徒に伝授](https://prtimes.jp/main/html/rd/p/000000239.000021425.html)（PR TIMES）
+- 2026-12-16 [リンケージ、文京区「ぶんきょうハッピーベイビー応援事業」主催イベントにて生理痛体験を提供](https://prtimes.jp/main/html/rd/p/000000088.000053753.html)（PR TIMES）
+- 2026-12-16 [今年のクリスマスは、ururuから4つの贈りもの](https://prtimes.jp/main/html/rd/p/000000187.000135002.html)（PR TIMES）
+- 2026-12-16 [スマホ向け本格オンラインRPG『剣と魔法のログレス いにしえの女神』＜ソウルレルムに雪が降る♪クリスマスイベント開催！＞](https://prtimes.jp/main/html/rd/p/000002380.000016719.html)（PR TIMES）
+- 2026-12-16 [静岡県内で初導入！ 小田急電鉄の廃棄物収集運搬サポートシステム「WOOMS（ウームス）」](https://prtimes.jp/main/html/rd/p/000000008.000149784.html)（PR TIMES）
+- 2026-12-16 [操電、和歌山県海南市における系統用蓄電所の運転を開始](https://prtimes.jp/main/html/rd/p/000000025.000149386.html)（PR TIMES）
+- 2026-12-16 [アップル引越センター、中小企業向けSBT認定を取得2035年までに自社排出のCO2を63%削減へ](https://prtimes.jp/main/html/rd/p/000000095.000021510.html)（PR TIMES）
+- 2026-12-16 [会計ソフトの導入相談、個人事業主は3件に1件が「申告書の作成」。PRONI（プロニ）が「PRONIアイミツ 導入相談レポート」会計ソフト編を公開](https://prtimes.jp/main/html/rd/p/000000081.000069475.html)（PR TIMES）
+- 2026-12-16 [瞬間英作文アプリ「IETA（イエタ）」、日本人の英語発音に最適化したAI判定で特許を出願](https://prtimes.jp/main/html/rd/p/000000001.000196808.html)（PR TIMES）
 - 2026-12-16 [消費者が選ぶ冷凍食品・アイスの人気No.1が決定！「フローズンアワード2026」総選挙の結果を発表！612万超の投票から選ばれた、今年の“推し商品“は？](https://prtimes.jp/main/html/rd/p/000000198.000023710.html)（PR TIMES）
 - 2026-12-16 [日本初※ Googleマップの「エリア別順位」を可視化](https://prtimes.jp/main/html/rd/p/000000002.000111897.html)（PR TIMES）
-- 2026-12-16 [患者様の予約利便性向上と医療機関の業務効率化を支援するLINE予約システムを開発](https://prtimes.jp/main/html/rd/p/000000004.000187750.html)（PR TIMES）
-- 2026-12-16 [営業人材への依頼、90社中29社が同じ案件に「提案」と「クロージング」を記載 即戦力フリーランスマッチング「HighClass」が独自調査](https://prtimes.jp/main/html/rd/p/000000280.000025841.html)（PR TIMES）
-- 2026-12-16 [食卓を彩る豪華景品が当たる！ ヨシケイ公式Instagramで「クリスマスキャンペーン」開催](https://prtimes.jp/main/html/rd/p/000000428.000036699.html)（PR TIMES）
-- 2026-12-16 [株式会社Start Up Marketing、株式会社DYM発のプロダンスチーム「DYM MESSENGERS」とスポンサー契約を締結！150社超のスポンサー企業と共にダンスシーンを応援](https://prtimes.jp/main/html/rd/p/000000001.000196439.html)（PR TIMES）
-- 2026-12-16 [昨年の生ごみが、今年の音楽フェスの灯りに！UPDATER、京都音楽博覧会2026で「コンポスト発電」を実施](https://prtimes.jp/main/html/rd/p/000000414.000050516.html)（PR TIMES）
-- 2026-12-16 [福島県双葉町の分散型AIデータセンターが竣工、2026年12月16日に竣工式を実施](https://prtimes.jp/main/html/rd/p/000000341.000030850.html)（PR TIMES）
-- 2026-12-16 [株式会社ピックユー、インフルエンサーが出品するフリマサービス『Pickyou』の公式アプリ（iOS / Android）をリリース](https://prtimes.jp/main/html/rd/p/000000052.000139104.html)（PR TIMES）
-- 2026-12-16 [住宅会社が開発した住宅会社・工務店向け集客用LP「Co-BST（コ・ブースト）」、今のホームページはそのままに、新たな集客動線をサポート](https://prtimes.jp/main/html/rd/p/000000010.000183186.html)（PR TIMES）
-- 2026-12-16 [スマホHEMS「Nature Remo E / E2」が、ECHONET Lite対応の床暖房に対応！エアコンや給湯器と同じアプリで、部屋ごとにスマホから操作](https://prtimes.jp/main/html/rd/p/000000187.000019285.html)（PR TIMES）
-- 2026-12-16 [福島県双葉町の分散型AIデータセンターが竣工 2026年12月16日に竣工式を実施](https://prtimes.jp/main/html/rd/p/000000033.000160865.html)（PR TIMES）
-- 2026-12-16 [「カールスジュニア 池袋サンシャイン通り店」にスマートロッカーを導入](https://prtimes.jp/main/html/rd/p/000000002.000166389.html)（PR TIMES）
-- 2026-12-16 [プロジェクト管理SaaS「My Redmine」2027 新春アップデート完了！祝日の休業日登録やガントチャートの列幅調整、Mermaid作図、アバター直接登録などに対応](https://prtimes.jp/main/html/rd/p/000000047.000019168.html)（PR TIMES）
-- 2026-12-16 [イグアス、令和８年度 厚生労働大臣表彰「輝くテレワーク賞」特別奨励賞を受賞](https://prtimes.jp/main/html/rd/p/000000067.000035198.html)（PR TIMES）
 
 ## 統計・経済指標（新着 0 件／保存 274 件）
 

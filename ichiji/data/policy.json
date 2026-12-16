@@ -1,8 +1,42 @@
 {
   "category": "policy",
   "label": "政策・法令",
-  "updated_at": "2026-12-16T18:21:51+09:00",
+  "updated_at": "2026-12-16T21:08:42+09:00",
   "items": [
+    {
+      "id": "prtimes-c80d3175fe3148c0",
+      "title": "「補助金Manager(R)」、採択後手続きの期限をAIで管理する社内システムを導入。6年間の報告まで見落としを防ぐ体制に",
+      "link": "https://prtimes.jp/main/html/rd/p/000000002.000196623.html",
+      "published": "2026-12-16T19:15:18+09:00",
+      "summary": "[トリプルナイン株式会社] トリプルナイン株式会社（本社：東京都中央区、代表取締役：本藤公彦）は、補助金の採択後手続きを支援する「補助金Manager(R)」（https://hojyokin-manajer.com/）の運営に、手続きの期限をAIで管理する社内シス...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "policy",
+      "matched_keywords": [
+        "補助金"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-16T21:08:42+09:00"
+    },
+    {
+      "id": "prtimes-1eae55943e094f12",
+      "title": "松本日本医師会長、医療機関の窮状を説明し、令和９年度予算等における必要な措置をあらためて求める",
+      "link": "https://prtimes.jp/main/html/rd/p/000000292.000128707.html",
+      "published": "2026-12-16T18:40:37+09:00",
+      "summary": "[公益社団法人日本医師会] [画像1: https://prcdn.freetls.fastly.net/release_image/128707/292/128707-292-8fe0a6e9e77a1dd27bf21c2add12d22d-3900x2600.jpg?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bound...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "policy",
+      "matched_keywords": [
+        "予算"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-16T21:08:42+09:00"
+    },
     {
       "id": "prtimes-6145c75915c3a812",
       "title": "ハラスメント対策の情報サイト「コンプラガイド」、法改正の“施行後点検”を支援する新企画「施行後チェック」を開始",
@@ -586,6 +620,21 @@
       "important_reasons": [],
       "decided_by": "fallback",
       "collected_at": "2026-12-16T18:11:02+09:00"
+    },
+    {
+      "id": "kantei-6945975f321ee04a",
+      "title": "高市総理はＧ２０マイアミ・サミット出席のためアメリカ合衆国のマイアミを訪問しました-２日目-",
+      "link": "https://www.kantei.go.jp/jp/105/actions/202612/15summit.html",
+      "published": "2026-12-15T19:00:00+09:00",
+      "summary": "",
+      "source": "首相官邸",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-16T21:08:42+09:00"
     },
     {
       "id": "kantei-f66e17c7837ecab8",
