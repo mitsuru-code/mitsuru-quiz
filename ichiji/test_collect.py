@@ -90,6 +90,12 @@ class CollectorTest(unittest.TestCase):
         cfg["sources"] = [s for s in cfg["sources"] if s["key"] in FEEDS] + [
             {"key": "broken", "name": "壊れた情報源", "kind": "政府", "url": "https://example.invalid/x.xml", "default_category": "policy"}
         ]
+        for src in cfg["sources"]:  # 流れの試験は RSS の見本で行う（経産省は本番では HTML 型、TDnet は日付指定の一覧も読む）
+            if src["key"] == "meti":
+                for k in ("type", "alt_urls", "link_include", "how"):
+                    src.pop(k, None)
+                src["url"] = "https://www.meti.go.jp/test-atom.xml"
+            src.pop("extra_urls", None)
         self.urls = {s["url"]: FEEDS.get(s["key"]) for s in cfg["sources"]}
         (self.tmp / "config.json").write_text(json.dumps(cfg, ensure_ascii=False), encoding="utf-8")
         self.orig = {k: getattr(collect, k) for k in ("CONFIG_PATH", "DATA_DIR", "STATE_PATH", "LATEST_PATH", "DIGEST_PATH", "DEBUG_DIR")}
@@ -435,6 +441,22 @@ class CollectorTest(unittest.TestCase):
         collect.run(self.args(), fetch=self.fetch, now=NOW)
         kept = {x["id"]: x["title"] for x in json.loads((collect.DATA_DIR / "safety.json").read_text(encoding="utf-8"))["items"] if x["id"].startswith("jftc-")}
         self.assertEqual(kept, {"jftc-1": "古い勧告について"})
+
+    def test_extra_urls_merged_and_dated(self):
+        now = datetime(2026, 12, 16, 1, 0, tzinfo=collect.JST)
+        self.assertEqual(collect.fill_url("https://x/{prev_ymd}/{ymd}/{year}{mm}", now), "https://x/20261215/20261216/202612")
+        day1 = (b'<rss><channel><item><title>A</title><link>https://t/a</link><pubDate>Wed, 16 Dec 2026 00:30:00 +0900</pubDate></item>'
+                b'<item><title>B</title><link>https://t/b</link><pubDate>Tue, 15 Dec 2026 23:00:00 +0900</pubDate></item></channel></rss>')
+        day0 = (b'<rss><channel><item><title>B</title><link>https://t/b</link><pubDate>Tue, 15 Dec 2026 23:00:00 +0900</pubDate></item>'
+                b'<item><title>C</title><link>https://t/c</link><pubDate>Tue, 15 Dec 2026 09:00:00 +0900</pubDate></item></channel></rss>')
+        pages = {"https://t/today": day1, "https://t/20261215": day0}
+        src = {"key": "td", "name": "試験", "url": "https://t/today", "extra_urls": ["https://t/{prev_ymd}"]}
+        got = collect.fetch_feed_source(src, lambda u: pages[u], now)
+        self.assertEqual([e["title"] for e in got], ["A", "B", "C"])  # 重複を除いて新しい順
+        del pages["https://t/20261215"]
+        self.assertEqual(len(collect.fetch_feed_source(src, lambda u: pages[u], now)), 2)  # 一部が読めなくても続ける
+        with self.assertRaises(ValueError):
+            collect.fetch_feed_source(src, lambda u: (_ for _ in ()).throw(OSError("down")), now)
 
     def test_prune_drops_future_dates(self):
         cfg = json.loads(collect.CONFIG_PATH.read_text(encoding="utf-8"))
