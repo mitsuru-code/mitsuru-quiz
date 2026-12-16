@@ -1,8 +1,72 @@
 {
   "category": "stats",
   "label": "統計・経済指標",
-  "updated_at": "2026-12-16T04:50:44+09:00",
+  "updated_at": "2026-12-16T12:15:10+09:00",
   "items": [
+    {
+      "id": "boj-6d8d69282fc341fd",
+      "title": "本店見学案内担当者の募集について",
+      "link": "http://www.boj.or.jp/about/recruit/rec261216a.htm",
+      "published": "2026-12-16T11:00:00+09:00",
+      "summary": "",
+      "source": "日本銀行",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-16T12:15:10+09:00"
+    },
+    {
+      "id": "mof-2779e45e22dc86f8",
+      "title": "財政投融資分科会（令和8年11月17日開催）議事要旨",
+      "link": "https://www.mof.go.jp/about_mof/councils/fiscal_system_council/sub-of_filp/proceedings/outline/zaitoa20261117.html",
+      "published": "2026-12-16T10:00:00+09:00",
+      "summary": "",
+      "source": "財務省",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-16T12:15:10+09:00"
+    },
+    {
+      "id": "mof-3ebe4dbe43e6c41b",
+      "title": "企画競争情報",
+      "link": "https://www.mof.go.jp/application-contact/procurement/kikaku/index.htm",
+      "published": "2026-12-16T10:00:00+09:00",
+      "summary": "",
+      "source": "財務省",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-16T12:15:10+09:00"
+    },
+    {
+      "id": "mof-05431f08f6176031",
+      "title": "貿易統計(令和8年11月分速報)【税関ホームページ】",
+      "link": "https://www.mof.go.jp/outside_link/20261215101304.html",
+      "published": "2026-12-16T08:50:00+09:00",
+      "summary": "",
+      "source": "財務省",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "統計",
+        "貿易統計",
+        "速報"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-16T12:15:10+09:00"
+    },
     {
       "id": "prtimes-c794b29c8898c77f",
       "title": "QUICK、11月の賃金指標「QPI」を公表",
@@ -20,6 +84,23 @@
       "important_reasons": [],
       "decided_by": "rule",
       "collected_at": "2026-12-16T04:50:44+09:00"
+    },
+    {
+      "id": "estat-401b74c97f665e44",
+      "title": "機械受注統計調査",
+      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00100401",
+      "published": "2026-12-16T00:00:00+09:00",
+      "summary": "",
+      "source": "e-Stat 新着統計",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "統計"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-16T12:15:10+09:00"
     },
     {
       "id": "fsa-cf49ffb567182dbd",
@@ -88,6 +169,91 @@
       "collected_at": "2026-12-16T04:50:44+09:00"
     },
     {
+      "id": "tdnet-ebc8020925630c69",
+      "title": "パーク２４:2027年10月期 速報数値 11月度",
+      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261215597005.pdf=",
+      "published": "2026-12-15T16:00:00+09:00",
+      "summary": "2027年10月期 速報数値 11月度",
+      "source": "TDnet適時開示",
+      "source_kind": "決算・開示",
+      "category": "stats",
+      "matched_keywords": [
+        "速報"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-16T12:15:10+09:00"
+    },
+    {
+      "id": "tdnet-e623991184a4bce8",
+      "title": "ビーイングＨＤ:当社グループ月次連結営業収益に関するお知らせ（2026年11月度 速報版）",
+      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261215596959.pdf=",
+      "published": "2026-12-15T16:00:00+09:00",
+      "summary": "当社グループ月次連結営業収益に関するお知らせ（2026年11月度 速報版）",
+      "source": "TDnet適時開示",
+      "source_kind": "決算・開示",
+      "category": "stats",
+      "matched_keywords": [
+        "速報"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-16T12:15:10+09:00"
+    },
+    {
+      "id": "tdnet-45c3fd17c8288742",
+      "title": "テラプローブ:2026年12月期11月度の月次連結売上高（速報）に関するお知らせ",
+      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261214595884.pdf=",
+      "published": "2026-12-15T15:30:00+09:00",
+      "summary": "2026年12月期11月度の月次連結売上高（速報）に関するお知らせ",
+      "source": "TDnet適時開示",
+      "source_kind": "決算・開示",
+      "category": "stats",
+      "matched_keywords": [
+        "速報"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-16T12:15:10+09:00"
+    },
+    {
+      "id": "tdnet-346f1a8c3a3c9054",
+      "title": "スギＨＤ:スギホールディングス株式会社 2026年11月度 月次速報に関するお知らせ",
+      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261215596924.pdf=",
+      "published": "2026-12-15T15:30:00+09:00",
+      "summary": "スギホールディングス株式会社 2026年11月度 月次速報に関するお知らせ",
+      "source": "TDnet適時開示",
+      "source_kind": "決算・開示",
+      "category": "stats",
+      "matched_keywords": [
+        "速報"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-16T12:15:10+09:00"
+    },
+    {
+      "id": "tdnet-37a3cbb4dc0f7cda",
+      "title": "ベルーナ:11月度 月次売上高前年同月比（速報値）に関するお知らせ",
+      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261215597013.pdf=",
+      "published": "2026-12-15T15:30:00+09:00",
+      "summary": "11月度 月次売上高前年同月比（速報値）に関するお知らせ",
+      "source": "TDnet適時開示",
+      "source_kind": "決算・開示",
+      "category": "stats",
+      "matched_keywords": [
+        "速報"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-16T12:15:10+09:00"
+    },
+    {
       "id": "mof-96ab3a7f4776117b",
       "title": "「AI時代の人材・組織開発に関するワークショップ」第３回会合を開催しました",
       "link": "https://www.mof.go.jp/insideLink/20261214115329.html",
@@ -116,6 +282,40 @@
       "important_reasons": [],
       "decided_by": "fallback",
       "collected_at": "2026-12-16T04:50:44+09:00"
+    },
+    {
+      "id": "tdnet-c3ccaaf9d49389d1",
+      "title": "Ｅ－ＳＳＧＡ－ＳＩＮ:アジア国債・公債ＥＴＦ（正式名称：ＡＢＦ汎アジア債券インデックス・ファンド）に関する日々の開示事項",
+      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261215596839.pdf=",
+      "published": "2026-12-15T12:10:00+09:00",
+      "summary": "アジア国債・公債ＥＴＦ（正式名称：ＡＢＦ汎アジア債券インデックス・ファンド）に関する日々の開示事項",
+      "source": "TDnet適時開示",
+      "source_kind": "決算・開示",
+      "category": "stats",
+      "matched_keywords": [
+        "国債"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-16T12:15:10+09:00"
+    },
+    {
+      "id": "tdnet-4916aaa2956232ac",
+      "title": "Ｇ－トヨクモ:2026年11月度 月次売上速報に関するお知らせ",
+      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261214595978.pdf=",
+      "published": "2026-12-15T11:30:00+09:00",
+      "summary": "2026年11月度 月次売上速報に関するお知らせ",
+      "source": "TDnet適時開示",
+      "source_kind": "決算・開示",
+      "category": "stats",
+      "matched_keywords": [
+        "速報"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-16T12:15:10+09:00"
     },
     {
       "id": "boj-40019733d7371ab0",
