@@ -1,8 +1,40 @@
 {
   "category": "policy",
   "label": "政策・法令",
-  "updated_at": "2026-12-17T19:08:34+09:00",
+  "updated_at": "2026-12-17T23:19:26+09:00",
   "items": [
+    {
+      "id": "kantei-c2f834d924a0973f",
+      "title": "高市総理は第５６回内閣総理大臣杯日本プロスポーツ大賞授与式典に出席しました",
+      "link": "https://www.kantei.go.jp/jp/105/actions/202612/17sports.html",
+      "published": "2026-12-18T03:05:00+09:00",
+      "summary": "",
+      "source": "首相官邸",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-17T23:19:26+09:00"
+    },
+    {
+      "id": "prtimes-3b698d61cb6dfa3a",
+      "title": "弁護士法人GVA法律事務所、「SusHi Tech Tokyo 2027」アンバサダーに4年連続で就任",
+      "link": "https://prtimes.jp/main/html/rd/p/000000073.000014420.html",
+      "published": "2026-12-17T23:10:02+09:00",
+      "summary": "[弁護士法人GVA法律事務所] [画像1: https://prcdn.freetls.fastly.net/release_image/14420/73/14420-73-957142ee789c4af98edbbae3732cf1ee-1280x720.jpg?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "policy",
+      "matched_keywords": [
+        "法律"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-17T23:19:26+09:00"
+    },
     {
       "id": "kantei-0341eb73bee61a24",
       "title": "高市総理は東京都の小池百合子（ゆりこ）知事と面会しました",
@@ -604,6 +636,23 @@
       "important_reasons": [],
       "decided_by": "fallback",
       "collected_at": "2026-12-17T16:10:51+09:00"
+    },
+    {
+      "id": "soumu-dfaa0899074e4d97",
+      "title": "令和8年度地方財政審議会（12月4日）議事要旨",
+      "link": "https://www.soumu.go.jp/main_sosiki/singi/chizai/02zaisei02_04001397_00995.html",
+      "published": "2026-12-17T05:00:00+09:00",
+      "summary": "令和8年度地方財政審議会（12月4日）議事要旨",
+      "source": "総務省",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [
+        "審議会"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-17T23:19:26+09:00"
     },
     {
       "id": "prtimes-165529e5d1750759",
@@ -8253,57 +8302,6 @@
       "category": "policy",
       "matched_keywords": [
         "制度",
-        "審議会"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-06T11:26:02+09:00"
-    },
-    {
-      "id": "soumu-f0b43021e7060e60",
-      "title": "令和8年度地方財政審議会（11月27日）議事要旨",
-      "link": "https://www.soumu.go.jp/main_sosiki/singi/chizai/02zaisei02_04001397_00986.html",
-      "published": "2026-12-02T05:00:00+09:00",
-      "summary": "令和8年度地方財政審議会（11月27日）議事要旨",
-      "source": "総務省",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [
-        "審議会"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-06T11:26:02+09:00"
-    },
-    {
-      "id": "soumu-58b6507c7a780533",
-      "title": "令和8年度地方財政審議会（11月6日）議事要旨",
-      "link": "https://www.soumu.go.jp/main_sosiki/singi/chizai/02zaisei02_04001397_00985.html",
-      "published": "2026-12-02T05:00:00+09:00",
-      "summary": "令和8年度地方財政審議会（11月6日）議事要旨",
-      "source": "総務省",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [
-        "審議会"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-06T11:26:02+09:00"
-    },
-    {
-      "id": "soumu-20502f887e1342ea",
-      "title": "令和8年度地方財政審議会（10月30日）議事要旨",
-      "link": "https://www.soumu.go.jp/main_sosiki/singi/chizai/02zaisei02_04001397_00984.html",
-      "published": "2026-12-02T05:00:00+09:00",
-      "summary": "令和8年度地方財政審議会（10月30日）議事要旨",
-      "source": "総務省",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [
         "審議会"
       ],
       "important": false,

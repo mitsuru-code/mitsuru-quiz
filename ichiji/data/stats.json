@@ -1,8 +1,38 @@
 {
   "category": "stats",
   "label": "統計・経済指標",
-  "updated_at": "2026-12-17T19:08:34+09:00",
+  "updated_at": "2026-12-17T23:19:26+09:00",
   "items": [
+    {
+      "id": "mof-e921b2600722dab1",
+      "title": "PHPの脆弱性対応に伴う国税庁等ホームページの一時停止のお知らせ",
+      "link": "https://www.mof.go.jp/public_relations/ohter/20261217.html",
+      "published": "2026-12-17T19:15:00+09:00",
+      "summary": "",
+      "source": "財務省",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-17T23:19:26+09:00"
+    },
+    {
+      "id": "mof-21370b3ae7b51f18",
+      "title": "財務省ホームページのメンテナンスによる一部機能停止について",
+      "link": "https://www.mof.go.jp/public_relations/20261217.html",
+      "published": "2026-12-17T19:00:00+09:00",
+      "summary": "",
+      "source": "財務省",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-17T23:19:26+09:00"
+    },
     {
       "id": "tdnet-0c5e48ed798079af",
       "title": "Ｇ－Ｇモンスター:当社アプリ「FXなび」におけるユーザー情報等漏えいのおそれに関する調査結果及び再発防止策等について（最終報）",
