@@ -1,10 +1,10 @@
 # 一次情報ダイジェスト
 
-最終更新: 2026-12-17 08:24 JST　／　今回の新着 18 件
+最終更新: 2026-12-17 11:00 JST　／　今回の新着 1 件
 
 政府機関・企業の発表元から直接集めた情報です。⭐は重要（法律の成立・施行、業績修正、M&A、リコール等）。
 
-## 政策・法令（新着 2 件／保存 475 件）
+## 政策・法令（新着 0 件／保存 475 件）
 
 **重要**
 
@@ -37,7 +37,7 @@
 - 2026-12-16 [古川大臣記者会見（令和8年12月15日）要旨を公開しました](https://www.digital.go.jp/speech/minister-261215-01)（デジタル庁）
 - 2026-12-16 [アイモバイル:ふるさと納税制度の見直しに関する一部報道について](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261216597687.pdf=)（TDnet適時開示）
 
-## 新商品・サービス（新着 2 件／保存 252 件）
+## 新商品・サービス（新着 0 件／保存 252 件）
 
 **重要**
 
@@ -70,7 +70,7 @@
 - ⭐ 2026-12-17 [【ECの「これ、誰に聞けばいい？」】Penseur、EC伴走支援サービス「となりのEC」を提供開始。大手総合通販の運用経験者が壁打ちから制作まで伴走](https://prtimes.jp/main/html/rd/p/000000040.000062672.html)（PR TIMES）
 - 2026-12-17 [【デウソン神戸｜イベントレポート】「デウソン神戸 × LUZeSOMBRA × NOAH」コラボ個サルに参加！](https://prtimes.jp/main/html/rd/p/000000022.000185415.html)（PR TIMES）
 
-## 企業情報（決算・IR）（新着 11 件／保存 1289 件）
+## 企業情報（決算・IR）（新着 0 件／保存 1289 件）
 
 **重要**
 
@@ -103,7 +103,7 @@
 - 2026-12-17 [M&A総合研究所、中国税理士協同組合との業務提携に関するお知らせ](https://prtimes.jp/main/html/rd/p/000000266.000039539.html)（PR TIMES）
 - 2026-12-17 [スーパーホテル、環境省主催の第14回グッドライフアワードで「実行委員会特別賞 SDGsビジネス賞」を受賞](https://prtimes.jp/main/html/rd/p/000000190.000038388.html)（PR TIMES）
 
-## 統計・経済指標（新着 3 件／保存 281 件）
+## 統計・経済指標（新着 0 件／保存 281 件）
 
 **重要**
 
@@ -134,7 +134,7 @@
 - 2026-12-16 [労災保険事業月報](https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00450581)（e-Stat 新着統計）
 - 2026-12-16 [農業経営統計調査](https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00500201)（e-Stat 新着統計）
 
-## 安全・リスク・行政処分（新着 0 件／保存 103 件）
+## 安全・リスク・行政処分（新着 1 件／保存 104 件）
 
 **重要**
 
@@ -154,6 +154,7 @@
 - 2026-12-18 [動物用医薬品専門調査会（第294回）の開催について【開催】](https://www.fsc.go.jp/senmon/doubutu/annai/doubutu_annai_294.html)（食品安全委員会）
 - 2026-12-18 [動物用医薬品専門調査会（第293回）の開催について（非公開）【開催】](https://www.fsc.go.jp/senmon/doubutu/annai/doubutu_annai_293.html)（食品安全委員会）
 - 2026-12-17 [農薬第一専門調査会（第56回）の開催について（非公開）【開催】](https://www.fsc.go.jp/senmon/nouyaku/annai/nouyaku_annai_dai1_senmon_56.html)（食品安全委員会）
+- 2026-12-17 [東北大学における「独占禁止法教室」の開催について](https://www.jftc.go.jp/houdou/pressrelease/2026/dec/261217_tohoku_univ.html)（公正取引委員会）
 - 2026-12-16 [電話勧誘販売業者【 株式会社WinGrow及び株式会社ConnectEarth 】に対する行政処分について](https://www.caa.go.jp/notice/entry/048305/)（消費者庁）
 - 2026-12-16 [農薬第四専門調査会（第54回）の開催について（非公開）【開催】](https://www.fsc.go.jp/senmon/nouyaku/annai/nouyaku_annai_dai4_senmon_54.html)（食品安全委員会）
 - ⭐ 2026-12-16 [三菱重工業株式会社に対する勧告について](https://www.jftc.go.jp/houdou/pressrelease/2026/dec/261216_mhi.html)（公正取引委員会）
@@ -165,5 +166,4 @@
 - ⭐ 2026-12-14 [CSF(豚熱)に関する情報(2026年12月14日更新)](https://www.caa.go.jp/notice/entry/048497/)（消費者庁）
 - 2026-12-14 [「農林水産省が優先的にリスク管理を行うべき有害微生物のリスト（案）」及び「食品の安全性に関する有害微生物のサーベイランス・モニタリング中期計画（令和９年度～令和13年度）（案）」についての意見・情報の募集について](https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=550004450&Mode=0)（e-Gov パブリックコメント）
 - ⭐ 2026-12-13 [山梨県における豚熱の患畜の確認（国内110例目）及び「農林水産省豚熱・アフリカ豚熱防疫対策本部」の持ち回り開催について](https://www.maff.go.jp/j/press/syouan/douei/261213.html)（農林水産省）
-- 2026-12-12 [家庭の使用済み食用油を回収しています](https://prtimes.jp/main/html/rd/p/000000006.000171637.html)（PR TIMES）
 

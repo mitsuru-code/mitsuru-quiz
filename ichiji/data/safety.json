@@ -1,7 +1,7 @@
 {
   "category": "safety",
   "label": "安全・リスク・行政処分",
-  "updated_at": "2026-12-17T07:24:38+09:00",
+  "updated_at": "2026-12-17T11:00:52+09:00",
   "items": [
     {
       "id": "fsc-b49a5ade9a249a4f",
@@ -47,6 +47,21 @@
       "important_reasons": [],
       "decided_by": "agent",
       "collected_at": "2026-12-15T09:23:08+09:00"
+    },
+    {
+      "id": "jftc-bb287f1b0e4b0f73",
+      "title": "東北大学における「独占禁止法教室」の開催について",
+      "link": "https://www.jftc.go.jp/houdou/pressrelease/2026/dec/261217_tohoku_univ.html",
+      "published": "2026-12-17T00:00:00+09:00",
+      "summary": "",
+      "source": "公正取引委員会",
+      "source_kind": "政府",
+      "category": "safety",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-17T11:00:52+09:00"
     },
     {
       "id": "caa-dbe66c0197fb443b",

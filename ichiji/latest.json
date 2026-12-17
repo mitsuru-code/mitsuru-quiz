@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-17T10:01:41+09:00",
+  "fetched_at": "2026-12-17T11:00:52+09:00",
   "sources": {
     "caa": {
       "name": "消費者庁",
@@ -26,7 +26,7 @@
       "name": "公正取引委員会",
       "ok": true,
       "fetched": 40,
-      "new": 0,
+      "new": 1,
       "skipped": 3
     }
   },
@@ -35,7 +35,23 @@
     "product": 0,
     "corporate": 0,
     "stats": 0,
-    "safety": 0
+    "safety": 1
   },
-  "new_items": []
+  "new_items": [
+    {
+      "id": "jftc-bb287f1b0e4b0f73",
+      "title": "東北大学における「独占禁止法教室」の開催について",
+      "link": "https://www.jftc.go.jp/houdou/pressrelease/2026/dec/261217_tohoku_univ.html",
+      "published": "2026-12-17T00:00:00+09:00",
+      "summary": "",
+      "source": "公正取引委員会",
+      "source_kind": "政府",
+      "category": "safety",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-17T11:00:52+09:00"
+    }
+  ]
 }
