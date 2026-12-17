@@ -1,8 +1,25 @@
 {
   "category": "stats",
   "label": "統計・経済指標",
-  "updated_at": "2026-12-17T13:58:33+09:00",
+  "updated_at": "2026-12-17T16:10:51+09:00",
   "items": [
+    {
+      "id": "maff-7308d9e2a8d47037",
+      "title": "令和9年度畜産物価格の決定について",
+      "link": "https://www.maff.go.jp/j/press/chikusan/suisin/261217.html",
+      "published": "2026-12-17T15:30:00+09:00",
+      "summary": "",
+      "source": "農林水産省",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "物価"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-17T16:10:51+09:00"
+    },
     {
       "id": "tdnet-8ca46dbfafcae8b3",
       "title": "Ｅ－ＳＳＧＡ－ＳＩＮ:アジア国債・公債ＥＴＦ（正式名称：ＡＢＦ汎アジア債券インデックス・ファンド）に関する日々の開示事項",
@@ -57,6 +74,23 @@
       "collected_at": "2026-12-17T12:00:04+09:00"
     },
     {
+      "id": "mof-48231bf4e4162e36",
+      "title": "2年利付国債（1月債）の発行予定額等（令和8年12月17日公表）",
+      "link": "https://www.mof.go.jp/jgbs/auction/calendar/yotei/auct20261217.htm",
+      "published": "2026-12-17T10:30:00+09:00",
+      "summary": "",
+      "source": "財務省",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "国債"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-17T16:10:51+09:00"
+    },
+    {
       "id": "tdnet-9412c7a6c96ee871",
       "title": "ｉＦＭＳＣＩ人材設備:「iFreeETF MSCI日本株人材設備投資指数」基準価額と市場価格の重要な乖離に関するお知らせ",
       "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261217598146.pdf=",
@@ -72,6 +106,39 @@
       "important_reasons": [],
       "decided_by": "rule",
       "collected_at": "2026-12-17T13:58:33+09:00"
+    },
+    {
+      "id": "mof-7e54a151b2741e7f",
+      "title": "オフショア勘定残高",
+      "link": "https://www.mof.go.jp/policy/international_policy/reference/offshore/data/offshore.pdf",
+      "published": "2026-12-17T08:50:00+09:00",
+      "summary": "",
+      "source": "財務省",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-17T16:10:51+09:00"
+    },
+    {
+      "id": "boj-c561763a30b4d0b7",
+      "title": "資金循環統計（速報）（2026年第3四半期）",
+      "link": "http://www.boj.or.jp/statistics/sj/sj.htm",
+      "published": "2026-12-17T08:50:00+09:00",
+      "summary": "",
+      "source": "日本銀行",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "統計",
+        "速報"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-17T16:10:51+09:00"
     },
     {
       "id": "prtimes-f9576c4a467eaae6",
@@ -144,6 +211,87 @@
       "important_reasons": [],
       "decided_by": "rule",
       "collected_at": "2026-12-17T07:24:38+09:00"
+    },
+    {
+      "id": "estat-ea79337444e3248a",
+      "title": "建設総合統計",
+      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00600260",
+      "published": "2026-12-17T00:00:00+09:00",
+      "summary": "",
+      "source": "e-Stat 新着統計",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "統計"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-17T16:10:51+09:00"
+    },
+    {
+      "id": "estat-0ec049d09b6e1000",
+      "title": "経済産業省特定業種石油等消費統計調査",
+      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00551180",
+      "published": "2026-12-17T00:00:00+09:00",
+      "summary": "",
+      "source": "e-Stat 新着統計",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "統計"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-17T16:10:51+09:00"
+    },
+    {
+      "id": "estat-8d598246eee48cf0",
+      "title": "公益法人の概況及び公益認定等委員会の活動報告",
+      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00100503",
+      "published": "2026-12-17T00:00:00+09:00",
+      "summary": "",
+      "source": "e-Stat 新着統計",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-17T16:10:51+09:00"
+    },
+    {
+      "id": "estat-5a35435054942734",
+      "title": "船員労働統計調査",
+      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00600320",
+      "published": "2026-12-17T00:00:00+09:00",
+      "summary": "",
+      "source": "e-Stat 新着統計",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "統計"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-17T16:10:51+09:00"
+    },
+    {
+      "id": "estat-50542b4faeb67331",
+      "title": "オフショア勘定残高",
+      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00350506",
+      "published": "2026-12-17T00:00:00+09:00",
+      "summary": "",
+      "source": "e-Stat 新着統計",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-17T16:10:51+09:00"
     },
     {
       "id": "prtimes-877cea1b2d64d429",

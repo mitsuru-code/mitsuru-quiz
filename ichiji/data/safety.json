@@ -1,7 +1,7 @@
 {
   "category": "safety",
   "label": "安全・リスク・行政処分",
-  "updated_at": "2026-12-17T12:00:04+09:00",
+  "updated_at": "2026-12-17T16:10:51+09:00",
   "items": [
     {
       "id": "fsc-b49a5ade9a249a4f",
@@ -32,6 +32,38 @@
       "important_reasons": [],
       "decided_by": "agent",
       "collected_at": "2026-12-16T04:50:44+09:00"
+    },
+    {
+      "id": "caa-ee5996c13bc9a7c5",
+      "title": "消費者安全法の重大事故等に係る公表について(12月17日)",
+      "link": "https://www.caa.go.jp/notice/entry/048563/",
+      "published": "2026-12-17T15:30:00+09:00",
+      "summary": "消費者安全法の重大事故等に係る公表について(12月17日)",
+      "source": "消費者庁",
+      "source_kind": "政府",
+      "category": "safety",
+      "matched_keywords": [
+        "事故"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-17T16:10:51+09:00"
+    },
+    {
+      "id": "caa-27321daa04f72a38",
+      "title": "「令和8年度消費生活意識調査(第4回)」の結果について",
+      "link": "https://www.caa.go.jp/notice/entry/048519/",
+      "published": "2026-12-17T14:00:00+09:00",
+      "summary": "「令和8年度消費生活意識調査(第4回)」の結果について",
+      "source": "消費者庁",
+      "source_kind": "政府",
+      "category": "safety",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-17T16:10:51+09:00"
     },
     {
       "id": "caa-e695016cb01a1d86",
@@ -77,6 +109,21 @@
       "important_reasons": [],
       "decided_by": "fallback",
       "collected_at": "2026-12-17T11:00:52+09:00"
+    },
+    {
+      "id": "jftc-e9ec61a5950205f1",
+      "title": "「令和８年度価格転嫁円滑化に関する調査」の結果について",
+      "link": "https://www.jftc.go.jp/houdou/pressrelease/2026/dec/261217_tenka_chosa.html",
+      "published": "2026-12-17T00:00:00+09:00",
+      "summary": "",
+      "source": "公正取引委員会",
+      "source_kind": "政府",
+      "category": "safety",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-17T16:10:51+09:00"
     },
     {
       "id": "caa-dbe66c0197fb443b",
