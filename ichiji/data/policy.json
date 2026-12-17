@@ -1,8 +1,55 @@
 {
   "category": "policy",
   "label": "政策・法令",
-  "updated_at": "2026-12-17T16:10:51+09:00",
+  "updated_at": "2026-12-17T19:08:34+09:00",
   "items": [
+    {
+      "id": "kantei-0341eb73bee61a24",
+      "title": "高市総理は東京都の小池百合子（ゆりこ）知事と面会しました",
+      "link": "https://www.kantei.go.jp/jp/105/actions/202612/17menkai.html",
+      "published": "2026-12-17T20:00:00+09:00",
+      "summary": "",
+      "source": "首相官邸",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-17T19:08:34+09:00"
+    },
+    {
+      "id": "maff-7eb736bd63e1ba5c",
+      "title": "「日本ネイチャーポジティブコンソーシアム」の設立と会員募集及び設立総会の開催について",
+      "link": "https://www.maff.go.jp/j/press/kanbo/b_kankyo/261217.html",
+      "published": "2026-12-17T17:30:00+09:00",
+      "summary": "",
+      "source": "農林水産省",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-17T19:08:34+09:00"
+    },
+    {
+      "id": "tdnet-84a7f5434ef67adf",
+      "title": "Ｐ－環境のミカタＨＤ:補助金収入による特別利益の計上に関するお知らせ",
+      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261217598651.pdf=",
+      "published": "2026-12-17T17:00:00+09:00",
+      "summary": "補助金収入による特別利益の計上に関するお知らせ",
+      "source": "TDnet適時開示",
+      "source_kind": "決算・開示",
+      "category": "policy",
+      "matched_keywords": [
+        "補助金"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-17T19:08:34+09:00"
+    },
     {
       "id": "mhlw-51682f982614b774",
       "title": "第63回厚生科学審議会疾病対策部会造血幹細胞移植委員会 資料",
@@ -21,6 +68,24 @@
       "collected_at": "2026-12-17T16:10:51+09:00"
     },
     {
+      "id": "mhlw-0714ce49edbe3d11",
+      "title": "上野厚生労働大臣 閣議後記者会見のお知らせ",
+      "link": "https://www.mhlw.go.jp/stf/newpage_78154.html",
+      "published": "2026-12-17T15:47:00+09:00",
+      "summary": "",
+      "source": "厚生労働省",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [
+        "閣議",
+        "記者会見"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-17T19:08:34+09:00"
+    },
+    {
       "id": "prtimes-81088a5a9f8731a8",
       "title": "日本広告制作協会（OAC）が『生成AI活用ガイドライン』（全44ページ）を公開。クリエイターがAI時代の道先案内人になるために！",
       "link": "https://prtimes.jp/main/html/rd/p/000000023.000016994.html",
@@ -36,6 +101,40 @@
       "important_reasons": [],
       "decided_by": "rule",
       "collected_at": "2026-12-17T16:10:51+09:00"
+    },
+    {
+      "id": "tdnet-f400c5fae7b5d25d",
+      "title": "Ｇ－Ｃｈｏｒｄｉａ:AMED「難病・希少疾病治療グローバル研究開発支援事業」に係る補助金の交付決定のお知らせ",
+      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261217598295.pdf=",
+      "published": "2026-12-17T15:30:00+09:00",
+      "summary": "AMED「難病・希少疾病治療グローバル研究開発支援事業」に係る補助金の交付決定のお知らせ",
+      "source": "TDnet適時開示",
+      "source_kind": "決算・開示",
+      "category": "policy",
+      "matched_keywords": [
+        "補助金"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-17T19:08:34+09:00"
+    },
+    {
+      "id": "tdnet-96826ddf9c2c5852",
+      "title": "Ｇ－カヤック:第22期株主優待制度に関するお知らせ",
+      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261217598316.pdf=",
+      "published": "2026-12-17T15:30:00+09:00",
+      "summary": "第22期株主優待制度に関するお知らせ",
+      "source": "TDnet適時開示",
+      "source_kind": "決算・開示",
+      "category": "policy",
+      "matched_keywords": [
+        "制度"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-17T19:08:34+09:00"
     },
     {
       "id": "prtimes-5a57841bae455a84",
@@ -202,6 +301,23 @@
       "important_reasons": [],
       "decided_by": "rule",
       "collected_at": "2026-12-17T16:10:51+09:00"
+    },
+    {
+      "id": "tdnet-b5ebc6b32bddf9ee",
+      "title": "コンドーテック:株主優待制度の変更（拡充）に関するお知らせ",
+      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261217598224.pdf=",
+      "published": "2026-12-17T14:00:00+09:00",
+      "summary": "株主優待制度の変更（拡充）に関するお知らせ",
+      "source": "TDnet適時開示",
+      "source_kind": "決算・開示",
+      "category": "policy",
+      "matched_keywords": [
+        "制度"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-17T19:08:34+09:00"
     },
     {
       "id": "mhlw-effe5c83c93b8c26",
@@ -554,6 +670,21 @@
       "important_reasons": [],
       "decided_by": "fallback",
       "collected_at": "2026-12-17T16:10:51+09:00"
+    },
+    {
+      "id": "meti-b5ff316706ab1201",
+      "title": "赤澤経済産業大臣がインドネシア共和国のバフリル下流化・エネルギー担当調整大臣兼エネルギー・鉱物資源大臣と会談を行いました",
+      "link": "https://www.meti.go.jp/press/2026/12/20261217003.html",
+      "published": "2026-12-17T00:00:00+09:00",
+      "summary": "",
+      "source": "経済産業省",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-17T19:08:34+09:00"
     },
     {
       "id": "prtimes-c80d3175fe3148c0",
@@ -8174,132 +8305,6 @@
       "category": "policy",
       "matched_keywords": [
         "審議会"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-06T11:26:02+09:00"
-    },
-    {
-      "id": "soumu-de8b9d37e5843d1f",
-      "title": "情報通信審議会 情報通信技術分科会 ITU部会電気通信システム委員会（第23回） 開催案内",
-      "link": "https://www.soumu.go.jp/main_sosiki/joho_tsusin/policyreports/joho_tsusin/kaisai/02tsushin04_04000270.html",
-      "published": "2026-12-02T05:00:00+09:00",
-      "summary": "情報通信審議会 情報通信技術分科会 ITU部会電気通信システム委員会（第23回） 開催案内",
-      "source": "総務省",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [
-        "審議会"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-06T11:26:02+09:00"
-    },
-    {
-      "id": "soumu-6b823191df84f5d8",
-      "title": "日本郵政株式会社の剰余金の処分に係る決議に対する認可",
-      "link": "https://www.soumu.go.jp/menu_news/s-news/01ryutsu13_02000162.html",
-      "published": "2026-12-02T05:00:00+09:00",
-      "summary": "日本郵政株式会社の剰余金の処分に係る決議に対する認可",
-      "source": "総務省",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "agent",
-      "collected_at": "2026-12-06T11:26:02+09:00"
-    },
-    {
-      "id": "soumu-2e52d0f507ac16eb",
-      "title": "不適正利用対策に関するワーキンググループ（第18回）",
-      "link": "https://www.soumu.go.jp/main_sosiki/kenkyu/ICT_services/02kiban18_02000528.html",
-      "published": "2026-12-02T05:00:00+09:00",
-      "summary": "不適正利用対策に関するワーキンググループ（第18回）",
-      "source": "総務省",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "agent",
-      "collected_at": "2026-12-06T11:26:02+09:00"
-    },
-    {
-      "id": "soumu-f6f61f49287063c8",
-      "title": "救急業務のAX・DX推進に係る技術カタログに掲載するシステムの公募",
-      "link": "https://www.soumu.go.jp/menu_news/s-news/01shoubo01_02001320.html",
-      "published": "2026-12-02T05:00:00+09:00",
-      "summary": "救急業務のAX・DX推進に係る技術カタログに掲載するシステムの公募",
-      "source": "総務省",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "agent",
-      "collected_at": "2026-12-06T11:26:02+09:00"
-    },
-    {
-      "id": "kantei-c0b6b6f6ee5660bd",
-      "title": "高市総理は第１０回日本成長戦略会議を開催しました",
-      "link": "https://www.kantei.go.jp/jp/105/actions/202612/01seichyou.html",
-      "published": "2026-12-02T01:40:00+09:00",
-      "summary": "",
-      "source": "首相官邸",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "agent",
-      "collected_at": "2026-12-06T11:26:02+09:00"
-    },
-    {
-      "id": "kantei-7e9ad5fa4b6bf25d",
-      "title": "高市総理は自由民主党・人口戦略本部による提言申入れを受けました",
-      "link": "https://www.kantei.go.jp/jp/105/actions/202612/01teigen.html",
-      "published": "2026-12-02T00:20:00+09:00",
-      "summary": "",
-      "source": "首相官邸",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "agent",
-      "collected_at": "2026-12-06T11:26:02+09:00"
-    },
-    {
-      "id": "mhlw-c2850d70790e20d3",
-      "title": "社会福祉施設職員等退職手当共済制度の在り方に関する検討会（第５回） 議事録",
-      "link": "https://www.mhlw.go.jp/stf/newpage_77630.html",
-      "published": "2026-12-02T00:00:00+09:00",
-      "summary": "",
-      "source": "厚生労働省",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [
-        "制度"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-06T11:26:02+09:00"
-    },
-    {
-      "id": "kantei-f01a78f06bf23501",
-      "title": "閣議の概要について",
-      "link": "https://www.kantei.go.jp/jp/tyoukanpress/202612/1_a.html",
-      "published": "2026-12-01T19:00:00+09:00",
-      "summary": "",
-      "source": "首相官邸",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [
-        "閣議"
       ],
       "important": false,
       "important_reasons": [],

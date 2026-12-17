@@ -1,7 +1,7 @@
 {
   "category": "safety",
   "label": "安全・リスク・行政処分",
-  "updated_at": "2026-12-17T16:10:51+09:00",
+  "updated_at": "2026-12-17T19:08:34+09:00",
   "items": [
     {
       "id": "fsc-b49a5ade9a249a4f",
@@ -79,6 +79,23 @@
       "important_reasons": [],
       "decided_by": "fallback",
       "collected_at": "2026-12-17T12:00:04+09:00"
+    },
+    {
+      "id": "soumu-8438cfb70ea5bdb2",
+      "title": "第5回 電気通信事故検証会議",
+      "link": "https://www.soumu.go.jp/main_sosiki/kenkyu/tsuushin_jiko_kenshou/02kiban05_04000809.html",
+      "published": "2026-12-17T05:00:00+09:00",
+      "summary": "第5回 電気通信事故検証会議",
+      "source": "総務省",
+      "source_kind": "政府",
+      "category": "safety",
+      "matched_keywords": [
+        "事故"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-17T19:08:34+09:00"
     },
     {
       "id": "fsc-d48f7ad1c1b56f99",
