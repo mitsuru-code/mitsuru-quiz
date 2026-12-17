@@ -1,10 +1,10 @@
 # 一次情報ダイジェスト
 
-最終更新: 2026-12-18 05:16 JST　／　今回の新着 31 件
+最終更新: 2026-12-18 08:13 JST　／　今回の新着 10 件
 
 政府機関・企業の発表元から直接集めた情報です。⭐は重要（法律の成立・施行、業績修正、M&A、リコール等）。
 
-## 政策・法令（新着 2 件／保存 500 件）
+## 政策・法令（新着 0 件／保存 500 件）
 
 **重要**
 
@@ -37,7 +37,7 @@
 - 2026-12-17 [Ｇ－Ｃｈｏｒｄｉａ:AMED「難病・希少疾病治療グローバル研究開発支援事業」に係る補助金の交付決定のお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261217598295.pdf=)（TDnet適時開示）
 - 2026-12-17 [Ｇ－カヤック:第22期株主優待制度に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261217598316.pdf=)（TDnet適時開示）
 
-## 新商品・サービス（新着 9 件／保存 330 件）
+## 新商品・サービス（新着 3 件／保存 333 件）
 
 **重要**
 
@@ -54,6 +54,9 @@
 
 **最新**
 
+- 2026-12-18 [【MoMA Design Store】京都ストア限定「2027 MoMA福袋」を1月3日発売｜MoMAが選ぶ、アートとデザインに彩られた新年を](https://prtimes.jp/main/html/rd/p/000001880.000018324.html)（PR TIMES）
+- 2026-12-18 [Gap、ベビー向けの最旬コレクション「Winter Mariner」を発売中](https://prtimes.jp/main/html/rd/p/000000869.000011503.html)（PR TIMES）
+- 2026-12-18 [菊芋サプリ「浅野の菊芋」、発売5か月目で累計販売10,000本を突破。菊芋の収穫シーズンが到来](https://prtimes.jp/main/html/rd/p/000000001.000196481.html)（PR TIMES）
 - ⭐ 2026-12-18 [分散GPUレンダリングサービス「Smart Render」先行版の提供開始、ジャスミーの「Personal Data Locker」を認証とデータ管理の基盤に採用](https://prtimes.jp/main/html/rd/p/000000087.000025296.html)（PR TIMES）
 - 2026-12-18 [TVアニメ「FX戦士くるみちゃん」のLINEスタンプが登場！！](https://prtimes.jp/main/html/rd/p/000009954.000016064.html)（PR TIMES）
 - 2026-12-18 [オルタナティブ投資プラットフォーム「オルタナバンク」、『【3ヶ月毎分配】国内中長期運用型ID1238』を公開](https://prtimes.jp/main/html/rd/p/000000990.000013809.html)（PR TIMES）
@@ -66,11 +69,8 @@
 - 2026-12-18 [『ARES: THE IRON VANGUARD』、ソロプレイコンテンツ「ボスチャレンジ」が登場！](https://prtimes.jp/main/html/rd/p/000001054.000009066.html)（PR TIMES）
 - 2026-12-18 [【KEYUCA】手荒れが気になる冬、ゴシゴシ拭きは卒業！シリーズ累計販売14万点突破、タオルソムリエが開発した「防臭吸水towel bar towel 3枚セット」がリニューアル新登場](https://prtimes.jp/main/html/rd/p/000000704.000042258.html)（PR TIMES）
 - 2026-12-18 [2027年は、愛犬とのご褒美ステイをもっとお得に楽しむ！毎月1のつく日「犬の日」限定「インルームスパ無料特典付き宿泊プラン」が新登場](https://prtimes.jp/main/html/rd/p/000000149.000055952.html)（PR TIMES）
-- 2026-12-18 [クラウドWMS「Air Logi（エアロジ）」、サービスサイトをリニューアル。トップページから機能ページまで刷新し、現場のお困りごとから機能を探せるように](https://prtimes.jp/main/html/rd/p/000000112.000087427.html)（PR TIMES）
-- 2026-12-18 [【独占配信・期間限定公開】訪問看護経営の特別対談｜日本経営『Waculba Executive対談』](https://prtimes.jp/main/html/rd/p/000000082.000105083.html)（PR TIMES）
-- ⭐ 2026-12-18 [TVアニメ『超巡！超条先輩』より、カプセルトイが新発売！](https://prtimes.jp/main/html/rd/p/000000126.000085287.html)（PR TIMES）
 
-## 企業情報（決算・IR）（新着 19 件／保存 1488 件）
+## 企業情報（決算・IR）（新着 6 件／保存 1494 件）
 
 **重要**
 
@@ -87,6 +87,12 @@
 
 **最新**
 
+- 2026-12-18 [亀井静香が林芳正氏・斉藤鉄夫氏と2027年の日本を徹底議論！新春特別番組『亀井静香 世直し放談』放送・配信決定 ［YouTubeエフエム北海道］](https://prtimes.jp/main/html/rd/p/000000010.000093524.html)（PR TIMES）
+- 2026-12-18 [運動をしない日にも通えるフィットネスクラブへ。日本テレビアートが「ティップネス木場」の2つのラウンジ「Re:LOUNGE」「Co:LOUNGE」を空間デザイン](https://prtimes.jp/main/html/rd/p/000000008.000139895.html)（PR TIMES）
+- 2026-12-18 [JAMSTEC、エンの『ソーシャルインパクト採用プロジェクト』で「海洋研究の推進事務」など6ポジションを一斉公募](https://prtimes.jp/main/html/rd/p/000001329.000000725.html)（PR TIMES）
+- 2026-12-18 [【無料・登録不要】相続の手続きを、自分で進められる。不動産売却のイエウリが相続支援サービス「自分で相続税申告」を正式リリース](https://prtimes.jp/main/html/rd/p/000000045.000018838.html)（PR TIMES）
+- 2026-12-18 [JOAホールディング、系統用低圧蓄電池の用地確保で約500件を達成](https://prtimes.jp/main/html/rd/p/000000026.000080655.html)（PR TIMES）
+- 2026-12-18 [認知症ケアを考える対談シリーズを開始 第1回は在宅医療の佐々木淳医師とAOGU代表・坂田惟之「病気になった後も、人生は続く」](https://prtimes.jp/main/html/rd/p/000000010.000166793.html)（PR TIMES）
 - ⭐ 2026-12-18 [サステナブルホールディングス、MIRAIを吸収合併し「MIRAI X holdings」に社名変更。第二創業として売上高1,000億円を目指す](https://prtimes.jp/main/html/rd/p/000000341.000096742.html)（PR TIMES）
 - 2026-12-18 [恋愛マッチングサービス「ワクワク」がiOSアプリのコミュニティに新たなコメント機能を追加](https://prtimes.jp/main/html/rd/p/000000081.000044869.html)（PR TIMES）
 - 2026-12-18 [日本歯科医療投資 代表・水谷友春、歯科医院M＆Aの累計売却支援実績100億円突破](https://prtimes.jp/main/html/rd/p/000000006.000139458.html)（PR TIMES）
@@ -96,14 +102,8 @@
 - 2026-12-18 [『ボボボーボ・ボーボボ』の描き下ろし 特攻服ver. トレーディンググリッター缶バッジなどの受注を開始！！アニメ・漫画のオリジナルグッズを販売する「AMNIBUS」にて](https://prtimes.jp/main/html/rd/p/000009970.000016064.html)（PR TIMES）
 - 2026-12-18 [コーエン、基幹システムの刷新に向けてコマースオペレーションプラットフォーム「Phil」を採用](https://prtimes.jp/main/html/rd/p/000000113.000059836.html)（PR TIMES）
 - 2026-12-18 [ミツモア、執行役員に近重 光太郎が就任](https://prtimes.jp/main/html/rd/p/000000136.000026519.html)（PR TIMES）
-- 2026-12-18 [国内大手16社との実証で企業の暗黙知をAI資産に変える実装方法を体系化 『日本企業の暗黙知/社内データ AI-Ready化プロジェクト』](https://prtimes.jp/main/html/rd/p/000000441.000024407.html)（PR TIMES）
-- 2026-12-18 [牛の起立困難予防声かけサービス「BUJIDAS(R)（ブジダス）」が「TMIP Innovation Award 2026」にてオーディエンス賞を受賞](https://prtimes.jp/main/html/rd/p/000000147.000123990.html)（PR TIMES）
-- 2026-12-18 [フォーティエンスコンサルティング、消費財メーカー向けにマーケティング主導の経営管理を実現する「FDE型M&OP導入支援サービス」の提供を開始](https://prtimes.jp/main/html/rd/p/000000141.000043765.html)（PR TIMES）
-- 2026-12-18 [阿部養庵堂薬品、代表取締役・阿部朋孝が「Hong Kong 2026 Longevity Tech Summit ＆Startup Showcase」12月29日に登壇決定](https://prtimes.jp/main/html/rd/p/000000128.000037884.html)（PR TIMES）
-- 2026-12-18 [AI攻撃時代の「AIによる防御」を高度化するAIコード診断ツール「AeyeSAST」の一般提供を開始](https://prtimes.jp/main/html/rd/p/000000105.000051317.html)（PR TIMES）
-- 2026-12-18 [NOT A HOTEL、累計契約高1,000億円を突破](https://prtimes.jp/main/html/rd/p/000000100.000080389.html)（PR TIMES）
 
-## 統計・経済指標（新着 1 件／保存 300 件）
+## 統計・経済指標（新着 1 件／保存 301 件）
 
 **重要**
 
@@ -120,6 +120,7 @@
 
 **最新**
 
+- 2026-12-18 [カオスの数理から金融市場、地震の前兆研究へ 12月19日、京都大学で「カオスからの創発」開催](https://prtimes.jp/main/html/rd/p/000000019.000168434.html)（PR TIMES）
 - ⭐ 2026-12-18 [【調査リリース】つなげーと、「大人の友達づくり白書2026」を公開【全国889人調査】](https://prtimes.jp/main/html/rd/p/000000026.000005553.html)（PR TIMES）
 - ⭐ 2026-12-18 [『汎用人工知能（AGI）／スーパーインテリジェンス（超知能）：現在地・近未来シナリオ白書2027』 発刊のお知らせ](https://prtimes.jp/main/html/rd/p/000000135.000115680.html)（PR TIMES）
 - 2026-12-17 [PHPの脆弱性対応に伴う国税庁等ホームページの一時停止のお知らせ](https://www.mof.go.jp/public_relations/ohter/20261217.html)（財務省）
@@ -134,7 +135,6 @@
 - 2026-12-17 [ｉＦＭＳＣＩ人材設備:「iFreeETF MSCI日本株人材設備投資指数」基準価額と市場価格の重要な乖離に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261217598146.pdf=)（TDnet適時開示）
 - 2026-12-17 [オフショア勘定残高](https://www.mof.go.jp/policy/international_policy/reference/offshore/data/offshore.pdf)（財務省）
 - 2026-12-17 [資金循環統計（速報）（2026年第3四半期）](http://www.boj.or.jp/statistics/sj/sj.htm)（日本銀行）
-- 2026-12-17 [「セルカ中古車相場指数」の公表を開始、2026年11月は100.5で前年同月比+2.7%](https://prtimes.jp/main/html/rd/p/000000088.000118153.html)（PR TIMES）
 
 ## 安全・リスク・行政処分（新着 0 件／保存 110 件）
 
