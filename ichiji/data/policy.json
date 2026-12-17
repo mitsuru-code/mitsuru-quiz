@@ -1,8 +1,42 @@
 {
   "category": "policy",
   "label": "政策・法令",
-  "updated_at": "2026-12-18T02:17:06+09:00",
+  "updated_at": "2026-12-18T05:16:16+09:00",
   "items": [
+    {
+      "id": "prtimes-20280c85e55f67c9",
+      "title": "【一般社団法人日本ディープラーニング協会】企業のAI活用を後押しする社内規程のひな形「AI利用規程（例）」を公開！",
+      "link": "https://prtimes.jp/main/html/rd/p/000000272.000028865.html",
+      "published": "2026-12-18T05:10:02+09:00",
+      "summary": "[日本ディープラーニング協会] 一般社団法人日本ディープラーニング協会（所在地：東京都千代田区、理事長：松尾 豊、以下「JDLA」）は、企業・組織におけるAIの適切な活用を支援するため、従来の「生成AIの利用ガイドライン」および「生成AI...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "policy",
+      "matched_keywords": [
+        "ガイドライン"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-18T05:16:16+09:00"
+    },
+    {
+      "id": "prtimes-5ebe5fa778a30ee3",
+      "title": "【マネロン等対策関連セミナー特集】FATF第5次対日相互審査・改正犯収法対応など、実務対応を解説する最新講座を開講！｜セミナーインフォ",
+      "link": "https://prtimes.jp/main/html/rd/p/000000270.000145072.html",
+      "published": "2026-12-18T05:10:02+09:00",
+      "summary": "[株式会社セミナーインフォ] 株式会社セミナーインフォ（本社：東京都中央区 代表取締役会長：小西 亘）は、銀行・証券・保険会社などの金融機関のコンプライアンス・法務・リスク管理・金融犯罪対策担当者を対象とした「マネロン・テロ資金...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "policy",
+      "matched_keywords": [
+        "改正"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-18T05:16:16+09:00"
+    },
     {
       "id": "kantei-c2f834d924a0973f",
       "title": "高市総理は第５６回内閣総理大臣杯日本プロスポーツ大賞授与式典に出席しました",
@@ -8279,39 +8313,6 @@
       "important": false,
       "important_reasons": [],
       "decided_by": "rule",
-      "collected_at": "2026-12-06T11:26:02+09:00"
-    },
-    {
-      "id": "fsa-2744ad625a061ddc",
-      "title": "記者会見,片山財務大臣兼内閣府特命担当大臣閣議後記者会見の概要（令和８年11月27日）について掲載しました。",
-      "link": "https://www.fsa.go.jp/common/conference/minister/2026b/20261127-1.html",
-      "published": "2026-12-02T11:00:00+09:00",
-      "summary": "",
-      "source": "金融庁",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [
-        "閣議",
-        "記者会見"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-06T11:26:02+09:00"
-    },
-    {
-      "id": "mhlw-7f16c3d14fb4840f",
-      "title": "調査対象の皆様へ（中高年者縦断調査について）",
-      "link": "https://www.mhlw.go.jp/toukei/saikin/hw/judan/taishousha/tn_00.html",
-      "published": "2026-12-02T11:00:00+09:00",
-      "summary": "",
-      "source": "厚生労働省",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "agent",
       "collected_at": "2026-12-06T11:26:02+09:00"
     }
   ]
