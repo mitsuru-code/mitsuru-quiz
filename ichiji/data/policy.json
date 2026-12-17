@@ -1,8 +1,130 @@
 {
   "category": "policy",
   "label": "政策・法令",
-  "updated_at": "2026-12-17T08:24:21+09:00",
+  "updated_at": "2026-12-17T12:00:04+09:00",
   "items": [
+    {
+      "id": "prtimes-e629fbd45de0965c",
+      "title": "中国の輸出規制、規制対象品目の必要量を 確保できているのは5.1%、約半数は7割未満",
+      "link": "https://prtimes.jp/main/html/rd/p/000000107.000044535.html",
+      "published": "2026-12-17T11:40:36+09:00",
+      "summary": "[株式会社Resilire] 株式会社Resilire（本社：東京都港区、代表取締役CEO：津田 裕大、以下「当社」）は、従業員500名以上の製造業において、中国の輸出規制の対象となっている素材や、それを含む部材・製品・製造用資材の調達に関わ...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "policy",
+      "matched_keywords": [
+        "規制"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-17T12:00:04+09:00"
+    },
+    {
+      "id": "fsa-ff2126a83f7ada21",
+      "title": "金融庁広報誌アクセスＦＳＡ第280号（2026年12月号）を発行しました。",
+      "link": "https://www.fsa.go.jp/access/index.html",
+      "published": "2026-12-17T10:30:00+09:00",
+      "summary": "",
+      "source": "金融庁",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-17T12:00:04+09:00"
+    },
+    {
+      "id": "mhlw-b93c528d0697b5b2",
+      "title": "総合職（化学・生物・薬学）（薬系技官）",
+      "link": "https://www.mhlw.go.jp/general/saiyo/kokka1/yakugaku.html",
+      "published": "2026-12-17T10:00:00+09:00",
+      "summary": "",
+      "source": "厚生労働省",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-17T12:00:04+09:00"
+    },
+    {
+      "id": "mhlw-28fb1395152e973b",
+      "title": "第１０回小児がん拠点病院等の指定に関する検討会（資料）",
+      "link": "https://www.mhlw.go.jp/stf/newpage_78118.html",
+      "published": "2026-12-17T10:00:00+09:00",
+      "summary": "",
+      "source": "厚生労働省",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-17T12:00:04+09:00"
+    },
+    {
+      "id": "mhlw-71f6e61e9648e715",
+      "title": "第６回がんゲノム医療中核拠点病院等の指定に関する検討会（資料）",
+      "link": "https://www.mhlw.go.jp/stf/newpage_78113.html",
+      "published": "2026-12-17T10:00:00+09:00",
+      "summary": "",
+      "source": "厚生労働省",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-17T12:00:04+09:00"
+    },
+    {
+      "id": "mhlw-117b2c162c1e1e8d",
+      "title": "公益事業に関する争議行為の予告公表ページについて更新されました",
+      "link": "https://www.mhlw.go.jp/seisakunitsuite/bunya/koyou_roudou/roudouseisaku/sougikoui/index.html",
+      "published": "2026-12-17T10:00:00+09:00",
+      "summary": "",
+      "source": "厚生労働省",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-17T12:00:04+09:00"
+    },
+    {
+      "id": "fsa-22cd0c7322d6674c",
+      "title": "「AI等の健全な利活用の推進に関する研究会」（第２回）議事次第について公表しました。",
+      "link": "https://www.fsa.go.jp/singi/ai_2026/shiryou/20261216.html",
+      "published": "2026-12-17T10:00:00+09:00",
+      "summary": "",
+      "source": "金融庁",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-17T12:00:04+09:00"
+    },
+    {
+      "id": "digital-130496e200fdc748",
+      "title": "AIを活用した政府情報システム開発の実践的な指針「AI駆動開発実践ガイドブック」を公表します",
+      "link": "https://www.digital.go.jp/press/f6c7d91a-85ac-48ce-b5d8-c6dbb2495c79",
+      "published": "2026-12-17T09:59:35+09:00",
+      "summary": "",
+      "source": "デジタル庁",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-17T12:00:04+09:00"
+    },
     {
       "id": "prtimes-aa3403f7604828fa",
       "title": "令和9年度税制改正大綱の公表目前！【12/24開催】無料オンラインセミナー「超速報！令和9年度税制改正」の申込受付を開始",
@@ -40,6 +162,40 @@
       "collected_at": "2026-12-17T08:24:21+09:00"
     },
     {
+      "id": "soumu-c7852b158001d19d",
+      "title": "情報通信審議会 情報通信技術分科会（第201回）配付資料・議事概要・議事録",
+      "link": "https://www.soumu.go.jp/main_sosiki/joho_tsusin/policyreports/joho_tsusin/bunkakai/02tsushin10_04000743.html",
+      "published": "2026-12-17T05:00:00+09:00",
+      "summary": "情報通信審議会 情報通信技術分科会（第201回）配付資料・議事概要・議事録",
+      "source": "総務省",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [
+        "審議会"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-17T12:00:04+09:00"
+    },
+    {
+      "id": "soumu-2830e980efd5e6b5",
+      "title": "情報通信審議会 情報通信政策部会 放送政策委員会（第8回）",
+      "link": "https://www.soumu.go.jp/main_sosiki/joho_tsusin/policyreports/joho_tsusin/housou_seisaku/02ryutsu07_04000610.html",
+      "published": "2026-12-17T05:00:00+09:00",
+      "summary": "情報通信審議会 情報通信政策部会 放送政策委員会（第8回）",
+      "source": "総務省",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [
+        "審議会"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-17T12:00:04+09:00"
+    },
+    {
       "id": "prtimes-165529e5d1750759",
       "title": "【化粧品ロス削減×ひとり親世帯支援】岩瀬コスファ、『コスメバンクプロジェクト』へ継続参画～社内ボランティア休暇制度を活用し、社員が「2026年秋冬ギフト」の梱包支援を実施～",
       "link": "https://prtimes.jp/main/html/rd/p/000000029.000149245.html",
@@ -55,6 +211,25 @@
       "important_reasons": [],
       "decided_by": "rule",
       "collected_at": "2026-12-17T04:26:46+09:00"
+    },
+    {
+      "id": "egov_pcm-995def189a2f17fd",
+      "title": "「行政手続における特定の個人を識別するための番号の利用等に関する法律別表の主務省令で定める事務を定める命令及び行政手続における特定の個人を識別するための番号の利用等に関する法律第十九条第八号に基づく利用特定個人情報の提供に関する命令の一部を改正する命令案」について",
+      "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=290612021&Mode=0",
+      "published": "2026-12-17T00:00:00+09:00",
+      "summary": "案の公示日：2026/12/17 受付締切日時：2027/01/20 23:59 カテゴリー：行政手続 問合せ先（所管省庁・部局名等）：デジタル庁デジタル社会共通機能グループ（TEL）03-4477-6775",
+      "source": "e-Gov パブリックコメント",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [
+        "法律",
+        "改正",
+        "省令"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-17T12:00:04+09:00"
     },
     {
       "id": "prtimes-c80d3175fe3148c0",
@@ -109,6 +284,21 @@
       ],
       "decided_by": "rule",
       "collected_at": "2026-12-16T18:11:02+09:00"
+    },
+    {
+      "id": "fsa-18f216959a60813e",
+      "title": "国際関係,金融安定理事会による「2026年ノンバンク金融仲介に係るグローバル・モニタリングレポート」について公表しました。",
+      "link": "https://www.fsa.go.jp/inter/fsf/20261216/20261216.html",
+      "published": "2026-12-16T17:00:00+09:00",
+      "summary": "",
+      "source": "金融庁",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-17T12:00:04+09:00"
     },
     {
       "id": "mhlw-df57e55a3035de3c",
@@ -220,6 +410,23 @@
       "important_reasons": [],
       "decided_by": "rule",
       "collected_at": "2026-12-17T04:26:46+09:00"
+    },
+    {
+      "id": "fsa-b1695df99801e2e2",
+      "title": "基幹インフラ制度における手続きについて更新しました。",
+      "link": "https://www.fsa.go.jp/common/shinsei/economicsecurity/infrastructure.html",
+      "published": "2026-12-16T15:00:00+09:00",
+      "summary": "",
+      "source": "金融庁",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [
+        "制度"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-17T12:00:04+09:00"
     },
     {
       "id": "digital-8989c087ee0b67c8",
@@ -404,6 +611,21 @@
       "important_reasons": [],
       "decided_by": "fallback",
       "collected_at": "2026-12-16T18:11:02+09:00"
+    },
+    {
+      "id": "fsa-1d69aeee4e6bff5d",
+      "title": "採用,職員を募集しています。（金融モニタリング業務に従事する専門調査員（非常勤職員））",
+      "link": "https://www.fsa.go.jp/common/recruit/r8/shiho-04/shiho-04.html",
+      "published": "2026-12-16T14:00:00+09:00",
+      "summary": "",
+      "source": "金融庁",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-17T12:00:04+09:00"
     },
     {
       "id": "tdnet-663793082d7980d0",
