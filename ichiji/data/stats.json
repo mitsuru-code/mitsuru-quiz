@@ -1,8 +1,25 @@
 {
   "category": "stats",
   "label": "統計・経済指標",
-  "updated_at": "2026-12-17T12:00:04+09:00",
+  "updated_at": "2026-12-17T13:58:33+09:00",
   "items": [
+    {
+      "id": "tdnet-8ca46dbfafcae8b3",
+      "title": "Ｅ－ＳＳＧＡ－ＳＩＮ:アジア国債・公債ＥＴＦ（正式名称：ＡＢＦ汎アジア債券インデックス・ファンド）に関する日々の開示事項",
+      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261217598374.pdf=",
+      "published": "2026-12-17T12:30:00+09:00",
+      "summary": "アジア国債・公債ＥＴＦ（正式名称：ＡＢＦ汎アジア債券インデックス・ファンド）に関する日々の開示事項",
+      "source": "TDnet適時開示",
+      "source_kind": "決算・開示",
+      "category": "stats",
+      "matched_keywords": [
+        "国債"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-17T13:58:33+09:00"
+    },
     {
       "id": "prtimes-88868c39bb0e8187",
       "title": "『AI×ファイナンス／AI金融白書2027』 発刊のお知らせ",
@@ -38,6 +55,23 @@
       "important_reasons": [],
       "decided_by": "rule",
       "collected_at": "2026-12-17T12:00:04+09:00"
+    },
+    {
+      "id": "tdnet-9412c7a6c96ee871",
+      "title": "ｉＦＭＳＣＩ人材設備:「iFreeETF MSCI日本株人材設備投資指数」基準価額と市場価格の重要な乖離に関するお知らせ",
+      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261217598146.pdf=",
+      "published": "2026-12-17T10:00:00+09:00",
+      "summary": "「iFreeETF MSCI日本株人材設備投資指数」基準価額と市場価格の重要な乖離に関するお知らせ",
+      "source": "TDnet適時開示",
+      "source_kind": "決算・開示",
+      "category": "stats",
+      "matched_keywords": [
+        "指数"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-17T13:58:33+09:00"
     },
     {
       "id": "prtimes-f9576c4a467eaae6",

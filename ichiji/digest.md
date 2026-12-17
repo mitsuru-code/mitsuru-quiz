@@ -1,10 +1,10 @@
 # 一次情報ダイジェスト
 
-最終更新: 2026-12-17 12:00 JST　／　今回の新着 47 件
+最終更新: 2026-12-17 13:58 JST　／　今回の新着 27 件
 
 政府機関・企業の発表元から直接集めた情報です。⭐は重要（法律の成立・施行、業績修正、M&A、リコール等）。
 
-## 政策・法令（新着 14 件／保存 489 件）
+## 政策・法令（新着 0 件／保存 489 件）
 
 **重要**
 
@@ -37,7 +37,7 @@
 - 2026-12-17 [「行政手続における特定の個人を識別するための番号の利用等に関する法律別表の主務省令で定める事務を定める命令及び行政手続における特定の個人を識別するための番号の利用等に関する法律第十九条第八号に基づく利用特定個人情報の提供に関する命令の一部を改正する命令案」について](https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=290612021&Mode=0)（e-Gov パブリックコメント）
 - 2026-12-16 [「補助金Manager(R)」、採択後手続きの期限をAIで管理する社内システムを導入。6年間の報告まで見落としを防ぐ体制に](https://prtimes.jp/main/html/rd/p/000000002.000196623.html)（PR TIMES）
 
-## 新商品・サービス（新着 18 件／保存 270 件）
+## 新商品・サービス（新着 0 件／保存 270 件）
 
 **重要**
 
@@ -70,10 +70,12 @@
 - 2026-12-17 [まるで食べるスノードーム！鳥取県産ワインと金箔が煌めく、クリスマス限定「スノードームプリン」新登場！](https://prtimes.jp/main/html/rd/p/000000078.000069122.html)（PR TIMES）
 - 2026-12-17 [「甘くないビタミンC」が誕生。MURB 5周年記念「VITACIA」555個限定発売](https://prtimes.jp/main/html/rd/p/000000005.000079301.html)（PR TIMES）
 
-## 企業情報（決算・IR）（新着 12 件／保存 1301 件）
+## 企業情報（決算・IR）（新着 25 件／保存 1326 件）
 
 **重要**
 
+- ⭐ 2026-12-17 [Ｇ－ビザスク:当社グループサービスへの不正アクセスに関するお知らせ（第一報）](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261217598083.pdf=)（TDnet適時開示）
+- ⭐ 2026-12-17 [ＪＴ:Imperial Brands PLC に対する買収提案の可能性について](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261217598079.pdf=)（TDnet適時開示）
 - ⭐ 2026-12-17 [グローバルセキュリティエキスパート株式会社に対する公開買付けが成立](https://prtimes.jp/main/html/rd/p/000000497.000019290.html)（PR TIMES）
 - ⭐ 2026-12-16 [かどや製油:（変更）「ITG－Gホールディングスによる当社株式に対する公開買付けに関する賛同の意見表明及び応募推奨のお知らせ」の一部変更に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261216597891.pdf=)（TDnet適時開示）
 - ⭐ 2026-12-16 [日本ラッド:当社クラウドサービス「アタボー５」における不正アクセスおよびランサムウェア侵入の発生報告](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261216597855.pdf=)（TDnet適時開示）
@@ -82,11 +84,14 @@
 - ⭐ 2026-12-16 [Ｇ－コンフィデンスＩ:2027年３月期通期連結業績予想の修正に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261203591084.pdf=)（TDnet適時開示）
 - ⭐ 2026-12-16 [ＳＹＳＨＤ:連結子会社間の合併及び存続会社の商号変更に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261216597449.pdf=)（TDnet適時開示）
 - ⭐ 2026-12-16 [曙ブレーキ:マザーサン グローバル インベストメンツ ビーブイによる当社株券等に対する公開買付けの開始予定に係る賛同等](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261216597777.pdf=)（TDnet適時開示）
-- ⭐ 2026-12-16 [ニデック:2027年３月期第２四半期連結業績予想と実績との差異及び通期連結業績予想の修正に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261216597499.pdf=)（TDnet適時開示）
-- ⭐ 2026-12-16 [Ｇ－ＪＳＨ:代表取締役の異動に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261215596719.pdf=)（TDnet適時開示）
 
 **最新**
 
+- 2026-12-17 [米債７－１０ヘ有７５:NEXT FUNDS ブルームバーグ米国国債（7-10年）インデックス（75％為替ヘッジあり）連動型上場投信 決算短信](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261217598152.pdf=)（TDnet適時開示）
+- 2026-12-17 [キタハマキャピタル:（開示事項の経過）連結子会社の持分の一部譲渡に係る契約条件の変更に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261217598411.pdf=)（TDnet適時開示）
+- 2026-12-17 [システムソフト:（訂正・数値データ訂正）「2026年9月期 決算短信［日本基準］（連結）」の一部訂正について](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261217598203.pdf=)（TDnet適時開示）
+- 2026-12-17 [明豊エンター:2027年７月期 第１四半期 決算補足資料（質疑応答集）](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261217598098.pdf=)（TDnet適時開示）
+- 2026-12-17 [太洋物産:2027年９月期 11月度 月次業績（売上高）速報](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261217598332.pdf=)（TDnet適時開示）
 - 2026-12-17 [【2025年のメタバース活用615件を総まとめ！】「メタバース事例カオスマップ2025」を公開｜株式会社Urth](https://prtimes.jp/main/html/rd/p/000000101.000079697.html)（PR TIMES）
 - 2026-12-17 [江戸川区立小・中学校9年間をつなぐ防災教育カリキュラム策定と授業実施を支援](https://prtimes.jp/main/html/rd/p/000000021.000147190.html)（PR TIMES）
 - 2026-12-17 [日本経済社、「第75回日経広告賞」にて、4作品が部門最優秀賞・優秀賞を受賞](https://prtimes.jp/main/html/rd/p/000000009.000019962.html)（PR TIMES）
@@ -97,13 +102,8 @@
 - 2026-12-17 [BitStarが在インドネシア日系企業向けにインフルエンサーマーケティング実践セミナー＆交流会を開催](https://prtimes.jp/main/html/rd/p/000000523.000015232.html)（PR TIMES）
 - 2026-12-17 [年間約500万人が訪れる伊勢・おかげ横丁にスマートゴミ箱「SmaGO」を導入 観光地で発生するゴミを資源循環につなげる実証実験を開始](https://prtimes.jp/main/html/rd/p/000000140.000080115.html)（PR TIMES）
 - 2026-12-17 [【特別セミナー】2027年の相場展望を5部構成で深掘り！マネースクエア主催「新春セミナー どうなる!?2027年の金融マーケット」を年明け1月16日（土）に会場・WEBハイブリッド形式で実施](https://prtimes.jp/main/html/rd/p/000000084.000010316.html)（PR TIMES）
-- 2026-12-17 [踊る朝から、私が変わる。インド映画の音楽で心も身体もリフレッシュ！「BOLLYQUE MORNING CLUB」を2027年1月よりスタート](https://prtimes.jp/main/html/rd/p/000000010.000063684.html)（PR TIMES）
-- 2026-12-17 [LENZ&Co.の支援先、「4RAP」「ROBOPRO」を展開するFOLIOホールディングスが東証グロース市場へ上場](https://prtimes.jp/main/html/rd/p/000000020.000091118.html)（PR TIMES）
-- 2026-12-17 [【 山梨県 × eiicon 】10件の共創プロジェクトが新たに始動！『CINOVA YAMANASHI MATCHING』](https://prtimes.jp/main/html/rd/p/000001056.000037194.html)（PR TIMES）
-- 2026-12-17 [三菱総合研究所、三菱オートリースと生成AIを活用した「案件審査サポートAI」を開発](https://prtimes.jp/main/html/rd/p/000000296.000050210.html)（PR TIMES）
-- 2026-12-17 [CBRE、「不動産マーケットアウトルック2027」発表](https://prtimes.jp/main/html/rd/p/000000243.000027786.html)（PR TIMES）
 
-## 統計・経済指標（新着 2 件／保存 283 件）
+## 統計・経済指標（新着 2 件／保存 285 件）
 
 **重要**
 
@@ -119,8 +119,10 @@
 
 **最新**
 
+- 2026-12-17 [Ｅ－ＳＳＧＡ－ＳＩＮ:アジア国債・公債ＥＴＦ（正式名称：ＡＢＦ汎アジア債券インデックス・ファンド）に関する日々の開示事項](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261217598374.pdf=)（TDnet適時開示）
 - ⭐ 2026-12-17 [『AI×ファイナンス／AI金融白書2027』 発刊のお知らせ](https://prtimes.jp/main/html/rd/p/000000133.000115680.html)（PR TIMES）
 - 2026-12-17 [物価高に逆行！新品家具を最大約95％OFFの衝撃価格で！ ビッグウッド兵庫、12月22日（火）より年末限定「新春先取り！2027家具祭」開催](https://prtimes.jp/main/html/rd/p/000000050.000130475.html)（PR TIMES）
+- 2026-12-17 [ｉＦＭＳＣＩ人材設備:「iFreeETF MSCI日本株人材設備投資指数」基準価額と市場価格の重要な乖離に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261217598146.pdf=)（TDnet適時開示）
 - 2026-12-17 [「セルカ中古車相場指数」の公表を開始、2026年11月は100.5で前年同月比+2.7%](https://prtimes.jp/main/html/rd/p/000000088.000118153.html)（PR TIMES）
 - ⭐ 2026-12-17 [『AI税理／AI税務白書2027』 発刊のお知らせ](https://prtimes.jp/main/html/rd/p/000000127.000115680.html)（PR TIMES）
 - ⭐ 2026-12-17 [『研究AI／科学研究支援AI白書2027』 発刊のお知らせ](https://prtimes.jp/main/html/rd/p/000000128.000115680.html)（PR TIMES）
@@ -132,10 +134,8 @@
 - 2026-12-16 [貿易統計(令和8年11月分速報)【税関ホームページ】](https://www.mof.go.jp/outside_link/20261215101304.html)（財務省）
 - 2026-12-16 [QUICK、11月の賃金指標「QPI」を公表](https://prtimes.jp/main/html/rd/p/000000057.000152643.html)（PR TIMES）
 - 2026-12-16 [機械受注統計調査](https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00100401)（e-Stat 新着統計）
-- 2026-12-16 [学校基本調査](https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00400001)（e-Stat 新着統計）
-- 2026-12-16 [児童生徒の問題行動・不登校等生徒指導上の諸課題に関する調査](https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00400304)（e-Stat 新着統計）
 
-## 安全・リスク・行政処分（新着 1 件／保存 105 件）
+## 安全・リスク・行政処分（新着 0 件／保存 105 件）
 
 **重要**
 
