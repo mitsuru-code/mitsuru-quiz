@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-18T16:16:47+00:00",
-  "now_ms": 1797610607529,
+  "fetched_at": "2026-12-18T20:37:39+00:00",
+  "now_ms": 1797626259562,
   "counts": {
     "Yahoo!ニュース": 8,
     "時事ドットコム": 10,
@@ -10,10 +10,10 @@
   },
   "candidates": [
     {
-      "doc_id": "yahoo-f1c6a9a4bfa04c5f",
-      "title": "後発地震注意情報を発表 会見中継",
+      "doc_id": "yahoo-445d2b43beff9207",
+      "title": "北海道三陸沖 後発巨大地震に注意",
       "source": "Yahoo!ニュース",
-      "link": "https://news.yahoo.co.jp/pickup/6606751"
+      "link": "https://news.yahoo.co.jp/pickup/6606752"
     },
     {
       "doc_id": "yahoo-3ad5cf2d1c87ec60",
@@ -58,10 +58,34 @@
       "link": "https://news.yahoo.co.jp/pickup/6606747"
     },
     {
+      "doc_id": "jiji-1390025beb39c2ad",
+      "title": "政府、官邸連絡室を設置 北海道で震度５強",
+      "source": "時事ドットコム",
+      "link": "https://www.jiji.com/jc/article?k=2026121801315&g=soc"
+    },
+    {
+      "doc_id": "jiji-b685da4d0202358a",
+      "title": "【速報】米、安保３文書改定「支持」",
+      "source": "時事ドットコム",
+      "link": "https://www.jiji.com/jc/article?k=2026121801308&g=pol"
+    },
+    {
+      "doc_id": "jiji-0c39d01db3ea7133",
+      "title": "偏在是正へ４８００億円再配分 法人増税は来年末検討―与党税制改正大綱決定",
+      "source": "時事ドットコム",
+      "link": "https://www.jiji.com/jc/article?k=2026121800194&g=pol"
+    },
+    {
       "doc_id": "jiji-37dea9e400844db9",
       "title": "中国、宣言に「対日同盟」提案 米反発で反映されず―香港紙",
       "source": "時事ドットコム",
       "link": "https://www.jiji.com/jc/article?k=2026121800788&g=int"
+    },
+    {
+      "doc_id": "jiji-57397fd6b08b1fbb",
+      "title": "「後発地震注意情報」発表 北海道東方沖の震度５強地震で―７道県で１週間、備え呼び掛け・気象庁",
+      "source": "時事ドットコム",
+      "link": "https://www.jiji.com/jc/article?k=2026121900025&g=soc"
     },
     {
       "doc_id": "jiji-2f369c177aac668e",
@@ -76,22 +100,16 @@
       "link": "https://www.jiji.com/jc/article?k=2026121800305&g=int"
     },
     {
-      "doc_id": "jiji-0c39d01db3ea7133",
-      "title": "偏在是正へ４８００億円再配分 法人増税は来年末検討―与党税制改正大綱決定",
+      "doc_id": "jiji-5aa011660665f8b4",
+      "title": "トランプ氏、防衛費異論なしか 新安保３文書、米は支持―ＧＤＰ比３％巡り認識ずれも",
       "source": "時事ドットコム",
-      "link": "https://www.jiji.com/jc/article?k=2026121800194&g=pol"
+      "link": "https://www.jiji.com/jc/article?k=2026121801005&g=pol"
     },
     {
-      "doc_id": "jiji-57397fd6b08b1fbb",
-      "title": "北海道で震度５強 「後発地震注意情報」発表―１週間、備えを呼び掛け・気象庁",
+      "doc_id": "jiji-77d0d01d86497ed6",
+      "title": "「全裸」４９歳男に懲役２８年 殺人など１０の罪―さいたま地裁",
       "source": "時事ドットコム",
-      "link": "https://www.jiji.com/jc/article?k=2026121900025&g=soc"
-    },
-    {
-      "doc_id": "jiji-c2ec8cc0ddcce378",
-      "title": "２６０万～３２０万円の４案 高齢者医療の３割対象拡大―厚労省",
-      "source": "時事ドットコム",
-      "link": "https://www.jiji.com/jc/article?k=2026121801259&g=soc"
+      "link": "https://www.jiji.com/jc/article?k=2026121801081&g=soc"
     },
     {
       "doc_id": "jiji-e48e8bd3e5672c30",
@@ -100,32 +118,14 @@
       "link": "https://www.jiji.com/jc/article?k=2026121801106&g=int"
     },
     {
-      "doc_id": "jiji-a8b12fcb1c286a01",
-      "title": "天皇ご一家、「第九」を鑑賞",
-      "source": "時事ドットコム",
-      "link": "https://www.jiji.com/jc/article?k=2026121801280&g=soc"
-    },
-    {
-      "doc_id": "jiji-5aa011660665f8b4",
-      "title": "トランプ氏、防衛費異論なしか 新安保３文書、米は支持―ＧＤＰ比３％巡り認識ずれも",
-      "source": "時事ドットコム",
-      "link": "https://www.jiji.com/jc/article?k=2026121801005&g=pol"
-    },
-    {
-      "doc_id": "jiji-0430dfabd1c00453",
-      "title": "高市首相、ガソリン１７５円に抑制 電気料金補助「３月まで」延長",
-      "source": "時事ドットコム",
-      "link": "https://www.jiji.com/jc/article?k=2026121801164&g=pol"
-    },
-    {
       "doc_id": "nhk-a2a5aa90748e9486",
-      "title": "【ライブ】気象庁と防災庁が会見 後発地震注意情報",
+      "title": "気象庁と防災庁が会見 後発地震注意情報",
       "source": "NHK",
       "link": "https://news.web.nhk/newsweb/na/nd-20261219de94102"
     },
     {
       "doc_id": "nhk-91c1f4cbbdd147c5",
-      "title": "「北海道・三陸沖後発地震注意情報」発表 対象182自治体は",
+      "title": "対象182自治体は 北海道・東北・関東7道県 後発地震注意情報",
       "source": "NHK",
       "link": "https://news.web.nhk/newsweb/na/nd-20261218de94083"
     },
@@ -137,7 +137,7 @@
     },
     {
       "doc_id": "nhk-3c386a50593851e2",
-      "title": "【地震速報】北海道で震度5強 若干の海面変動も被害の心配なし",
+      "title": "【地震情報】北海道で震度5強 若干の海面変動も被害の心配なし",
       "source": "NHK",
       "link": "https://news.web.nhk/newsweb/na/nd-20261218de93994"
     },
@@ -154,10 +154,10 @@
       "link": "https://news.web.nhk/newsweb/na/nd-20261218de94026"
     },
     {
-      "doc_id": "nhk-44fbc57fdd1dde7f",
-      "title": "震度5強を観測の北海道別海町 被害の通報なし",
+      "doc_id": "nhk-3c4a72eddf7364fb",
+      "title": "日銀 ことし3回目の利上げ 今後の利上げは難しい判断",
       "source": "NHK",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261218de94034"
+      "link": "https://news.web.nhk/newsweb/na/nd-20261218de94093"
     },
     {
       "doc_id": "itmedia-a65837c18b3f3b96",
