@@ -1,7 +1,7 @@
 {
   "category": "policy",
   "label": "政策・法令",
-  "updated_at": "2026-12-19T00:57:49+09:00",
+  "updated_at": "2026-12-19T02:56:11+09:00",
   "items": [
     {
       "id": "kantei-e6bb2cdc3a6965ee",
@@ -39,6 +39,23 @@
       "important_reasons": [],
       "decided_by": "rule",
       "collected_at": "2026-12-18T23:58:28+09:00"
+    },
+    {
+      "id": "prtimes-5d5f2ae599692db4",
+      "title": "2月16日(火) AndTech「宇宙産業への参入・事業展開に向けた法規制の最新動向」Zoomセミナーを開講予定",
+      "link": "https://prtimes.jp/main/html/rd/p/000001952.000080053.html",
+      "published": "2026-12-19T01:40:03+09:00",
+      "summary": "[AndTech] [画像1: https://prcdn.freetls.fastly.net/release_image/80053/1952/80053-1952-f4e6a2658c6c1bc1a783a36aeb8d83b5-1920x1005.jpg?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bo...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "policy",
+      "matched_keywords": [
+        "規制"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-19T02:56:11+09:00"
     },
     {
       "id": "kantei-99a2a8e428f45688",
@@ -8349,23 +8366,6 @@
       "category": "policy",
       "matched_keywords": [
         "改正"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-06T11:26:02+09:00"
-    },
-    {
-      "id": "kantei-c349fde9fff69cfa",
-      "title": "閣議の概要について",
-      "link": "https://www.kantei.go.jp/jp/tyoukanpress/202612/4_a.html",
-      "published": "2026-12-04T18:00:00+09:00",
-      "summary": "",
-      "source": "首相官邸",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [
-        "閣議"
       ],
       "important": false,
       "important_reasons": [],
