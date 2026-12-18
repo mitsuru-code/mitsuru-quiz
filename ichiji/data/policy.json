@@ -1,7 +1,7 @@
 {
   "category": "policy",
   "label": "政策・法令",
-  "updated_at": "2026-12-18T14:10:25+09:00",
+  "updated_at": "2026-12-18T15:09:41+09:00",
   "items": [
     {
       "id": "kantei-1267317b4979037b",
@@ -19,6 +19,23 @@
       "important_reasons": [],
       "decided_by": "rule",
       "collected_at": "2026-12-18T11:12:05+09:00"
+    },
+    {
+      "id": "caa-0e8e13f8dbfd85d5",
+      "title": "機能性表示食品制度届出データベース届出情報の更新 (12月18日)",
+      "link": "https://www.caa.go.jp/notice/entry/048570/",
+      "published": "2026-12-18T15:00:00+09:00",
+      "summary": "機能性表示食品制度届出データベース届出情報の更新 (12月18日)",
+      "source": "消費者庁",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [
+        "制度"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-18T15:09:41+09:00"
     },
     {
       "id": "mhlw-856062a86e20c7ea",
@@ -8325,21 +8342,6 @@
       "published": "2026-12-04T00:00:00+09:00",
       "summary": "",
       "source": "首相官邸",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "agent",
-      "collected_at": "2026-12-06T11:26:02+09:00"
-    },
-    {
-      "id": "egov_pcm-c84e9842cacdfc95",
-      "title": "「特定個人情報保護評価書（全項目評価書）（案）」に関する御意見の募集について",
-      "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260281&Mode=0",
-      "published": "2026-12-04T00:00:00+09:00",
-      "summary": "案の公示日：2026/12/04 受付締切日時：2027/01/04 00:00 カテゴリー：厚生 問合せ先（所管省庁・部局名等）：厚生労働省健康・生活衛生局生活衛生課指導係",
-      "source": "e-Gov パブリックコメント",
       "source_kind": "政府",
       "category": "policy",
       "matched_keywords": [],
