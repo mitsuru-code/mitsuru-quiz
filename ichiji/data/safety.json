@@ -1,8 +1,48 @@
 {
   "category": "safety",
   "label": "安全・リスク・行政処分",
-  "updated_at": "2026-12-18T17:09:10+09:00",
+  "updated_at": "2026-12-18T20:06:57+09:00",
   "items": [
+    {
+      "id": "caa-97d144493cc2f2b9",
+      "title": "家庭用冷蔵庫の部品の自主回収のお知らせ",
+      "link": "https://www.caa.go.jp/notice/entry/048297/",
+      "published": "2026-12-18T19:00:00+09:00",
+      "summary": "家庭用冷蔵庫の部品の自主回収のお知らせ",
+      "source": "消費者庁",
+      "source_kind": "政府",
+      "category": "safety",
+      "matched_keywords": [
+        "自主回収",
+        "回収"
+      ],
+      "important": true,
+      "important_reasons": [
+        "自主回収"
+      ],
+      "decided_by": "rule",
+      "collected_at": "2026-12-18T20:06:57+09:00"
+    },
+    {
+      "id": "mhlw-fd58bc4754381516",
+      "title": "家庭用冷蔵庫の部品の自主回収のお知らせ（第１報）",
+      "link": "https://www.mhlw.go.jp/stf/newpage_77696.html",
+      "published": "2026-12-18T18:30:00+09:00",
+      "summary": "",
+      "source": "厚生労働省",
+      "source_kind": "政府",
+      "category": "safety",
+      "matched_keywords": [
+        "自主回収",
+        "回収"
+      ],
+      "important": true,
+      "important_reasons": [
+        "自主回収"
+      ],
+      "decided_by": "rule",
+      "collected_at": "2026-12-18T20:06:57+09:00"
+    },
     {
       "id": "caa-b9350e39ee69f7a0",
       "title": "消費生活用製品の重大製品事故:リコール製品で火災等(リチウム電池内蔵充電器、液晶テレビ、スピーカー(充電式))(12月18日)",
