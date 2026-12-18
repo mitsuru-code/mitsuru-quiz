@@ -1,6 +1,6 @@
 # 一次情報ダイジェスト
 
-最終更新: 2026-12-18 09:13 JST　／　今回の新着 1 件
+最終更新: 2026-12-18 10:12 JST　／　今回の新着 7 件
 
 政府機関・企業の発表元から直接集めた情報です。⭐は重要（法律の成立・施行、業績修正、M&A、リコール等）。
 
@@ -70,7 +70,7 @@
 - 2026-12-18 [【KEYUCA】手荒れが気になる冬、ゴシゴシ拭きは卒業！シリーズ累計販売14万点突破、タオルソムリエが開発した「防臭吸水towel bar towel 3枚セット」がリニューアル新登場](https://prtimes.jp/main/html/rd/p/000000704.000042258.html)（PR TIMES）
 - 2026-12-18 [2027年は、愛犬とのご褒美ステイをもっとお得に楽しむ！毎月1のつく日「犬の日」限定「インルームスパ無料特典付き宿泊プラン」が新登場](https://prtimes.jp/main/html/rd/p/000000149.000055952.html)（PR TIMES）
 
-## 企業情報（決算・IR）（新着 1 件／保存 1495 件）
+## 企業情報（決算・IR）（新着 0 件／保存 1495 件）
 
 **重要**
 
@@ -136,7 +136,7 @@
 - 2026-12-17 [オフショア勘定残高](https://www.mof.go.jp/policy/international_policy/reference/offshore/data/offshore.pdf)（財務省）
 - 2026-12-17 [資金循環統計（速報）（2026年第3四半期）](http://www.boj.or.jp/statistics/sj/sj.htm)（日本銀行）
 
-## 安全・リスク・行政処分（新着 0 件／保存 110 件）
+## 安全・リスク・行政処分（新着 7 件／保存 117 件）
 
 **重要**
 
@@ -153,6 +153,7 @@
 
 **最新**
 
+- 2026-12-18 [「令和7年度特別用途食品(特定保健用食品を除く。)、特定保健用食品及び機能性表示食品に関する買上調査」を掲載しました](https://www.caa.go.jp/notice/entry/048569/)（消費者庁）
 - 2026-12-18 [【埼玉・仕事始め1月】現場や倉庫で減りが早くなった電動工具用電池と膨らんだモバイルバッテリーを安全回収｜さいたま・川口・越谷、自治体で回収不可も出張7,700円【1月継続】](https://prtimes.jp/main/html/rd/p/000000466.000163141.html)（PR TIMES）
 - 2026-12-18 [動物用医薬品専門調査会（第294回）の開催について【開催】](https://www.fsc.go.jp/senmon/doubutu/annai/doubutu_annai_294.html)（食品安全委員会）
 - 2026-12-18 [動物用医薬品専門調査会（第293回）の開催について（非公開）【開催】](https://www.fsc.go.jp/senmon/doubutu/annai/doubutu_annai_293.html)（食品安全委員会）
@@ -163,9 +164,8 @@
 - 2026-12-17 [農薬第一専門調査会（第56回）の開催について（非公開）【開催】](https://www.fsc.go.jp/senmon/nouyaku/annai/nouyaku_annai_dai1_senmon_56.html)（食品安全委員会）
 - 2026-12-17 [東北大学における「独占禁止法教室」の開催について](https://www.jftc.go.jp/houdou/pressrelease/2026/dec/261217_tohoku_univ.html)（公正取引委員会）
 - 2026-12-17 [「令和８年度価格転嫁円滑化に関する調査」の結果について](https://www.jftc.go.jp/houdou/pressrelease/2026/dec/261217_tenka_chosa.html)（公正取引委員会）
-- 2026-12-16 [電話勧誘販売業者【 株式会社WinGrow及び株式会社ConnectEarth 】に対する行政処分について](https://www.caa.go.jp/notice/entry/048305/)（消費者庁）
-- 2026-12-16 [農薬第四専門調査会（第54回）の開催について（非公開）【開催】](https://www.fsc.go.jp/senmon/nouyaku/annai/nouyaku_annai_dai4_senmon_54.html)（食品安全委員会）
-- ⭐ 2026-12-16 [三菱重工業株式会社に対する勧告について](https://www.jftc.go.jp/houdou/pressrelease/2026/dec/261216_mhi.html)（公正取引委員会）
-- 2026-12-16 [第234回 独占禁止懇話会の議事概要の公表について](https://www.jftc.go.jp/houdou/pressrelease/2026/dec/261216_234dokkinkon.sample.html)（公正取引委員会）
-- ⭐ 2026-12-15 [消費生活用製品の重大製品事故:リチウム電池内蔵充電器で火災等(12月15日)](https://www.caa.go.jp/notice/entry/048506/)（消費者庁）
+- 2026-12-17 [農薬「イマザピル」に係る食品健康影響評価を公表しました](https://www.fsc.go.jp/fsciis/evaluationDocument/show/kya20261209190)（食品安全委員会）
+- 2026-12-17 [農薬「キャプタン」に係る食品健康影響評価を公表しました](https://www.fsc.go.jp/fsciis/evaluationDocument/show/kya20261209191)（食品安全委員会）
+- 2026-12-17 [農薬「トルピラレート」に係る食品健康影響評価を公表しました](https://www.fsc.go.jp/fsciis/evaluationDocument/show/kya20261209193)（食品安全委員会）
+- 2026-12-17 [農薬「プロヒドロジャスモン」に係る食品健康影響評価を公表しました](https://www.fsc.go.jp/fsciis/evaluationDocument/show/kya20261209196)（食品安全委員会）
 

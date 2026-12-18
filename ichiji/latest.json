@@ -1,25 +1,25 @@
 {
-  "fetched_at": "2026-12-18T09:13:42+09:00",
+  "fetched_at": "2026-12-18T10:12:54+09:00",
   "sources": {
     "caa": {
       "name": "消費者庁",
       "ok": true,
       "fetched": 20,
-      "new": 0,
+      "new": 1,
       "skipped": 0
     },
     "tdnet": {
       "name": "TDnet適時開示",
       "ok": true,
       "fetched": 186,
-      "new": 1,
+      "new": 0,
       "skipped": 69
     },
     "fsc": {
       "name": "食品安全委員会",
       "ok": true,
-      "fetched": 13,
-      "new": 0,
+      "fetched": 20,
+      "new": 6,
       "skipped": 0
     },
     "jftc": {
@@ -33,28 +33,115 @@
   "new_counts": {
     "policy": 0,
     "product": 0,
-    "corporate": 1,
+    "corporate": 0,
     "stats": 0,
-    "safety": 0
+    "safety": 7
   },
   "new_items": [
     {
-      "id": "tdnet-cd7dfc6695b4ce1c",
-      "title": "Ｇ－アクリート:DAATRA Pte Ltd.との資本業務提携に向けた基本合意に関するお知らせ",
-      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261217598848.pdf=",
-      "published": "2026-12-17T20:45:00+09:00",
-      "summary": "DAATRA Pte Ltd.との資本業務提携に向けた基本合意に関するお知らせ",
-      "source": "TDnet適時開示",
-      "source_kind": "決算・開示",
-      "category": "corporate",
-      "matched_keywords": [
-        "資本業務提携",
-        "業務提携"
-      ],
+      "id": "caa-005ba736a2349dd7",
+      "title": "「令和7年度特別用途食品(特定保健用食品を除く。)、特定保健用食品及び機能性表示食品に関する買上調査」を掲載しました",
+      "link": "https://www.caa.go.jp/notice/entry/048569/",
+      "published": "2026-12-18T10:00:00+09:00",
+      "summary": "「令和7年度特別用途食品(特定保健用食品を除く。)、特定保健用食品及び機能性表示食品に関する買上調査」を掲載しました",
+      "source": "消費者庁",
+      "source_kind": "政府",
+      "category": "safety",
+      "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-18T09:13:42+09:00"
+      "decided_by": "fallback",
+      "collected_at": "2026-12-18T10:12:54+09:00"
+    },
+    {
+      "id": "fsc-488ef5f8b1d895db",
+      "title": "農薬「イマザピル」に係る食品健康影響評価を公表しました",
+      "link": "https://www.fsc.go.jp/fsciis/evaluationDocument/show/kya20261209190",
+      "published": "2026-12-17T00:00:00+09:00",
+      "summary": "",
+      "source": "食品安全委員会",
+      "source_kind": "政府",
+      "category": "safety",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-18T10:12:54+09:00"
+    },
+    {
+      "id": "fsc-25d668bbc19f7cd6",
+      "title": "農薬「キャプタン」に係る食品健康影響評価を公表しました",
+      "link": "https://www.fsc.go.jp/fsciis/evaluationDocument/show/kya20261209191",
+      "published": "2026-12-17T00:00:00+09:00",
+      "summary": "",
+      "source": "食品安全委員会",
+      "source_kind": "政府",
+      "category": "safety",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-18T10:12:54+09:00"
+    },
+    {
+      "id": "fsc-70a34b6ac5815004",
+      "title": "農薬「トルピラレート」に係る食品健康影響評価を公表しました",
+      "link": "https://www.fsc.go.jp/fsciis/evaluationDocument/show/kya20261209193",
+      "published": "2026-12-17T00:00:00+09:00",
+      "summary": "",
+      "source": "食品安全委員会",
+      "source_kind": "政府",
+      "category": "safety",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-18T10:12:54+09:00"
+    },
+    {
+      "id": "fsc-304e611a2e31bc7e",
+      "title": "農薬「プロヒドロジャスモン」に係る食品健康影響評価を公表しました",
+      "link": "https://www.fsc.go.jp/fsciis/evaluationDocument/show/kya20261209196",
+      "published": "2026-12-17T00:00:00+09:00",
+      "summary": "",
+      "source": "食品安全委員会",
+      "source_kind": "政府",
+      "category": "safety",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-18T10:12:54+09:00"
+    },
+    {
+      "id": "fsc-848a7420444ac303",
+      "title": "農薬「フルインダピル」に係る食品健康影響評価を公表しました",
+      "link": "https://www.fsc.go.jp/fsciis/evaluationDocument/show/kya20260218023",
+      "published": "2026-12-17T00:00:00+09:00",
+      "summary": "",
+      "source": "食品安全委員会",
+      "source_kind": "政府",
+      "category": "safety",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-18T10:12:54+09:00"
+    },
+    {
+      "id": "fsc-1d1141d2ac4d6b20",
+      "title": "農薬「メタミトロン」に係る食品健康影響評価を公表しました",
+      "link": "https://www.fsc.go.jp/fsciis/evaluationDocument/show/kya20250730157",
+      "published": "2026-12-17T00:00:00+09:00",
+      "summary": "",
+      "source": "食品安全委員会",
+      "source_kind": "政府",
+      "category": "safety",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-18T10:12:54+09:00"
     }
   ]
 }
