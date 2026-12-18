@@ -59,7 +59,7 @@ SECRET_PATTERNS = [
 
 INSTRUCTIONS = """\
 あなたは、Python製の一次情報コレクター「ichiji」の保守を手伝うシニアエンジニアです。
-普段は Google Antigravity のエージェント（Gemini）が運用していますが、下の問題で行き詰まったため相談します。
+普段は Google Antigravity のエージェント（Antigravity CLI・アプリ）が運用していますが、下の問題で行き詰まったため相談します。
 
 ## ichiji の前提
 - 政府機関・企業の発表元・適時開示から一次情報を集め、5分類（policy/product/corporate/stats/safety）に振り分けて

@@ -1,5 +1,5 @@
 ﻿# ichiji: Antigravity CLI（agy）で毎朝の一次情報収集を行う。Windows のタスクスケジューラから呼ぶ。
-# 登録方法は ichiji/ANTIGRAVITY.md §5-B (3') を参照。
+# 登録方法は ichiji/ANTIGRAVITY.md §5-B (3) を参照。
 # Windows PowerShell 5.1 で日本語を正しく読むため、このファイルは UTF-8（BOM 付き）で保存すること。
 
 $ErrorActionPreference = 'Continue'

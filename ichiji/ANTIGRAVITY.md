@@ -3,7 +3,8 @@
 この文書は、Google Antigravity のエージェントに渡すだけで ichiji を稼働させるための仕様書です。人が読んでも、エージェントが読んでも同じ手順で進められるように書いています。
 
 - 作成日: 2026-12-05
-- 対象: Google Antigravity 2.0（App または IDE）、Google AI Pro 加入アカウント
+- 対象: Google Antigravity 2.0（App または IDE）と Antigravity CLI（`agy`）、Google AI Pro 加入アカウント
+- 2026-12-19 改定: 毎朝の定期実行を、アプリの定期タスクから **CLI（`agy`）＋Windows のタスクスケジューラ**に切り替えた（Gemini CLI は 2026-06-18 で AI Pro 向けの提供を終え、Antigravity CLI に移行済み）。アプリは初回セットアップ・手動の作業・ブラウザ収集の手動実行に使う
 - 正本: このファイル。ルールとスキルの実体は `.agents/` にあります（§3）
 
 ---
@@ -17,7 +18,7 @@
 ichiji/ANTIGRAVITY.md を読んで、§5「エージェントが行うセットアップ」と §7「受け入れ試験」を上から順に実行してください。私の操作が必要な箇所（§5-B）では止まって、何をすればよいか教えてください。最後に §7 の結果を表で報告してください。
 ```
 
-3. エージェントに言われた手作業（ブラウザの許可、定期タスクの登録）をする
+3. エージェントに言われた手作業（ブラウザの許可、毎朝の定期実行の登録＝§5-B (3)）をする
 
 ---
 
@@ -49,7 +50,7 @@ ichiji/ANTIGRAVITY.md を読んで、§5「エージェントが行うセット�
 │ GitHub の最新データをドライブ「連携/クラウド/」へ写す・相談に回答・状態を書く │
 └────────────────────────────────────────────────┘
 【PC が起きているときに動く】
-┌─ Antigravity（毎朝7:13の定期タスク・Google AI Pro の枠内）─────────┐
+┌─ Antigravity CLI（毎朝7:13・タスクスケジューラ・Google AI Pro の枠内）─┐
 │ ① 連携チェック（Claude の回答・ユーザーの指示・設定変更を処理）          │
 │ ② クラウドで拾えなかったサイトだけブラウザで補う                       │
 │ ③ 規則で分類できなかった記事を判定 → ④ コミット・push → ⑤ 報告       │
@@ -174,24 +175,9 @@ www.fsc.go.jp
 www.jftc.go.jp
 ```
 
-**(3) 定期タスクの登録** — Antigravity App の Scheduled Tasks パネル（またはエージェントとの会話で `/schedule`）
+**(3) 毎朝の定期実行の登録（標準: CLI ＋タスクスケジューラ。アプリを開いていなくても動く）** — 下の (3') とは**両方登録しない**（二重に動く）
 
-| 項目 | 値 |
-|---|---|
-| プロジェクト | mitsuru-quiz |
-| スケジュール | `CRON_TZ=Asia/Tokyo 13 7 * * *`（毎朝7:13。正時は混むので13分） |
-| プロンプト | 下の文 |
-
-```
-mitsuru-quiz リポジトリで一次情報の定期収集を行う。ichiji/ANTIGRAVITY.md の §6「毎日の流れ」に従い、まず連携チェック（スキル ichiji-escalate の A）で Claude からの回答・指示を処理し、続けてスキル ichiji-browser を実行する（クラウドで拾えなかったサイトだけブラウザで補う→取り込み→見直し→コミット→報告）。ブラウザが使えない場合はスキル ichiji-collect だけを実行し、その旨を報告に書く。Tavily などの検索APIは使わない。最後に、今回増えた⭐重要の見出しとリンク、失敗した情報源を日本語で報告する。
-```
-
-- 定期タスクは **PCで Antigravity が起動している間だけ**動きます。PC が寝ている間も、収集（GitHub Actions）とドライブの更新・相談への回答（クラウド連携係）は続きます。毎朝必ず動かしたい場合は PC を自動で起こす設定にします（`ichiji/CLOUD_WORKER.md` の最後）
-- 夕方も回したい場合は、同じプロンプトで `CRON_TZ=Asia/Tokyo 47 16 * * 1-5`（平日16:47）を追加
-
-**(3') CLI で動かす（推奨。アプリを開いていなくても動く）** — 上の (3) の代わりに使う。**両方は登録しない**（二重に動く）
-
-Antigravity CLI（`agy`）を入れてあれば、Windows のタスクスケジューラから毎朝 `ichiji/agy-daily.ps1` を呼びます。中身は `git pull --rebase` → (3) と同じ内容に「無人なので途中で止まらず最後まで実行する」注意を足したプロンプトを `agy -p` で実行（モデル `claude-sonnet-5-5-medium` 固定・`--mode auto`・最長60分）→ 記録を `ichiji/inbox/logs/agy-日時.log`（報告と実行後の git の状態）と `agy-cli-日時.log`（agy 自身の詳細）に残す、です。文字化けを防ぐためコンソールと Python を UTF-8 にして動かします。前回が途中で止まって収集結果のファイルが未コミットで残っていたら `git stash` に退避してから最新にし、それ以外の未コミットの変更があれば実行せずに記録に書いて止まります。Claude 系モデルは Antigravity の利用枠のうち Gemini とは別枠なので、アプリで使う Gemini の枠を減らしません。
+Antigravity CLI（`agy`）を入れてあれば、Windows のタスクスケジューラから毎朝 `ichiji/agy-daily.ps1` を呼びます。中身は `git pull --rebase` → (3') と同じ内容に「無人なので途中で止まらず最後まで実行する」注意を足したプロンプトを `agy -p` で実行（モデル `claude-sonnet-5-5-medium` 固定・`--mode auto`・最長60分）→ 記録を `ichiji/inbox/logs/agy-日時.log`（報告と実行後の git の状態）と `agy-cli-日時.log`（agy 自身の詳細）に残す、です。文字化けを防ぐためコンソールと Python を UTF-8 にして動かします。前回が途中で止まって収集結果のファイルが未コミットで残っていたら `git stash` に退避してから最新にし、それ以外の未コミットの変更があれば実行せずに記録に書いて止まります。Claude 系モデルは Antigravity の利用枠のうち Gemini とは別枠なので、アプリで使う Gemini の枠を減らしません。
 
 1. インストールと確認（初回のみ）: PowerShell で `irm https://antigravity.google/cli/install.ps1 | iex` → 開き直して `agy login` → `agy --version`。`agy` が見つからないときは `%LOCALAPPDATA%\agy\bin` を PATH に足す
 2. 試運転: リポジトリのルートで `agy -p "ichiji/ANTIGRAVITY.md の §7 の表の #1 だけを実行し、結果を1行で報告して" --model claude-sonnet-5-5-medium --mode auto --print-timeout 10m` →「30件合格」が返る（終了コードが 1 でも、PowerShell の `InitializeDefaultDrives` 警告だけなら問題なし）
@@ -206,11 +192,26 @@ Antigravity CLI（`agy`）を入れてあれば、Windows のタスクスケジ�
 4. その場で1回動かして確かめる: `Start-ScheduledTask -TaskName 'ichiji-agy-daily'` → 数分〜数十分後に `ichiji/inbox/logs/` の最新の記録に「終了」の行と報告が出る。GitHub に「ichiji: 一次情報を更新（Antigravity）」のコミットが出れば合格
 5. やめるとき: `Unregister-ScheduledTask -TaskName 'ichiji-agy-daily' -Confirm:$false`
 
+**(3') アプリの定期タスクで動かす（CLI が使えない場合の代替）** — Antigravity App の Scheduled Tasks パネル（またはエージェントとの会話で `/schedule`）。上の (3) を登録済みなら**登録しない**（二重に動く）
+
+| 項目 | 値 |
+|---|---|
+| プロジェクト | mitsuru-quiz |
+| スケジュール | `CRON_TZ=Asia/Tokyo 13 7 * * *`（毎朝7:13。正時は混むので13分） |
+| プロンプト | 下の文 |
+
+```
+mitsuru-quiz リポジトリで一次情報の定期収集を行う。ichiji/ANTIGRAVITY.md の §6「毎日の流れ」に従い、まず連携チェック（スキル ichiji-escalate の A）で Claude からの回答・指示を処理し、続けてスキル ichiji-browser を実行する（クラウドで拾えなかったサイトだけブラウザで補う→取り込み→見直し→コミット→報告）。ブラウザが使えない場合はスキル ichiji-collect だけを実行し、その旨を報告に書く。Tavily などの検索APIは使わない。最後に、今回増えた⭐重要の見出しとリンク、失敗した情報源を日本語で報告する。
+```
+
+- アプリの定期タスクは **PCで Antigravity App が起動している間だけ**動きます。PC が寝ている間も、収集（GitHub Actions）とドライブの更新・相談への回答（クラウド連携係）は続きます。毎朝必ず動かしたい場合は PC を自動で起こす設定にします（`ichiji/CLOUD_WORKER.md` の最後）
+- 夕方も回したい場合は、同じプロンプトで `CRON_TZ=Asia/Tokyo 47 16 * * 1-5`（平日16:47）を追加
+
 ---
 
 ## 6. 運用
 
-### 毎日の流れ（定期タスク）
+### 毎日の流れ（毎朝の定期実行）
 
 1. `git pull --rebase` → 連携チェック（スキル `ichiji-escalate` の A。Claude からの回答・指示を処理）
 2. スキル `ichiji-browser`: ブラウザ型の情報源を巡回 → `ichiji/inbox/browser.json` → `--import`
@@ -277,9 +278,9 @@ git add ichiji/ && git commit -m "ichiji: 一次情報を更新（Antigravity）
 | 8b | 検索用データベース | `ICHIJI_DRIVE_DIR` を設定した状態で収集（#5）した後、ドライブの `連携/データベース/` に `一次情報DB-policy.txt` など5ファイルがあり、各行数が `ichiji/data/<分類>.json` の件数と一致。一次情報センター（§14）で記事が表示される |
 | 8c | クラウド連携係・操作画面 | 一次情報センターの「状態」で「今すぐ更新」→ 数分後にドライブの `連携/クラウド/データベース/` に5ファイルと `連携/クラウド/状態.md` ができる。「指示を出す」で置いた指示書を、次の連携チェックで処理し `連携/結果/` に書く |
 | 8 | 連携（ドライブ） | `python ichiji/escalate.py --problem "受け入れ試験" --no-tests` で依頼がドライブの `連携/依頼/` に出る → Claude に「ichiji の連携フォルダの未回答の依頼に答えて」と頼み、`連携/回答/` に回答が出る → `--check` で「回答あり・未処理 1 件」→ `--result … --status 解決 --note "受け入れ試験"` で 0 件に戻る |
-| 9 | 定期タスク | 登録後、翌朝7:13の実行結果が会話一覧に残り、#4〜#7と同じ結果になっている |
+| 9 | 毎朝の定期実行（§5-B (3)） | 翌朝7:13の実行後、`ichiji/inbox/logs/agy-日時.log` に「=== 終了 … 終了コード 0 ===」の行と報告があり、GitHub に「ichiji: 一次情報を更新（Antigravity）」のコミットが出ている（新着が0件でも見直し結果のコミットが出る。出ない日は記録の報告にその理由がある）。アプリの (3') を使う場合は、実行結果が会話一覧に残り #4〜#7 と同じ結果になっている |
 
-#9 は翌日にしか確認できません。定期タスクの中でブラウザが動かない場合は、プロンプトの指示どおり RSS の見直しだけが行われます。その場合は、ブラウザ収集を朝に手動で「スキル ichiji-browser を実行して」と頼む運用に切り替えます。
+#9 は翌日にしか確認できません（`Start-ScheduledTask -TaskName 'ichiji-agy-daily'` でその場でも確かめられる）。定期実行の中でブラウザが動かない場合は、プロンプトの指示どおり RSS の見直しだけが行われます。その場合は、ブラウザ収集を朝に手動で「スキル ichiji-browser を実行して」と頼む運用に切り替えます。
 
 ---
 
@@ -289,7 +290,7 @@ git add ichiji/ && git commit -m "ichiji: 一次情報を更新（Antigravity）
 |---|---|---|
 | GitHub Actions（毎時のRSS取得） | **0円** | リポジトリが公開のため標準ランナーは無料。定時起動の回は中で1時間おきに取得を繰り返す（最大約4時間）ため、非公開にすると無料枠（Freeプランで月2,000分）を超える。非公開にする場合は `.github/workflows/ichiji-collect.yml` の `PASSES=5` を `1` に戻す |
 | クラウド連携係（1日2回） | **追加0円** | claude.ai の利用枠内（1回数分）。一次情報センターでの質問・回答案の作成も同じ枠を使う |
-| Antigravity（1日1回の定期タスク） | **追加0円** | Google AI Pro の枠内（5時間ごとに回復・週の上限あり。枠の数字は非公表）。毎時回すと枠を圧迫するので1日1〜2回を推奨 |
+| Antigravity CLI（1日1回の定期実行） | **追加0円** | Google AI Pro の枠内（5時間ごとに回復・週の上限あり。枠の数字は非公表）。モデルは `claude-sonnet-5-5-medium` 固定で、Gemini とは別枠（「Claude and GPT models」）を使うため、アプリで使う Gemini の週枠を減らさない。残りは `agy usage` で確認。毎時回すと枠を圧迫するので1日1〜2回を推奨 |
 | Gemini API・Claude API | **使わない** | Claude Pro・Google AI Pro の範囲外の従量課金。既定オフのまま。見出しの見直しは Antigravity、相談の回答はクラウド連携係と一次情報センターが行う |
 
 **この構成は Claude Pro と Google AI Pro の範囲に収まります。** 追加の支払いが起きるのは、下の API を自分で有効にした場合だけです。利用枠を節約するため、クラウド連携係のモデルは Claude Sonnet 5.5 に固定しています（`claude-sonnet-5-5`）。
@@ -309,18 +310,18 @@ git add ichiji/ && git commit -m "ichiji: 一次情報を更新（Antigravity）
 PCを常に起動しておける場合だけ選んでください。PCを閉じると収集が止まります。
 
 1. GitHub → Actions → **ichiji-collect** → 右上の「…」→ Disable workflow
-2. Antigravity の定期タスクを2本にする
-   - RSS: `CRON_TZ=Asia/Tokyo 21 */3 * * *`（3時間ごと）、プロンプト「スキル ichiji-collect を実行し、報告する。」
-   - ブラウザ: §5-B(3) のまま（毎朝7:13）
+2. 定期実行を2本にする
+   - RSS: タスクスケジューラに3時間ごと（毎時21分起点）のタスクを足し、`agy -p "スキル ichiji-collect を実行し、報告する。" --model claude-sonnet-5-5-medium --mode auto --print-timeout 30m` を呼ぶ（アプリの場合は `CRON_TZ=Asia/Tokyo 21 */3 * * *`）
+   - ブラウザ: §5-B (3) のまま（毎朝7:13）
 3. 企業情報・安全リスクは本来毎時ですが、AI Pro の枠を考えて3時間ごとにしています。足りなければ `config.json` の `every_hours` と定期タスクの間隔を合わせて調整
 
-戻すときは、ワークフローを Enable にして RSS の定期タスクを削除します。
+戻すときは、ワークフローを Enable にして RSS の定期実行を削除します。
 
 ---
 
 ## 10. 戻し方
 
-- Antigravity での運用をやめる: 定期タスクを削除する。GitHub Actions の RSS 収集はそのまま続く
+- Antigravity での運用をやめる: `Unregister-ScheduledTask -TaskName 'ichiji-agy-daily' -Confirm:$false`（アプリの定期タスクを使っている場合はそれを削除）。GitHub Actions の RSS 収集はそのまま続く
 - ichiji ごとやめる: Actions の ichiji-collect を Disable にし、`ichiji/`・`.agents/`・`.github/workflows/ichiji-collect.yml` を削除する
 - 誤った取り込みを戻す: `git log -- ichiji/` で該当コミットを探し、`git revert <コミット>`
 - Claude との連携だけやめる: 環境変数 `ICHIJI_DRIVE_DIR` を消す（相談資料はリポジトリ内の `ichiji/inbox/` にだけ作られ、貼り付けで相談する形に戻る）
@@ -412,8 +413,8 @@ Claude 側の手順は `ichiji/CLAUDE_SIDE.md`（ドライブでは「Claude用�
 - RSS 14件は最初の Actions 実行ですべて取得できました
 - **クラウド連携係の Google Drive コネクタ**: 定期タスクを Claude Code から登録した場合、コネクタが付かないことがあります。claude.ai のスケジュール（定期タスク）の画面で「ichiji クラウド連携係」に Google Drive コネクタを付けてください。付いていないと、連携係は「Google Drive コネクタが使えません」と報告して終わります
 - 一次情報センターは、ドライブのコネクタが本文を返すときの記号の扱いに合わせて読み込んでいます。読めなかった行があれば件数を画面上部に表示します。件数が多いときは Claude に相談してください（§11）
-- **未検証の点**: 次の3つは Antigravity 上でまだ実行していません。§7 の受け入れ試験で確かめてください
-  - 定期タスクの中でブラウザが使えるか
+- **未検証の点**: 次は Antigravity 上でまだ確かめていません。§7 の受け入れ試験で確かめてください
+  - CLI（`agy -p`）の無人実行の中でブラウザが使えるか（使えない日は RSS の見直しだけ行い、報告にその旨が出る）
   - スキルが説明文から自動で選ばれるか
   - 定期実行が別の作業フォルダ（worktree）で動いたときに push できるか
   - 定期実行の中で環境変数 `ICHIJI_DRIVE_DIR` が読めるか（読めない場合は、定期タスクのプロンプトにパスを書き足す）
