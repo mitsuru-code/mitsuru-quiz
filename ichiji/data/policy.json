@@ -1,7 +1,7 @@
 {
   "category": "policy",
   "label": "政策・法令",
-  "updated_at": "2026-12-18T17:09:10+09:00",
+  "updated_at": "2026-12-18T18:08:32+09:00",
   "items": [
     {
       "id": "kantei-1c00b0b24721ddb1",
@@ -32,6 +32,23 @@
       "important_reasons": [],
       "decided_by": "fallback",
       "collected_at": "2026-12-18T17:09:10+09:00"
+    },
+    {
+      "id": "caa-81acbf14f8e18f4f",
+      "title": "堀井長官記者会見要旨(12月17日)",
+      "link": "https://www.caa.go.jp/notice/entry/048591/",
+      "published": "2026-12-18T18:01:49+09:00",
+      "summary": "堀井長官記者会見要旨(12月17日)",
+      "source": "消費者庁",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [
+        "記者会見"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-18T18:08:32+09:00"
     },
     {
       "id": "kantei-1267317b4979037b",
@@ -8335,21 +8352,6 @@
       "id": "mhlw-64f68747b0ba3582",
       "title": "「第１回高齢者の活躍促進と年齢区分等に関するプロジェクトチーム」を開催します（開催案内）",
       "link": "https://www.mhlw.go.jp/stf/shingi/0001210262_00107.html",
-      "published": "2026-12-04T14:00:00+09:00",
-      "summary": "",
-      "source": "厚生労働省",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "agent",
-      "collected_at": "2026-12-06T11:26:02+09:00"
-    },
-    {
-      "id": "mhlw-af5438897f38c3f7",
-      "title": "第30回所属集団判定会議の開催",
-      "link": "https://www.mhlw.go.jp/stf/newpage_77708.html",
       "published": "2026-12-04T14:00:00+09:00",
       "summary": "",
       "source": "厚生労働省",
