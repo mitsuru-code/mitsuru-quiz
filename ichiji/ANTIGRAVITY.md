@@ -191,7 +191,7 @@ mitsuru-quiz リポジトリで一次情報の定期収集を行う。ichiji/ANT
 
 **(3') CLI で動かす（推奨。アプリを開いていなくても動く）** — 上の (3) の代わりに使う。**両方は登録しない**（二重に動く）
 
-Antigravity CLI（`agy`）を入れてあれば、Windows のタスクスケジューラから毎朝 `ichiji/agy-daily.ps1` を呼びます。中身は `git pull --rebase` → (3) と同じプロンプトを `agy -p` で実行（モデル `claude-sonnet-5-5-medium` 固定・`--mode auto`・最長60分）→ 記録を `ichiji/inbox/logs/agy-日時.log` に残す、です。Claude 系モデルは Antigravity の利用枠のうち Gemini とは別枠なので、アプリで使う Gemini の枠を減らしません。
+Antigravity CLI（`agy`）を入れてあれば、Windows のタスクスケジューラから毎朝 `ichiji/agy-daily.ps1` を呼びます。中身は `git pull --rebase` → (3) と同じ内容に「無人なので途中で止まらず最後まで実行する」注意を足したプロンプトを `agy -p` で実行（モデル `claude-sonnet-5-5-medium` 固定・`--mode auto`・最長60分）→ 記録を `ichiji/inbox/logs/agy-日時.log`（報告と実行後の git の状態）と `agy-cli-日時.log`（agy 自身の詳細）に残す、です。文字化けを防ぐためコンソールと Python を UTF-8 にして動かします。前回が途中で止まって収集結果のファイルが未コミットで残っていたら `git stash` に退避してから最新にし、それ以外の未コミットの変更があれば実行せずに記録に書いて止まります。Claude 系モデルは Antigravity の利用枠のうち Gemini とは別枠なので、アプリで使う Gemini の枠を減らしません。
 
 1. インストールと確認（初回のみ）: PowerShell で `irm https://antigravity.google/cli/install.ps1 | iex` → 開き直して `agy login` → `agy --version`。`agy` が見つからないときは `%LOCALAPPDATA%\agy\bin` を PATH に足す
 2. 試運転: リポジトリのルートで `agy -p "ichiji/ANTIGRAVITY.md の §7 の表の #1 だけを実行し、結果を1行で報告して" --model claude-sonnet-5-5-medium --mode auto --print-timeout 10m` →「30件合格」が返る（終了コードが 1 でも、PowerShell の `InitializeDefaultDrives` 警告だけなら問題なし）

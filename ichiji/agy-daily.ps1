@@ -1,24 +1,65 @@
 ﻿# ichiji: Antigravity CLI（agy）で毎朝の一次情報収集を行う。Windows のタスクスケジューラから呼ぶ。
-# 登録方法は ichiji/ANTIGRAVITY.md §5-B (3) の「CLI で動かす」を参照。
+# 登録方法は ichiji/ANTIGRAVITY.md §5-B (3') を参照。
 # Windows PowerShell 5.1 で日本語を正しく読むため、このファイルは UTF-8（BOM 付き）で保存すること。
 
 $ErrorActionPreference = 'Continue'
 $repo = Split-Path -Parent $PSScriptRoot          # リポジトリのルート（このファイルは ichiji/ の中）
 Set-Location $repo
 
+# 文字化け対策: コンソールと Python の入出力を UTF-8 にする（子プロセスの agy・Python にも引き継がれる）
+& chcp.com 65001 > $null
+[Console]::OutputEncoding = New-Object System.Text.UTF8Encoding $false
+$OutputEncoding = [Console]::OutputEncoding
+$env:PYTHONUTF8 = '1'
+$env:PYTHONIOENCODING = 'utf-8'
+
 $model = 'claude-sonnet-5-5-medium'               # モデルは固定（変えるときは試験で確認してから）
 $agy = Join-Path $env:LOCALAPPDATA 'agy\bin\agy.exe'
 
 $logDir = Join-Path $repo 'ichiji\inbox\logs'     # ichiji/inbox/ は git の対象外
 New-Item -ItemType Directory -Force -Path $logDir | Out-Null
-$log = Join-Path $logDir ('agy-' + (Get-Date -Format 'yyyyMMdd-HHmm') + '.log')
+$stamp = Get-Date -Format 'yyyyMMdd-HHmm'
+$log = Join-Path $logDir "agy-$stamp.log"
+$cliLog = Join-Path $logDir "agy-cli-$stamp.log"  # agy 自身の詳細な記録（止まった原因を調べる用）
 
-$prompt = 'mitsuru-quiz リポジトリで一次情報の定期収集を行う。ichiji/ANTIGRAVITY.md の §6「毎日の流れ」に従い、まず連携チェック（スキル ichiji-escalate の A）で Claude からの回答・指示を処理し、続けてスキル ichiji-browser を実行する（クラウドで拾えなかったサイトだけブラウザで補う→取り込み→見直し→コミット→報告）。ブラウザが使えない場合はスキル ichiji-collect だけを実行し、その旨を報告に書く。Tavily などの検索APIは使わない。force push はしない。最後に、今回増えた⭐重要の見出しとリンク、失敗した情報源を日本語で報告する。'
+function Write-Log([string]$text) { $text | Out-File -FilePath $log -Append -Encoding utf8 }
+function Run-Git([string]$gitArgs) { Write-Log "> git $gitArgs"; Write-Log ((& cmd.exe /c "git $gitArgs 2>&1") -join "`n") }
 
-"=== 開始 $(Get-Date -Format 'yyyy-MM-dd HH:mm:ss') モデル $model ===" | Out-File -FilePath $log -Encoding utf8
-& git pull --rebase 2>&1 | Out-File -FilePath $log -Append -Encoding utf8
-& $agy -p $prompt --model $model --mode auto --print-timeout 60m 2>&1 | Out-File -FilePath $log -Append -Encoding utf8
-"=== 終了 $(Get-Date -Format 'yyyy-MM-dd HH:mm:ss') 終了コード $LASTEXITCODE ===" | Out-File -FilePath $log -Append -Encoding utf8
+Write-Log "=== 開始 $(Get-Date -Format 'yyyy-MM-dd HH:mm:ss') モデル $model ==="
+
+# 前回が途中で止まって収集結果（自動で作り直せるファイル）が残っていたら、git stash に退避してから最新にする
+$generated = @('ichiji/data/', 'ichiji/state.json', 'ichiji/latest.json', 'ichiji/digest.md')
+$dirty = @(& cmd.exe /c "git status --porcelain" | Where-Object { $_ })
+if ($dirty.Count -gt 0) {
+    $other = @($dirty | Where-Object { $p = $_.Substring(3); -not ($generated | Where-Object { $p.StartsWith($_) }) })
+    if ($other.Count -gt 0) {
+        Write-Log "[停止] 収集結果以外の未コミットの変更があるため実行しない。手で確認すること:"
+        Write-Log ($other -join "`n")
+        Write-Log "=== 終了 $(Get-Date -Format 'yyyy-MM-dd HH:mm:ss') 実行せず ==="
+        exit 1
+    }
+    Run-Git "stash push -m ""agy-daily 自動退避 $stamp"" -- ichiji/data ichiji/state.json ichiji/latest.json ichiji/digest.md"
+}
+Run-Git "pull --rebase"
+Run-Git "log -1 --oneline"
+
+$prompt = @'
+mitsuru-quiz リポジトリで一次情報の定期収集を行う。ichiji/ANTIGRAVITY.md の §6「毎日の流れ」に従い、まず連携チェック（スキル ichiji-escalate の A）で Claude からの回答・指示を処理し、続けてスキル ichiji-browser を実行する（クラウドで拾えなかったサイトだけブラウザで補う→取り込み→見直し→コミット→報告）。ブラウザが使えない場合はスキル ichiji-collect だけを実行し、その旨を報告に書く。
+進め方の注意:
+- これは無人の定期実行。途中で質問や途中経過の文章を書いて止まらず、ツールを使い続けて、コミット・push まで全手順を終えてから、最後に一度だけ報告を書く
+- Python の出力は UTF-8（PYTHONUTF8=1）。文字化けして見えても処理は続ける。--review の結果はファイルに書き出してから読む
+- Tavily などの検索APIは使わない。force push はしない。ichiji/ と .agents/ 以外は変更しない
+最後に、今回の新着件数、増えた⭐重要の見出しとリンク、失敗した情報源、コミットのID（無ければ理由）を日本語で報告する。
+'@
+
+$out = & $agy -p $prompt --model $model --mode auto --print-timeout 60m --log-file $cliLog 2>&1
+$code = $LASTEXITCODE
+Write-Log '--- agy の報告 ---'
+Write-Log (($out | ForEach-Object { "$_" }) -join "`n")
+Write-Log '--- 実行後の状態 ---'
+Run-Git "status --short"
+Run-Git "log -3 --oneline"
+Write-Log "=== 終了 $(Get-Date -Format 'yyyy-MM-dd HH:mm:ss') 終了コード $code ==="
 
 # 30日より古い記録は消す（このフォルダの agy-*.log だけ）
 Get-ChildItem -Path $logDir -Filter 'agy-*.log' | Where-Object { $_.LastWriteTime -lt (Get-Date).AddDays(-30) } | Remove-Item
