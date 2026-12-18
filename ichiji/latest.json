@@ -1,10 +1,87 @@
 {
-  "fetched_at": "2026-12-18T21:06:21+09:00",
+  "fetched_at": "2026-12-18T23:58:28+09:00",
   "sources": {
+    "kantei": {
+      "name": "首相官邸",
+      "ok": true,
+      "fetched": 25,
+      "new": 3,
+      "skipped": 0
+    },
+    "egov_pcm": {
+      "name": "e-Gov パブリックコメント",
+      "ok": true,
+      "fetched": 14,
+      "new": 0,
+      "skipped": 0
+    },
+    "digital": {
+      "name": "デジタル庁",
+      "ok": true,
+      "fetched": 25,
+      "new": 0,
+      "skipped": 4
+    },
+    "meti": {
+      "name": "経済産業省",
+      "ok": true,
+      "fetched": 20,
+      "new": 0,
+      "skipped": 0
+    },
+    "mlit": {
+      "name": "国土交通省",
+      "ok": true,
+      "fetched": 15,
+      "new": 0,
+      "skipped": 0
+    },
+    "soumu": {
+      "name": "総務省",
+      "ok": true,
+      "fetched": 20,
+      "new": 0,
+      "skipped": 3
+    },
+    "mhlw": {
+      "name": "厚生労働省",
+      "ok": true,
+      "fetched": 40,
+      "new": 0,
+      "skipped": 4
+    },
+    "maff": {
+      "name": "農林水産省",
+      "ok": true,
+      "fetched": 40,
+      "new": 0,
+      "skipped": 0
+    },
     "caa": {
       "name": "消費者庁",
       "ok": true,
       "fetched": 20,
+      "new": 0,
+      "skipped": 0
+    },
+    "fsa": {
+      "name": "金融庁",
+      "ok": true,
+      "fetched": 15,
+      "new": 0,
+      "skipped": 0
+    },
+    "mof": {
+      "name": "財務省",
+      "ok": true,
+      "fetched": 40,
+      "new": 6,
+      "skipped": 13
+    },
+    "boj": {
+      "name": "日本銀行",
+      "ok": true,
+      "fetched": 40,
       "new": 0,
       "skipped": 0
     },
@@ -15,10 +92,31 @@
       "new": 0,
       "skipped": 69
     },
+    "prtimes": {
+      "name": "PR TIMES",
+      "ok": true,
+      "fetched": 60,
+      "new": 19,
+      "skipped": 31
+    },
+    "stat": {
+      "name": "総務省統計局",
+      "ok": true,
+      "fetched": 13,
+      "new": 0,
+      "skipped": 0
+    },
     "fsc": {
       "name": "食品安全委員会",
       "ok": true,
       "fetched": 18,
+      "new": 0,
+      "skipped": 0
+    },
+    "estat": {
+      "name": "e-Stat 新着統計",
+      "ok": true,
+      "fetched": 20,
       "new": 0,
       "skipped": 0
     },
@@ -31,11 +129,489 @@
     }
   },
   "new_counts": {
-    "policy": 0,
-    "product": 0,
-    "corporate": 0,
-    "stats": 0,
+    "policy": 4,
+    "product": 8,
+    "corporate": 10,
+    "stats": 6,
     "safety": 0
   },
-  "new_items": []
+  "new_items": [
+    {
+      "id": "kantei-e6bb2cdc3a6965ee",
+      "title": "高市総理は安全保障関連「三文書」閣議決定等についての会見を行いました",
+      "link": "https://www.kantei.go.jp/jp/105/statement/2026/1218kaiken.html",
+      "published": "2026-12-19T03:00:00+09:00",
+      "summary": "",
+      "source": "首相官邸",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [
+        "閣議決定",
+        "閣議"
+      ],
+      "important": true,
+      "important_reasons": [
+        "閣議決定"
+      ],
+      "decided_by": "rule",
+      "collected_at": "2026-12-18T23:58:28+09:00"
+    },
+    {
+      "id": "kantei-1e5d0f96915c28b0",
+      "title": "臨時閣議の概要／新たな三文書の策定について",
+      "link": "https://www.kantei.go.jp/jp/tyoukanpress/202612/18_p.html",
+      "published": "2026-12-19T03:00:00+09:00",
+      "summary": "",
+      "source": "首相官邸",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [
+        "閣議"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-18T23:58:28+09:00"
+    },
+    {
+      "id": "kantei-99a2a8e428f45688",
+      "title": "高市総理は令和８年度第３回国と地方の協議の場に出席しました。",
+      "link": "https://www.kantei.go.jp/jp/105/actions/202612/18kunitochihou.html",
+      "published": "2026-12-19T01:30:00+09:00",
+      "summary": "",
+      "source": "首相官邸",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-18T23:58:28+09:00"
+    },
+    {
+      "id": "prtimes-ec179de8a6b06bec",
+      "title": "ビートレンド代表 井上と日本オラクル三澤社長の対談動画を公開",
+      "link": "https://prtimes.jp/main/html/rd/p/000000044.000012085.html",
+      "published": "2026-12-18T23:40:02+09:00",
+      "summary": "[ビートレンド株式会社] スマートCRMプラットフォーム『betrend』を提供するビートレンド株式会社（本社：東京都品川区、代表取締役社長：井上 英昭、以下 ビートレンド）は、上場企業の最新トピックスを深掘りするIR番組『IRTV intervie...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役",
+        "上場"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-18T23:58:28+09:00"
+    },
+    {
+      "id": "prtimes-38cab8c27d42bff1",
+      "title": "高級リードディフューザーOEMを手がけるプロモツール、累計販売15,000個を突破",
+      "link": "https://prtimes.jp/main/html/rd/p/000000340.000023783.html",
+      "published": "2026-12-18T23:40:02+09:00",
+      "summary": "[プロモツール株式会社] ラグジュアリーな空間の香りを手がけるセントテクノロジーカンパニー、プロモツール株式会社（本社：東京都文京区、香り技術研究所：埼玉県さいたま市、代表取締役社長CEO：緒方健介、以下：当社）は、当社がOEM...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-18T23:58:28+09:00"
+    },
+    {
+      "id": "prtimes-5514c84a186175df",
+      "title": "「RICOH Scan Suite カンタンバーコード活用オプション」を提供開始",
+      "link": "https://prtimes.jp/main/html/rd/p/000000243.000006187.html",
+      "published": "2026-12-18T23:40:02+09:00",
+      "summary": "[リコージャパン] リコージャパン株式会社（社長執行役員 : 笠井 徹）は、クラウド型のスキャンアプリケーション「RICOH Scan Suite」の有償オプションとして、バーコードを活用して紙文書の電子化や文書管理業務を効率化する「R...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "提供開始"
+      ],
+      "important": true,
+      "important_reasons": [
+        "提供開始"
+      ],
+      "decided_by": "rule",
+      "collected_at": "2026-12-18T23:58:28+09:00"
+    },
+    {
+      "id": "prtimes-0b96d274c37ebc64",
+      "title": "管理職の板挟み構造と「心理的資本」から考える持続可能なマネジメント『なぜ誠実な管理職ほど燃え尽きるのか 自分とチームを支える「心理的資本」の育て方』発行",
+      "link": "https://prtimes.jp/main/html/rd/p/000007932.000005875.html",
+      "published": "2026-12-18T23:15:18+09:00",
+      "summary": "[株式会社インプレスホールディングス] インプレスグループでIT・デザイン関連メディア事業を展開する株式会社インプレス（本社：東京都千代田区、代表取締役社長：高橋隆志）は、『なぜ誠実な管理職ほど燃え尽きるのか 自分とチームを支える「心理的...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-18T23:58:28+09:00"
+    },
+    {
+      "id": "prtimes-c2c4378d8af24b34",
+      "title": "ミチネイルから新作ネイルチップ3種が登場！きらめくチェック柄、黒レース、冬らしいホワイト",
+      "link": "https://prtimes.jp/main/html/rd/p/000001030.000066462.html",
+      "published": "2026-12-18T23:15:18+09:00",
+      "summary": "[丸井織物株式会社] [画像1: https://prcdn.freetls.fastly.net/release_image/66462/1030/66462-1030-3326996c06b5099d96ab1891baba4e5b-550x550.jpg?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "登場"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-18T23:58:28+09:00"
+    },
+    {
+      "id": "prtimes-14c357d9f963e4ef",
+      "title": "『にゃんこ大戦争』ポップアップショップが、SHIBUYA TSUTAYA6階 IP書店 に登場！",
+      "link": "https://prtimes.jp/main/html/rd/p/000000819.000036495.html",
+      "published": "2026-12-18T23:15:18+09:00",
+      "summary": "[ポノス株式会社] ポノス株式会社（本社：京都府京都市、代表取締役：辻子依旦、以下「ポノス」）は、スマートフォン向けゲームアプリ『にゃんこ大戦争』のポップアップショップを、2027年1月5日（火）から1月21日（木）まで、SHIB...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "登場"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-18T23:58:28+09:00"
+    },
+    {
+      "id": "prtimes-76ca5f810c274f0c",
+      "title": "霜降り明星・せいやの半自伝小説『人生を変えたコント』本人主演でオーディオブック化！",
+      "link": "https://prtimes.jp/main/html/rd/p/000000669.000034798.html",
+      "published": "2026-12-18T23:15:18+09:00",
+      "summary": "[株式会社オトバンク] 株式会社オトバンク（本社：東京都文京区、代表取締役社長：久保田裕也、以下「オトバンク」）は、霜降り明星・せいやによる半自伝小説『人生を変えたコント』（ワニブックス刊）のオーディオブック版を、2026年1...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-18T23:58:28+09:00"
+    },
+    {
+      "id": "prtimes-45bc7a88910b0363",
+      "title": "人材の配置・登用・育成における生成AI活用を調査。経営・人事担当者の67.6％が、勤務先の人事部門で情報の整理・要約に利用と回答。 候補や選択肢の洗い出しは57.2％",
+      "link": "https://prtimes.jp/main/html/rd/p/000000481.000015987.html",
+      "published": "2026-12-18T23:15:18+09:00",
+      "summary": "[SmartHR] 株式会社SmartHR（本社：東京都港区、代表取締役CEO：芹澤 雅人）は、従業員51名以上の企業の経営・役員および人事部門の責任者・担当者を対象に、「人事部門の生成AI活用と人材判断の実態調査」を実施しました...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役",
+        "役員",
+        "人事"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-18T23:58:28+09:00"
+    },
+    {
+      "id": "prtimes-4a1d8cd76cd924d9",
+      "title": "【新機能リリース】LMS「SmartSkill Campus」、タレントマネジメントシステム「カオナビ」との連携機能を強化。取り込む人事情報の項目を企業ごとに指定可能に",
+      "link": "https://prtimes.jp/main/html/rd/p/000000247.000093972.html",
+      "published": "2026-12-18T23:15:18+09:00",
+      "summary": "[株式会社レビックグローバル] [画像1: https://prcdn.freetls.fastly.net/release_image/93972/247/93972-247-32366dcf67f9de1cfae2156f2c608438-600x400.png?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&am...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "人事"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-18T23:58:28+09:00"
+    },
+    {
+      "id": "prtimes-0752f86b5d6ec6ab",
+      "title": "スパイスファクトリー、FDEをチームで担う新規サービス「FDT（Forward Deployed Team）」を提供開始",
+      "link": "https://prtimes.jp/main/html/rd/p/000000245.000022779.html",
+      "published": "2026-12-18T23:15:18+09:00",
+      "summary": "[スパイスファクトリー株式会社] 「360° Intelligence Firm」として、AIとデザインで組織の変革を支援するスパイスファクトリー株式会社（本社：東京都港区、代表取締役社長兼グループCEO：高木 広之介、以下「当社」）は、FDE（Forward Deployed...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "提供開始"
+      ],
+      "important": true,
+      "important_reasons": [
+        "提供開始"
+      ],
+      "decided_by": "rule",
+      "collected_at": "2026-12-18T23:58:28+09:00"
+    },
+    {
+      "id": "prtimes-0a312fd74f1f3ed3",
+      "title": "エイブルが新入学生向けの学生生活とお部屋探しのAIサービス「SENPAI」を提供開始。CM映像も12/18(金)より公開！",
+      "link": "https://prtimes.jp/main/html/rd/p/000000244.000016136.html",
+      "published": "2026-12-18T23:15:18+09:00",
+      "summary": "[株式会社エイブル＆パートナーズ] 株式会社エイブル（本社：東京都港区、以下エイブル）は、新入学生向けの学生生活とお部屋探しのAIサービス「SENPAI(読み：せんぱい)」をリリースいたしました。「SENPAI」は全国の大学・専門学校の公開情報を...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "提供開始"
+      ],
+      "important": true,
+      "important_reasons": [
+        "提供開始"
+      ],
+      "decided_by": "rule",
+      "collected_at": "2026-12-18T23:58:28+09:00"
+    },
+    {
+      "id": "prtimes-05070ff4ab6b16c0",
+      "title": "オーダーメイドの『KASHIYAMA』ラグビー「横浜キヤノンイーグルス」のオフィシャルスーツを数量限定で販売",
+      "link": "https://prtimes.jp/main/html/rd/p/000000165.000028904.html",
+      "published": "2026-12-18T23:15:18+09:00",
+      "summary": "[株式会社オンワードパーソナルスタイル] 株式会社オンワードパーソナルスタイル（本社：東京都港区 代表取締役社長：関口 猛）は、オーダーメイドの『KASHIYAMA』（https://kashiyama1927.jp）において、ジャパンラグビー リーグワン所属「横浜キヤノ...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "数量限定"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-18T23:58:28+09:00"
+    },
+    {
+      "id": "prtimes-1508108bc6810279",
+      "title": "渋谷でNCT DREAMの公式コラボキャラ「Dreamiez」の3回目のポップアップを開催",
+      "link": "https://prtimes.jp/main/html/rd/p/000000141.000040759.html",
+      "published": "2026-12-18T23:15:18+09:00",
+      "summary": "[LINE Friends Japan株式会社] [画像1: https://prcdn.freetls.fastly.net/release_image/40759/141/40759-141-d10873af4ef51085a4e80b50e74ea103-1080x1350.jpg?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bou…",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "コラボ"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-18T23:58:28+09:00"
+    },
+    {
+      "id": "prtimes-df21092c7b2836f6",
+      "title": "北北海道三菱自動車販売4店舗目となる「枝幸店」開所式を開催",
+      "link": "https://prtimes.jp/main/html/rd/p/000000047.000163532.html",
+      "published": "2026-12-18T23:15:18+09:00",
+      "summary": "[株式会社D&Dホールディングス] 株式会社D&Dホールディングス（本社：東京都中央区、代表取締役社長：竹村 嘉規）のグループ会社である北北海道三菱自動車販売株式会社（本社：北海道旭川市、代表取締役社長：益満 誠司、以下「北北海道三菱...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-18T23:58:28+09:00"
+    },
+    {
+      "id": "prtimes-a648810e0a92cb92",
+      "title": "ADDICTが運営するONEVIEW所属アーティスト「僕はギターが弾けない」1st LIVE - I can't play the guitar 2026 - を開催。",
+      "link": "https://prtimes.jp/main/html/rd/p/000000005.000193203.html",
+      "published": "2026-12-18T23:15:18+09:00",
+      "summary": "[株式会社ADDICT] 日韓の美容領域に特化したマーケティング支援を展開する株式会社ADDICT（所在地：東京都渋谷区、代表取締役：伊藤匠海、以下「ADDICT」）は、運営するインフルエンサー事務所「ONEVIEW」に所属するアーティスト「...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-18T23:58:28+09:00"
+    },
+    {
+      "id": "prtimes-97cb1474e66dbe1a",
+      "title": "「売り込まない会社」が、なぜ選ばれ続けるのか？ 東京・下町のOA機器販売会社が「経営相談」まで任される理由をはじめ、その強さを5つの角度から解剖する書籍『ファーストの秘密』12月18日発売！",
+      "link": "https://prtimes.jp/main/html/rd/p/000001069.000080658.html",
+      "published": "2026-12-18T23:10:02+09:00",
+      "summary": "[クロスメディアグループ株式会社] [画像1: https://prcdn.freetls.fastly.net/release_image/80658/1069/80658-1069-896a1f234c2523f48a67c4429cebac51-970x600.jpg?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "発売"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-18T23:58:28+09:00"
+    },
+    {
+      "id": "prtimes-9a2a11842c5c6c3b",
+      "title": "冬休みの過ごし方1位は「大掃除・断捨離」！ 約8割が物価高・円安が冬休みに「影響する」、6割がお年玉を「渡さない」／『女の転職type』が働く女性にアンケート【第143回】",
+      "link": "https://prtimes.jp/main/html/rd/p/000000913.000012506.html",
+      "published": "2026-12-18T23:10:02+09:00",
+      "summary": "[株式会社キャリアデザインセンター] 株式会社キャリアデザインセンター（本社：東京都港区 代表取締役社長兼会長：多田 弘實）が運営する、女性の転職に特化した転職サイト『女の転職type』は、働く女性215名を対象に「冬休みの過ごし方」について...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "stats",
+      "matched_keywords": [
+        "物価"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-18T23:58:28+09:00"
+    },
+    {
+      "id": "prtimes-8b83069266aaced2",
+      "title": "横濱コーポレーション、第14期決算 連結売上高153億円・前期比34%増。連結経常利益は11億17百万円で増収増益。",
+      "link": "https://prtimes.jp/main/html/rd/p/000000006.000169845.html",
+      "published": "2026-12-18T23:10:02+09:00",
+      "summary": "[横濱コーポレーション株式会社] 神奈川県で新築木造アパートの企画・建築・販売・賃貸管理を手がける横濱コーポレーション株式会社（本社：神奈川県横浜市西区、代表取締役：菅沼勇基）は、第14期（2025年9月～2026年8月）の決算を発表しました...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "決算",
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-18T23:58:28+09:00"
+    },
+    {
+      "id": "prtimes-9151c30050f4e26b",
+      "title": "Hakuhodo DY ONE、「WISE Ads」で「行動予兆ターゲティング」を活用した広告配信を開始",
+      "link": "https://prtimes.jp/main/html/rd/p/000000196.000140732.html",
+      "published": "2026-12-18T23:10:02+09:00",
+      "summary": "[株式会社Hakuhodo DY ONE] 株式会社Hakuhodo DY ONE（本社：東京都港区、代表取締役社長：北爪宏彰、以下 Hakuhodo DY ONE）は、当社が提供する次世代型マーケティングソリューション「WISE Ads」※において、行動予兆データを活用した新機...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-18T23:58:28+09:00"
+    },
+    {
+      "id": "mof-b5d206267602aded",
+      "title": "片山財務大臣兼内閣府特命担当大臣記者会見の概要(令和8年12月17日(木曜日))",
+      "link": "https://www.mof.go.jp/public_relations/conference/my20261217.html",
+      "published": "2026-12-18T20:10:00+09:00",
+      "summary": "",
+      "source": "財務省",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [
+        "記者会見"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-18T23:58:28+09:00"
+    },
+    {
+      "id": "mof-1ebc7db36834c0d6",
+      "title": "財務省ホームページのメンテナンスに伴うWebサイト・コンテンツの公開再開について",
+      "link": "https://www.mof.go.jp/public_relations/ohter/20261218.html",
+      "published": "2026-12-18T18:30:00+09:00",
+      "summary": "",
+      "source": "財務省",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-18T23:58:28+09:00"
+    },
+    {
+      "id": "mof-7436fe1897c22e1f",
+      "title": "第１回 首都圏空港物流ワーキンググループ（令和８年12月18日） 配付資料",
+      "link": "https://www.mof.go.jp/about_mof/councils/kokusaibutsuryu/shutokenwg/shutokenwg_index1.html",
+      "published": "2026-12-18T16:03:00+09:00",
+      "summary": "",
+      "source": "財務省",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-18T23:58:28+09:00"
+    },
+    {
+      "id": "mof-4d5a4b8fd7a39aa0",
+      "title": "第１回 航空小口貨物ワーキンググループ（令和８年12月18日） 配付資料",
+      "link": "https://www.mof.go.jp/about_mof/councils/kokusaibutsuryu/kokukoguchiwg/kokukoguchiwg_index1.html",
+      "published": "2026-12-18T16:02:00+09:00",
+      "summary": "",
+      "source": "財務省",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-18T23:58:28+09:00"
+    },
+    {
+      "id": "mof-5e99f0ba8664c382",
+      "title": "第１回 通関業者・保税業者ワーキンググループ（令和８年12月18日） 配付資料",
+      "link": "https://www.mof.go.jp/about_mof/councils/kokusaibutsuryu/tsukanhozeiwg/tsukanhozeiwg_index1.html",
+      "published": "2026-12-18T16:01:00+09:00",
+      "summary": "",
+      "source": "財務省",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-18T23:58:28+09:00"
+    },
+    {
+      "id": "mof-ede22d087212fbe6",
+      "title": "第１回 プラットフォーム事業者等ワーキンググループ（令和８年12月18日） 配付資料",
+      "link": "https://www.mof.go.jp/about_mof/councils/kokusaibutsuryu/pfwg/pfwg_index1.html",
+      "published": "2026-12-18T16:00:00+09:00",
+      "summary": "",
+      "source": "財務省",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-18T23:58:28+09:00"
+    }
+  ]
 }

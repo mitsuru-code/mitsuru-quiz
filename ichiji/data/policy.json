@@ -1,8 +1,60 @@
 {
   "category": "policy",
   "label": "政策・法令",
-  "updated_at": "2026-12-18T20:06:57+09:00",
+  "updated_at": "2026-12-18T23:58:28+09:00",
   "items": [
+    {
+      "id": "kantei-e6bb2cdc3a6965ee",
+      "title": "高市総理は安全保障関連「三文書」閣議決定等についての会見を行いました",
+      "link": "https://www.kantei.go.jp/jp/105/statement/2026/1218kaiken.html",
+      "published": "2026-12-19T03:00:00+09:00",
+      "summary": "",
+      "source": "首相官邸",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [
+        "閣議決定",
+        "閣議"
+      ],
+      "important": true,
+      "important_reasons": [
+        "閣議決定"
+      ],
+      "decided_by": "rule",
+      "collected_at": "2026-12-18T23:58:28+09:00"
+    },
+    {
+      "id": "kantei-1e5d0f96915c28b0",
+      "title": "臨時閣議の概要／新たな三文書の策定について",
+      "link": "https://www.kantei.go.jp/jp/tyoukanpress/202612/18_p.html",
+      "published": "2026-12-19T03:00:00+09:00",
+      "summary": "",
+      "source": "首相官邸",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [
+        "閣議"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-18T23:58:28+09:00"
+    },
+    {
+      "id": "kantei-99a2a8e428f45688",
+      "title": "高市総理は令和８年度第３回国と地方の協議の場に出席しました。",
+      "link": "https://www.kantei.go.jp/jp/105/actions/202612/18kunitochihou.html",
+      "published": "2026-12-19T01:30:00+09:00",
+      "summary": "",
+      "source": "首相官邸",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-18T23:58:28+09:00"
+    },
     {
       "id": "kantei-c7b80a6cf7699fd2",
       "title": "ポール・マーティン元カナダ首相の逝去を受けた高市総理大臣による弔意メッセージの発出",
@@ -47,6 +99,23 @@
       "important_reasons": [],
       "decided_by": "fallback",
       "collected_at": "2026-12-18T20:06:57+09:00"
+    },
+    {
+      "id": "mof-b5d206267602aded",
+      "title": "片山財務大臣兼内閣府特命担当大臣記者会見の概要(令和8年12月17日(木曜日))",
+      "link": "https://www.mof.go.jp/public_relations/conference/my20261217.html",
+      "published": "2026-12-18T20:10:00+09:00",
+      "summary": "",
+      "source": "財務省",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [
+        "記者会見"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-18T23:58:28+09:00"
     },
     {
       "id": "kantei-5447cf67689bb70f",
@@ -8296,71 +8365,6 @@
       "important": false,
       "important_reasons": [],
       "decided_by": "rule",
-      "collected_at": "2026-12-06T11:26:02+09:00"
-    },
-    {
-      "id": "mof-72c402911d474e4b",
-      "title": "令和8年度第2・四半期予算使用の状況(財務省調査)",
-      "link": "https://www.mof.go.jp/policy/budget/report/budget_use/fy2026/08_2.html",
-      "published": "2026-12-04T16:00:00+09:00",
-      "summary": "",
-      "source": "財務省",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [
-        "予算"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-06T11:26:02+09:00"
-    },
-    {
-      "id": "digital-6864a2aec530cc56",
-      "title": "JP PINTの「グローバルの取組（国際会議等）」を更新しました",
-      "link": "https://www.digital.go.jp/policies/electronic_invoice/global-activities",
-      "published": "2026-12-04T15:59:46+09:00",
-      "summary": "",
-      "source": "デジタル庁",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "agent",
-      "collected_at": "2026-12-06T11:26:02+09:00"
-    },
-    {
-      "id": "mof-73aaf596be842006",
-      "title": "外為法改正に伴う各種資料の公表について（ガイドライン・事前届出に係る添付書類）",
-      "link": "https://www.mof.go.jp/policy/international_policy/gaitame_kawase/fdi/20261127184342.html",
-      "published": "2026-12-04T15:00:00+09:00",
-      "summary": "",
-      "source": "財務省",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [
-        "改正",
-        "ガイドライン"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-06T11:26:02+09:00"
-    },
-    {
-      "id": "digital-5e91c8813fcb4180",
-      "title": "電子委任状取扱業務の認定について「認定電子委任状取扱業務」の資料を更新しました",
-      "link": "https://www.digital.go.jp/policies/digitalpoa_certification",
-      "published": "2026-12-04T15:00:00+09:00",
-      "summary": "",
-      "source": "デジタル庁",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "agent",
       "collected_at": "2026-12-06T11:26:02+09:00"
     }
   ]
