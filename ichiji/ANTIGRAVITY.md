@@ -92,7 +92,7 @@ HTML 型（`"type": "html"`）は、一覧ページの中で「日付（令和8�
 | `ichiji/CLAUDE_SIDE.md` | Claude（サブ）側の手順書 | 連携方法の変更時 |
 | `ichiji/CLOUD_WORKER.md` | クラウド連携係（PC が寝ていても動く部分）の手順と、PC を自動で起こす設定 | 手順の変更時 |
 | `ichiji/search/index.html` | 一次情報センター（操作画面・アプリ）の原本。claude.ai のアーティファクトとして公開済み（§14） | 画面の変更時 |
-| `ichiji/test_collect.py` / `ichiji/test_escalate.py` | オフライン試験（合計21件） | 仕様変更時のみ |
+| `ichiji/test_collect.py` / `ichiji/test_escalate.py` | オフライン試験（件数は §7 #1 の合格条件を参照） | 仕様変更時のみ |
 | `ichiji/data/<分類>.json` | 分類ごとの蓄積 | 手で編集しない |
 | `ichiji/digest.md` | スマホで読む要約（分類ごとの⭐重要と最新15件） | 自動生成 |
 | `ichiji/latest.json` | 直近の実行結果（情報源ごとの成否） | 自動生成 |
