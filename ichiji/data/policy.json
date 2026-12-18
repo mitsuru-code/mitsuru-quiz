@@ -1,7 +1,7 @@
 {
   "category": "policy",
   "label": "政策・法令",
-  "updated_at": "2026-12-18T11:12:05+09:00",
+  "updated_at": "2026-12-18T13:11:11+09:00",
   "items": [
     {
       "id": "kantei-1267317b4979037b",
@@ -19,6 +19,23 @@
       "important_reasons": [],
       "decided_by": "rule",
       "collected_at": "2026-12-18T11:12:05+09:00"
+    },
+    {
+      "id": "caa-451486d934f087ea",
+      "title": "令和8年度第6回食品衛生基準審議会新開発食品調査部会(オンライン会議)の開催について",
+      "link": "https://www.caa.go.jp/notice/entry/048468/",
+      "published": "2026-12-18T13:00:00+09:00",
+      "summary": "令和8年度第6回食品衛生基準審議会新開発食品調査部会(オンライン会議)の開催について",
+      "source": "消費者庁",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [
+        "審議会"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-18T13:11:11+09:00"
     },
     {
       "id": "maff-d5745b61f1c75e59",
@@ -8328,24 +8345,6 @@
       "important_reasons": [],
       "decided_by": "agent",
       "collected_at": "2026-12-07T19:30:17+09:00"
-    },
-    {
-      "id": "egov_pcm-b1ec919efd33150b",
-      "title": "「個人情報の保護に関する法律に係る英国域内から英国十分性認定により移転を受けた個人データの取扱いに関する補完的ルール（案）」に関する意見募集について",
-      "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=240000135&Mode=0",
-      "published": "2026-12-03T00:00:00+09:00",
-      "summary": "案の公示日：2026/12/03 受付締切日時：2027/01/03 23:59 カテゴリー：国民生活の安全・安心の確保 問合せ先（所管省庁・部局名等）：個人情報保護委員会事務局（国際室） 03-6457-9680（代表）",
-      "source": "e-Gov パブリックコメント",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [
-        "法律",
-        "意見募集"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-06T11:26:02+09:00"
     }
   ]
 }
