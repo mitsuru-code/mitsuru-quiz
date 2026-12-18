@@ -1,73 +1,10 @@
 {
-  "fetched_at": "2026-12-19T02:56:11+09:00",
+  "fetched_at": "2026-12-19T03:55:25+09:00",
   "sources": {
-    "kantei": {
-      "name": "首相官邸",
-      "ok": true,
-      "fetched": 25,
-      "new": 0,
-      "skipped": 0
-    },
-    "egov_pcm": {
-      "name": "e-Gov パブリックコメント",
-      "ok": true,
-      "fetched": 14,
-      "new": 0,
-      "skipped": 0
-    },
-    "digital": {
-      "name": "デジタル庁",
-      "ok": true,
-      "fetched": 25,
-      "new": 0,
-      "skipped": 4
-    },
-    "meti": {
-      "name": "経済産業省",
-      "ok": true,
-      "fetched": 20,
-      "new": 0,
-      "skipped": 0
-    },
-    "mlit": {
-      "name": "国土交通省",
-      "ok": true,
-      "fetched": 15,
-      "new": 0,
-      "skipped": 0
-    },
-    "soumu": {
-      "name": "総務省",
-      "ok": true,
-      "fetched": 20,
-      "new": 0,
-      "skipped": 3
-    },
-    "mhlw": {
-      "name": "厚生労働省",
-      "ok": true,
-      "fetched": 40,
-      "new": 0,
-      "skipped": 4
-    },
-    "maff": {
-      "name": "農林水産省",
-      "ok": true,
-      "fetched": 40,
-      "new": 0,
-      "skipped": 0
-    },
     "caa": {
       "name": "消費者庁",
       "ok": true,
       "fetched": 20,
-      "new": 0,
-      "skipped": 0
-    },
-    "fsa": {
-      "name": "金融庁",
-      "ok": true,
-      "fetched": 15,
       "new": 0,
       "skipped": 0
     },
@@ -77,13 +14,6 @@
       "fetched": 367,
       "new": 0,
       "skipped": 106
-    },
-    "prtimes": {
-      "name": "PR TIMES",
-      "ok": true,
-      "fetched": 60,
-      "new": 5,
-      "skipped": 31
     },
     "fsc": {
       "name": "食品安全委員会",
@@ -101,100 +31,11 @@
     }
   },
   "new_counts": {
-    "policy": 1,
-    "product": 1,
-    "corporate": 3,
+    "policy": 0,
+    "product": 0,
+    "corporate": 0,
     "stats": 0,
     "safety": 0
   },
-  "new_items": [
-    {
-      "id": "prtimes-eae9d6caef48ae5d",
-      "title": "～北九州市と民間３社による新たな官民連携プロジェクト～北九州市「Destination Project（目的地プロジェクト）」が始動",
-      "link": "https://prtimes.jp/main/html/rd/p/000001457.000001864.html",
-      "published": "2026-12-19T02:10:03+09:00",
-      "summary": "[ＫＮＴ-ＣＴ ＨＤ] クラブツーリズム株式会社（本社：東京都江東区、代表取締役社長：酒井博、以下クラブツーリズム）は、北九州市（市長：武内和久）が掲げる新たな都市像「Next Horizon Sustainable City」※の重点プロジェクトの...",
-      "source": "PR TIMES",
-      "source_kind": "企業発表",
-      "category": "corporate",
-      "matched_keywords": [
-        "代表取締役"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-19T02:56:11+09:00"
-    },
-    {
-      "id": "prtimes-66dda1d9fd28ba83",
-      "title": "Surpass代表取締役社長・石原亮子、「D&I AWARD 2026」にて個人賞「Changemaker賞」を受賞",
-      "link": "https://prtimes.jp/main/html/rd/p/000000073.000030726.html",
-      "published": "2026-12-19T02:10:03+09:00",
-      "summary": "[株式会社Surpass] 株式会社Surpassの代表取締役社長・石原亮子が、株式会社JobRainbowが主催する「D&I AWARD 2026」において、個人賞「Changemaker（チェンジメーカー）賞」を受賞いたしました。 D&I AWARD 個人賞は、企...",
-      "source": "PR TIMES",
-      "source_kind": "企業発表",
-      "category": "corporate",
-      "matched_keywords": [
-        "代表取締役"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-19T02:56:11+09:00"
-    },
-    {
-      "id": "prtimes-7df0a28665c07fca",
-      "title": "災害対応の最前線で培ったファシリティマネジメントの知見を次世代へ。NECファシリティーズがコラム「ミライづくり最前線 VOL.2」を公開",
-      "link": "https://prtimes.jp/main/html/rd/p/000000037.000117172.html",
-      "published": "2026-12-19T02:10:03+09:00",
-      "summary": "[NECファシリティーズ株式会社] NECファシリティーズ株式会社（本社：東京都港区、代表取締役執行役員社長：尾崎 英次、以下 NECファシリティーズ）は、当社の事業や取り組みを紹介するコラム「ミライづくり最前線」の第2弾として、「災害対応の...",
-      "source": "PR TIMES",
-      "source_kind": "企業発表",
-      "category": "corporate",
-      "matched_keywords": [
-        "代表取締役",
-        "役員"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-19T02:56:11+09:00"
-    },
-    {
-      "id": "prtimes-421af52f49ad7c02",
-      "title": "技能継承に課題がある事業所は44.2％、技能継承に取り組む事業所でもノウハウの文書化は22.0％。IPLoT、普段の業務記録から手順書を作るAI「AIオートフロー」を招待制で提供開始",
-      "link": "https://prtimes.jp/main/html/rd/p/000000008.000045448.html",
-      "published": "2026-12-19T02:10:03+09:00",
-      "summary": "[株式会社IPLoT] [画像1: https://prcdn.freetls.fastly.net/release_image/45448/8/45448-8-ee3b8ec05685787e7018816ba32a36ba-1920x1080.jpg?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&...",
-      "source": "PR TIMES",
-      "source_kind": "企業発表",
-      "category": "product",
-      "matched_keywords": [
-        "提供開始"
-      ],
-      "important": true,
-      "important_reasons": [
-        "提供開始"
-      ],
-      "decided_by": "rule",
-      "collected_at": "2026-12-19T02:56:11+09:00"
-    },
-    {
-      "id": "prtimes-5d5f2ae599692db4",
-      "title": "2月16日(火) AndTech「宇宙産業への参入・事業展開に向けた法規制の最新動向」Zoomセミナーを開講予定",
-      "link": "https://prtimes.jp/main/html/rd/p/000001952.000080053.html",
-      "published": "2026-12-19T01:40:03+09:00",
-      "summary": "[AndTech] [画像1: https://prcdn.freetls.fastly.net/release_image/80053/1952/80053-1952-f4e6a2658c6c1bc1a783a36aeb8d83b5-1920x1005.jpg?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bo...",
-      "source": "PR TIMES",
-      "source_kind": "企業発表",
-      "category": "policy",
-      "matched_keywords": [
-        "規制"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-19T02:56:11+09:00"
-    }
-  ]
+  "new_items": []
 }
