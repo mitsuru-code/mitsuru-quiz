@@ -1,8 +1,42 @@
 {
   "category": "stats",
   "label": "統計・経済指標",
-  "updated_at": "2026-12-18T11:12:05+09:00",
+  "updated_at": "2026-12-18T14:10:25+09:00",
   "items": [
+    {
+      "id": "mhlw-117b1cd178cf0686",
+      "title": "令和８年 障害者雇用状況の集計結果",
+      "link": "https://www.mhlw.go.jp/stf/newpage_78061.html",
+      "published": "2026-12-18T14:00:00+09:00",
+      "summary": "",
+      "source": "厚生労働省",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "雇用"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-18T14:10:25+09:00"
+    },
+    {
+      "id": "mhlw-167dfb0017722a58",
+      "title": "令和８年「高年齢者雇用状況等報告」の集計結果を公表します",
+      "link": "https://www.mhlw.go.jp/stf/newpage_78028.html",
+      "published": "2026-12-18T14:00:00+09:00",
+      "summary": "",
+      "source": "厚生労働省",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "雇用"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-18T14:10:25+09:00"
+    },
     {
       "id": "mof-be165cef9ae51ca2",
       "title": "第10回日EU税関協力合同委員会、EU税関改革セミナーを実施しました",
@@ -164,6 +198,23 @@
       ],
       "decided_by": "rule",
       "collected_at": "2026-12-18T11:12:05+09:00"
+    },
+    {
+      "id": "meti-37fd69f8e983c341",
+      "title": "令和7年度（2025年度）エネルギー需給実績（速報）を取りまとめました",
+      "link": "https://www.meti.go.jp/press/2026/12/20261218001.html",
+      "published": "2026-12-18T00:00:00+09:00",
+      "summary": "",
+      "source": "経済産業省",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "速報"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-18T14:10:25+09:00"
     },
     {
       "id": "mof-e921b2600722dab1",
