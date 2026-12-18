@@ -1,8 +1,38 @@
 {
   "category": "stats",
   "label": "統計・経済指標",
-  "updated_at": "2026-12-18T08:13:57+09:00",
+  "updated_at": "2026-12-18T11:12:05+09:00",
   "items": [
+    {
+      "id": "mof-be165cef9ae51ca2",
+      "title": "第10回日EU税関協力合同委員会、EU税関改革セミナーを実施しました",
+      "link": "https://www.mof.go.jp/policy/customs_tariff/trade/international/conference/ka20261217.html",
+      "published": "2026-12-18T09:30:00+09:00",
+      "summary": "",
+      "source": "財務省",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-18T11:12:05+09:00"
+    },
+    {
+      "id": "boj-ec4ebc6570e5483b",
+      "title": "基準外国為替相場及び裁定外国為替相場（1月分）",
+      "link": "http://www.boj.or.jp/about/services/tame/tame_rate/kijun/kiju2701.htm",
+      "published": "2026-12-18T09:00:00+09:00",
+      "summary": "",
+      "source": "日本銀行",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-18T11:12:05+09:00"
+    },
     {
       "id": "prtimes-8d9d65b48cc35e7c",
       "title": "カオスの数理から金融市場、地震の前兆研究へ 12月19日、京都大学で「カオスからの創発」開催",
@@ -40,6 +70,27 @@
       "collected_at": "2026-12-18T05:16:16+09:00"
     },
     {
+      "id": "soumu-46a006db09350dc7",
+      "title": "2025年基準 消費者物価指数 全国 2026年(令和8年)11月分",
+      "link": "https://www.soumu.go.jp/menu_news/s-news/01toukei08_01000359.html",
+      "published": "2026-12-18T05:00:00+09:00",
+      "summary": "2025年基準 消費者物価指数 全国 2026年(令和8年)11月分",
+      "source": "総務省",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "指数",
+        "物価",
+        "消費者物価"
+      ],
+      "important": true,
+      "important_reasons": [
+        "消費者物価指数"
+      ],
+      "decided_by": "rule",
+      "collected_at": "2026-12-18T11:12:05+09:00"
+    },
+    {
       "id": "prtimes-9d90256ff44bbfca",
       "title": "『汎用人工知能（AGI）／スーパーインテリジェンス（超知能）：現在地・近未来シナリオ白書2027』 発刊のお知らせ",
       "link": "https://prtimes.jp/main/html/rd/p/000000135.000115680.html",
@@ -57,6 +108,62 @@
       ],
       "decided_by": "rule",
       "collected_at": "2026-12-18T02:17:06+09:00"
+    },
+    {
+      "id": "estat-2292ee432e208ed9",
+      "title": "特許行政年次報告書（統計情報）",
+      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00552020",
+      "published": "2026-12-18T00:00:00+09:00",
+      "summary": "",
+      "source": "e-Stat 新着統計",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "統計"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-18T11:12:05+09:00"
+    },
+    {
+      "id": "estat-c082ed776c5229ad",
+      "title": "小売物価統計調査",
+      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00200571",
+      "published": "2026-12-18T00:00:00+09:00",
+      "summary": "",
+      "source": "e-Stat 新着統計",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "統計",
+        "物価"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-18T11:12:05+09:00"
+    },
+    {
+      "id": "estat-09fcf146cb02d5dd",
+      "title": "消費者物価指数",
+      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00200573",
+      "published": "2026-12-18T00:00:00+09:00",
+      "summary": "",
+      "source": "e-Stat 新着統計",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "指数",
+        "物価",
+        "消費者物価"
+      ],
+      "important": true,
+      "important_reasons": [
+        "消費者物価指数"
+      ],
+      "decided_by": "rule",
+      "collected_at": "2026-12-18T11:12:05+09:00"
     },
     {
       "id": "mof-e921b2600722dab1",
