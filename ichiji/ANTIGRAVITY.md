@@ -189,6 +189,23 @@ mitsuru-quiz リポジトリで一次情報の定期収集を行う。ichiji/ANT
 - 定期タスクは **PCで Antigravity が起動している間だけ**動きます。PC が寝ている間も、収集（GitHub Actions）とドライブの更新・相談への回答（クラウド連携係）は続きます。毎朝必ず動かしたい場合は PC を自動で起こす設定にします（`ichiji/CLOUD_WORKER.md` の最後）
 - 夕方も回したい場合は、同じプロンプトで `CRON_TZ=Asia/Tokyo 47 16 * * 1-5`（平日16:47）を追加
 
+**(3') CLI で動かす（推奨。アプリを開いていなくても動く）** — 上の (3) の代わりに使う。**両方は登録しない**（二重に動く）
+
+Antigravity CLI（`agy`）を入れてあれば、Windows のタスクスケジューラから毎朝 `ichiji/agy-daily.ps1` を呼びます。中身は `git pull --rebase` → (3) と同じプロンプトを `agy -p` で実行（モデル `claude-sonnet-5-5-medium` 固定・`--mode auto`・最長60分）→ 記録を `ichiji/inbox/logs/agy-日時.log` に残す、です。Claude 系モデルは Antigravity の利用枠のうち Gemini とは別枠なので、アプリで使う Gemini の枠を減らしません。
+
+1. インストールと確認（初回のみ）: PowerShell で `irm https://antigravity.google/cli/install.ps1 | iex` → 開き直して `agy login` → `agy --version`。`agy` が見つからないときは `%LOCALAPPDATA%\agy\bin` を PATH に足す
+2. 試運転: リポジトリのルートで `agy -p "ichiji/ANTIGRAVITY.md の §7 の表の #1 だけを実行し、結果を1行で報告して" --model claude-sonnet-5-5-medium --mode auto --print-timeout 10m` →「30件合格」が返る（終了コードが 1 でも、PowerShell の `InitializeDefaultDrives` 警告だけなら問題なし）
+3. タスクスケジューラに登録（PowerShell。パスは自分のリポジトリの場所に合わせる）:
+   ```powershell
+   $a = New-ScheduledTaskAction -Execute 'powershell.exe' -Argument '-NoProfile -ExecutionPolicy Bypass -File "C:\AG作業\mitsuru-quiz\ichiji\agy-daily.ps1"'
+   $t = New-ScheduledTaskTrigger -Daily -At 7:13
+   $s = New-ScheduledTaskSettingsSet -WakeToRun -StartWhenAvailable -ExecutionTimeLimit (New-TimeSpan -Hours 2)
+   Register-ScheduledTask -TaskName 'ichiji-agy-daily' -Action $a -Trigger $t -Settings $s -Description 'ichiji 一次情報の毎朝収集（Antigravity CLI）'
+   ```
+   - サインインしている間だけ動く（画面ロック中は動く）。スリープ中は起こして動かす（`-WakeToRun`。電源オプションで「スリープ解除タイマーの許可」が有効であること）。電源が切れていた日は、次に起動したときに1回動く（`-StartWhenAvailable`）
+4. その場で1回動かして確かめる: `Start-ScheduledTask -TaskName 'ichiji-agy-daily'` → 数分〜数十分後に `ichiji/inbox/logs/` の最新の記録に「終了」の行と報告が出る。GitHub に「ichiji: 一次情報を更新（Antigravity）」のコミットが出れば合格
+5. やめるとき: `Unregister-ScheduledTask -TaskName 'ichiji-agy-daily' -Confirm:$false`
+
 ---
 
 ## 6. 運用
