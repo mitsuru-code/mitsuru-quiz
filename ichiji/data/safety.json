@@ -1,7 +1,7 @@
 {
   "category": "safety",
   "label": "安全・リスク・行政処分",
-  "updated_at": "2026-12-18T16:08:53+09:00",
+  "updated_at": "2026-12-18T17:09:10+09:00",
   "items": [
     {
       "id": "caa-b9350e39ee69f7a0",
@@ -104,6 +104,21 @@
       "important_reasons": [],
       "decided_by": "rule",
       "collected_at": "2026-12-18T12:11:22+09:00"
+    },
+    {
+      "id": "jftc-117d56592040180f",
+      "title": "スマホ法競争監視報告2026の公表について",
+      "link": "https://www.jftc.go.jp/houdou/pressrelease/2026/dec/261218_sumaho_kyousou.html",
+      "published": "2026-12-18T00:00:00+09:00",
+      "summary": "",
+      "source": "公正取引委員会",
+      "source_kind": "政府",
+      "category": "safety",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-18T17:09:10+09:00"
     },
     {
       "id": "caa-ee5996c13bc9a7c5",
@@ -367,6 +382,21 @@
       "important_reasons": [],
       "decided_by": "agent",
       "collected_at": "2026-12-16T18:11:02+09:00"
+    },
+    {
+      "id": "jftc-58500e0906b16cc8",
+      "title": "事務総長定例会見記録",
+      "link": "https://www.jftc.go.jp/houdou/teirei/2026/261216.html",
+      "published": "2026-12-16T00:00:00+09:00",
+      "summary": "",
+      "source": "公正取引委員会",
+      "source_kind": "政府",
+      "category": "safety",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-18T17:09:10+09:00"
     },
     {
       "id": "caa-736839a6e2740be3",

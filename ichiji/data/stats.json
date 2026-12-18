@@ -1,8 +1,55 @@
 {
   "category": "stats",
   "label": "統計・経済指標",
-  "updated_at": "2026-12-18T14:10:25+09:00",
+  "updated_at": "2026-12-18T17:09:10+09:00",
   "items": [
+    {
+      "id": "mof-a97e430eea39ce0f",
+      "title": "広報誌「ファイナンス」12月号 特集 令和8年分の確定申告 スマホとマイナポータル連携でもっと便利に！",
+      "link": "https://www.mof.go.jp/public_relations/finance/index.htm",
+      "published": "2026-12-18T15:30:00+09:00",
+      "summary": "",
+      "source": "財務省",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-18T17:09:10+09:00"
+    },
+    {
+      "id": "mof-6f92196b1cbc02fa",
+      "title": "国庫歳入歳出状況（令和8年度 令和8年10月分）",
+      "link": "https://www.mof.go.jp/insideLink/20261211143623.html",
+      "published": "2026-12-18T15:00:00+09:00",
+      "summary": "",
+      "source": "財務省",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "国庫"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-18T17:09:10+09:00"
+    },
+    {
+      "id": "mof-927a474aed925ee1",
+      "title": "PHPの脆弱性対応に伴う国税庁ホームページ等の停止と再開のお知らせ",
+      "link": "https://www.mof.go.jp/public_relations/202612181445.html",
+      "published": "2026-12-18T14:45:00+09:00",
+      "summary": "",
+      "source": "財務省",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-18T17:09:10+09:00"
+    },
     {
       "id": "mhlw-117b1cd178cf0686",
       "title": "令和８年 障害者雇用状況の集計結果",
@@ -36,6 +83,40 @@
       "important_reasons": [],
       "decided_by": "rule",
       "collected_at": "2026-12-18T14:10:25+09:00"
+    },
+    {
+      "id": "boj-5e26022c0877bda3",
+      "title": "金融市場調節方針の変更について",
+      "link": "http://www.boj.or.jp/mopo/mpmdeci/mpr_2026/k261218a.pdf",
+      "published": "2026-12-18T12:40:00+09:00",
+      "summary": "",
+      "source": "日本銀行",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-18T17:09:10+09:00"
+    },
+    {
+      "id": "boj-ce88e875d80e20b5",
+      "title": "（参考）金融市場調節方針の変更（2026年12月金融政策決定会合）",
+      "link": "http://www.boj.or.jp/mopo/mpmdeci/mpr_2026/k261218b.pdf",
+      "published": "2026-12-18T11:53:00+09:00",
+      "summary": "",
+      "source": "日本銀行",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "金融政策"
+      ],
+      "important": true,
+      "important_reasons": [
+        "金融政策決定会合"
+      ],
+      "decided_by": "rule",
+      "collected_at": "2026-12-18T17:09:10+09:00"
     },
     {
       "id": "mof-be165cef9ae51ca2",
@@ -123,6 +204,23 @@
       ],
       "decided_by": "rule",
       "collected_at": "2026-12-18T11:12:05+09:00"
+    },
+    {
+      "id": "soumu-361f0562e17f1f0f",
+      "title": "令和7年度公害苦情調査結果の概要",
+      "link": "https://www.soumu.go.jp/menu_news/s-news/01kougai01_20261218.html",
+      "published": "2026-12-18T05:00:00+09:00",
+      "summary": "令和7年度公害苦情調査結果の概要",
+      "source": "総務省",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "調査結果"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-18T17:09:10+09:00"
     },
     {
       "id": "prtimes-9d90256ff44bbfca",
@@ -215,6 +313,85 @@
       "important_reasons": [],
       "decided_by": "rule",
       "collected_at": "2026-12-18T14:10:25+09:00"
+    },
+    {
+      "id": "estat-119b54a0ddd747ef",
+      "title": "野生鳥獣資源利用実態調査",
+      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00500248",
+      "published": "2026-12-18T00:00:00+09:00",
+      "summary": "",
+      "source": "e-Stat 新着統計",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-18T17:09:10+09:00"
+    },
+    {
+      "id": "estat-f0de62728829a14a",
+      "title": "公害苦情調査",
+      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00201001",
+      "published": "2026-12-18T00:00:00+09:00",
+      "summary": "",
+      "source": "e-Stat 新着統計",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-18T17:09:10+09:00"
+    },
+    {
+      "id": "estat-5f14d3e75328e365",
+      "title": "福祉行政報告例",
+      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00450046",
+      "published": "2026-12-18T00:00:00+09:00",
+      "summary": "",
+      "source": "e-Stat 新着統計",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-18T17:09:10+09:00"
+    },
+    {
+      "id": "estat-c13dcfed9ac03083",
+      "title": "就労条件総合調査",
+      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00450099",
+      "published": "2026-12-18T00:00:00+09:00",
+      "summary": "",
+      "source": "e-Stat 新着統計",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-18T17:09:10+09:00"
+    },
+    {
+      "id": "estat-b63bd3b7efc31a16",
+      "title": "統計法施行状況報告",
+      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00200606",
+      "published": "2026-12-18T00:00:00+09:00",
+      "summary": "",
+      "source": "e-Stat 新着統計",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "統計"
+      ],
+      "important": true,
+      "important_reasons": [
+        "施行"
+      ],
+      "decided_by": "rule",
+      "collected_at": "2026-12-18T17:09:10+09:00"
     },
     {
       "id": "mof-e921b2600722dab1",
