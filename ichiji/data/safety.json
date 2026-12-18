@@ -1,7 +1,7 @@
 {
   "category": "safety",
   "label": "安全・リスク・行政処分",
-  "updated_at": "2026-12-18T10:12:54+09:00",
+  "updated_at": "2026-12-18T12:11:22+09:00",
   "items": [
     {
       "id": "caa-005ba736a2349dd7",
@@ -64,6 +64,23 @@
       "important_reasons": [],
       "decided_by": "agent",
       "collected_at": "2026-12-16T04:50:44+09:00"
+    },
+    {
+      "id": "fsc-bd51a5f59fba8790",
+      "title": "「Food Safety」（食品安全委員会電子ジャーナル）Vol.14, No.4を掲載しました",
+      "link": "https://www.jstage.jst.go.jp/browse/foodsafetyfscj/14/4/_contents/-char/en",
+      "published": "2026-12-18T00:00:00+09:00",
+      "summary": "",
+      "source": "食品安全委員会",
+      "source_kind": "政府",
+      "category": "safety",
+      "matched_keywords": [
+        "食品安全"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-18T12:11:22+09:00"
     },
     {
       "id": "caa-ee5996c13bc9a7c5",
