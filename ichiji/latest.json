@@ -1,11 +1,11 @@
 {
-  "fetched_at": "2026-12-18T18:08:32+09:00",
+  "fetched_at": "2026-12-18T19:07:45+09:00",
   "sources": {
     "caa": {
       "name": "消費者庁",
       "ok": true,
       "fetched": 20,
-      "new": 2,
+      "new": 0,
       "skipped": 0
     },
     "tdnet": {
@@ -31,46 +31,11 @@
     }
   },
   "new_counts": {
-    "policy": 1,
+    "policy": 0,
     "product": 0,
-    "corporate": 1,
+    "corporate": 0,
     "stats": 0,
     "safety": 0
   },
-  "new_items": [
-    {
-      "id": "caa-81acbf14f8e18f4f",
-      "title": "堀井長官記者会見要旨(12月17日)",
-      "link": "https://www.caa.go.jp/notice/entry/048591/",
-      "published": "2026-12-18T18:01:49+09:00",
-      "summary": "堀井長官記者会見要旨(12月17日)",
-      "source": "消費者庁",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [
-        "記者会見"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-18T18:08:32+09:00"
-    },
-    {
-      "id": "caa-4d3fec7524dcbff3",
-      "title": "製品安全誓約(日本国)「重要業績評価指標(速報版)11月実施分」を掲載しました。",
-      "link": "https://www.caa.go.jp/notice/entry/048521/",
-      "published": "2026-12-18T17:30:00+09:00",
-      "summary": "製品安全誓約(日本国)「重要業績評価指標(速報版)11月実施分」を掲載しました。",
-      "source": "消費者庁",
-      "source_kind": "政府",
-      "category": "corporate",
-      "matched_keywords": [
-        "業績"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-18T18:08:32+09:00"
-    }
-  ]
+  "new_items": []
 }
