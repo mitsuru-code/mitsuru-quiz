@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-18T15:09:41+09:00",
+  "fetched_at": "2026-12-18T16:08:53+09:00",
   "sources": {
     "caa": {
       "name": "消費者庁",
@@ -31,29 +31,35 @@
     }
   },
   "new_counts": {
-    "policy": 1,
+    "policy": 0,
     "product": 0,
     "corporate": 0,
     "stats": 0,
-    "safety": 0
+    "safety": 1
   },
   "new_items": [
     {
-      "id": "caa-0e8e13f8dbfd85d5",
-      "title": "機能性表示食品制度届出データベース届出情報の更新 (12月18日)",
-      "link": "https://www.caa.go.jp/notice/entry/048570/",
-      "published": "2026-12-18T15:00:00+09:00",
-      "summary": "機能性表示食品制度届出データベース届出情報の更新 (12月18日)",
+      "id": "caa-b9350e39ee69f7a0",
+      "title": "消費生活用製品の重大製品事故:リコール製品で火災等(リチウム電池内蔵充電器、液晶テレビ、スピーカー(充電式))(12月18日)",
+      "link": "https://www.caa.go.jp/notice/entry/048578/",
+      "published": "2026-12-18T15:30:00+09:00",
+      "summary": "消費生活用製品の重大製品事故:リコール製品で火災等(リチウム電池内蔵充電器、液晶テレビ、スピーカー(充電式))(12月18日)",
       "source": "消費者庁",
       "source_kind": "政府",
-      "category": "policy",
+      "category": "safety",
       "matched_keywords": [
-        "制度"
+        "リコール",
+        "重大製品事故",
+        "製品事故",
+        "事故"
       ],
-      "important": false,
-      "important_reasons": [],
+      "important": true,
+      "important_reasons": [
+        "リコール",
+        "重大製品事故"
+      ],
       "decided_by": "rule",
-      "collected_at": "2026-12-18T15:09:41+09:00"
+      "collected_at": "2026-12-18T16:08:53+09:00"
     }
   ]
 }
