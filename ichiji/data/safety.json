@@ -1,7 +1,7 @@
 {
   "category": "safety",
   "label": "安全・リスク・行政処分",
-  "updated_at": "2026-12-18T20:06:57+09:00",
+  "updated_at": "2026-12-19T00:57:49+09:00",
   "items": [
     {
       "id": "caa-97d144493cc2f2b9",
@@ -22,6 +22,25 @@
       ],
       "decided_by": "rule",
       "collected_at": "2026-12-18T20:06:57+09:00"
+    },
+    {
+      "id": "tdnet-dabe3ccead5b793d",
+      "title": "アドバンスクリエイト:証券取引等監視委員会による課徴金納付命令の勧告についてのお知らせ",
+      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261218599640.pdf=",
+      "published": "2026-12-18T18:55:00+09:00",
+      "summary": "証券取引等監視委員会による課徴金納付命令の勧告についてのお知らせ",
+      "source": "TDnet適時開示",
+      "source_kind": "決算・開示",
+      "category": "safety",
+      "matched_keywords": [
+        "課徴金"
+      ],
+      "important": true,
+      "important_reasons": [
+        "課徴金"
+      ],
+      "decided_by": "rule",
+      "collected_at": "2026-12-19T00:57:49+09:00"
     },
     {
       "id": "mhlw-fd58bc4754381516",

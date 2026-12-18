@@ -1,7 +1,7 @@
 {
   "category": "stats",
   "label": "統計・経済指標",
-  "updated_at": "2026-12-18T23:58:28+09:00",
+  "updated_at": "2026-12-19T00:57:49+09:00",
   "items": [
     {
       "id": "prtimes-9a2a11842c5c6c3b",
@@ -111,6 +111,23 @@
       "collected_at": "2026-12-18T17:09:10+09:00"
     },
     {
+      "id": "tdnet-20e51b9be1a569aa",
+      "title": "小田急:2026年11月 月次営業概況（速報）に関するお知らせ",
+      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261217598236.pdf=",
+      "published": "2026-12-18T15:30:00+09:00",
+      "summary": "2026年11月 月次営業概況（速報）に関するお知らせ",
+      "source": "TDnet適時開示",
+      "source_kind": "決算・開示",
+      "category": "stats",
+      "matched_keywords": [
+        "速報"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-19T00:57:49+09:00"
+    },
+    {
       "id": "mof-6f92196b1cbc02fa",
       "title": "国庫歳入歳出状況（令和8年度 令和8年10月分）",
       "link": "https://www.mof.go.jp/insideLink/20261211143623.html",
@@ -190,6 +207,23 @@
       "important_reasons": [],
       "decided_by": "fallback",
       "collected_at": "2026-12-18T17:09:10+09:00"
+    },
+    {
+      "id": "tdnet-068f7fc317ee869c",
+      "title": "Ｅ－ＳＳＧＡ－ＳＩＮ:アジア国債・公債ＥＴＦ（正式名称：ＡＢＦ汎アジア債券インデックス・ファンド）に関する日々の開示事項",
+      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261218599222.pdf=",
+      "published": "2026-12-18T12:20:00+09:00",
+      "summary": "アジア国債・公債ＥＴＦ（正式名称：ＡＢＦ汎アジア債券インデックス・ファンド）に関する日々の開示事項",
+      "source": "TDnet適時開示",
+      "source_kind": "決算・開示",
+      "category": "stats",
+      "matched_keywords": [
+        "国債"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-19T00:57:49+09:00"
     },
     {
       "id": "boj-ce88e875d80e20b5",

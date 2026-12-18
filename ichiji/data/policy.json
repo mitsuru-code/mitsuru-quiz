@@ -1,7 +1,7 @@
 {
   "category": "policy",
   "label": "政策・法令",
-  "updated_at": "2026-12-18T23:58:28+09:00",
+  "updated_at": "2026-12-19T00:57:49+09:00",
   "items": [
     {
       "id": "kantei-e6bb2cdc3a6965ee",
@@ -133,6 +133,28 @@
       "collected_at": "2026-12-18T17:09:10+09:00"
     },
     {
+      "id": "tdnet-40cff2d00d4fba6a",
+      "title": "アイモバイル:令和９年度税制改正大綱におけるふるさと納税制度の見直しについて",
+      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261218599606.pdf=",
+      "published": "2026-12-18T18:30:00+09:00",
+      "summary": "令和９年度税制改正大綱におけるふるさと納税制度の見直しについて",
+      "source": "TDnet適時開示",
+      "source_kind": "決算・開示",
+      "category": "policy",
+      "matched_keywords": [
+        "改正",
+        "税制",
+        "制度"
+      ],
+      "important": true,
+      "important_reasons": [
+        "大綱",
+        "税制改正"
+      ],
+      "decided_by": "rule",
+      "collected_at": "2026-12-19T00:57:49+09:00"
+    },
+    {
       "id": "caa-81acbf14f8e18f4f",
       "title": "堀井長官記者会見要旨(12月17日)",
       "link": "https://www.caa.go.jp/notice/entry/048591/",
@@ -184,6 +206,23 @@
       "collected_at": "2026-12-18T20:06:57+09:00"
     },
     {
+      "id": "tdnet-979c894e1fc7c6b0",
+      "title": "ハイマックス:株主優待制度の一部変更（優待品目の変更）に関するお知らせ",
+      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261216597710.pdf=",
+      "published": "2026-12-18T17:30:00+09:00",
+      "summary": "株主優待制度の一部変更（優待品目の変更）に関するお知らせ",
+      "source": "TDnet適時開示",
+      "source_kind": "決算・開示",
+      "category": "policy",
+      "matched_keywords": [
+        "制度"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-19T00:57:49+09:00"
+    },
+    {
       "id": "maff-192b93acdd1efee4",
       "title": "令和8年産米の相対取引価格・数量について（令和8年11月）",
       "link": "https://www.maff.go.jp/j/press/nousan/kikaku/261218.html",
@@ -227,6 +266,40 @@
       "important_reasons": [],
       "decided_by": "fallback",
       "collected_at": "2026-12-18T17:09:10+09:00"
+    },
+    {
+      "id": "tdnet-7ddd83591a79240b",
+      "title": "ｒｏｂｏｔ ｈｏｍｅ:株主優待制度の新設に関するお知らせ",
+      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261217598625.pdf=",
+      "published": "2026-12-18T17:00:00+09:00",
+      "summary": "株主優待制度の新設に関するお知らせ",
+      "source": "TDnet適時開示",
+      "source_kind": "決算・開示",
+      "category": "policy",
+      "matched_keywords": [
+        "制度"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-19T00:57:49+09:00"
+    },
+    {
+      "id": "tdnet-514cf253aecb6897",
+      "title": "Ｇ－ＩＮＴＬＯＯＰ:新株予約権（有償ストック・オプション及び税制適格ストック・オプション） の発行に関するお知らせ",
+      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261218599420.pdf=",
+      "published": "2026-12-18T17:00:00+09:00",
+      "summary": "新株予約権（有償ストック・オプション及び税制適格ストック・オプション） の発行に関するお知らせ",
+      "source": "TDnet適時開示",
+      "source_kind": "決算・開示",
+      "category": "policy",
+      "matched_keywords": [
+        "税制"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-19T00:57:49+09:00"
     },
     {
       "id": "boj-20ce38e970e73a0f",
@@ -286,6 +359,108 @@
       "collected_at": "2026-12-18T17:09:10+09:00"
     },
     {
+      "id": "tdnet-a904af7d48e12ba8",
+      "title": "オールアバウト:株主優待制度の変更に関するお知らせ",
+      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261217598828.pdf=",
+      "published": "2026-12-18T16:30:00+09:00",
+      "summary": "株主優待制度の変更に関するお知らせ",
+      "source": "TDnet適時開示",
+      "source_kind": "決算・開示",
+      "category": "policy",
+      "matched_keywords": [
+        "制度"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-19T00:57:49+09:00"
+    },
+    {
+      "id": "tdnet-cf26b162b9ea13b1",
+      "title": "浜松ホトニク:従業員持株会向け譲渡制限付株式インセンティブ制度の導入に関するお知らせ",
+      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261215597268.pdf=",
+      "published": "2026-12-18T16:00:00+09:00",
+      "summary": "従業員持株会向け譲渡制限付株式インセンティブ制度の導入に関するお知らせ",
+      "source": "TDnet適時開示",
+      "source_kind": "決算・開示",
+      "category": "policy",
+      "matched_keywords": [
+        "制度"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-19T00:57:49+09:00"
+    },
+    {
+      "id": "tdnet-76b94bbabd897a0b",
+      "title": "ひろぎんＨＤ:株主優待制度における「ひろしま美術館招待券」進呈の一時休止について",
+      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261218599136.pdf=",
+      "published": "2026-12-18T16:00:00+09:00",
+      "summary": "株主優待制度における「ひろしま美術館招待券」進呈の一時休止について",
+      "source": "TDnet適時開示",
+      "source_kind": "決算・開示",
+      "category": "policy",
+      "matched_keywords": [
+        "制度"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-19T00:57:49+09:00"
+    },
+    {
+      "id": "tdnet-2e9a8f69a02cc963",
+      "title": "Ｇ－Ｓｙｎｓ:営業外収益（補助金収入）の計上に関するお知らせ",
+      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261218599473.pdf=",
+      "published": "2026-12-18T15:30:00+09:00",
+      "summary": "営業外収益（補助金収入）の計上に関するお知らせ",
+      "source": "TDnet適時開示",
+      "source_kind": "決算・開示",
+      "category": "policy",
+      "matched_keywords": [
+        "補助金"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-19T00:57:49+09:00"
+    },
+    {
+      "id": "tdnet-dc5fdcca7a4dbe05",
+      "title": "野村不ＨＤ:株主優待制度の新設に関するお知らせ",
+      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261218599344.pdf=",
+      "published": "2026-12-18T15:30:00+09:00",
+      "summary": "株主優待制度の新設に関するお知らせ",
+      "source": "TDnet適時開示",
+      "source_kind": "決算・開示",
+      "category": "policy",
+      "matched_keywords": [
+        "制度"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-19T00:57:49+09:00"
+    },
+    {
+      "id": "tdnet-f39c78919faacfcf",
+      "title": "ロイヤルホテル:リーガロイヤルホテル大坂 ヴィニェット コレクションの移転に関わる「基本方針確認書」締結に関するお知らせ",
+      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261217598234.pdf=",
+      "published": "2026-12-18T15:30:00+09:00",
+      "summary": "リーガロイヤルホテル大坂 ヴィニェット コレクションの移転に関わる「基本方針確認書」締結に関するお知らせ",
+      "source": "TDnet適時開示",
+      "source_kind": "決算・開示",
+      "category": "policy",
+      "matched_keywords": [
+        "基本方針"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-19T00:57:49+09:00"
+    },
+    {
       "id": "mof-188f09682a220244",
       "title": "令和9年度における関税率及び関税制度の改正等についての答申",
       "link": "https://www.mof.go.jp/about_mof/councils/customs_foreign_exchange/sub-of_customs/report/20261218_toushin.html",
@@ -338,6 +513,23 @@
       "important_reasons": [],
       "decided_by": "rule",
       "collected_at": "2026-12-18T17:09:10+09:00"
+    },
+    {
+      "id": "tdnet-673b4866eb6807e0",
+      "title": "Ｇ－ＣＲＡＶＩＡ:（開示事項の経過）2026年12月31日基準日の株主優待制度の見送りに関するお知らせ",
+      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261217598863.pdf=",
+      "published": "2026-12-18T15:00:00+09:00",
+      "summary": "（開示事項の経過）2026年12月31日基準日の株主優待制度の見送りに関するお知らせ",
+      "source": "TDnet適時開示",
+      "source_kind": "決算・開示",
+      "category": "policy",
+      "matched_keywords": [
+        "制度"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-19T00:57:49+09:00"
     },
     {
       "id": "mhlw-856062a86e20c7ea",
@@ -8174,193 +8366,6 @@
       "category": "policy",
       "matched_keywords": [
         "閣議"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-06T11:26:02+09:00"
-    },
-    {
-      "id": "mof-e722b717f5d60498",
-      "title": "片山財務大臣兼内閣府特命担当大臣閣議後記者会見の概要(令和8年12月4日(金曜日))",
-      "link": "https://www.mof.go.jp/public_relations/conference/my20261204.html",
-      "published": "2026-12-04T18:00:00+09:00",
-      "summary": "",
-      "source": "財務省",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [
-        "閣議",
-        "記者会見"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-06T11:26:02+09:00"
-    },
-    {
-      "id": "kantei-ce6642aaccb511ab",
-      "title": "高市総理は第６回行政改革推進会議を開催しました",
-      "link": "https://www.kantei.go.jp/jp/105/actions/202612/04gyoukaku.html",
-      "published": "2026-12-04T17:35:00+09:00",
-      "summary": "",
-      "source": "首相官邸",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "agent",
-      "collected_at": "2026-12-06T11:26:02+09:00"
-    },
-    {
-      "id": "fsa-8e372cb43391bbe0",
-      "title": "企業会計審議会第３回サステナビリティ情報保証部会議事録について掲載しました。",
-      "link": "https://www.fsa.go.jp/singi/singi_kigyou/gijiroku/hoshou/20261029.html",
-      "published": "2026-12-04T17:00:00+09:00",
-      "summary": "",
-      "source": "金融庁",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [
-        "審議会"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-06T11:26:02+09:00"
-    },
-    {
-      "id": "fsa-6e164d42a3dbb690",
-      "title": "企業会計審議会総会の開催について掲載しました。",
-      "link": "https://www.fsa.go.jp/news/r8/singi/20261211.html",
-      "published": "2026-12-04T17:00:00+09:00",
-      "summary": "",
-      "source": "金融庁",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [
-        "審議会"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-06T11:26:02+09:00"
-    },
-    {
-      "id": "fsa-786bcb96dc31a06e",
-      "title": "後見制度支援預貯金・後見制度支援信託の導入状況調査の結果について公表しました。",
-      "link": "https://www.fsa.go.jp/news/r8/ginkou/20261204/20261204.html",
-      "published": "2026-12-04T17:00:00+09:00",
-      "summary": "",
-      "source": "金融庁",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [
-        "制度"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-06T11:26:02+09:00"
-    },
-    {
-      "id": "fsa-c134fa68045f3517",
-      "title": "金融審議会「保険制度ワーキング・グループ」（第２回）議事録について公表しました。",
-      "link": "https://www.fsa.go.jp/singi/singi_kinyu/hokenseido_wg/gijiroku/20261030.html",
-      "published": "2026-12-04T17:00:00+09:00",
-      "summary": "",
-      "source": "金融庁",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [
-        "制度",
-        "審議会"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-06T11:26:02+09:00"
-    },
-    {
-      "id": "tdnet-767b305734acb45b",
-      "title": "ＵＮＩＶＡ・Ｏａｋ:新株予約権（税制適格ストックオプション）の発行内容確定に関するお知らせ",
-      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261204592008.pdf=",
-      "published": "2026-12-04T17:00:00+09:00",
-      "summary": "新株予約権（税制適格ストックオプション）の発行内容確定に関するお知らせ",
-      "source": "TDnet適時開示",
-      "source_kind": "決算・開示",
-      "category": "policy",
-      "matched_keywords": [
-        "税制"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-06T11:26:02+09:00"
-    },
-    {
-      "id": "tdnet-68582c8fbfb54485",
-      "title": "京王:株式報酬制度における株式取得に係る事項の決定に関するお知らせ",
-      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261203591550.pdf=",
-      "published": "2026-12-04T17:00:00+09:00",
-      "summary": "株式報酬制度における株式取得に係る事項の決定に関するお知らせ",
-      "source": "TDnet適時開示",
-      "source_kind": "決算・開示",
-      "category": "policy",
-      "matched_keywords": [
-        "制度"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-06T11:26:02+09:00"
-    },
-    {
-      "id": "caa-ca2f8e81ba01de32",
-      "title": "堀井長官記者会見要旨(12月3日)",
-      "link": "https://www.caa.go.jp/notice/entry/048407/",
-      "published": "2026-12-04T16:21:11+09:00",
-      "summary": "堀井長官記者会見要旨(12月3日)",
-      "source": "消費者庁",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [
-        "記者会見"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-06T11:26:02+09:00"
-    },
-    {
-      "id": "mhlw-06471057ed37e93d",
-      "title": "中央最低賃金審議会 (検討小委員会)",
-      "link": "https://www.mhlw.go.jp/stf/shingi/shingi-tingin_127941_00015.html",
-      "published": "2026-12-04T16:00:00+09:00",
-      "summary": "",
-      "source": "厚生労働省",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [
-        "審議会"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-06T11:26:02+09:00"
-    },
-    {
-      "id": "mof-a6771e5052b3174a",
-      "title": "令和8年度第2・四半期予算使用の状況の概要",
-      "link": "https://www.mof.go.jp/policy/budget/report/budget_use/fy2026/08_2gai.html",
-      "published": "2026-12-04T16:00:00+09:00",
-      "summary": "",
-      "source": "財務省",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [
-        "予算"
       ],
       "important": false,
       "important_reasons": [],
