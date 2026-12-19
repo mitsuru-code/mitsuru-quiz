@@ -1,87 +1,10 @@
 {
-  "fetched_at": "2026-12-20T06:44:25+09:00",
+  "fetched_at": "2026-12-20T07:43:49+09:00",
   "sources": {
-    "kantei": {
-      "name": "首相官邸",
-      "ok": true,
-      "fetched": 25,
-      "new": 0,
-      "skipped": 0
-    },
-    "egov_pcm": {
-      "name": "e-Gov パブリックコメント",
-      "ok": true,
-      "fetched": 19,
-      "new": 0,
-      "skipped": 0
-    },
-    "digital": {
-      "name": "デジタル庁",
-      "ok": true,
-      "fetched": 25,
-      "new": 0,
-      "skipped": 4
-    },
-    "meti": {
-      "name": "経済産業省",
-      "ok": true,
-      "fetched": 20,
-      "new": 0,
-      "skipped": 0
-    },
-    "mlit": {
-      "name": "国土交通省",
-      "ok": true,
-      "fetched": 15,
-      "new": 0,
-      "skipped": 0
-    },
-    "soumu": {
-      "name": "総務省",
-      "ok": true,
-      "fetched": 20,
-      "new": 0,
-      "skipped": 3
-    },
-    "mhlw": {
-      "name": "厚生労働省",
-      "ok": true,
-      "fetched": 40,
-      "new": 0,
-      "skipped": 4
-    },
-    "maff": {
-      "name": "農林水産省",
-      "ok": true,
-      "fetched": 40,
-      "new": 0,
-      "skipped": 0
-    },
     "caa": {
       "name": "消費者庁",
       "ok": true,
       "fetched": 20,
-      "new": 0,
-      "skipped": 0
-    },
-    "fsa": {
-      "name": "金融庁",
-      "ok": true,
-      "fetched": 15,
-      "new": 0,
-      "skipped": 0
-    },
-    "mof": {
-      "name": "財務省",
-      "ok": true,
-      "fetched": 40,
-      "new": 0,
-      "skipped": 13
-    },
-    "boj": {
-      "name": "日本銀行",
-      "ok": true,
-      "fetched": 40,
       "new": 0,
       "skipped": 0
     },
@@ -92,31 +15,10 @@
       "new": 0,
       "skipped": 0
     },
-    "prtimes": {
-      "name": "PR TIMES",
-      "ok": true,
-      "fetched": 60,
-      "new": 1,
-      "skipped": 27
-    },
-    "stat": {
-      "name": "総務省統計局",
-      "ok": true,
-      "fetched": 13,
-      "new": 0,
-      "skipped": 0
-    },
     "fsc": {
       "name": "食品安全委員会",
       "ok": true,
       "fetched": 19,
-      "new": 0,
-      "skipped": 0
-    },
-    "estat": {
-      "name": "e-Stat 新着統計",
-      "ok": true,
-      "fetched": 20,
       "new": 0,
       "skipped": 0
     },
@@ -131,28 +33,9 @@
   "new_counts": {
     "policy": 0,
     "product": 0,
-    "corporate": 1,
+    "corporate": 0,
     "stats": 0,
     "safety": 0
   },
-  "new_items": [
-    {
-      "id": "prtimes-c78800804e638a7d",
-      "title": "TOKIUM、オフィスビル広告「GRAND」をきっかけに大手企業と商談｜上場までに累計45週出稿",
-      "link": "https://prtimes.jp/main/html/rd/p/000000203.000047349.html",
-      "published": "2026-12-20T03:40:02+09:00",
-      "summary": "[GRAND] GRAND株式会社（本社：東京都新宿区、代表取締役社長：坂上 仁／三菱地所グループ）は、2026年12月17日、株式会社TOKIUMがオフィスビル広告「GRAND」をきっかけに大手企業との商談に至った事例を発表しました。 ...",
-      "source": "PR TIMES",
-      "source_kind": "企業発表",
-      "category": "corporate",
-      "matched_keywords": [
-        "代表取締役",
-        "上場"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-20T06:44:25+09:00"
-    }
-  ]
+  "new_items": []
 }
