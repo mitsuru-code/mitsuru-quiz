@@ -103,6 +103,8 @@ HTML 型（`"type": "html"`）は、一覧ページの中で「日付（令和8�
 | `.agents/skills/ichiji-collect/SKILL.md` | スキル: RSS収集＋見直し＋コミット | 手順の変更時 |
 | `.agents/skills/ichiji-browser/SKILL.md` | スキル: ブラウザ収集＋取り込み（続けて ichiji-collect の後半） | 手順の変更時 |
 | `.agents/skills/ichiji-escalate/SKILL.md` | スキル: Claude との相互連携（連携チェック・相談・指示の処理。§11） | 手順の変更時 |
+| `.agents/skills/ichiji-regulation/SKILL.md` | スキル: 規制ウォッチの記事から論点と影響キーを出典付きで抜き出す（§6「規制ウォッチ」） | 手順の変更時 |
+| `ichiji/regulation/<id>.json` | 規制改正の論点と影響キー（公開情報だけ。自社データは書かない） | スキルが書く |
 | `.github/workflows/ichiji-collect.yml` | GitHub Actions の毎時実行 | §9 で止める場合のみ |
 
 ---
@@ -154,7 +156,7 @@ HTML 型（`"type": "html"`）は、一覧ページの中で「日付（令和8�
 1. 前提を確認する: `python3 --version`（3.10以上）、`git status`（ルートが `mitsuru-quiz`）、`git remote -v`（GitHubにpushできる認証があること。`git push --dry-run` で確認）
 2. `.agents/rules/ichiji.md` と `.agents/skills/` の2つのスキルが読み込まれていることを確認する（Customizations の一覧に出る）
 3. 作業フォルダを用意する: `mkdir -p ichiji/inbox`（`.gitignore` 済み）
-4. 試験を実行する: `python -m unittest discover -s ichiji -p "test_*.py"` → 全件合格（2026-12-19 時点で32件）
+4. 試験を実行する: `python -m unittest discover -s ichiji -p "test_*.py"` → 全件合格（2026-12-19 時点で33件）
 5. 書き込みなしで実際に取得してみる: `python ichiji/collect.py --force --dry-run` → 失敗した情報源があれば名前を控える
 6. §5-B をユーザーに案内し、完了を待つ
 7. §7 の受け入れ試験を実行する
@@ -180,7 +182,7 @@ www.jftc.go.jp
 Antigravity CLI（`agy`）を入れてあれば、Windows のタスクスケジューラから毎朝 `ichiji/agy-daily.ps1` を呼びます。中身は `git pull --rebase` → (3') と同じ内容に「無人なので途中で止まらず最後まで実行する」注意を足したプロンプトを `agy -p` で実行（モデル `claude-sonnet-5-5-medium` 固定・`--mode auto`・最長60分）→ 記録を `ichiji/inbox/logs/agy-日時.log`（報告と実行後の git の状態）と `agy-cli-日時.log`（agy 自身の詳細）に残す、です。文字化けを防ぐためコンソールと Python を UTF-8 にして動かします。環境変数 `ICHIJI_DRIVE_DIR` が空のときは、既定の場所 `G:\マイドライブ\一次情報コレクター（ichiji）\連携` が実在すればそれを使い、記録に「ドライブ: <パス>」（無ければ「ドライブ: なし」）と書きます。別の場所に置いている場合はユーザー環境変数 `ICHIJI_DRIVE_DIR` に登録します。エージェントのサンドボックスからは G:\ に書けないため、連携フォルダの確認（`escalate.py --check`）、試験、ドライブへの写し（`collect.py --export`）はスクリプト自身が agy の前後に行い、記録に残します。試験はドライブの設定を外して動くので、本物のドライブに書き込みません。前回が途中で止まって収集結果のファイルが未コミットで残っていたら `git stash` に退避してから最新にし、それ以外の未コミットの変更があれば実行せずに記録に書いて止まります。Claude 系モデルは Antigravity の利用枠のうち Gemini とは別枠なので、アプリで使う Gemini の枠を減らしません。
 
 1. インストールと確認（初回のみ）: PowerShell で `irm https://antigravity.google/cli/install.ps1 | iex` → 開き直して `agy login` → `agy --version`。`agy` が見つからないときは `%LOCALAPPDATA%\agy\bin` を PATH に足す。リポジトリのフォルダで `git config user.name` と `git config user.email` が表示されることも確かめる（空ならコミットできないので、`git config user.name "名前"`・`git config user.email "メール"` で設定する。アプリは自分で名前を付けてコミットするが、CLI はこの設定を使う。未設定のときスクリプトは実行せずに記録に書いて止まる）
-2. 試運転: リポジトリのルートで `agy -p "ichiji/ANTIGRAVITY.md の §7 の表の #1 だけを実行し、結果を1行で報告して" --model claude-sonnet-5-5-medium --mode auto --print-timeout 10m` →「32件合格」が返る（終了コードが 1 でも、PowerShell の `InitializeDefaultDrives` 警告だけなら問題なし）
+2. 試運転: リポジトリのルートで `agy -p "ichiji/ANTIGRAVITY.md の §7 の表の #1 だけを実行し、結果を1行で報告して" --model claude-sonnet-5-5-medium --mode auto --print-timeout 10m` →「33件合格」が返る（終了コードが 1 でも、PowerShell の `InitializeDefaultDrives` 警告だけなら問題なし）
 3. タスクスケジューラに登録（PowerShell。パスは自分のリポジトリの場所に合わせる）:
    ```powershell
    $a = New-ScheduledTaskAction -Execute 'powershell.exe' -Argument '-NoProfile -ExecutionPolicy Bypass -File "C:\AG作業\mitsuru-quiz\ichiji\agy-daily.ps1"'
@@ -253,6 +255,13 @@ git add ichiji/ && git commit -m "ichiji: 一次情報を更新（Antigravity）
 - 追加後は `python ichiji/collect.py --force --dry-run` と試験で確認してからコミットする
 - ⚠️ このリポジトリは**公開**です。`config.json` に書いた注目企業の一覧は誰でも見られます。取引先・競合の名前を伏せたい場合は、リポジトリを非公開にしてから追加してください（非公開にすると GitHub Actions に無料枠の上限がかかります。§8）
 
+### 規制ウォッチ（規制改正の影響チェックの入口。2026-12-19 追加）
+
+- `config.json` の `regulation_watch` にある官庁（厚労省・農水省・消費者庁・食品安全委員会・e-Gov パブコメ）の記事で、食品の表示・アレルゲン・添加物・残留農薬などの語を含むものは、分類を問わず⭐にし、理由に「規制:<語>」を付ける。制度の変更ではない日々の更新や個別企業への処分は `exclude` の語で外す。保存済みの記事にも、次の実行で印が付く
+- `ichiji/digest.md` の先頭に「規制ウォッチ」の欄（直近14日）が出る。見直し（`--apply-review`）で other にされても、規制ウォッチの記事は外さない
+- `python ichiji/collect.py --regulation` で直近14日の一覧を `ichiji/inbox/regulation.json` に書き出し、スキル `ichiji-regulation` が原文から論点と影響キーを出典付きで抜き出して `ichiji/regulation/` に置く
+- 自社の規格書・原材料DBとの照合（③）は、PC の中だけで行う別の手順で、結果はリポジトリにもクラウドにも置かない。最初はコンビニ事業（原材料DB）だけを対象にする
+
 ### 分類の精度を上げる
 
 - 同じ誤りが2回出たら `config.json` のキーワードに反映する（`keywords` は分類用、`important_keywords` は⭐判定用、`exclude_keywords` は除外）
@@ -266,11 +275,11 @@ git add ichiji/ && git commit -m "ichiji: 一次情報を更新（Antigravity）
 
 | # | 確認内容 | 合格条件 |
 |---|---|---|
-| 1 | `python -m unittest discover -s ichiji -p "test_*.py"` | 全件合格（2026-12-19 時点で32件） |
+| 1 | `python -m unittest discover -s ichiji -p "test_*.py"` | 全件合格（2026-12-19 時点で33件） |
 | 2 | `python ichiji/collect.py --force --dry-run` | 情報源の成功が18件中16件以上。失敗した情報源の名前を報告 |
 | 2b | `python ichiji/collect.py --validate` | 「問題なし（RSS 14 / HTML 4 / ブラウザ 0 / …）」 |
 | 2c | HTML 型の取得 | #2 の結果で 経済産業省・e-Stat 新着統計・食品安全委員会・公正取引委員会 がそれぞれ min_items 件以上。0件の情報源は名前を報告（ブラウザ補完の対象になる） |
-| 3 | ルールとスキルの読み込み | Customizations にルール `ichiji` とスキル3つ（ichiji-collect / ichiji-browser / ichiji-escalate）が表示される |
+| 3 | ルールとスキルの読み込み | Customizations にルール `ichiji` とスキル4つ（ichiji-collect / ichiji-browser / ichiji-escalate / ichiji-regulation）が表示される |
 | 4 | ブラウザ収集（スキル ichiji-browser を1回、手動で実行） | 3つのサイトから各1件以上を `browser.json` に書けた。無作為の3件で見出し・日付がページと一致 |
 | 5 | 取り込み | `--import` で警告なし。新着が `ichiji/digest.md` に出る |
 | 6 | 見直し | `review.json` の件数が `review-src.json` と一致し、`--apply-review` が完了 |
