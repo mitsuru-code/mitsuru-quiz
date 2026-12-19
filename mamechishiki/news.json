@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-18T20:37:39+00:00",
-  "now_ms": 1797626259562,
+  "fetched_at": "2026-12-19T00:33:07+00:00",
+  "now_ms": 1797640387291,
   "counts": {
     "Yahoo!ニュース": 8,
     "時事ドットコム": 10,
@@ -10,64 +10,76 @@
   },
   "candidates": [
     {
+      "doc_id": "yahoo-e1bd2da2ec2565d1",
+      "title": "介護報酬 実質5%台に引き上げへ",
+      "source": "Yahoo!ニュース",
+      "link": "https://news.yahoo.co.jp/pickup/6606764"
+    },
+    {
       "doc_id": "yahoo-445d2b43beff9207",
       "title": "北海道三陸沖 後発巨大地震に注意",
       "source": "Yahoo!ニュース",
       "link": "https://news.yahoo.co.jp/pickup/6606752"
     },
     {
-      "doc_id": "yahoo-3ad5cf2d1c87ec60",
-      "title": "1週間程度 地震への備え再確認を",
+      "doc_id": "yahoo-a3e58c715fd0be3a",
+      "title": "北海道で5強 建物の壁崩れる被害",
       "source": "Yahoo!ニュース",
-      "link": "https://news.yahoo.co.jp/pickup/6606753"
+      "link": "https://news.yahoo.co.jp/pickup/6606759"
     },
     {
-      "doc_id": "yahoo-d9923380f2c02ece",
-      "title": "北海道別海町で5強 津波心配なし",
+      "doc_id": "yahoo-856de752249065f8",
+      "title": "関東20-21日雪予想 23区降雪5cmか",
       "source": "Yahoo!ニュース",
-      "link": "https://news.yahoo.co.jp/pickup/6606743"
+      "link": "https://news.yahoo.co.jp/pickup/6606767"
     },
     {
-      "doc_id": "yahoo-aacdab27f6fd5d11",
-      "title": "中国がけん制 新安保3文書巡り",
+      "doc_id": "yahoo-71e934d0f9df44a1",
+      "title": "うめく声 常軌逸した「訓練」動画",
       "source": "Yahoo!ニュース",
-      "link": "https://news.yahoo.co.jp/pickup/6606739"
+      "link": "https://news.yahoo.co.jp/pickup/6606761"
     },
     {
-      "doc_id": "yahoo-65786fc7e01755a5",
-      "title": "住宅ローン軽減策を強化へ 国交相",
+      "doc_id": "yahoo-413106a08626f894",
+      "title": "冷蔵庫部品基準値超 最大2230万台",
       "source": "Yahoo!ニュース",
-      "link": "https://news.yahoo.co.jp/pickup/6606740"
+      "link": "https://news.yahoo.co.jp/pickup/6606756"
     },
     {
-      "doc_id": "yahoo-e1f15c5039c84a26",
-      "title": "カバヤ食品 全商品の出荷停止",
+      "doc_id": "yahoo-bc64129005c031fd",
+      "title": "ファミマ 印刷情報36万件漏えいか",
       "source": "Yahoo!ニュース",
-      "link": "https://news.yahoo.co.jp/pickup/6606749"
+      "link": "https://news.yahoo.co.jp/pickup/6606758"
     },
     {
-      "doc_id": "yahoo-859313bd986298d4",
-      "title": "ドブネズミを根絶 小笠原・平島",
+      "doc_id": "yahoo-45039f57e2db8fb4",
+      "title": "藤原竜也がネタバレ 周囲が慌てる",
       "source": "Yahoo!ニュース",
-      "link": "https://news.yahoo.co.jp/pickup/6606741"
+      "link": "https://news.yahoo.co.jp/pickup/6606769"
     },
     {
-      "doc_id": "yahoo-465c731309c700cd",
-      "title": "我が家・杉山契約解除 相方が言及",
-      "source": "Yahoo!ニュース",
-      "link": "https://news.yahoo.co.jp/pickup/6606747"
-    },
-    {
-      "doc_id": "jiji-1390025beb39c2ad",
-      "title": "政府、官邸連絡室を設置 北海道で震度５強",
+      "doc_id": "jiji-032edeea84158967",
+      "title": "国連総長、年内選出断念 異例の代行設置へ―安保理",
       "source": "時事ドットコム",
-      "link": "https://www.jiji.com/jc/article?k=2026121801315&g=soc"
+      "link": "https://www.jiji.com/jc/article?k=2026121900192&g=int"
     },
     {
-      "doc_id": "jiji-b685da4d0202358a",
-      "title": "【速報】米、安保３文書改定「支持」",
+      "doc_id": "jiji-097baa8f1861e30b",
+      "title": "ＮＹ株３日続伸、６００ドル高",
       "source": "時事ドットコム",
-      "link": "https://www.jiji.com/jc/article?k=2026121801308&g=pol"
+      "link": "https://www.jiji.com/jc/article?k=2026121900209&g=int"
+    },
+    {
+      "doc_id": "jiji-a20153bb8b9f30f5",
+      "title": "防衛力強化、増税議論先送り 税収上振れ頼みに危うさ―安保３文書改定",
+      "source": "時事ドットコム",
+      "link": "https://www.jiji.com/jc/article?k=2026121801010&g=pol"
+    },
+    {
+      "doc_id": "jiji-e0708745c685e435",
+      "title": "「私的訓練」で逮捕のＯＢら、暴行を撮影・中継か スマホ押収し動画復元―陸尉死亡",
+      "source": "時事ドットコム",
+      "link": "https://www.jiji.com/jc/article?k=2026121900177&g=soc"
     },
     {
       "doc_id": "jiji-0c39d01db3ea7133",
@@ -82,16 +94,10 @@
       "link": "https://www.jiji.com/jc/article?k=2026121800788&g=int"
     },
     {
-      "doc_id": "jiji-57397fd6b08b1fbb",
-      "title": "「後発地震注意情報」発表 北海道東方沖の震度５強地震で―７道県で１週間、備え呼び掛け・気象庁",
+      "doc_id": "jiji-5f9bca021235c03e",
+      "title": "イスラエル、ハマス武装解除に４カ月の期限設定 不履行ならガザ市制圧も―報道",
       "source": "時事ドットコム",
-      "link": "https://www.jiji.com/jc/article?k=2026121900025&g=soc"
-    },
-    {
-      "doc_id": "jiji-2f369c177aac668e",
-      "title": "米、中国発表は「不正確」 トランプ氏の台湾発言",
-      "source": "時事ドットコム",
-      "link": "https://www.jiji.com/jc/article?k=2026121800772&g=int"
+      "link": "https://www.jiji.com/jc/article?k=2026121900267&g=int"
     },
     {
       "doc_id": "jiji-39cbcc5af93519f3",
@@ -100,34 +106,28 @@
       "link": "https://www.jiji.com/jc/article?k=2026121800305&g=int"
     },
     {
-      "doc_id": "jiji-5aa011660665f8b4",
-      "title": "トランプ氏、防衛費異論なしか 新安保３文書、米は支持―ＧＤＰ比３％巡り認識ずれも",
+      "doc_id": "jiji-899222ac68fcd60a",
+      "title": "中国、安保３文書改定に抗議 「再軍事化阻止」",
       "source": "時事ドットコム",
-      "link": "https://www.jiji.com/jc/article?k=2026121801005&g=pol"
+      "link": "https://www.jiji.com/jc/article?k=2026121900215&g=int"
     },
     {
-      "doc_id": "jiji-77d0d01d86497ed6",
-      "title": "「全裸」４９歳男に懲役２８年 殺人など１０の罪―さいたま地裁",
+      "doc_id": "jiji-57397fd6b08b1fbb",
+      "title": "「後発地震注意情報」発表 北海道東方沖の震度５強地震で―７道県で１週間、備え呼び掛け・気象庁",
       "source": "時事ドットコム",
-      "link": "https://www.jiji.com/jc/article?k=2026121801081&g=soc"
-    },
-    {
-      "doc_id": "jiji-e48e8bd3e5672c30",
-      "title": "中国、日本の核保有を警戒 台湾統一へ障害にも",
-      "source": "時事ドットコム",
-      "link": "https://www.jiji.com/jc/article?k=2026121801106&g=int"
+      "link": "https://www.jiji.com/jc/article?k=2026121900025&g=soc"
     },
     {
       "doc_id": "nhk-a2a5aa90748e9486",
-      "title": "気象庁と防災庁が会見 後発地震注意情報",
+      "title": "後発地震注意情報発表 気象庁と防災庁“日頃の備え確認を”",
       "source": "NHK",
       "link": "https://news.web.nhk/newsweb/na/nd-20261219de94102"
     },
     {
-      "doc_id": "nhk-91c1f4cbbdd147c5",
-      "title": "対象182自治体は 北海道・東北・関東7道県 後発地震注意情報",
+      "doc_id": "nhk-5c66df694768771f",
+      "title": "あす～あさってにかけて関東甲信山沿い大雪 東京23区も積雪か",
       "source": "NHK",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261218de94083"
+      "link": "https://news.web.nhk/newsweb/na/nd-20261219de94146"
     },
     {
       "doc_id": "nhk-686ab524a309d7aa",
@@ -136,28 +136,34 @@
       "link": "https://news.web.nhk/newsweb/na/nd-20261218de94027"
     },
     {
-      "doc_id": "nhk-3c386a50593851e2",
-      "title": "【地震情報】北海道で震度5強 若干の海面変動も被害の心配なし",
+      "doc_id": "nhk-91c1f4cbbdd147c5",
+      "title": "対象182自治体は 北海道・東北・関東7道県 後発地震注意情報",
       "source": "NHK",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261218de93994"
+      "link": "https://news.web.nhk/newsweb/na/nd-20261218de94083"
     },
     {
-      "doc_id": "nhk-79c7b9abe4fafd8c",
-      "title": "【地震】北海道 泊原発 青森 東通原発 異常確認されず",
+      "doc_id": "nhk-3a0db89a6247f2f2",
+      "title": "陸自隊員死亡 スタンガン押しつける動画 警察が押収",
       "source": "NHK",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261218de94031"
+      "link": "https://news.web.nhk/newsweb/na/nd-20261219de94142"
     },
     {
-      "doc_id": "nhk-a4d66dd472686159",
-      "title": "【各地の状況】震度5弱の揺れを観測した北海道根室市は",
+      "doc_id": "nhk-86ea8bb8b4f42167",
+      "title": "トランプ大統領“来年キム総書記との会談予定されるだろう”",
       "source": "NHK",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261218de94026"
+      "link": "https://news.web.nhk/newsweb/na/nd-20261219de94165"
     },
     {
-      "doc_id": "nhk-3c4a72eddf7364fb",
-      "title": "日銀 ことし3回目の利上げ 今後の利上げは難しい判断",
+      "doc_id": "nhk-ba19083705ce83ac",
+      "title": "中国「病気でひん死の豚を出荷」と報道 政府が徹底調査を指示",
       "source": "NHK",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261218de94093"
+      "link": "https://news.web.nhk/newsweb/na/nd-20261218de94021"
+    },
+    {
+      "doc_id": "itmedia-b659c1ad4c0a6d11",
+      "title": "Google、「Gemini Helium」発表 高速・低コストで複雑なタスクを処理、無料ユーザーにも提供",
+      "source": "ITmedia",
+      "link": "https://www.itmedia.co.jp/news/article/2612/19/2000004199/"
     },
     {
       "doc_id": "itmedia-a65837c18b3f3b96",
@@ -226,10 +232,16 @@
       "link": "https://www.itmedia.co.jp/news/article/2612/18/2000004172/"
     },
     {
-      "doc_id": "itmedia-29b6d09f56b97bda",
-      "title": "Gmail、「他社メアドを送信元に」機能廃止を撤回 ユーザーの声を受け存続へ",
-      "source": "ITmedia",
-      "link": "https://www.itmedia.co.jp/news/article/2612/18/2000004171/"
+      "doc_id": "nazology-7608f4ea4a460654",
+      "title": "月の内部はかつて一度「ひっくり返って」いた",
+      "source": "ナゾロジー",
+      "link": "https://nazology.kusuguru.co.jp/archives/218273"
+    },
+    {
+      "doc_id": "nazology-900a2eb172b11a3c",
+      "title": "ハトのバク宙は「壊れた遺伝子」が引き起こしている可能性",
+      "source": "ナゾロジー",
+      "link": "https://nazology.kusuguru.co.jp/archives/218263"
     },
     {
       "doc_id": "nazology-672716af21b1fdf8",
@@ -278,18 +290,6 @@
       "title": "人は完璧な包装より「雑な包装」のプレゼントを好む",
       "source": "ナゾロジー",
       "link": "https://nazology.kusuguru.co.jp/archives/218004"
-    },
-    {
-      "doc_id": "nazology-6ba9bcf22a718e60",
-      "title": "「効くはず」のタミフル、重症インフルの命は救っていなかった",
-      "source": "ナゾロジー",
-      "link": "https://nazology.kusuguru.co.jp/archives/218266"
-    },
-    {
-      "doc_id": "nazology-b1b9ab3909bb235f",
-      "title": "白黒模様のない「真っ白なパンダ」が野生で見つかった",
-      "source": "ナゾロジー",
-      "link": "https://nazology.kusuguru.co.jp/archives/218257"
     }
   ]
 }
