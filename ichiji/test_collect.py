@@ -113,13 +113,14 @@ class CollectorTest(unittest.TestCase):
             src.pop("extra_urls", None)
         self.urls = {s["url"]: FEEDS.get(s["key"]) for s in cfg["sources"]}
         (self.tmp / "config.json").write_text(json.dumps(cfg, ensure_ascii=False), encoding="utf-8")
-        self.orig = {k: getattr(collect, k) for k in ("CONFIG_PATH", "DATA_DIR", "STATE_PATH", "LATEST_PATH", "DIGEST_PATH", "DEBUG_DIR")}
+        self.orig = {k: getattr(collect, k) for k in ("CONFIG_PATH", "DATA_DIR", "STATE_PATH", "LATEST_PATH", "DIGEST_PATH", "DEBUG_DIR", "INBOX_DIR")}
         collect.DEBUG_DIR = self.tmp / "debug"
         collect.CONFIG_PATH = self.tmp / "config.json"
         collect.DATA_DIR = self.tmp / "data"
         collect.STATE_PATH = self.tmp / "state.json"
         collect.LATEST_PATH = self.tmp / "latest.json"
         collect.DIGEST_PATH = self.tmp / "digest.md"
+        collect.INBOX_DIR = self.tmp / "inbox"
 
     def tearDown(self):
         for k, v in self.orig.items():
@@ -518,6 +519,51 @@ class CollectorTest(unittest.TestCase):
             collect.fetch_html_source(src, lambda u: (_ for _ in ()).throw(OSError("HTTP Error 403: Forbidden")), NOW)
         self.assertIn("403", str(cm.exception))
         self.assertFalse((self.tmp / "debug" / "jftc.html").exists())  # 1ページも読めなければ写しは無い
+
+    def test_regulation_watch_marks_and_lists(self):
+        """規制ウォッチ: 対象の官庁の記事で規制の語を含むものだけ⭐にし、一覧に出し、見直しで除外されない。"""
+        cfg = json.loads(collect.CONFIG_PATH.read_text(encoding="utf-8"))
+        cfg["regulation_watch"] = {"sources": ["caa"], "keywords": ["食品表示", "添加物", "機能性表示食品"], "exclude": ["届出情報の更新"]}
+        caa = {"key": "caa", "name": "消費者庁", "kind": "政府", "default_category": "safety"}
+        other = {"key": "fsa", "name": "金融庁", "kind": "政府", "default_category": "policy"}
+        _, _, imp, _ = collect.classify({"title": "食品表示基準の一部改正について"}, caa, cfg)
+        self.assertIn("規制:食品表示", imp)
+        _, _, imp, _ = collect.classify({"title": "食品表示基準の一部改正について"}, other, cfg)
+        self.assertFalse([r for r in imp if r.startswith("規制:")])  # 対象外の官庁は付けない
+        _, _, imp, _ = collect.classify({"title": "消費者月間のお知らせ"}, caa, cfg)
+        self.assertFalse([r for r in imp if r.startswith("規制:")])  # 語が無ければ付けない
+        _, _, imp, _ = collect.classify({"title": "機能性表示食品制度届出データベース届出情報の更新 (12月18日)"}, caa, cfg)
+        self.assertFalse([r for r in imp if r.startswith("規制:")])  # 除外の語があれば付けない
+        self.assertEqual(collect.validate(cfg), [])
+        cfg["regulation_watch"]["sources"] = ["nai"]
+        self.assertTrue(any("regulation_watch" in e for e in collect.validate(cfg)))
+
+        reg = {"id": "caa-1", "title": "添加物の使用基準の改正", "link": "https://www.caa.go.jp/a", "published": "2026-12-04",
+               "source": "消費者庁", "category": "safety", "important": True, "important_reasons": ["規制:添加物"]}
+        old = dict(reg, id="caa-0", link="https://www.caa.go.jp/z", published="2026-10-01")
+        plain = dict(reg, id="caa-2", link="https://www.caa.go.jp/b", important=False, important_reasons=[])
+        store = {"safety": [reg, old, plain]}
+        rows = collect.write_regulation(store, NOW, 14)
+        self.assertEqual([r["id"] for r in rows], ["caa-1"])  # 14日より古いもの・規制でないものは出さない
+        self.assertEqual(rows[0]["keywords"], ["添加物"])
+        self.assertTrue((self.tmp / "inbox" / "regulation.json").exists())
+        self.assertIn("## 規制ウォッチ", collect.build_digest(store, cfg, NOW, {}))
+
+        cfg["regulation_watch"]["sources"] = ["caa"]
+        cfg["sources"] = [s for s in cfg["sources"] if s["key"] != "caa"] + [caa]
+        untagged = dict(plain, title="食品表示基準の一部改正について")
+        self.assertEqual(collect.retag_regulation({"safety": [untagged, dict(plain)]}, cfg), {"safety"})
+        self.assertEqual(untagged["important_reasons"], ["規制:食品表示"])  # 保存済みの記事にも後から付く
+        self.assertTrue(untagged["important"])
+        self.assertEqual(collect.retag_regulation({"safety": [untagged]}, cfg), set())  # 2回目は変化なし
+
+        decisions = self.tmp / "d.json"
+        decisions.write_text(json.dumps([{"id": "caa-1", "category": "other"}]), encoding="utf-8")
+        cfg2 = json.loads(collect.CONFIG_PATH.read_text(encoding="utf-8"))
+        store2 = {k: [] for k in cfg2["categories"]}
+        store2["safety"] = [dict(reg)]
+        collect.apply_review(decisions, store2, cfg2, NOW, dry_run=True)
+        self.assertEqual([it["id"] for it in store2["safety"]], ["caa-1"])  # 規制の記事は除外しない
 
     def test_export_writes_drive_layout(self):
         collect.run(self.args(), fetch=self.fetch, now=NOW)

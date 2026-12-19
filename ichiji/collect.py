@@ -28,6 +28,7 @@ RSSの無いサイト（統計局など）は type "html" として一覧ペー�
   python ichiji/collect.py --import ichiji/inbox/browser.json   # ブラウザで集めた記事を取り込む
   python ichiji/collect.py --review        # 規則で決まらなかった記事の一覧（JSON）
   python ichiji/collect.py --apply-review ichiji/inbox/review.json   # 見直し結果を反映
+  python ichiji/collect.py --regulation [DAYS]   # 規制ウォッチの直近の記事を ichiji/inbox/regulation.json に書き出す
   python ichiji/collect.py --validate      # config.json（集めたい情報の設定）の書き間違いを調べる
   python ichiji/collect.py --export DIR    # ダイジェストと検索用データベースを DIR に書き出す（クラウドからドライブへ送る用）
 """
@@ -53,6 +54,7 @@ DEBUG_DIR = BASE / "debug"          # HTML 型で拾えなかったページの�
 STATE_PATH = BASE / "state.json"
 LATEST_PATH = BASE / "latest.json"
 DIGEST_PATH = BASE / "digest.md"
+INBOX_DIR = BASE / "inbox"           # git の対象外。エージェントとの受け渡し用
 
 JST = timezone(timedelta(hours=9))
 UA = "Mozilla/5.0 (primary-source collector; RSS reader)"
@@ -496,6 +498,10 @@ def classify(item, source, cfg):
         important += hits(item["title"], cat.get("important_keywords", []))
     # 注目キーワード（「集めたい情報」で指定した企業名・テーマ）は分類を問わず⭐にする
     important += [f"注目:{w}" for w in hits(text, cfg.get("watch_keywords", []))]
+    # 規制改正の影響チェック用（食品関連の官庁の記事で、表示・添加物・基準値などの語を含むもの）
+    rw = cfg.get("regulation_watch") or {}
+    if source.get("key") in rw.get("sources", []) and not hits(item["title"], rw.get("exclude", [])):
+        important += [f"規制:{w}" for w in hits(text, rw.get("keywords", []))]
     return best, best_hits, sorted(set(important)), decided_by
 
 
@@ -676,6 +682,11 @@ def build_digest(store, cfg, now, run_new):
         "政府機関・企業の発表元から直接集めた情報です。⭐は重要（法律の成立・施行、業績修正、M&A、リコール等）。",
         "",
     ]
+    reg = regulation_items(store, now)[:15]
+    if reg:
+        lines += ["## 規制ウォッチ（食品の表示・添加物・基準値などの制度変更。直近14日）", ""]
+        lines += [f"- ⭐ {fmt_line(it)}" for it in reg]
+        lines.append("")
     for key, cat in cfg["categories"].items():
         items = store.get(key, [])
         recent = items[:15]
@@ -697,6 +708,50 @@ def build_digest(store, cfg, now, run_new):
             lines.append(f"- {mark}{fmt_line(it)}")
         lines.append("")
     return "\n".join(lines)
+
+
+def is_regulation(it):
+    return any(str(r).startswith("規制:") for r in it.get("important_reasons") or [])
+
+
+def retag_regulation(store, cfg):
+    """保存済みの記事にも規制ウォッチの印（規制:<語>）を付け直す（設定を変えた後や、印を付け始める前の記事のため）。
+    印を足すだけで外さない。戻り値は変わった分類。"""
+    rw = cfg.get("regulation_watch") or {}
+    by_name = {s["name"]: s for s in cfg.get("sources", []) if s.get("key") in rw.get("sources", [])}
+    changed = set()
+    for k, items in store.items():
+        for it in items:
+            src = by_name.get(it.get("source"))
+            if not src:
+                continue
+            _, _, imp, _ = classify(it, src, cfg)
+            new = [r for r in imp if r.startswith("規制:") and r not in (it.get("important_reasons") or [])]
+            if new:
+                it["important_reasons"] = sorted(set((it.get("important_reasons") or []) + new))
+                it["important"] = True
+                changed.add(k)
+    return changed
+
+
+def regulation_items(store, now, days=14):
+    """規制ウォッチに当たる直近の記事（新しい順）。"""
+    since = (now - timedelta(days=days)).strftime("%Y-%m-%d")
+    out = [it for items in store.values() for it in items
+           if is_regulation(it) and ((it.get("published") or it.get("collected_at") or "")[:10] >= since)]
+    return sorted(out, key=sort_key, reverse=True)
+
+
+def write_regulation(store, now, days=14, path=None):
+    """規制ウォッチの一覧を ichiji/inbox/regulation.json に書く（スキル ichiji-regulation が読む）。"""
+    path = Path(path) if path else INBOX_DIR / "regulation.json"
+    rows = [{"id": it["id"], "title": it["title"], "link": it["link"], "published": it.get("published") or "",
+             "source": it["source"], "keywords": [str(r)[3:] for r in it.get("important_reasons") or [] if str(r).startswith("規制:")]}
+            for it in regulation_items(store, now, days)]
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps(rows, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    print(f"規制ウォッチ: 直近{days}日 {len(rows)} 件 → {path}")
+    return rows
 
 
 def fmt_line(it):
@@ -754,6 +809,7 @@ def run(args, fetch=http_get, now=None):
     state = load_json(STATE_PATH, {"last_fetch": {}})
     renormed = set()
     store = load_store(cfg, renormed)
+    renormed |= retag_regulation(store, cfg)
 
     if getattr(args, "review", False):
         return print_review(store, now)
@@ -967,6 +1023,9 @@ def apply_review(path, store, cfg, now, dry_run=False):
             print(f"[warn] 反映できない判定: {d}", file=sys.stderr)
             continue
         old, it = where[d["id"]]
+        if cat == "other" and is_regulation(it):
+            print(f"[warn] 規制ウォッチの記事は除外しない（分類はそのまま）: {it['title'][:40]}", file=sys.stderr)
+            continue
         store[old].remove(it)
         changed.add(old)
         if cat == "other":
@@ -1008,6 +1067,17 @@ def validate(cfg):
         v = cfg.get(f, [])
         if not isinstance(v, list) or not all(isinstance(w, str) and w.strip() for w in v):
             errors.append(f"{f} は空でない文字列のリストにする")
+    rw = cfg.get("regulation_watch")
+    if rw is not None:
+        known = {s.get("key") for s in cfg.get("sources", [])}
+        if not isinstance(rw.get("keywords"), list) or not all(isinstance(w, str) and w.strip() for w in rw["keywords"]):
+            errors.append("regulation_watch.keywords は空でない文字列のリストにする")
+        ex = rw.get("exclude", [])
+        if not isinstance(ex, list) or not all(isinstance(w, str) and w.strip() for w in ex):
+            errors.append("regulation_watch.exclude は空でない文字列のリストにする")
+        for k in rw.get("sources", []):
+            if k not in known:
+                errors.append(f"regulation_watch.sources の '{k}' が sources にありません")
     keys = set()
     for n, src in enumerate(cfg.get("sources", []), 1):
         label = src.get("key") or f"{n}番目"
@@ -1050,7 +1120,13 @@ def main(argv=None):
     p.add_argument("--apply-review", metavar="FILE", help="見直し結果JSONを反映")
     p.add_argument("--validate", action="store_true", help="config.json の書き間違いを調べる")
     p.add_argument("--export", metavar="DIR", help="ダイジェストと検索用データベースを DIR に書き出す（連携フォルダと同じ構成）")
+    p.add_argument("--regulation", nargs="?", const=14, type=int, metavar="DAYS",
+                   help="規制ウォッチの直近 DAYS 日（既定14）の記事を ichiji/inbox/regulation.json に書き出す")
     args = p.parse_args(argv)
+    if args.regulation is not None:
+        cfg = load_json(CONFIG_PATH, None)
+        write_regulation(load_store(cfg), datetime.now(JST), args.regulation)
+        return 0
     if args.export:
         cfg = load_json(CONFIG_PATH, None)
         store = load_store(cfg)
