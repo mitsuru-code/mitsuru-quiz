@@ -1,10 +1,73 @@
 {
-  "fetched_at": "2026-12-19T08:39:34+09:00",
+  "fetched_at": "2026-12-19T09:39:06+09:00",
   "sources": {
+    "kantei": {
+      "name": "首相官邸",
+      "ok": true,
+      "fetched": 25,
+      "new": 0,
+      "skipped": 0
+    },
+    "egov_pcm": {
+      "name": "e-Gov パブリックコメント",
+      "ok": true,
+      "fetched": 19,
+      "new": 7,
+      "skipped": 0
+    },
+    "digital": {
+      "name": "デジタル庁",
+      "ok": true,
+      "fetched": 25,
+      "new": 0,
+      "skipped": 4
+    },
+    "meti": {
+      "name": "経済産業省",
+      "ok": true,
+      "fetched": 20,
+      "new": 0,
+      "skipped": 0
+    },
+    "mlit": {
+      "name": "国土交通省",
+      "ok": true,
+      "fetched": 15,
+      "new": 0,
+      "skipped": 0
+    },
+    "soumu": {
+      "name": "総務省",
+      "ok": true,
+      "fetched": 20,
+      "new": 0,
+      "skipped": 3
+    },
+    "mhlw": {
+      "name": "厚生労働省",
+      "ok": true,
+      "fetched": 40,
+      "new": 0,
+      "skipped": 4
+    },
+    "maff": {
+      "name": "農林水産省",
+      "ok": true,
+      "fetched": 40,
+      "new": 0,
+      "skipped": 0
+    },
     "caa": {
       "name": "消費者庁",
       "ok": true,
       "fetched": 20,
+      "new": 0,
+      "skipped": 0
+    },
+    "fsa": {
+      "name": "金融庁",
+      "ok": true,
+      "fetched": 15,
       "new": 0,
       "skipped": 0
     },
@@ -14,6 +77,13 @@
       "fetched": 367,
       "new": 0,
       "skipped": 106
+    },
+    "prtimes": {
+      "name": "PR TIMES",
+      "ok": true,
+      "fetched": 60,
+      "new": 14,
+      "skipped": 31
     },
     "fsc": {
       "name": "食品安全委員会",
@@ -31,11 +101,381 @@
     }
   },
   "new_counts": {
-    "policy": 0,
-    "product": 0,
-    "corporate": 0,
+    "policy": 7,
+    "product": 1,
+    "corporate": 13,
     "stats": 0,
     "safety": 0
   },
-  "new_items": []
+  "new_items": [
+    {
+      "id": "prtimes-13e7fa5c13fc8ed7",
+      "title": "『なぜ人事が知るのは、問題が起きた後なのか？ 社員のメンタル不調や離職を防ぐ管理職と職場の改善方法』というテーマのウェビナーを開催",
+      "link": "https://prtimes.jp/main/html/rd/p/000006285.000054842.html",
+      "published": "2026-12-19T09:10:02+09:00",
+      "summary": "[マジセミ株式会社] [画像1: https://prcdn.freetls.fastly.net/release_image/54842/6285/54842-6285-1e0a1167fb01a8b5c179ad3985df767a-1280x720.jpg?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "人事"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-19T09:39:06+09:00"
+    },
+    {
+      "id": "prtimes-6b63381beed16ab9",
+      "title": "野村AM、「野村シグネチャーライン」の公表について",
+      "link": "https://prtimes.jp/main/html/rd/p/000000298.000084182.html",
+      "published": "2026-12-19T09:10:02+09:00",
+      "summary": "[野村アセットマネジメント株式会社] 野村アセットマネジメント株式会社（CEO兼代表取締役社長:大越昇一、以下「当社」）は、公募投資信託のアクティブファンド（以下「公募アクティブファンド」）の中から、当社を代表する47ファンド※1を選定し、「...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-19T09:39:06+09:00"
+    },
+    {
+      "id": "prtimes-e6cbfa5ceb2c107e",
+      "title": "系統用蓄電池の「接続権」に投資する「接続権利ファンド ― 下関第二蓄電所案件 ―」の募集を開始",
+      "link": "https://prtimes.jp/main/html/rd/p/000000004.000195132.html",
+      "published": "2026-12-19T09:10:02+09:00",
+      "summary": "[株式会社ストレージ・アセットマネジメント] 第二種金融商品取引業者の株式会社ストレージ・アセットマネジメント（本社：東京都／代表取締役社長：武田 雄大／関東財務局長（金商）第3169号、以下「当社」）は、山口県下関市の系統用蓄電所に係る系統連系の...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-19T09:39:06+09:00"
+    },
+    {
+      "id": "prtimes-6870dfa829e76ca7",
+      "title": "スマートフォン向けアプリが300万インストールを突破。SmartHRが、現場とバックオフィスをつなげる接点に",
+      "link": "https://prtimes.jp/main/html/rd/p/000000480.000015987.html",
+      "published": "2026-12-19T09:10:02+09:00",
+      "summary": "[SmartHR] 株式会社SmartHR（本社：東京都港区、代表取締役CEO：芹澤 雅人）が運営する、人と組織のためのバックオフィスシステム「SmartHR（スマートエイチアール）」のスマートフォン向けアプリが、2026年10月に300万イ...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-19T09:39:06+09:00"
+    },
+    {
+      "id": "prtimes-b665b6a66dc62ed2",
+      "title": "企業・健保向け禁煙プログラム「みんチャレ禁煙」製薬10健保がコンソーシアムで実施、参加人数目標173％達成",
+      "link": "https://prtimes.jp/main/html/rd/p/000000185.000024217.html",
+      "published": "2026-12-19T09:10:02+09:00",
+      "summary": "[エーテンラボ（株）/ みんチャレ] 習慣化アプリ「みんチャレ(R)」を開発・運用するエーテンラボ株式会社（本社：東京都中央区、代表取締役：長坂 剛）は、企業・健康保険組合向け禁煙支援プログラム「みんチャレ禁煙」において、内資・外資系の大...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-19T09:39:06+09:00"
+    },
+    {
+      "id": "prtimes-9d6d5005f6331cbc",
+      "title": "株式会社西武ライオンズの従業員を対象に「マネーセミナー」を開催",
+      "link": "https://prtimes.jp/main/html/rd/p/000000202.000015281.html",
+      "published": "2026-12-19T09:10:02+09:00",
+      "summary": "[株式会社ＦＰパートナー] 無料FP相談サービス「マネードクター」を運営する株式会社ＦＰパートナー（本社：東京都台東区、代表取締役社長：黒木 勉、証券コード：7388、以下「当社」）は、2026年8月から11月にかけて、株式会社西武ライオ...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-19T09:39:06+09:00"
+    },
+    {
+      "id": "prtimes-9067fbdd1d0aa165",
+      "title": "「ユーソナー教育財団」設立のお知らせ～理工系学生へ奨学金を給付、社会に貢献し得る人材を育成～",
+      "link": "https://prtimes.jp/main/html/rd/p/000000181.000005101.html",
+      "published": "2026-12-19T09:10:02+09:00",
+      "summary": "[ユーソナー株式会社] ユーソナー株式会社の代表取締役会長 福富七海は、一般財団法人「ユーソナー教育財団」を設立しましたのでお知らせします。 本財団は、経済的な理由により学費の支弁が困難な大学生・大学院生に向けて、奨学金を...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-19T09:39:06+09:00"
+    },
+    {
+      "id": "prtimes-5d002a11bd77f728",
+      "title": "【大塚商会】「2026 Microsoft Japan Partner of the Year Awards」において「Partner Innovation - Surface」を受賞",
+      "link": "https://prtimes.jp/main/html/rd/p/000001278.000009712.html",
+      "published": "2026-12-19T09:10:02+09:00",
+      "summary": "[株式会社大塚商会] ソリューションプロバイダーの株式会社大塚商会（本社：東京都千代田区、代表取締役社長：大塚 裕司）は、日本マイクロソフト株式会社(本社：東京都港区)が主催する「2026 Microsoft Japan Partner of the Year A...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-19T09:39:06+09:00"
+    },
+    {
+      "id": "prtimes-c953429ce3cc97a3",
+      "title": "Helpfeel、12月17日（木）開催のオンラインカンファレンス「AI活用は、成果で語る。コンタクトセンターの実践ノウハウと成功事例の集大成」に登壇",
+      "link": "https://prtimes.jp/main/html/rd/p/000000550.000027275.html",
+      "published": "2026-12-19T09:10:02+09:00",
+      "summary": "[株式会社Helpfeel] ナレッジの力でAIの社会実装を加速する株式会社Helpfeel（本社：京都府京都市、代表取締役 CEO：洛西 一周、以下：Helpfeel）は、2026年12月17日（木）にVideoTouch株式会社が開催するオンラインカンファレンス「...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-19T09:39:06+09:00"
+    },
+    {
+      "id": "prtimes-97a12da5b9e717c3",
+      "title": "株式会社ランテックに、AI契約業務・管理クラウドサービス「Hubble」が導入されました",
+      "link": "https://prtimes.jp/main/html/rd/p/000000384.000027155.html",
+      "published": "2026-12-19T09:10:02+09:00",
+      "summary": "[Hubble] 株式会社Hubble（東京都渋谷区、CEO：早川 晋平、CTO：藤井 克也、CLO：酒井 智也）が提供する、法務と事業部門の協業性を高めるAI契約業務・管理クラウドサービス「Hubble（ハブル）」は、東証プライム市場上場...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "上場"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-19T09:39:06+09:00"
+    },
+    {
+      "id": "prtimes-1031976d69abf20c",
+      "title": "クラスメソッド、Claude Partner Network の正規リセラーとして日本で Amazon Bedrock 経由のClaude を再販",
+      "link": "https://prtimes.jp/main/html/rd/p/000000469.000014901.html",
+      "published": "2026-12-19T09:10:02+09:00",
+      "summary": "[クラスメソッド株式会社] クラスメソッド株式会社（本社：東京都港区、代表取締役：横田 聡、以下「クラスメソッド」）は、Anthropic, PBC（以下 Anthropic）が提供するClaude Partner Network のリセラープログラムに参加し、正規リセラ...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-19T09:39:06+09:00"
+    },
+    {
+      "id": "prtimes-c01b6a64efcb2834",
+      "title": "株式会社デジタルアイデンティティ、次世代メッセージング「RCS」の導入・配信支援サービスを提供開始。携帯電話番号あてに、企業名・ロゴ付きで画像やボタンを含むメッセージを届ける",
+      "link": "https://prtimes.jp/main/html/rd/p/000000137.000025965.html",
+      "published": "2026-12-19T09:10:02+09:00",
+      "summary": "[株式会社Orchestra Holdings] [画像: https://prcdn.freetls.fastly.net/release_image/25965/137/25965-137-ca81778ccc67c6f1cbb1783e8e4badc4-1920x1080.png?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=boun…",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "提供開始"
+      ],
+      "important": true,
+      "important_reasons": [
+        "提供開始"
+      ],
+      "decided_by": "rule",
+      "collected_at": "2026-12-19T09:39:06+09:00"
+    },
+    {
+      "id": "prtimes-53ed1274984c439c",
+      "title": "岐阜車体工業が「ケミカンSDS管理」を導入。部署ごとに点在するSDSを一元化し、各部による自律的な化学物質管理を推進",
+      "link": "https://prtimes.jp/main/html/rd/p/000000052.000024863.html",
+      "published": "2026-12-19T09:10:02+09:00",
+      "summary": "[ケミカン] SDS管理プラットフォーム「ケミカンSDS管理」を提供する株式会社ケミカン（本社：東京都中央区、代表取締役：清水 俊博、以下「当社」）は、同製品が岐阜車体工業株式会社に導入されたことをお知らせします。 [画...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-19T09:39:06+09:00"
+    },
+    {
+      "id": "prtimes-0a8e062675ee431e",
+      "title": "女子高生の「リアルな本音」がAI時代の武器になる！総フォロワー50万人超え社長・榊󠄀原清一のEMOLVAが「SNSシンクタンク構想」を始動！シブジョ第6回講義で本音ヒアリング＆企画ワークを実施",
+      "link": "https://prtimes.jp/main/html/rd/p/000000237.000021425.html",
+      "published": "2026-12-19T09:10:02+09:00",
+      "summary": "[株式会社EMOLVA] SNSマーケティングの総合支援を手がける株式会社EMOLVA（本社：東京都渋谷区、代表取締役：榊󠄀原清一）は、2026年11月11日より、弊社が主体となって生活者のリアルな一次データを収集・分析し、その調査・研究成...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-19T09:39:06+09:00"
+    },
+    {
+      "id": "egov_pcm-053ef7c611500778",
+      "title": "「デジタル空間における情報流通の諸課題への対処に関する検討会 権利侵害情報への対処の強化等に関する報告書（案）」についての意見募集",
+      "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=145210814&Mode=0",
+      "published": "2026-12-19T00:00:00+09:00",
+      "summary": "案の公示日：2026/12/19 受付締切日時：2027/01/18 23:59 カテゴリー：電気通信 問合せ先（所管省庁・部局名等）：総務省情報流通行政局情報流通振興課制度企画室 TEL:03-5253-5209",
+      "source": "e-Gov パブリックコメント",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [
+        "意見募集",
+        "制度"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-19T09:39:06+09:00"
+    },
+    {
+      "id": "egov_pcm-d5235240f48ba52c",
+      "title": "アレルギー疾患対策の推進に関する基本的な指針の一部を改正する件（案）に関する御意見の募集について",
+      "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260308&Mode=0",
+      "published": "2026-12-19T00:00:00+09:00",
+      "summary": "案の公示日：2026/12/19 受付締切日時：2027/01/17 23:59 カテゴリー：厚生 問合せ先（所管省庁・部局名等）：厚生労働省健康・生活衛生局がん・疾病対策課",
+      "source": "e-Gov パブリックコメント",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [
+        "改正"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-19T09:39:06+09:00"
+    },
+    {
+      "id": "egov_pcm-d754885716a1b516",
+      "title": "地方公共団体情報システムの標準化に関する法律第二条第一項に規定する標準化対象事務を定める政令に規定するデジタル庁令・総務省令で定める事務を定める命令第三条各号に規定する事務の処理に係るシステムに必要とされる機能等に関する標準化基準を定める省令第四条及び第五条の規定に基づき、第四条に規定する機能要件の標準の細目並びに実装区分及び適合基準日並びに第五条に規定する帳票要件の標準の細目並びに実装区分及び適合基準日を定める告示の一部を改正する告示（案）に対する意見募集について",
+      "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=145210815&Mode=0",
+      "published": "2026-12-19T00:00:00+09:00",
+      "summary": "案の公示日：2026/12/19 受付締切日時：2027/01/18 23:59 カテゴリー：地方自治 問合せ先（所管省庁・部局名等）：総務省自治行政局住民制度課デジタル基盤推進室（03-5253-5364）",
+      "source": "e-Gov パブリックコメント",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [
+        "法律",
+        "改正",
+        "政令",
+        "省令",
+        "告示",
+        "意見募集",
+        "制度"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-19T09:39:06+09:00"
+    },
+    {
+      "id": "egov_pcm-0283a9b80d28e2c9",
+      "title": "「巧妙化・複雑化するサイバー攻撃への対策の在り方に関する検討会取りまとめ」（案）に対する意見募集",
+      "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=145210808&Mode=0",
+      "published": "2026-12-19T00:00:00+09:00",
+      "summary": "案の公示日：2026/12/19 受付締切日時：2027/01/14 23:59 カテゴリー：電気通信 問合せ先（所管省庁・部局名等）：総務省サイバーセキュリティ統括官室 電話：03-5253-5749",
+      "source": "e-Gov パブリックコメント",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [
+        "意見募集"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-19T09:39:06+09:00"
+    },
+    {
+      "id": "egov_pcm-e787c7e020292636",
+      "title": "地方公共団体情報システムの標準化に関する法律第二条第一項に規定する標準化対象事務を定める政令に規定するデジタル庁令・総務省令で定める事務を定める命令第四条各号及び第七条第二号に規定する事務の処理に係るシステムに必要とされる機能等に関する標準化基準を定める省令の一部を改正する省令（案）等に対する意見募集について",
+      "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=145210816&Mode=0",
+      "published": "2026-12-19T00:00:00+09:00",
+      "summary": "案の公示日：2026/12/19 受付締切日時：2027/01/18 23:59 カテゴリー：地方自治 問合せ先（所管省庁・部局名等）：総務省自治行政局住民制度課デジタル基盤推進室（03-5253-5364）",
+      "source": "e-Gov パブリックコメント",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [
+        "法律",
+        "改正",
+        "政令",
+        "省令",
+        "意見募集",
+        "制度"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-19T09:39:06+09:00"
+    },
+    {
+      "id": "egov_pcm-ac82abbe87016d6d",
+      "title": "人工知能戦略専門調査会 制度の在り方検討ワーキンググループ とりまとめ（案）に関する御意見の募集について",
+      "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=095261000&Mode=0",
+      "published": "2026-12-18T00:00:00+09:00",
+      "summary": "案の公示日：2026/12/18 受付締切日時：2027/01/17 11:00 カテゴリー：産業一般 問合せ先（所管省庁・部局名等）：内閣府科学技術・イノベーション推進事務局 03-5253-2111",
+      "source": "e-Gov パブリックコメント",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [
+        "制度"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-19T09:39:06+09:00"
+    },
+    {
+      "id": "egov_pcm-fce1d13d64567291",
+      "title": "「歯科におけるオンライン診療の適切な実施に関する指針」の改訂（案）に関する御意見の募集について",
+      "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260307&Mode=0",
+      "published": "2026-12-18T00:00:00+09:00",
+      "summary": "案の公示日：2026/12/18 受付締切日時：2026/12/24 00:00 カテゴリー：厚生 問合せ先（所管省庁・部局名等）：厚生労働省医政局歯科保健課",
+      "source": "e-Gov パブリックコメント",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-19T09:39:06+09:00"
+    }
+  ]
 }

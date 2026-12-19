@@ -1,7 +1,7 @@
 {
   "category": "policy",
   "label": "政策・法令",
-  "updated_at": "2026-12-19T02:56:11+09:00",
+  "updated_at": "2026-12-19T09:39:06+09:00",
   "items": [
     {
       "id": "kantei-e6bb2cdc3a6965ee",
@@ -101,6 +101,103 @@
       "important_reasons": [],
       "decided_by": "fallback",
       "collected_at": "2026-12-18T17:09:10+09:00"
+    },
+    {
+      "id": "egov_pcm-053ef7c611500778",
+      "title": "「デジタル空間における情報流通の諸課題への対処に関する検討会 権利侵害情報への対処の強化等に関する報告書（案）」についての意見募集",
+      "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=145210814&Mode=0",
+      "published": "2026-12-19T00:00:00+09:00",
+      "summary": "案の公示日：2026/12/19 受付締切日時：2027/01/18 23:59 カテゴリー：電気通信 問合せ先（所管省庁・部局名等）：総務省情報流通行政局情報流通振興課制度企画室 TEL:03-5253-5209",
+      "source": "e-Gov パブリックコメント",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [
+        "意見募集",
+        "制度"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-19T09:39:06+09:00"
+    },
+    {
+      "id": "egov_pcm-d5235240f48ba52c",
+      "title": "アレルギー疾患対策の推進に関する基本的な指針の一部を改正する件（案）に関する御意見の募集について",
+      "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260308&Mode=0",
+      "published": "2026-12-19T00:00:00+09:00",
+      "summary": "案の公示日：2026/12/19 受付締切日時：2027/01/17 23:59 カテゴリー：厚生 問合せ先（所管省庁・部局名等）：厚生労働省健康・生活衛生局がん・疾病対策課",
+      "source": "e-Gov パブリックコメント",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [
+        "改正"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-19T09:39:06+09:00"
+    },
+    {
+      "id": "egov_pcm-d754885716a1b516",
+      "title": "地方公共団体情報システムの標準化に関する法律第二条第一項に規定する標準化対象事務を定める政令に規定するデジタル庁令・総務省令で定める事務を定める命令第三条各号に規定する事務の処理に係るシステムに必要とされる機能等に関する標準化基準を定める省令第四条及び第五条の規定に基づき、第四条に規定する機能要件の標準の細目並びに実装区分及び適合基準日並びに第五条に規定する帳票要件の標準の細目並びに実装区分及び適合基準日を定める告示の一部を改正する告示（案）に対する意見募集について",
+      "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=145210815&Mode=0",
+      "published": "2026-12-19T00:00:00+09:00",
+      "summary": "案の公示日：2026/12/19 受付締切日時：2027/01/18 23:59 カテゴリー：地方自治 問合せ先（所管省庁・部局名等）：総務省自治行政局住民制度課デジタル基盤推進室（03-5253-5364）",
+      "source": "e-Gov パブリックコメント",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [
+        "法律",
+        "改正",
+        "政令",
+        "省令",
+        "告示",
+        "意見募集",
+        "制度"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-19T09:39:06+09:00"
+    },
+    {
+      "id": "egov_pcm-0283a9b80d28e2c9",
+      "title": "「巧妙化・複雑化するサイバー攻撃への対策の在り方に関する検討会取りまとめ」（案）に対する意見募集",
+      "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=145210808&Mode=0",
+      "published": "2026-12-19T00:00:00+09:00",
+      "summary": "案の公示日：2026/12/19 受付締切日時：2027/01/14 23:59 カテゴリー：電気通信 問合せ先（所管省庁・部局名等）：総務省サイバーセキュリティ統括官室 電話：03-5253-5749",
+      "source": "e-Gov パブリックコメント",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [
+        "意見募集"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-19T09:39:06+09:00"
+    },
+    {
+      "id": "egov_pcm-e787c7e020292636",
+      "title": "地方公共団体情報システムの標準化に関する法律第二条第一項に規定する標準化対象事務を定める政令に規定するデジタル庁令・総務省令で定める事務を定める命令第四条各号及び第七条第二号に規定する事務の処理に係るシステムに必要とされる機能等に関する標準化基準を定める省令の一部を改正する省令（案）等に対する意見募集について",
+      "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=145210816&Mode=0",
+      "published": "2026-12-19T00:00:00+09:00",
+      "summary": "案の公示日：2026/12/19 受付締切日時：2027/01/18 23:59 カテゴリー：地方自治 問合せ先（所管省庁・部局名等）：総務省自治行政局住民制度課デジタル基盤推進室（03-5253-5364）",
+      "source": "e-Gov パブリックコメント",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [
+        "法律",
+        "改正",
+        "政令",
+        "省令",
+        "意見募集",
+        "制度"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-19T09:39:06+09:00"
     },
     {
       "id": "kantei-daf583e5f46753e4",
@@ -1417,6 +1514,38 @@
       "important_reasons": [],
       "decided_by": "fallback",
       "collected_at": "2026-12-18T20:06:57+09:00"
+    },
+    {
+      "id": "egov_pcm-ac82abbe87016d6d",
+      "title": "人工知能戦略専門調査会 制度の在り方検討ワーキンググループ とりまとめ（案）に関する御意見の募集について",
+      "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=095261000&Mode=0",
+      "published": "2026-12-18T00:00:00+09:00",
+      "summary": "案の公示日：2026/12/18 受付締切日時：2027/01/17 11:00 カテゴリー：産業一般 問合せ先（所管省庁・部局名等）：内閣府科学技術・イノベーション推進事務局 03-5253-2111",
+      "source": "e-Gov パブリックコメント",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [
+        "制度"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-19T09:39:06+09:00"
+    },
+    {
+      "id": "egov_pcm-fce1d13d64567291",
+      "title": "「歯科におけるオンライン診療の適切な実施に関する指針」の改訂（案）に関する御意見の募集について",
+      "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260307&Mode=0",
+      "published": "2026-12-18T00:00:00+09:00",
+      "summary": "案の公示日：2026/12/18 受付締切日時：2026/12/24 00:00 カテゴリー：厚生 問合せ先（所管省庁・部局名等）：厚生労働省医政局歯科保健課",
+      "source": "e-Gov パブリックコメント",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-19T09:39:06+09:00"
     },
     {
       "id": "prtimes-3b698d61cb6dfa3a",
@@ -8249,128 +8378,6 @@
       ],
       "decided_by": "rule",
       "collected_at": "2026-12-06T19:51:23+09:00"
-    },
-    {
-      "id": "prtimes-c01feee1c6700846",
-      "title": "Librus株式会社、インサイトレポート「製造業がSCS評価制度に対応するには？サプライチェーン管理と取引先要求への備え」を公開",
-      "link": "https://prtimes.jp/main/html/rd/p/000000101.000053960.html",
-      "published": "2026-12-06T19:10:02+09:00",
-      "summary": "[Librus株式会社] Librus株式会社（本社：東京都港区、代表取締役：鎌田光一郎、以下「当社」）は、企業経営者や経営戦略/管理に携わるご担当者様に向けて、インサイトレポート『製造業がSCS評価制度に対応するには？サプライチェ...",
-      "source": "PR TIMES",
-      "source_kind": "企業発表",
-      "category": "policy",
-      "matched_keywords": [
-        "制度"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-06T19:51:23+09:00"
-    },
-    {
-      "id": "mhlw-bd86476feda4aa8a",
-      "title": "第６回 医療関係職種の安定的な養成・確保に関する検討会：開催案内",
-      "link": "https://www.mhlw.go.jp/stf/newpage_77862.html",
-      "published": "2026-12-06T18:52:00+09:00",
-      "summary": "",
-      "source": "厚生労働省",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "agent",
-      "collected_at": "2026-12-07T19:30:17+09:00"
-    },
-    {
-      "id": "prtimes-643b044443ca6fe8",
-      "title": "【アーカイブ公開】「下水道管路の管理における自治体意識調査報告会」を開催 ― 延命保全の必要性を感じる自治体は85.3%、予算を確保できているのは9.8%",
-      "link": "https://prtimes.jp/main/html/rd/p/000000427.000132312.html",
-      "published": "2026-12-06T12:10:02+09:00",
-      "summary": "[一般社団法人自治体DX推進協議会] 一般社団法人自治体DX推進協議会（所在地：東京都港区、以下「GDX」）は、2026年11月25日（水）、無臭元工業株式会社の協力のもと、「下水道管路の管理における自治体意識調査報告会 ～老朽化が進む下水道管路、...",
-      "source": "PR TIMES",
-      "source_kind": "企業発表",
-      "category": "policy",
-      "matched_keywords": [
-        "予算"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-06T12:32:00+09:00"
-    },
-    {
-      "id": "prtimes-bbe08a04f4bc0981",
-      "title": "Librus株式会社、インサイトレポート「SCS評価制度とISMS・ISO27001の違いとは？既存認証を活かす方法」を公開",
-      "link": "https://prtimes.jp/main/html/rd/p/000000102.000053960.html",
-      "published": "2026-12-06T12:10:02+09:00",
-      "summary": "[Librus株式会社] Librus株式会社（本社：東京都港区、代表取締役：鎌田光一郎、以下「当社」）は、企業経営者や経営戦略/管理に携わるご担当者様に向けて、インサイトレポート『SCS評価制度とISMS・ISO27001の違いとは？既存認証...",
-      "source": "PR TIMES",
-      "source_kind": "企業発表",
-      "category": "policy",
-      "matched_keywords": [
-        "制度"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-06T12:32:00+09:00"
-    },
-    {
-      "id": "prtimes-2aff0780c959da1b",
-      "title": "Librus株式会社、インサイトレポート「SCS評価制度の★3と★4の違いとは？要求事項・評価方法・取得難易度を比較」を公開",
-      "link": "https://prtimes.jp/main/html/rd/p/000000104.000053960.html",
-      "published": "2026-12-06T10:15:18+09:00",
-      "summary": "[Librus株式会社] Librus株式会社（本社：東京都港区、代表取締役：鎌田光一郎、以下「当社」）は、企業経営者や経営戦略/管理に携わるご担当者様に向けて、インサイトレポート『SCS評価制度の★3と★4の違いとは？要求事項・評価方...",
-      "source": "PR TIMES",
-      "source_kind": "企業発表",
-      "category": "policy",
-      "matched_keywords": [
-        "制度"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-06T11:26:02+09:00"
-    },
-    {
-      "id": "egov_pcm-984e02eee23979dc",
-      "title": "通訳案内士法施行規則の一部を改正する省令案に関する意見募集について",
-      "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=665261201&Mode=0",
-      "published": "2026-12-05T00:00:00+09:00",
-      "summary": "案の公示日：2026/12/05 受付締切日時：2027/01/03 23:59 カテゴリー：観光 問合せ先（所管省庁・部局名等）：観光庁国際観光部国際観光課",
-      "source": "e-Gov パブリックコメント",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [
-        "改正",
-        "施行",
-        "省令",
-        "意見募集"
-      ],
-      "important": true,
-      "important_reasons": [
-        "施行"
-      ],
-      "decided_by": "rule",
-      "collected_at": "2026-12-06T11:26:02+09:00"
-    },
-    {
-      "id": "egov_pcm-4385c8846b8db64a",
-      "title": "結核医療の基準の一部を改正する件（案）について",
-      "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260284&Mode=0",
-      "published": "2026-12-05T00:00:00+09:00",
-      "summary": "案の公示日：2026/12/05 受付締切日時：2027/01/04 00:00 カテゴリー：厚生 問合せ先（所管省庁・部局名等）：厚生労働省健康・生活衛生局感染症対策部感染症対策課 03-5253-1111 内線8055",
-      "source": "e-Gov パブリックコメント",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [
-        "改正"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-06T11:26:02+09:00"
     }
   ]
 }
