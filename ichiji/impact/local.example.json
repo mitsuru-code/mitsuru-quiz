@@ -1,0 +1,8 @@
+{
+  "_説明": "これを local.json という名前で写して、PC の実際の場所を書く。local.json は git の対象外（公開リポジトリに実データの場所を置かないため）。columns は原材料DB.csv の何列目か（1から数える）",
+  "division": "コンビニ事業",
+  "db_csv": "W:\\（原材料DBのフォルダ）\\原材料DB.csv",
+  "encoding": "utf-8-sig",
+  "columns": {"code": 1, "name": 2, "allergen": 4, "source": 9, "updated": 10},
+  "out_dir": "W:\\（出力先のフォルダ）\\規制影響チェック_コンビニ"
+}

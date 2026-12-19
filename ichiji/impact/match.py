@@ -1,0 +1,163 @@
+"""規制改正の影響チェック（段階③ 照合）。PC の中だけで動かす。
+
+ichiji/regulation/<id>.json の影響キー（targets）を、自社の原材料DB（CSV）の原材料名・アレルゲン欄と照らし、
+要確認リストを PC の出力先フォルダ（W: など）に CSV で書く。
+
+- 照合は文字列の一致だけで行い、AI モデルは使わない（実データを外部のサービスに送らないため）
+- 実データ（コード・原材料名・ファイル名）は出力先フォルダの CSV にだけ書く。画面と記録には件数しか出さない
+- 出力先がこのリポジトリの中なら止まる（リポジトリは公開）
+- 設定（実データの場所）は ichiji/impact/local.json（git の対象外）か、環境変数 ICHIJI_IMPACT_CONFIG で指定したファイル
+
+使い方:
+  python ichiji/impact/match.py                 # 直近60日の規制の論点で照合
+  python ichiji/impact/match.py --days 365      # 期間を変える
+  python ichiji/impact/match.py --dry-run       # 書き出さずに件数だけ表示
+"""
+import argparse
+import csv
+import json
+import os
+import re
+import sys
+import unicodedata
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+REPO = HERE.parent.parent
+REGULATION_DIR = HERE.parent / "regulation"
+SYNONYMS_PATH = HERE / "synonyms.json"
+LOCAL_CONFIG = HERE / "local.json"
+JST = timezone(timedelta(hours=9))
+MIN_TERM = 2          # 部分一致に使う語の最短の長さ（「乳」が「乳化剤」に当たるのを防ぐ。1文字の語はアレルゲン欄の区切りごとの完全一致だけで使う）
+SEP = re.compile(r"[、,，・/／()（）\[\]［］「」]+")
+ALLOWED_DIVISIONS = {"コンビニ事業"}   # 今はコンビニ事業だけ（スーパー事業は照合先が未登録）
+
+
+def norm(s):
+    """全角・半角、大文字・小文字、ひらがな・カタカナ、空白の違いをならす。"""
+    s = unicodedata.normalize("NFKC", str(s or "")).lower()
+    s = "".join(chr(ord(c) + 0x60) if "ぁ" <= c <= "ゖ" else c for c in s)  # ひらがな→カタカナ
+    return "".join(s.split())
+
+
+def load_config(path=None):
+    path = Path(path or os.environ.get("ICHIJI_IMPACT_CONFIG") or LOCAL_CONFIG)
+    if not path.exists():
+        raise SystemExit(f"[error] 設定ファイルがありません: {path}（ichiji/impact/local.example.json を写して作る）")
+    cfg = json.loads(path.read_text(encoding="utf-8"))
+    for f in ("division", "db_csv", "columns", "out_dir"):
+        if not cfg.get(f):
+            raise SystemExit(f"[error] 設定の {f} が空です: {path}")
+    if cfg["division"] not in ALLOWED_DIVISIONS:
+        raise SystemExit(f"[error] 事業区分 '{cfg['division']}' はまだ対象外です（対象: {'・'.join(sorted(ALLOWED_DIVISIONS))}）")
+    out = Path(cfg["out_dir"]).resolve()
+    if out == REPO or REPO in out.parents:
+        raise SystemExit("[error] 出力先がリポジトリの中です。実データを公開リポジトリに置かないため止めます")
+    return cfg
+
+
+def load_synonyms(path=SYNONYMS_PATH):
+    groups = json.loads(Path(path).read_text(encoding="utf-8")).get("groups", [])
+    index = {}
+    for g in groups:
+        terms = {norm(t) for t in g if norm(t)}
+        for t in terms:
+            index.setdefault(t, set()).update(terms)
+    return index
+
+
+def load_regulations(days, now, reg_dir=None):
+    reg_dir = REGULATION_DIR if reg_dir is None else reg_dir
+    since = (now - timedelta(days=days)).strftime("%Y-%m-%d")
+    regs = []
+    for p in sorted(Path(reg_dir).glob("*.json")):
+        r = json.loads(p.read_text(encoding="utf-8"))
+        if r.get("targets") and (r.get("published") or "") >= since and r.get("relevance") in ("高", "中"):
+            regs.append(r)
+    return regs
+
+
+def terms_for(target, synonyms):
+    terms = {norm(target.get("name"))} | {norm(a) for a in target.get("aliases", [])}
+    for t in list(terms):
+        terms |= synonyms.get(t, set())
+    return sorted(t for t in terms if t)
+
+
+def read_db(cfg):
+    cols = cfg["columns"]
+    with open(cfg["db_csv"], encoding=cfg.get("encoding", "utf-8-sig"), newline="") as f:
+        rows = list(csv.reader(f))
+    header, body = rows[0], rows[1:]
+
+    def col(row, key):
+        i = cols.get(key)
+        return row[i - 1] if i and i - 1 < len(row) else ""
+    return header, [{"line": n, "code": col(r, "code"), "name": col(r, "name"), "allergen": col(r, "allergen"),
+                     "source": col(r, "source"), "updated": col(r, "updated")} for n, r in enumerate(body, 2)]
+
+
+def match(regs, db_rows, synonyms):
+    """戻り値: 一致の一覧（実データを含む。出力先の CSV にだけ書く）。"""
+    hits = []
+    for r in regs:
+        for t in r["targets"]:
+            terms = terms_for(t, synonyms)
+            fields = ("allergen", "name") if t.get("type") == "アレルゲン" else ("name", "allergen")
+            for row in db_rows:
+                for field in fields:
+                    text = norm(row[field])
+                    tokens = set(SEP.split(text)) if field == "allergen" else set()
+                    found = [w for w in terms if w in tokens or (len(w) >= MIN_TERM and w in text)]
+                    if found:
+                        hits.append({"regulation_id": r["id"], "regulation_title": r.get("title", ""),
+                                     "effective": r.get("effective", ""), "target": t.get("name", ""),
+                                     "matched": "／".join(found), "field": {"name": "原材料名", "allergen": "アレルゲン"}[field],
+                                     "db_line": row["line"], "code": row["code"], "material": row["name"],
+                                     "source": row["source"], "updated": row["updated"]})
+                        break
+    return hits
+
+
+COLUMNS = [("regulation_id", "規制ID"), ("regulation_title", "規制の見出し"), ("effective", "施行・適用"),
+           ("target", "影響キー"), ("matched", "一致した語"), ("field", "一致した欄"), ("db_line", "DBの行番号"),
+           ("code", "コード"), ("material", "原材料名"), ("source", "元の規格書"), ("updated", "最終更新日")]
+
+
+def write_hits(hits, cfg, now):
+    out = Path(cfg["out_dir"])
+    out.mkdir(parents=True, exist_ok=True)
+    path = out / f"要確認リスト_{cfg['division']}_{now.strftime('%Y%m%d-%H%M')}.csv"
+    with open(path, "w", encoding="utf-8-sig", newline="") as f:
+        w = csv.writer(f)
+        w.writerow([j for _, j in COLUMNS] + ["確認結果（担当者が記入: 影響あり／なし／要調査）", "確認者", "確認日"])
+        for h in hits:
+            w.writerow([h[k] for k, _ in COLUMNS] + ["", "", ""])
+    return path
+
+
+def main(argv=None):
+    p = argparse.ArgumentParser(description="規制改正の影響チェック（照合）。PC の中だけで動かす")
+    p.add_argument("--days", type=int, default=60, help="何日前までの規制の論点を使うか（既定60）")
+    p.add_argument("--config", help="設定ファイル（既定 ichiji/impact/local.json）")
+    p.add_argument("--dry-run", action="store_true", help="書き出さずに件数だけ表示")
+    args = p.parse_args(argv)
+    cfg = load_config(args.config)
+    now = datetime.now(JST)
+    regs = load_regulations(args.days, now)
+    _, rows = read_db(cfg)
+    hits = match(regs, rows, load_synonyms())
+    keys = sum(len(r["targets"]) for r in regs)
+    hit_lines = len({h["db_line"] for h in hits})
+    # 画面と記録には件数だけを出す（原材料名・コード・ファイル名は出さない）
+    print(f"照合（{cfg['division']}）: 規制 {len(regs)} 件・影響キー {keys} 個 × 原材料DB {len(rows)} 行 → 要確認 {len(hits)} 件（{hit_lines} 行）")
+    if args.dry_run or not hits:
+        return 0
+    path = write_hits(hits, cfg, now)
+    print(f"要確認リストを出力先に書きました（{path.name}）")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
