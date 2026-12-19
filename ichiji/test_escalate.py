@@ -1,4 +1,5 @@
 """相談資料づくり（escalate.py）の試験。python -m unittest ichiji/test_escalate.py"""
+import os
 import sys
 import tempfile
 import types
@@ -9,6 +10,20 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import escalate  # noqa: E402
+
+
+_SAVED_DRIVE = None
+
+
+def setUpModule():
+    """PC で ICHIJI_DRIVE_DIR が設定されたまま試験を流しても、本物のドライブに書き込まないように外しておく。"""
+    global _SAVED_DRIVE
+    _SAVED_DRIVE = os.environ.pop("ICHIJI_DRIVE_DIR", None)
+
+
+def tearDownModule():
+    if _SAVED_DRIVE is not None:
+        os.environ["ICHIJI_DRIVE_DIR"] = _SAVED_DRIVE
 
 NOW = datetime(2026, 12, 5, 12, 0, tzinfo=escalate.JST)
 
@@ -133,6 +148,20 @@ class EscalateTest(unittest.TestCase):
                 self.assertEqual(escalate.settings_state(drive)[0], "same")
                 settings.write_text("## 注目キーワード\n- 冷凍麺\n- 中華麺\n", encoding="utf-8")
                 self.assertEqual(escalate.settings_state(drive)[0], "changed")
+            finally:
+                del os.environ["ICHIJI_DRIVE_DIR"]
+
+    def test_check_fails_when_drive_is_not_reachable(self):
+        """ICHIJI_DRIVE_DIR が指す場所が見えないときは「0件」と誤報せず 1 を返す（サンドボックス内の空振り対策）。"""
+        import io
+        from contextlib import redirect_stderr
+        with tempfile.TemporaryDirectory() as d:
+            os.environ["ICHIJI_DRIVE_DIR"] = str(Path(d) / "無い")
+            try:
+                buf = io.StringIO()
+                with redirect_stderr(buf):
+                    self.assertEqual(escalate.check(), 1)
+                self.assertIn("アクセスできません", buf.getvalue())
             finally:
                 del os.environ["ICHIJI_DRIVE_DIR"]
 

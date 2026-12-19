@@ -893,7 +893,7 @@ def copy_to_drive(store, cfg, target=None):
     コネクタの読み取り（text/*）に確実に乗せる。GitHub Actions では未設定なので何もしない。"""
     target = target or os.environ.get("ICHIJI_DRIVE_DIR", "").strip()
     if not target:
-        return
+        return None
     base = Path(target).expanduser()
     try:
         if DIGEST_PATH.exists():
@@ -907,6 +907,8 @@ def copy_to_drive(store, cfg, target=None):
             (db / f"一次情報DB-{k}.txt").write_text("\n".join(rows) + ("\n" if rows else ""), encoding="utf-8")
     except OSError as e:
         print(f"[warn] Google ドライブへの写しの保存に失敗: {e}", file=sys.stderr)
+        return False
+    return True
 
 
 def load_store(cfg, fixed=None):
@@ -1052,7 +1054,9 @@ def main(argv=None):
     if args.export:
         cfg = load_json(CONFIG_PATH, None)
         store = load_store(cfg)
-        copy_to_drive(store, cfg, args.export)
+        if not copy_to_drive(store, cfg, args.export):
+            print(f"[error] 書き出しに失敗: {args.export}", file=sys.stderr)
+            return 1
         n = sum(len(v) for v in store.values())
         print(f"書き出し: {args.export}（記事 {n} 件、ダイジェスト {'あり' if DIGEST_PATH.exists() else 'なし'}）")
         return 0
