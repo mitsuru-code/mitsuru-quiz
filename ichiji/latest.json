@@ -1,10 +1,87 @@
 {
-  "fetched_at": "2026-12-19T17:33:18+09:00",
+  "fetched_at": "2026-12-19T18:32:29+09:00",
   "sources": {
+    "kantei": {
+      "name": "首相官邸",
+      "ok": true,
+      "fetched": 25,
+      "new": 0,
+      "skipped": 0
+    },
+    "egov_pcm": {
+      "name": "e-Gov パブリックコメント",
+      "ok": true,
+      "fetched": 19,
+      "new": 0,
+      "skipped": 0
+    },
+    "digital": {
+      "name": "デジタル庁",
+      "ok": true,
+      "fetched": 25,
+      "new": 0,
+      "skipped": 4
+    },
+    "meti": {
+      "name": "経済産業省",
+      "ok": true,
+      "fetched": 20,
+      "new": 0,
+      "skipped": 0
+    },
+    "mlit": {
+      "name": "国土交通省",
+      "ok": true,
+      "fetched": 15,
+      "new": 0,
+      "skipped": 0
+    },
+    "soumu": {
+      "name": "総務省",
+      "ok": true,
+      "fetched": 20,
+      "new": 0,
+      "skipped": 3
+    },
+    "mhlw": {
+      "name": "厚生労働省",
+      "ok": true,
+      "fetched": 40,
+      "new": 0,
+      "skipped": 4
+    },
+    "maff": {
+      "name": "農林水産省",
+      "ok": true,
+      "fetched": 40,
+      "new": 0,
+      "skipped": 0
+    },
     "caa": {
       "name": "消費者庁",
       "ok": true,
       "fetched": 20,
+      "new": 0,
+      "skipped": 0
+    },
+    "fsa": {
+      "name": "金融庁",
+      "ok": true,
+      "fetched": 15,
+      "new": 0,
+      "skipped": 0
+    },
+    "mof": {
+      "name": "財務省",
+      "ok": true,
+      "fetched": 40,
+      "new": 0,
+      "skipped": 13
+    },
+    "boj": {
+      "name": "日本銀行",
+      "ok": true,
+      "fetched": 40,
       "new": 0,
       "skipped": 0
     },
@@ -15,10 +92,31 @@
       "new": 0,
       "skipped": 106
     },
+    "prtimes": {
+      "name": "PR TIMES",
+      "ok": true,
+      "fetched": 60,
+      "new": 24,
+      "skipped": 31
+    },
+    "stat": {
+      "name": "総務省統計局",
+      "ok": true,
+      "fetched": 13,
+      "new": 0,
+      "skipped": 0
+    },
     "fsc": {
       "name": "食品安全委員会",
       "ok": true,
       "fetched": 18,
+      "new": 0,
+      "skipped": 0
+    },
+    "estat": {
+      "name": "e-Stat 新着統計",
+      "ok": true,
+      "fetched": 20,
       "new": 0,
       "skipped": 0
     },
@@ -31,11 +129,423 @@
     }
   },
   "new_counts": {
-    "policy": 0,
-    "product": 0,
-    "corporate": 0,
+    "policy": 1,
+    "product": 6,
+    "corporate": 17,
     "stats": 0,
     "safety": 0
   },
-  "new_items": []
+  "new_items": [
+    {
+      "id": "prtimes-33f33799c944c295",
+      "title": "”30年後の北海道を、今から創る” 未来の人材育成とまちづくりに向け、ULUCUS PARKが業界の垣根を越えた企業共創を始動",
+      "link": "https://prtimes.jp/main/html/rd/p/000000007.000181136.html",
+      "published": "2026-12-19T18:10:02+09:00",
+      "summary": "[株式会社ULUCUS PARK] 30年後、私たちは次の世代にどのような社会を残すことができるのでしょうか。 株式会社ULUCUS PARK（本社・北海道札幌市、代表取締役・赤坂 慧）は、12歳以下の子どもの身体づくりを起点に、教育と地域の産業をつ...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-19T18:32:29+09:00"
+    },
+    {
+      "id": "prtimes-0ee852afed77ff68",
+      "title": "スナックママ育成オンラインスクール「Neo Snack Academy」、受講生の実践の場となる受入店舗の募集を開始！第一弾の1日店長は約14万円の売上を達成",
+      "link": "https://prtimes.jp/main/html/rd/p/000000020.000174512.html",
+      "published": "2026-12-19T18:10:02+09:00",
+      "summary": "[Misfits株式会社] Misfits株式会社（本社：東京都文京区、代表取締役社長：大森寛之）は、「名もなき学び」を創造する社会人教育スタートアップとして、さまざまな教育事業に取り組んでいます。 同社がカリキュラムを監修する、次...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-19T18:32:29+09:00"
+    },
+    {
+      "id": "prtimes-fc14eeb61a46de3d",
+      "title": "【堺整骨院グループ】柔道整復師・鍼灸師を目指す学生を対象に院内見学の受け入れを開始！代表取締役・渡辺 淳一のインタビューが「ビジョン図鑑」に掲載",
+      "link": "https://prtimes.jp/main/html/rd/p/000000363.000045278.html",
+      "published": "2026-12-19T17:15:17+09:00",
+      "summary": "[株式会社 堺整骨院] 株式会社堺整骨院西（本社：福岡県、代表取締役：渡辺 淳一）は、柔道整復師・鍼灸師を目指す学生を対象に、堺整骨院 大橋院での院内見学の受け入れを開始いたしました。 本取り組みでは、学生から専用申込フォ...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-19T18:32:29+09:00"
+    },
+    {
+      "id": "prtimes-5b2d55e7fffd37a0",
+      "title": "ジャパネットグループの2社が長崎市への立地を決定",
+      "link": "https://prtimes.jp/main/html/rd/p/000000800.000016651.html",
+      "published": "2026-12-19T17:10:02+09:00",
+      "summary": "[株式会社 ジャパネットホールディングス] ジャパネットグループでコールセンター運営およびカスタマーサービス業務を担う株式会社ジャパネットコミュニケーションズ（本社：福岡県福岡市／代表取締役社長：菊池美緒）と、システム・AI開発を担う株式会社J...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-19T18:32:29+09:00"
+    },
+    {
+      "id": "prtimes-e5102cad5e90082e",
+      "title": "SO Technologies 、広告運用支援SaaS「ATOM」がChatGPT 広告の配信実績データ取得に対応",
+      "link": "https://prtimes.jp/main/html/rd/p/000000510.000031201.html",
+      "published": "2026-12-19T17:10:02+09:00",
+      "summary": "[ソウルドアウト株式会社] ソウルドアウト株式会社(本社：東京都文京区 代表取締役社長CEO兼CCO：北川 共史)の連結子会社であり、マーケティングテクノロジーの力で地域活性化を推進するSO Technologies株式会社(本社：東京都文京区 代表...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "子会社",
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-19T18:32:29+09:00"
+    },
+    {
+      "id": "prtimes-6265f5f6bc7c71d5",
+      "title": "アイザック株式会社、「ソリッドベンチャー」に特化したベンチャーキャピタル「エンジェルラウンド」の1号ファンドに出資",
+      "link": "https://prtimes.jp/main/html/rd/p/000000223.000017594.html",
+      "published": "2026-12-19T17:10:02+09:00",
+      "summary": "[アイザック株式会社] アイザック株式会社（本社: 東京都渋谷区／代表取締役CEO: 田中 和希、以下「アイザック」）は、エンジェルラウンド株式会社（本社: 東京都豊島区、代表取締役: 大越匠、以下「エンジェルラウンド」）が運営する...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-19T18:32:29+09:00"
+    },
+    {
+      "id": "prtimes-75829827299aa426",
+      "title": "グリーンメチル × 日本オーソモレキュラー医学会（JSOM）─ 医療従事者向けメディカルコーチングの新講座・教材の制作を開始",
+      "link": "https://prtimes.jp/main/html/rd/p/000000080.000126627.html",
+      "published": "2026-12-19T17:10:02+09:00",
+      "summary": "[グリーンメチル] 株式会社グリーンメチル（本社：埼玉県さいたま市大宮区、代表取締役：小林良太）は、2026年12月、一般社団法人 日本オーソモレキュラー医学会（JSOM）とのアライアンスのもと、共通教育基盤「JSOM ACADEMY」にお...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-19T18:32:29+09:00"
+    },
+    {
+      "id": "prtimes-e5052b94631af65b",
+      "title": "株式会社dotD、データ社会推進協議会（DSA）の機関誌「DSA Report 2025-2026」に寄稿",
+      "link": "https://prtimes.jp/main/html/rd/p/000000103.000060864.html",
+      "published": "2026-12-19T16:45:17+09:00",
+      "summary": "[dotD] 株式会社dotD（本社：東京都港区、代表取締役CEO：小野田久視、以下dotD）は、代表取締役CEOの小野田久視が、一般社団法人データ社会推進協議会（以下DSA）が2026年12月1日に発行した機関誌第8号「DSA Report 202...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-19T18:32:29+09:00"
+    },
+    {
+      "id": "prtimes-2bcd62854697a9a7",
+      "title": "【想定年利20％・運用期間 約6ヶ月】シリーズ3回連続で募集金額を満額達成したファンドの第4弾『青木康時プロデュース LOCALO Noodle／Dolce Ino 食品ファンド4th』開示",
+      "link": "https://prtimes.jp/main/html/rd/p/000000092.000170473.html",
+      "published": "2026-12-19T16:40:42+09:00",
+      "summary": "[ミラリタ株式会社] 事業投資型クラウドファンディングプラットフォーム「ミラリタ」を運営するミラリタ株式会社（本社：東京都港区／代表取締役社長：重田恭宏）は、「青木康時プロデュース LOCALO Noodle／Dolce Ino 食品ファンド4...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-19T18:32:29+09:00"
+    },
+    {
+      "id": "prtimes-cc09c278fa73fa2b",
+      "title": "株式会社YORISOI、「人材紹介会社向け AI・業務効率化ツール カオスマップ2026」を公開。面談記録・推薦文作成・日程調整・CRMの4領域で整理",
+      "link": "https://prtimes.jp/main/html/rd/p/000000128.000175265.html",
+      "published": "2026-12-19T16:40:42+09:00",
+      "summary": "[株式会社YORISOI] 株式会社YORISOI（所在地：東京都渋谷区、代表取締役：竹原甲斐斗、以下「YORISOI」）は、人材紹介会社のキャリアアドバイザー（CA）やリクルーティングアドバイザー（RA）が利用できるAI・業務効率化ツールを調...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-19T18:32:29+09:00"
+    },
+    {
+      "id": "prtimes-3e7ebe69af159454",
+      "title": "ＢＳ朝日「高見沢俊彦の美味しい音楽 美しいメシ」公開収録イベントが来年2月26日に開催決定！ 舞台はパシフィコ横浜！ 清塚信也、どぶろっくに、初登場の純烈と繰り広げる“音楽とメシ”スペシャルステージ！",
+      "link": "https://prtimes.jp/main/html/rd/p/000000288.000112870.html",
+      "published": "2026-12-19T16:40:02+09:00",
+      "summary": "[株式会社ＢＳ朝日] [画像1: https://prcdn.freetls.fastly.net/release_image/112870/288/112870-288-900d4412f0329456bbc8ba5e5d5cf6a3-768x436.png?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "登場"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-19T18:32:29+09:00"
+    },
+    {
+      "id": "prtimes-53b1c9b05a61418c",
+      "title": "AIパーソナルトレーナー「エアトレ」を展開するDo&Do. 株式会社、管理ツール「エアトレ.tool」の画面を刷新。予約一覧からカルテへの音声吹き込み、役割別ホーム、AI分析「MAI」に対応",
+      "link": "https://prtimes.jp/main/html/rd/p/000000041.000123517.html",
+      "published": "2026-12-19T16:40:02+09:00",
+      "summary": "[Do＆Do. 株式会社] AIパーソナルトレーナー「エアトレ」を展開するDo&Do. 株式会社（本社：東京都渋谷区、代表取締役：菊池佑太）は、フィットネスジム・パーソナルジム・整骨院および健康経営に取り組む導入企業向けの管理ツー...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-19T18:32:29+09:00"
+    },
+    {
+      "id": "prtimes-c34db9b137c62a2a",
+      "title": "リーフラス株式会社 2026年12月期第3四半期累計決算を発表",
+      "link": "https://prtimes.jp/main/html/rd/p/000000151.000101475.html",
+      "published": "2026-12-19T16:40:02+09:00",
+      "summary": "[リーフラス株式会社] 2026年12月18日― 子ども向けスポーツスクール事業や部活動支援事業などを展開するリーフラス株式会社（NASDAQ：LFS、以下「当社」）は、2026年12月期第3四半期累計（2026年1月1日～9月30日）の業績を発表しました...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "決算",
+        "四半期",
+        "業績"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-19T18:32:29+09:00"
+    },
+    {
+      "id": "prtimes-b2e2fb9aa3697869",
+      "title": "月足天音さん（FRUITS ZIPPER）＆佐野愛花さん（CUTIE STREET）が点灯式に登場し、叶えたい願いを告白！『TokyoBay Light Wish』12月18日（金）グランドオープン！",
+      "link": "https://prtimes.jp/main/html/rd/p/000000004.000194318.html",
+      "published": "2026-12-19T16:40:02+09:00",
+      "summary": "[TokyoBay Light Wish広報事務局] 臨海副都心にぎわい創出実行委員会（構成団体：東京都港湾局 ほか）は、本日2026年12月18日（金）、お台場から有明にわたる臨海副都心エリアにて、冬の大型イルミネーションイベント『TokyoBay Light Wish』（...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "登場"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-19T18:32:29+09:00"
+    },
+    {
+      "id": "prtimes-ea6bef2d056320be",
+      "title": "AIパーソナルトレーナー「エアトレ」を展開するDo&Do. 株式会社、写真を送るだけでアドバイスが届く「写真相談」と最大60秒の自動文字起こし「音声メモ」を搭載",
+      "link": "https://prtimes.jp/main/html/rd/p/000000038.000123517.html",
+      "published": "2026-12-19T16:40:02+09:00",
+      "summary": "[Do＆Do. 株式会社] AIパーソナルトレーナー「エアトレ」（https://pr.doando.club/）を展開するDo&Do. 株式会社（本社：東京都渋谷区、代表取締役：菊池佑太）は、スマートフォンでの文字入力の手間を極限まで減らし、日々の健...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-19T18:32:29+09:00"
+    },
+    {
+      "id": "prtimes-72e47ad8fc56b26c",
+      "title": "PORTERより新作「PEAR QUILT」を発売します。",
+      "link": "https://prtimes.jp/main/html/rd/p/000000090.000054486.html",
+      "published": "2026-12-19T16:40:02+09:00",
+      "summary": "[吉田カバン] [画像1: https://prcdn.freetls.fastly.net/release_image/54486/90/54486-90-4ea2d8ba7f5b502d5cb26bbc981e5427-1000x1333.jpg?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&am...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "発売"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-19T18:32:29+09:00"
+    },
+    {
+      "id": "prtimes-5d02dcaf872a3bef",
+      "title": "「坂本龍馬が愛したラーメン食堂」2号店が大阪・森ノ宮に12月17日グランドオープン",
+      "link": "https://prtimes.jp/main/html/rd/p/000000279.000081646.html",
+      "published": "2026-12-19T16:40:02+09:00",
+      "summary": "[UNCHI株式会社] 大阪・西中島の「人類みな麺類」を運営するUNCHI株式会社（本社：大阪市淀川区、代表取締役社長：松村貴大）は、2026年12月17日（木）に「創業麺類元年 坂本龍馬が愛したラーメン食堂 森ノ宮店」がオープンしたこ...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-19T18:32:29+09:00"
+    },
+    {
+      "id": "prtimes-3cab04b47a5cb58d",
+      "title": "D4DJ、Peaky P-key ONEMAN LIVE「OVERDRIVE」KV公開＆事前物販受付を本日より開始！",
+      "link": "https://prtimes.jp/main/html/rd/p/000002089.000004237.html",
+      "published": "2026-12-19T16:40:02+09:00",
+      "summary": "[DONUTS] 株式会社DONUTS(東京都渋谷区、代表取締役:西村啓成)は、DJをテーマとしたメディアミックスプロジェクト『D4DJ』のDJユニット、Peaky P-key(ピーキーピーキー)のONEMAN LIVE「OVERDRIVE」を2027年2月6日(土)にSpo...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-19T18:32:29+09:00"
+    },
+    {
+      "id": "prtimes-17aed59e60f3bf17",
+      "title": "【12月26日（土）開催】ダンス＆音楽フェス「BUZZ FES -FUKUOKA-」、Zepp Fukuokaで開催！SPACE LOV3「LOV3RZ」とコラボ、福岡限定ショーケースも",
+      "link": "https://prtimes.jp/main/html/rd/p/000000626.000141380.html",
+      "published": "2026-12-19T16:40:02+09:00",
+      "summary": "[株式会社BUZZ GROUP] 関東を中心に90店舗以上・総部屋数388部屋（開業予定含む）を展開するレンタルスタジオ「BUZZ（バズ）」を運営する株式会社BUZZ GROUP（本社：東京都港区赤坂2-13-20 BUZZ Bldg、代表取締役：渡辺 憲）と、株式会...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "コラボ"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-19T18:32:29+09:00"
+    },
+    {
+      "id": "prtimes-adaedaa271e09cde",
+      "title": "“正解のない道を。”夕陽を浴びた至高の眼差しを向ける、「B.L.T.2月号」乃木坂46・菅原咲月の表紙カットを解禁！",
+      "link": "https://prtimes.jp/main/html/rd/p/000003645.000006568.html",
+      "published": "2026-12-19T16:40:02+09:00",
+      "summary": "[株式会社東京ニュース通信社] 東京ニュース通信社は、女性アイドルや女優、声優たちをハイクオリティーのグラビア＆ロングインタビューで紹介するエンタメ誌「B.L.T.2027年2月号」を12月25日（金）に発売。全国の書店、ネット書店でご予約いた...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "発売"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-19T18:32:29+09:00"
+    },
+    {
+      "id": "prtimes-5a817f01dacbe429",
+      "title": "読み札のことばが全部さかさま！！ さかさまことばかるた『タルカ！』12/18発売",
+      "link": "https://prtimes.jp/main/html/rd/p/000000149.000007567.html",
+      "published": "2026-12-19T16:40:02+09:00",
+      "summary": "[株式会社幻冬舎] 株式会社幻冬舎（代表取締役社長：見城 徹／東京都渋谷区）は、『タルカ！』（ゲームデザイン・絵 大山功一）を2026年12月18日（金）より全国発売します。 [画像1: https://prcdn.freetls.fastly.net/release_im...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "発売"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-19T18:32:29+09:00"
+    },
+    {
+      "id": "prtimes-3a42f3625c1dd82a",
+      "title": "名古屋・東別院の賃貸マンション「アーデン東別院」に約2,250冊のコミックラウンジ。会員登録で部屋への貸出やリクエストも",
+      "link": "https://prtimes.jp/main/html/rd/p/000000010.000185368.html",
+      "published": "2026-12-19T16:40:02+09:00",
+      "summary": "[株式会社ハイドマネジメント] 株式会社ハイドマネジメント（本社：愛知県清須市、代表取締役：遠藤秀樹）は、名古屋市中区松原の賃貸マンション「アーデン東別院」のエントランス共用部に、約2,250冊のコミックを揃えたコミックラウンジを設置...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-19T18:32:29+09:00"
+    },
+    {
+      "id": "prtimes-02befd86fb8c833b",
+      "title": "つかっておトク！コネクトでポイント利用キャンペーン",
+      "link": "https://prtimes.jp/main/html/rd/p/000000112.000081470.html",
+      "published": "2026-12-19T16:40:02+09:00",
+      "summary": "[大和コネクト証券（大和証券グループ）] 大和コネクト証券株式会社（本社：東京都中央区、代表取締役：大槻 竜児、以下「大和コネクト証券」）は、「つかっておトク！コネクトでポイント利用キャンペーン」を、2026年12月11日（金 ）より開催いたします...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-19T18:32:29+09:00"
+    },
+    {
+      "id": "prtimes-effb7d1879224336",
+      "title": "アトム法律税務グループ、東京大学「法曹講演会」に2年連続で登壇",
+      "link": "https://prtimes.jp/main/html/rd/p/000000169.000103921.html",
+      "published": "2026-12-19T16:40:02+09:00",
+      "summary": "[アトム法律事務所] [画像1: https://prcdn.freetls.fastly.net/release_image/103921/169/103921-169-0b7800ba4c313b3afb8875603f031686-1344x756.jpg?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "policy",
+      "matched_keywords": [
+        "法律"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-19T18:32:29+09:00"
+    }
+  ]
 }
