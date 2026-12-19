@@ -1,10 +1,10 @@
 # 一次情報ダイジェスト
 
-最終更新: 2026-12-19 12:37 JST　／　今回の新着 24 件
+最終更新: 2026-12-19 14:46 JST　／　今回の新着 0 件
 
 政府機関・企業の発表元から直接集めた情報です。⭐は重要（法律の成立・施行、業績修正、M&A、リコール等）。
 
-## 政策・法令（新着 0 件／保存 500 件）
+## 政策・法令（新着 0 件／保存 459 件）
 
 **重要**
 
@@ -12,32 +12,32 @@
 - ⭐ 2026-12-18 [アイモバイル:令和９年度税制改正大綱におけるふるさと納税制度の見直しについて](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261218599606.pdf=)（TDnet適時開示）
 - ⭐ 2026-12-18 [Bill One、令和9年度 税制改正大綱のポイントを解説するオンラインセミナーを12月24日に開催](https://prtimes.jp/main/html/rd/p/000000933.000049627.html)（PR TIMES）
 - ⭐ 2026-12-18 [【こども性暴力防止法 施行直前】小規模保育事業者の3割近くが「準備の遅れ」を見込む ――全国小規模保育協議会が会員アンケート結果を公表](https://prtimes.jp/main/html/rd/p/000000003.000186540.html)（PR TIMES）
+- ⭐ 2026-12-18 [令和９年度薬価改定について](https://www.mhlw.go.jp/stf/newpage_78127.html)（厚生労働省）
 - ⭐ 2026-12-18 [『法律・法務AI／法律特化AIプラットフォーム白書2027』 発刊のお知らせ](https://prtimes.jp/main/html/rd/p/000000139.000115680.html)（PR TIMES）
 - ⭐ 2026-12-18 [種苗法施行規則の一部を改正する省令案についての意見・情報の募集について](https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=550004452&Mode=0)（e-Gov パブリックコメント）
 - ⭐ 2026-12-18 [「産業技術力強化法の一部を改正する法律の施行に伴う経済産業省関係省令の整備に関する省令案」に対する意見募集について](https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=630300104&Mode=0)（e-Gov パブリックコメント）
-- ⭐ 2026-12-17 [令和9年度税制改正大綱の公表目前！【12/24開催】無料オンラインセミナー「超速報！令和9年度税制改正」の申込受付を開始](https://prtimes.jp/main/html/rd/p/000000072.000129267.html)（PR TIMES）
-- ⭐ 2026-12-17 [社会福祉法施行令の一部を改正する政令案に関する御意見の募集について](https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260294&Mode=0)（e-Gov パブリックコメント）
-- ⭐ 2026-12-16 [ハラスメント対策の情報サイト「コンプラガイド」、法改正の“施行後点検”を支援する新企画「施行後チェック」を開始](https://prtimes.jp/main/html/rd/p/000000003.000196623.html)（PR TIMES）
+- ⭐ 2026-12-18 [「防衛産業基盤戦略」を策定しました](https://www.meti.go.jp/press/2026/12/20261218003.html)（経済産業省）
+- ⭐ 2026-12-17 [令和９年度障害福祉報酬改定の基本的な方向性について](https://www.mhlw.go.jp/stf/newpage_78081.html)（厚生労働省）
 
 **最新**
 
 - ⭐ 2026-12-19 [高市総理は安全保障関連「三文書」閣議決定等についての会見を行いました](https://www.kantei.go.jp/jp/105/statement/2026/1218kaiken.html)（首相官邸）
 - 2026-12-19 [臨時閣議の概要／新たな三文書の策定について](https://www.kantei.go.jp/jp/tyoukanpress/202612/18_p.html)（首相官邸）
 - 2026-12-19 [2月16日(火) AndTech「宇宙産業への参入・事業展開に向けた法規制の最新動向」Zoomセミナーを開講予定](https://prtimes.jp/main/html/rd/p/000001952.000080053.html)（PR TIMES）
-- 2026-12-19 [高市総理は令和８年度第３回国と地方の協議の場に出席しました。](https://www.kantei.go.jp/jp/105/actions/202612/18kunitochihou.html)（首相官邸）
-- 2026-12-19 [ポール・マーティン元カナダ首相の逝去を受けた高市総理大臣による弔意メッセージの発出](https://www.kantei.go.jp/jp/105/discourse/20261218message.html)（首相官邸）
-- 2026-12-19 [内閣官房長官談話を掲載しました](https://www.kantei.go.jp/jp/tyokan/105/20261218danwa.html)（首相官邸）
 - 2026-12-19 [「デジタル空間における情報流通の諸課題への対処に関する検討会 権利侵害情報への対処の強化等に関する報告書（案）」についての意見募集](https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=145210814&Mode=0)（e-Gov パブリックコメント）
 - 2026-12-19 [アレルギー疾患対策の推進に関する基本的な指針の一部を改正する件（案）に関する御意見の募集について](https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260308&Mode=0)（e-Gov パブリックコメント）
 - 2026-12-19 [地方公共団体情報システムの標準化に関する法律第二条第一項に規定する標準化対象事務を定める政令に規定するデジタル庁令・総務省令で定める事務を定める命令第三条各号に規定する事務の処理に係るシステムに必要とされる機能等に関する標準化基準を定める省令第四条及び第五条の規定に基づき、第四条に規定する機能要件の標準の細目並びに実装区分及び適合基準日並びに第五条に規定する帳票要件の標準の細目並びに実装区分及び適合基準日を定める告示の一部を改正する告示（案）に対する意見募集について](https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=145210815&Mode=0)（e-Gov パブリックコメント）
 - 2026-12-19 [「巧妙化・複雑化するサイバー攻撃への対策の在り方に関する検討会取りまとめ」（案）に対する意見募集](https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=145210808&Mode=0)（e-Gov パブリックコメント）
 - 2026-12-19 [地方公共団体情報システムの標準化に関する法律第二条第一項に規定する標準化対象事務を定める政令に規定するデジタル庁令・総務省令で定める事務を定める命令第四条各号及び第七条第二号に規定する事務の処理に係るシステムに必要とされる機能等に関する標準化基準を定める省令の一部を改正する省令（案）等に対する意見募集について](https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=145210816&Mode=0)（e-Gov パブリックコメント）
-- 2026-12-18 [高市総理は政府与党政策懇談会に出席しました](https://www.kantei.go.jp/jp/105/actions/202612/18yotou_kondankai.html)（首相官邸）
 - 2026-12-18 [片山財務大臣兼内閣府特命担当大臣記者会見の概要(令和8年12月17日(木曜日))](https://www.mof.go.jp/public_relations/conference/my20261217.html)（財務省）
-- 2026-12-18 [高市総理は国連加盟７０周年記念式典に出席しました](https://www.kantei.go.jp/jp/105/actions/202612/18kokuren70shukiten.html)（首相官邸）
 - ⭐ 2026-12-18 [アイモバイル:令和９年度税制改正大綱におけるふるさと納税制度の見直しについて](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261218599606.pdf=)（TDnet適時開示）
+- 2026-12-18 [堀井長官記者会見要旨(12月17日)](https://www.caa.go.jp/notice/entry/048591/)（消費者庁）
+- 2026-12-18 [閣議の概要について](https://www.kantei.go.jp/jp/tyoukanpress/202612/18_a.html)（首相官邸）
+- 2026-12-18 [電子署名法に関するグレーゾーン解消制度に基づく回答（ウイングアーク1st株式会社）を掲載しました](https://www.digital.go.jp/policies/digitalsign_grayzone)（デジタル庁）
+- 2026-12-18 [ハイマックス:株主優待制度の一部変更（優待品目の変更）に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261216597710.pdf=)（TDnet適時開示）
+- 2026-12-18 [ｒｏｂｏｔ ｈｏｍｅ:株主優待制度の新設に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261217598625.pdf=)（TDnet適時開示）
 
-## 新商品・サービス（新着 14 件／保存 412 件）
+## 新商品・サービス（新着 0 件／保存 412 件）
 
 **重要**
 
@@ -70,7 +70,7 @@
 - ⭐ 2026-12-19 [ERPC、Solana のトランザクションをステーク接続で送る「SWQoS Premium」を提供開始 QUIC で直接、または ERPC SDK から接続](https://prtimes.jp/main/html/rd/p/000000502.000105962.html)（PR TIMES）
 - ⭐ 2026-12-19 [株式会社デジタルアイデンティティ、次世代メッセージング「RCS」の導入・配信支援サービスを提供開始。携帯電話番号あてに、企業名・ロゴ付きで画像やボタンを含むメッセージを届ける](https://prtimes.jp/main/html/rd/p/000000137.000025965.html)（PR TIMES）
 
-## 企業情報（決算・IR）（新着 10 件／保存 1500 件）
+## 企業情報（決算・IR）（新着 0 件／保存 1500 件）
 
 **重要**
 
@@ -103,10 +103,11 @@
 - 2026-12-19 [スマートフォン向けアプリが300万インストールを突破。SmartHRが、現場とバックオフィスをつなげる接点に](https://prtimes.jp/main/html/rd/p/000000480.000015987.html)（PR TIMES）
 - 2026-12-19 [企業・健保向け禁煙プログラム「みんチャレ禁煙」製薬10健保がコンソーシアムで実施、参加人数目標173％達成](https://prtimes.jp/main/html/rd/p/000000185.000024217.html)（PR TIMES）
 
-## 統計・経済指標（新着 0 件／保存 331 件）
+## 統計・経済指標（新着 0 件／保存 334 件）
 
 **重要**
 
+- ⭐ 2026-12-18 [金融市場調節方針の変更について](http://www.boj.or.jp/mopo/mpmdeci/mpr_2026/k261218a.pdf)（日本銀行）
 - ⭐ 2026-12-18 [（参考）金融市場調節方針の変更（2026年12月金融政策決定会合）](http://www.boj.or.jp/mopo/mpmdeci/mpr_2026/k261218b.pdf)（日本銀行）
 - ⭐ 2026-12-18 [【調査リリース】つなげーと、「大人の友達づくり白書2026」を公開【全国889人調査】](https://prtimes.jp/main/html/rd/p/000000026.000005553.html)（PR TIMES）
 - ⭐ 2026-12-18 [2025年基準 消費者物価指数 全国 2026年(令和8年)11月分](https://www.soumu.go.jp/menu_news/s-news/01toukei08_01000359.html)（総務省）
@@ -116,27 +117,26 @@
 - ⭐ 2026-12-17 [『AI×ファイナンス／AI金融白書2027』 発刊のお知らせ](https://prtimes.jp/main/html/rd/p/000000133.000115680.html)（PR TIMES）
 - ⭐ 2026-12-17 [『AI税理／AI税務白書2027』 発刊のお知らせ](https://prtimes.jp/main/html/rd/p/000000127.000115680.html)（PR TIMES）
 - ⭐ 2026-12-17 [『研究AI／科学研究支援AI白書2027』 発刊のお知らせ](https://prtimes.jp/main/html/rd/p/000000128.000115680.html)（PR TIMES）
-- ⭐ 2026-12-15 [短観（12月）＜調査全容＞](http://www.boj.or.jp/statistics/tk/tankan12b.htm)（日本銀行）
 
 **最新**
 
 - 2026-12-19 [円普通預金金利を0.50％から0.60％へ 来年1/1より引き上げ](https://prtimes.jp/main/html/rd/p/000000365.000034650.html)（PR TIMES）
 - 2026-12-19 [「新経連株価指数」組入および除外予定の銘柄について](https://prtimes.jp/main/html/rd/p/000000211.000033658.html)（PR TIMES）
 - 2026-12-18 [冬休みの過ごし方1位は「大掃除・断捨離」！ 約8割が物価高・円安が冬休みに「影響する」、6割がお年玉を「渡さない」／『女の転職type』が働く女性にアンケート【第143回】](https://prtimes.jp/main/html/rd/p/000000913.000012506.html)（PR TIMES）
-- 2026-12-18 [財務省ホームページのメンテナンスに伴うWebサイト・コンテンツの公開再開について](https://www.mof.go.jp/public_relations/ohter/20261218.html)（財務省）
+- 2026-12-18 [令和8年産米の相対取引価格・数量について（令和8年11月）](https://www.maff.go.jp/j/press/nousan/kikaku/261218.html)（農林水産省）
+- 2026-12-18 [米に関するマンスリーレポート（令和8年12月号）の公表について](https://www.maff.go.jp/j/press/nousan/kikaku/261218_1.html)（農林水産省）
 - 2026-12-18 [第１回 首都圏空港物流ワーキンググループ（令和８年12月18日） 配付資料](https://www.mof.go.jp/about_mof/councils/kokusaibutsuryu/shutokenwg/shutokenwg_index1.html)（財務省）
 - 2026-12-18 [第１回 航空小口貨物ワーキンググループ（令和８年12月18日） 配付資料](https://www.mof.go.jp/about_mof/councils/kokusaibutsuryu/kokukoguchiwg/kokukoguchiwg_index1.html)（財務省）
 - 2026-12-18 [第１回 通関業者・保税業者ワーキンググループ（令和８年12月18日） 配付資料](https://www.mof.go.jp/about_mof/councils/kokusaibutsuryu/tsukanhozeiwg/tsukanhozeiwg_index1.html)（財務省）
 - 2026-12-18 [第１回 プラットフォーム事業者等ワーキンググループ（令和８年12月18日） 配付資料](https://www.mof.go.jp/about_mof/councils/kokusaibutsuryu/pfwg/pfwg_index1.html)（財務省）
-- 2026-12-18 [広報誌「ファイナンス」12月号 特集 令和8年分の確定申告 スマホとマイナポータル連携でもっと便利に！](https://www.mof.go.jp/public_relations/finance/index.htm)（財務省）
 - 2026-12-18 [小田急:2026年11月 月次営業概況（速報）に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261217598236.pdf=)（TDnet適時開示）
+- 2026-12-18 [広報誌「ファイナンス」12月号 特集 令和8年分の確定申告 スマホとマイナポータル連携でもっと便利に！](https://www.mof.go.jp/public_relations/finance/index.htm)（財務省）
 - 2026-12-18 [国庫歳入歳出状況（令和8年度 令和8年10月分）](https://www.mof.go.jp/insideLink/20261211143623.html)（財務省）
-- 2026-12-18 [PHPの脆弱性対応に伴う国税庁ホームページ等の停止と再開のお知らせ](https://www.mof.go.jp/public_relations/202612181445.html)（財務省）
 - 2026-12-18 [令和８年 障害者雇用状況の集計結果](https://www.mhlw.go.jp/stf/newpage_78061.html)（厚生労働省）
 - 2026-12-18 [令和８年「高年齢者雇用状況等報告」の集計結果を公表します](https://www.mhlw.go.jp/stf/newpage_78028.html)（厚生労働省）
-- 2026-12-18 [金融市場調節方針の変更について](http://www.boj.or.jp/mopo/mpmdeci/mpr_2026/k261218a.pdf)（日本銀行）
+- 2026-12-18 [令和８年就労条件総合調査の概況](https://www.mhlw.go.jp/toukei/itiran/roudou/jikan/syurou/26/index.html)（厚生労働省）
 
-## 安全・リスク・行政処分（新着 0 件／保存 124 件）
+## 安全・リスク・行政処分（新着 0 件／保存 122 件）
 
 **重要**
 
@@ -144,12 +144,12 @@
 - ⭐ 2026-12-18 [アドバンスクリエイト:証券取引等監視委員会による課徴金納付命令の勧告についてのお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261218599640.pdf=)（TDnet適時開示）
 - ⭐ 2026-12-18 [家庭用冷蔵庫の部品の自主回収のお知らせ（第１報）](https://www.mhlw.go.jp/stf/newpage_77696.html)（厚生労働省）
 - ⭐ 2026-12-18 [消費生活用製品の重大製品事故:リコール製品で火災等(リチウム電池内蔵充電器、液晶テレビ、スピーカー(充電式))(12月18日)](https://www.caa.go.jp/notice/entry/048578/)（消費者庁）
+- ⭐ 2026-12-18 [マイナポイント第2弾事務局における情報漏えい事案](https://www.soumu.go.jp/menu_news/s-news/01gyosei07_02000190.html)（総務省）
 - ⭐ 2026-12-16 [三菱重工業株式会社に対する勧告について](https://www.jftc.go.jp/houdou/pressrelease/2026/dec/261216_mhi.html)（公正取引委員会）
 - ⭐ 2026-12-15 [消費生活用製品の重大製品事故:リチウム電池内蔵充電器で火災等(12月15日)](https://www.caa.go.jp/notice/entry/048506/)（消費者庁）
 - ⭐ 2026-12-14 [CSF(豚熱)に関する情報(2026年12月14日更新)](https://www.caa.go.jp/notice/entry/048497/)（消費者庁）
 - ⭐ 2026-12-13 [山梨県における豚熱の患畜の確認（国内110例目）及び「農林水産省豚熱・アフリカ豚熱防疫対策本部」の持ち回り開催について](https://www.maff.go.jp/j/press/syouan/douei/261213.html)（農林水産省）
 - ⭐ 2026-12-11 [宮崎県で確認された高病原性鳥インフルエンザ（国内7例目）の遺伝子解析結果並びに患畜及びNA亜型の確定について](https://www.maff.go.jp/j/press/syouan/douei/261211.html)（農林水産省）
-- ⭐ 2026-12-11 [消費生活用製品の重大製品事故:電気シェーバーで火災等(12月11日)](https://www.caa.go.jp/notice/entry/048476/)（消費者庁）
 
 **最新**
 
@@ -158,13 +158,13 @@
 - ⭐ 2026-12-18 [家庭用冷蔵庫の部品の自主回収のお知らせ（第１報）](https://www.mhlw.go.jp/stf/newpage_77696.html)（厚生労働省）
 - ⭐ 2026-12-18 [消費生活用製品の重大製品事故:リコール製品で火災等(リチウム電池内蔵充電器、液晶テレビ、スピーカー(充電式))(12月18日)](https://www.caa.go.jp/notice/entry/048578/)（消費者庁）
 - 2026-12-18 [「令和7年度特別用途食品(特定保健用食品を除く。)、特定保健用食品及び機能性表示食品に関する買上調査」を掲載しました](https://www.caa.go.jp/notice/entry/048569/)（消費者庁）
+- ⭐ 2026-12-18 [マイナポイント第2弾事務局における情報漏えい事案](https://www.soumu.go.jp/menu_news/s-news/01gyosei07_02000190.html)（総務省）
 - 2026-12-18 [【埼玉・仕事始め1月】現場や倉庫で減りが早くなった電動工具用電池と膨らんだモバイルバッテリーを安全回収｜さいたま・川口・越谷、自治体で回収不可も出張7,700円【1月継続】](https://prtimes.jp/main/html/rd/p/000000466.000163141.html)（PR TIMES）
 - 2026-12-18 [動物用医薬品専門調査会（第294回）の開催について【開催】](https://www.fsc.go.jp/senmon/doubutu/annai/doubutu_annai_294.html)（食品安全委員会）
 - 2026-12-18 [動物用医薬品専門調査会（第293回）の開催について（非公開）【開催】](https://www.fsc.go.jp/senmon/doubutu/annai/doubutu_annai_293.html)（食品安全委員会）
 - 2026-12-18 [「Food Safety」（食品安全委員会電子ジャーナル）Vol.14, No.4を掲載しました](https://www.jstage.jst.go.jp/browse/foodsafetyfscj/14/4/_contents/-char/en)（食品安全委員会）
 - 2026-12-18 [スマホ法競争監視報告2026の公表について](https://www.jftc.go.jp/houdou/pressrelease/2026/dec/261218_sumaho_kyousou.html)（公正取引委員会）
 - 2026-12-17 [消費者安全法の重大事故等に係る公表について(12月17日)](https://www.caa.go.jp/notice/entry/048563/)（消費者庁）
-- 2026-12-17 [「令和8年度消費生活意識調査(第4回)」の結果について](https://www.caa.go.jp/notice/entry/048519/)（消費者庁）
 - 2026-12-17 [「日本版包装前面栄養表示 導入のためのハンドブック」の公表について](https://www.caa.go.jp/notice/entry/048424/)（消費者庁）
 - 2026-12-17 [第5回 電気通信事故検証会議](https://www.soumu.go.jp/main_sosiki/kenkyu/tsuushin_jiko_kenshou/02kiban05_04000809.html)（総務省）
 - 2026-12-17 [農薬第一専門調査会（第56回）の開催について（非公開）【開催】](https://www.fsc.go.jp/senmon/nouyaku/annai/nouyaku_annai_dai1_senmon_56.html)（食品安全委員会）

@@ -1,7 +1,7 @@
 {
   "category": "safety",
   "label": "安全・リスク・行政処分",
-  "updated_at": "2026-12-19T00:57:49+09:00",
+  "updated_at": "2026-12-19T14:46:56+09:00",
   "items": [
     {
       "id": "caa-97d144493cc2f2b9",
@@ -97,8 +97,25 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-18T10:12:54+09:00"
+    },
+    {
+      "id": "soumu-84b5a8c5ad1d8671",
+      "title": "マイナポイント第2弾事務局における情報漏えい事案",
+      "link": "https://www.soumu.go.jp/menu_news/s-news/01gyosei07_02000190.html",
+      "published": "2026-12-18T05:00:00+09:00",
+      "summary": "マイナポイント第2弾事務局における情報漏えい事案",
+      "source": "総務省",
+      "source_kind": "政府",
+      "category": "safety",
+      "matched_keywords": [],
+      "important": true,
+      "important_reasons": [
+        "エージェント判定"
+      ],
+      "decided_by": "agent",
+      "collected_at": "2026-12-18T20:06:57+09:00"
     },
     {
       "id": "prtimes-034b408a84392801",
@@ -176,7 +193,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-18T17:09:10+09:00"
     },
     {
@@ -197,21 +214,6 @@
       "collected_at": "2026-12-17T16:10:51+09:00"
     },
     {
-      "id": "caa-27321daa04f72a38",
-      "title": "「令和8年度消費生活意識調査(第4回)」の結果について",
-      "link": "https://www.caa.go.jp/notice/entry/048519/",
-      "published": "2026-12-17T14:00:00+09:00",
-      "summary": "「令和8年度消費生活意識調査(第4回)」の結果について",
-      "source": "消費者庁",
-      "source_kind": "政府",
-      "category": "safety",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-17T16:10:51+09:00"
-    },
-    {
       "id": "caa-e695016cb01a1d86",
       "title": "「日本版包装前面栄養表示 導入のためのハンドブック」の公表について",
       "link": "https://www.caa.go.jp/notice/entry/048424/",
@@ -223,7 +225,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-17T12:00:04+09:00"
     },
     {
@@ -259,21 +261,6 @@
       "collected_at": "2026-12-15T09:23:08+09:00"
     },
     {
-      "id": "jftc-bb287f1b0e4b0f73",
-      "title": "東北大学における「独占禁止法教室」の開催について",
-      "link": "https://www.jftc.go.jp/houdou/pressrelease/2026/dec/261217_tohoku_univ.html",
-      "published": "2026-12-17T00:00:00+09:00",
-      "summary": "",
-      "source": "公正取引委員会",
-      "source_kind": "政府",
-      "category": "safety",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-17T11:00:52+09:00"
-    },
-    {
       "id": "jftc-e9ec61a5950205f1",
       "title": "「令和８年度価格転嫁円滑化に関する調査」の結果について",
       "link": "https://www.jftc.go.jp/houdou/pressrelease/2026/dec/261217_tenka_chosa.html",
@@ -285,7 +272,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-17T16:10:51+09:00"
     },
     {
@@ -300,7 +287,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-18T10:12:54+09:00"
     },
     {
@@ -315,7 +302,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-18T10:12:54+09:00"
     },
     {
@@ -330,7 +317,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-18T10:12:54+09:00"
     },
     {
@@ -345,7 +332,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-18T10:12:54+09:00"
     },
     {
@@ -360,7 +347,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-18T10:12:54+09:00"
     },
     {
@@ -375,7 +362,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-18T10:12:54+09:00"
     },
     {
@@ -441,21 +428,6 @@
       "important_reasons": [],
       "decided_by": "agent",
       "collected_at": "2026-12-16T18:11:02+09:00"
-    },
-    {
-      "id": "jftc-58500e0906b16cc8",
-      "title": "事務総長定例会見記録",
-      "link": "https://www.jftc.go.jp/houdou/teirei/2026/261216.html",
-      "published": "2026-12-16T00:00:00+09:00",
-      "summary": "",
-      "source": "公正取引委員会",
-      "source_kind": "政府",
-      "category": "safety",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-18T17:09:10+09:00"
     },
     {
       "id": "caa-736839a6e2740be3",
