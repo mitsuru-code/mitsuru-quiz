@@ -81,7 +81,8 @@ Run-Git "log -3 --oneline"
 Write-Log '> python -m unittest discover -s ichiji'
 $testOut = @(& cmd.exe /c "python -m unittest discover -s ichiji -p ""test_*.py"" 2>&1")
 $testCode = $LASTEXITCODE
-Write-Log (($testOut | Select-Object -Last 3) -join "`n")
+# 試験の途中の表示は多いので、件数と合否の行だけを残す（標準出力とエラー出力の順が入れ替わるため、末尾の数行では拾えない）
+Write-Log ((@($testOut | Where-Object { "$_" -match '^(Ran \d+ tests|OK|FAILED)' })) -join "`n")
 $exportCode = $null
 if ($env:ICHIJI_DRIVE_DIR) {
     Write-Log '> python ichiji/collect.py --export （ドライブ）'
