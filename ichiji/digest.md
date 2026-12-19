@@ -1,6 +1,6 @@
 # 一次情報ダイジェスト
 
-最終更新: 2026-12-19 21:31 JST　／　今回の新着 1 件
+最終更新: 2026-12-20 00:36 JST　／　今回の新着 15 件
 
 政府機関・企業の発表元から直接集めた情報です。⭐は重要（法律の成立・施行、業績修正、M&A、リコール等）。
 
@@ -18,7 +18,7 @@
 - ⭐ 2026-12-07 [食品衛生法施行規則に係る情報通信技術を活用した行政の推進等に関する省令案に関する御意見の募集について](https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260289&Mode=0)（e-Gov パブリックコメント）
 - ⭐ 2026-12-07 [サプリメント食品に係る規格基準の策定等に関する御意見の募集について](https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=235110036&Mode=0)（e-Gov パブリックコメント）
 
-## 政策・法令（新着 0 件／保存 460 件）
+## 政策・法令（新着 2 件／保存 462 件）
 
 **重要**
 
@@ -35,6 +35,8 @@
 
 **最新**
 
+- 2026-12-19 [ベター・プレイス、2026年の成長をまとめたインフォグラフィックスを公開](https://prtimes.jp/main/html/rd/p/000000200.000074850.html)（PR TIMES）
+- 2026-12-19 [ファベル（220A）PayPayマネーライトやAmazonギフトカードなど29品目から選べる、株主優待「デジタルギフト(R)」の受取先を決定](https://prtimes.jp/main/html/rd/p/000000359.000031263.html)（PR TIMES）
 - 2026-12-19 [アトム法律税務グループ、東京大学「法曹講演会」に2年連続で登壇](https://prtimes.jp/main/html/rd/p/000000169.000103921.html)（PR TIMES）
 - ⭐ 2026-12-19 [高市総理は安全保障関連「三文書」閣議決定等についての会見を行いました](https://www.kantei.go.jp/jp/105/statement/2026/1218kaiken.html)（首相官邸）
 - 2026-12-19 [臨時閣議の概要／新たな三文書の策定について](https://www.kantei.go.jp/jp/tyoukanpress/202612/18_p.html)（首相官邸）
@@ -48,13 +50,13 @@
 - ⭐ 2026-12-18 [アイモバイル:令和９年度税制改正大綱におけるふるさと納税制度の見直しについて](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261218599606.pdf=)（TDnet適時開示）
 - 2026-12-18 [堀井長官記者会見要旨(12月17日)](https://www.caa.go.jp/notice/entry/048591/)（消費者庁）
 - 2026-12-18 [閣議の概要について](https://www.kantei.go.jp/jp/tyoukanpress/202612/18_a.html)（首相官邸）
-- 2026-12-18 [電子署名法に関するグレーゾーン解消制度に基づく回答（ウイングアーク1st株式会社）を掲載しました](https://www.digital.go.jp/policies/digitalsign_grayzone)（デジタル庁）
-- 2026-12-18 [ハイマックス:株主優待制度の一部変更（優待品目の変更）に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261216597710.pdf=)（TDnet適時開示）
 
-## 新商品・サービス（新着 0 件／保存 424 件）
+## 新商品・サービス（新着 3 件／保存 427 件）
 
 **重要**
 
+- ⭐ 2026-12-19 [キヤノンITSがStrobes Security社のCTEMプラットフォーム「Strobes」の提供開始 AIによるリスク分析と攻撃者視点の検証で効果的なセキュリティ対策を支援](https://prtimes.jp/main/html/rd/p/000001070.000001375.html)（PR TIMES）
+- ⭐ 2026-12-19 [社員食堂・社宅・社員寮のある企業リスト販売開始！](https://prtimes.jp/main/html/rd/p/000002302.000080271.html)（PR TIMES）
 - ⭐ 2026-12-19 [【札幌・定山渓温泉 章月グランドホテル】北海道の冬の味覚「たちぽん」を12月21日（予定）より夕食時の追加メニューとして提供開始](https://prtimes.jp/main/html/rd/p/000002229.000019483.html)（PR TIMES）
 - ⭐ 2026-12-19 [【原宿発｜プロテインであることを、忘れるおいしさ。】パーソナルトレーニングジム「FRACTAL WORKOUT」、飲み比べて選び抜いたプロテイン（チョコレート風味）の「お試し5包」を販売開始](https://prtimes.jp/main/html/rd/p/000000309.000118106.html)（PR TIMES）
 - ⭐ 2026-12-19 [「イノバス鶴舞フロント」販売開始のお知らせ](https://prtimes.jp/main/html/rd/p/000001088.000024241.html)（PR TIMES）
@@ -63,11 +65,12 @@
 - ⭐ 2026-12-19 [株式会社デジタルアイデンティティ、次世代メッセージング「RCS」の導入・配信支援サービスを提供開始。携帯電話番号あてに、企業名・ロゴ付きで画像やボタンを含むメッセージを届ける](https://prtimes.jp/main/html/rd/p/000000137.000025965.html)（PR TIMES）
 - ⭐ 2026-12-19 [新商品「超高圧マイクロリアクター装置」が展示会で受賞](https://prtimes.jp/main/html/rd/p/000000172.000070070.html)（PR TIMES）
 - ⭐ 2026-12-19 [本日12/18（金）12:00より一般販売開始！大御所演歌歌手が贈る1日限りの特別公演『水谷千重子 バレンタインディナーショー～バレンタインも「バカ言ってる」～』](https://prtimes.jp/main/html/rd/p/000004103.000014571.html)（PR TIMES）
-- ⭐ 2026-12-19 [技能継承に課題がある事業所は44.2％、技能継承に取り組む事業所でもノウハウの文書化は22.0％。IPLoT、普段の業務記録から手順書を作るAI「AIオートフロー」を招待制で提供開始](https://prtimes.jp/main/html/rd/p/000000008.000045448.html)（PR TIMES）
-- ⭐ 2026-12-18 [「RICOH Scan Suite カンタンバーコード活用オプション」を提供開始](https://prtimes.jp/main/html/rd/p/000000243.000006187.html)（PR TIMES）
 
 **最新**
 
+- 2026-12-19 [【東大阪市】全国高校ラグビー開幕に合わせ、花園を訪れる応援客をまちぐるみで歓迎！セカイホテル大阪布施が期間限定のおもてなし企画を実施](https://prtimes.jp/main/html/rd/p/000000050.000026458.html)（PR TIMES）
+- ⭐ 2026-12-19 [キヤノンITSがStrobes Security社のCTEMプラットフォーム「Strobes」の提供開始 AIによるリスク分析と攻撃者視点の検証で効果的なセキュリティ対策を支援](https://prtimes.jp/main/html/rd/p/000001070.000001375.html)（PR TIMES）
+- ⭐ 2026-12-19 [社員食堂・社宅・社員寮のある企業リスト販売開始！](https://prtimes.jp/main/html/rd/p/000002302.000080271.html)（PR TIMES）
 - 2026-12-19 [ＢＳ朝日「高見沢俊彦の美味しい音楽 美しいメシ」公開収録イベントが来年2月26日に開催決定！ 舞台はパシフィコ横浜！ 清塚信也、どぶろっくに、初登場の純烈と繰り広げる“音楽とメシ”スペシャルステージ！](https://prtimes.jp/main/html/rd/p/000000288.000112870.html)（PR TIMES）
 - 2026-12-19 [月足天音さん（FRUITS ZIPPER）＆佐野愛花さん（CUTIE STREET）が点灯式に登場し、叶えたい願いを告白！『TokyoBay Light Wish』12月18日（金）グランドオープン！](https://prtimes.jp/main/html/rd/p/000000004.000194318.html)（PR TIMES）
 - 2026-12-19 [PORTERより新作「PEAR QUILT」を発売します。](https://prtimes.jp/main/html/rd/p/000000090.000054486.html)（PR TIMES）
@@ -80,11 +83,8 @@
 - 2026-12-19 [極寒のニセコに登場！『#肉といえば松田』冬季限定キッチンカーで絶品和牛カツサンドを提供](https://prtimes.jp/main/html/rd/p/000000001.000196806.html)（PR TIMES）
 - 2026-12-19 [『永久不滅版 FOR3VER 長嶋茂雄』 の巨大モニュメントが紀伊國屋書店新宿本店に登場！](https://prtimes.jp/main/html/rd/p/000000109.000065430.html)（PR TIMES）
 - ⭐ 2026-12-19 [【原宿発｜プロテインであることを、忘れるおいしさ。】パーソナルトレーニングジム「FRACTAL WORKOUT」、飲み比べて選び抜いたプロテイン（チョコレート風味）の「お試し5包」を販売開始](https://prtimes.jp/main/html/rd/p/000000309.000118106.html)（PR TIMES）
-- 2026-12-19 [シンガーソングライター：心愛 -KOKONA-「UNVEIL TOUR 2027」チケット一般発売開始！](https://prtimes.jp/main/html/rd/p/000000332.000130377.html)（PR TIMES）
-- 2026-12-19 [「しまむらKYOTO」が12/25（金）、京都・四条通に期間限定オープン！～2029年グランドオープン予定地に出店～](https://prtimes.jp/main/html/rd/p/000000518.000066095.html)（PR TIMES）
-- 2026-12-19 [しまむら、からだのメンテナンス「活き活きラボ」疲労回復ルームウェア・インナー・タイツ・レギンスに、冬素材が新登場！](https://prtimes.jp/main/html/rd/p/000000512.000066095.html)（PR TIMES）
 
-## 企業情報（決算・IR）（新着 1 件／保存 1500 件）
+## 企業情報（決算・IR）（新着 9 件／保存 1500 件）
 
 **重要**
 
@@ -101,21 +101,21 @@
 
 **最新**
 
+- 2026-12-19 [【2月15日(月)】ホリイフードサービス（東証STD3077）取締役・CCH 高鍬社長を囲む経営者交流会を開催](https://prtimes.jp/main/html/rd/p/000000363.000054393.html)（PR TIMES）
+- 2026-12-19 [完全審査制マッチングアプリ「ゴージャス」、お笑いコンビ・レインボーを迎えた新番組「レインボーの、やたらとゴージャス。」を12月19日より配信！](https://prtimes.jp/main/html/rd/p/000000001.000196345.html)（PR TIMES）
+- 2026-12-19 [「LegalOn」、渋谷国際都市共創機構との実証実験を開始](https://prtimes.jp/main/html/rd/p/000000841.000036601.html)（PR TIMES）
+- 2026-12-19 [【無料Webセミナー開催】「経理PMI」実務の勘所](https://prtimes.jp/main/html/rd/p/000000392.000034249.html)（PR TIMES）
+- 2026-12-19 [「D&I AWARD 2026」大賞受賞企業が決定 ― チェンジウェーブグループ取締役・酒井穣が審査員を務めました](https://prtimes.jp/main/html/rd/p/000000268.000038460.html)（PR TIMES）
+- 2026-12-19 [「iFreeETF 日本債券インデックス（DBI総合）（718A）」上場のお知らせ](https://prtimes.jp/main/html/rd/p/000000171.000118152.html)（PR TIMES）
+- 2026-12-19 [みらい創造インベストメンツ、3号ファンドにみずほ証券・アズビルが新たに参画](https://prtimes.jp/main/html/rd/p/000000076.000048803.html)（PR TIMES）
+- 2026-12-19 [高耐久UVコーティング「レッドコートUV」開発のお知らせ](https://prtimes.jp/main/html/rd/p/000000010.000147704.html)（PR TIMES）
+- 2026-12-19 [「外貨積立スタート資金プレゼントキャンペーン」実施！](https://prtimes.jp/main/html/rd/p/000000935.000052387.html)（PR TIMES）
 - 2026-12-19 [【能登地震から3年】能登発の防災スタートアップが、12月21日（月）東京都内で事業報告会を開催。災害時／平時に力を発揮する人材の育成・評価事業を開始](https://prtimes.jp/main/html/rd/p/000000006.000148016.html)（PR TIMES）
 - 2026-12-19 [”30年後の北海道を、今から創る” 未来の人材育成とまちづくりに向け、ULUCUS PARKが業界の垣根を越えた企業共創を始動](https://prtimes.jp/main/html/rd/p/000000007.000181136.html)（PR TIMES）
 - 2026-12-19 [スナックママ育成オンラインスクール「Neo Snack Academy」、受講生の実践の場となる受入店舗の募集を開始！第一弾の1日店長は約14万円の売上を達成](https://prtimes.jp/main/html/rd/p/000000020.000174512.html)（PR TIMES）
 - 2026-12-19 [【堺整骨院グループ】柔道整復師・鍼灸師を目指す学生を対象に院内見学の受け入れを開始！代表取締役・渡辺 淳一のインタビューが「ビジョン図鑑」に掲載](https://prtimes.jp/main/html/rd/p/000000363.000045278.html)（PR TIMES）
 - 2026-12-19 [ジャパネットグループの2社が長崎市への立地を決定](https://prtimes.jp/main/html/rd/p/000000800.000016651.html)（PR TIMES）
 - 2026-12-19 [SO Technologies 、広告運用支援SaaS「ATOM」がChatGPT 広告の配信実績データ取得に対応](https://prtimes.jp/main/html/rd/p/000000510.000031201.html)（PR TIMES）
-- 2026-12-19 [アイザック株式会社、「ソリッドベンチャー」に特化したベンチャーキャピタル「エンジェルラウンド」の1号ファンドに出資](https://prtimes.jp/main/html/rd/p/000000223.000017594.html)（PR TIMES）
-- 2026-12-19 [グリーンメチル × 日本オーソモレキュラー医学会（JSOM）─ 医療従事者向けメディカルコーチングの新講座・教材の制作を開始](https://prtimes.jp/main/html/rd/p/000000080.000126627.html)（PR TIMES）
-- 2026-12-19 [株式会社dotD、データ社会推進協議会（DSA）の機関誌「DSA Report 2025-2026」に寄稿](https://prtimes.jp/main/html/rd/p/000000103.000060864.html)（PR TIMES）
-- 2026-12-19 [【想定年利20％・運用期間 約6ヶ月】シリーズ3回連続で募集金額を満額達成したファンドの第4弾『青木康時プロデュース LOCALO Noodle／Dolce Ino 食品ファンド4th』開示](https://prtimes.jp/main/html/rd/p/000000092.000170473.html)（PR TIMES）
-- 2026-12-19 [株式会社YORISOI、「人材紹介会社向け AI・業務効率化ツール カオスマップ2026」を公開。面談記録・推薦文作成・日程調整・CRMの4領域で整理](https://prtimes.jp/main/html/rd/p/000000128.000175265.html)（PR TIMES）
-- 2026-12-19 [AIパーソナルトレーナー「エアトレ」を展開するDo&Do. 株式会社、管理ツール「エアトレ.tool」の画面を刷新。予約一覧からカルテへの音声吹き込み、役割別ホーム、AI分析「MAI」に対応](https://prtimes.jp/main/html/rd/p/000000041.000123517.html)（PR TIMES）
-- 2026-12-19 [リーフラス株式会社 2026年12月期第3四半期累計決算を発表](https://prtimes.jp/main/html/rd/p/000000151.000101475.html)（PR TIMES）
-- 2026-12-19 [AIパーソナルトレーナー「エアトレ」を展開するDo&Do. 株式会社、写真を送るだけでアドバイスが届く「写真相談」と最大60秒の自動文字起こし「音声メモ」を搭載](https://prtimes.jp/main/html/rd/p/000000038.000123517.html)（PR TIMES）
-- 2026-12-19 [「坂本龍馬が愛したラーメン食堂」2号店が大阪・森ノ宮に12月17日グランドオープン](https://prtimes.jp/main/html/rd/p/000000279.000081646.html)（PR TIMES）
 
 ## 統計・経済指標（新着 0 件／保存 334 件）
 
@@ -150,7 +150,7 @@
 - 2026-12-18 [令和８年「高年齢者雇用状況等報告」の集計結果を公表します](https://www.mhlw.go.jp/stf/newpage_78028.html)（厚生労働省）
 - 2026-12-18 [令和８年就労条件総合調査の概況](https://www.mhlw.go.jp/toukei/itiran/roudou/jikan/syurou/26/index.html)（厚生労働省）
 
-## 安全・リスク・行政処分（新着 0 件／保存 123 件）
+## 安全・リスク・行政処分（新着 1 件／保存 124 件）
 
 **重要**
 
@@ -167,6 +167,7 @@
 
 **最新**
 
+- 2026-12-22 [食品安全委員会（第1046回）の開催について【開催】](https://www.fsc.go.jp/iinkai_annai/annai/annai1046.html)（食品安全委員会）
 - 2026-12-19 [的場浩司 特別防犯支援官が特殊詐欺対策を呼びかけ！被害が高止まりしている“ニセ警察詐欺”の手口を解説](https://prtimes.jp/main/html/rd/p/000000297.000046264.html)（PR TIMES）
 - ⭐ 2026-12-18 [家庭用冷蔵庫の部品の自主回収のお知らせ](https://www.caa.go.jp/notice/entry/048297/)（消費者庁）
 - ⭐ 2026-12-18 [アドバンスクリエイト:証券取引等監視委員会による課徴金納付命令の勧告についてのお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261218599640.pdf=)（TDnet適時開示）
@@ -181,5 +182,4 @@
 - 2026-12-18 [スマホ法競争監視報告2026の公表について](https://www.jftc.go.jp/houdou/pressrelease/2026/dec/261218_sumaho_kyousou.html)（公正取引委員会）
 - 2026-12-17 [消費者安全法の重大事故等に係る公表について(12月17日)](https://www.caa.go.jp/notice/entry/048563/)（消費者庁）
 - 2026-12-17 [「日本版包装前面栄養表示 導入のためのハンドブック」の公表について](https://www.caa.go.jp/notice/entry/048424/)（消費者庁）
-- 2026-12-17 [第5回 電気通信事故検証会議](https://www.soumu.go.jp/main_sosiki/kenkyu/tsuushin_jiko_kenshou/02kiban05_04000809.html)（総務省）
 
