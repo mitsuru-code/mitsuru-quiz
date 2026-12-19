@@ -27,6 +27,11 @@ function Run-Git([string]$gitArgs) { Write-Log "> git $gitArgs"; Write-Log ((& c
 
 Write-Log "=== 開始 $(Get-Date -Format 'yyyy-MM-dd HH:mm:ss') モデル $model ==="
 
+# ドライブの連携フォルダ（ICHIJI_DRIVE_DIR）が未設定なら、既定の場所が実在するときだけ使う（agy と Python に引き継がれる）
+$defaultDrive = 'G:\マイドライブ\一次情報コレクター（ichiji）\連携'
+if (-not $env:ICHIJI_DRIVE_DIR -and (Test-Path -LiteralPath $defaultDrive -PathType Container)) { $env:ICHIJI_DRIVE_DIR = $defaultDrive }
+if ($env:ICHIJI_DRIVE_DIR) { Write-Log "ドライブ: $env:ICHIJI_DRIVE_DIR" } else { Write-Log 'ドライブ: なし（ICHIJI_DRIVE_DIR が未設定で既定の場所も無い。ドライブの更新と連携チェックは行われない）' }
+
 # コミットする人の名前とメールが無いと、エージェントは収集まで進めてもコミットできない（2026-12-19 に発生）
 $gitName = (& cmd.exe /c "git config user.name") -join ''
 $gitMail = (& cmd.exe /c "git config user.email") -join ''
