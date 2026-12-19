@@ -27,6 +27,20 @@ function Run-Git([string]$gitArgs) { Write-Log "> git $gitArgs"; Write-Log ((& c
 
 Write-Log "=== 開始 $(Get-Date -Format 'yyyy-MM-dd HH:mm:ss') モデル $model ==="
 
+# ドライブの連携フォルダ（ICHIJI_DRIVE_DIR）が未設定なら、既定の場所が実在するときだけ使う（agy と Python に引き継がれる）
+$defaultDrive = 'G:\マイドライブ\一次情報コレクター（ichiji）\連携'
+if (-not $env:ICHIJI_DRIVE_DIR -and (Test-Path -LiteralPath $defaultDrive -PathType Container)) { $env:ICHIJI_DRIVE_DIR = $defaultDrive }
+if ($env:ICHIJI_DRIVE_DIR) { Write-Log "ドライブ: $env:ICHIJI_DRIVE_DIR" } else { Write-Log 'ドライブ: なし（ICHIJI_DRIVE_DIR が未設定で既定の場所も無い。ドライブの更新と連携チェックは行われない）' }
+
+# コミットする人の名前とメールが無いと、エージェントは収集まで進めてもコミットできない（2026-12-19 に発生）
+$gitName = (& cmd.exe /c "git config user.name") -join ''
+$gitMail = (& cmd.exe /c "git config user.email") -join ''
+if (-not $gitName -or -not $gitMail) {
+    Write-Log "[停止] git の user.name / user.email が未設定のためコミットできない。リポジトリのフォルダで git config user.name と git config user.email を設定してから再実行すること（ANTIGRAVITY.md §5-B (3) の1）"
+    Write-Log "=== 終了 $(Get-Date -Format 'yyyy-MM-dd HH:mm:ss') 実行せず ==="
+    exit 1
+}
+
 # 前回が途中で止まって収集結果（自動で作り直せるファイル）が残っていたら、git stash に退避してから最新にする
 $generated = @('ichiji/data/', 'ichiji/state.json', 'ichiji/latest.json', 'ichiji/digest.md')
 $dirty = @(& cmd.exe /c "git status --porcelain" | Where-Object { $_ })
@@ -42,6 +56,7 @@ if ($dirty.Count -gt 0) {
 }
 Run-Git "pull --rebase"
 Run-Git "log -1 --oneline"
+$headBefore = (& cmd.exe /c "git rev-parse HEAD") -join ''
 
 $prompt = @'
 mitsuru-quiz リポジトリで一次情報の定期収集を行う。ichiji/ANTIGRAVITY.md の §6「毎日の流れ」に従い、まず連携チェック（スキル ichiji-escalate の A）で Claude からの回答・指示を処理し、続けてスキル ichiji-browser を実行する（クラウドで拾えなかったサイトだけブラウザで補う→取り込み→見直し→コミット→報告）。ブラウザが使えない場合はスキル ichiji-collect だけを実行し、その旨を報告に書く。
@@ -59,6 +74,13 @@ Write-Log (($out | ForEach-Object { "$_" }) -join "`n")
 Write-Log '--- 実行後の状態 ---'
 Run-Git "status --short"
 Run-Git "log -3 --oneline"
+# 結果の判定（agy の終了コードが 0 でもコミットできていないことがあるため、git の状態で判定する）
+$headAfter = (& cmd.exe /c "git rev-parse HEAD") -join ''
+$unpushed = (& cmd.exe /c "git rev-list --count @{u}..HEAD 2>nul") -join ''
+$leftover = @(& cmd.exe /c "git status --porcelain -- ichiji .agents" | Where-Object { $_ })
+if ($headAfter -eq $headBefore) { $verdict = 'コミットなし' } elseif ($unpushed -and $unpushed -ne '0') { $verdict = "コミットあり・未push $unpushed 件" } else { $verdict = 'コミット・push 済み' }
+if ($leftover.Count -gt 0) { $verdict += "・未コミットの変更 $($leftover.Count) 件" }
+Write-Log "判定: $verdict"
 Write-Log "=== 終了 $(Get-Date -Format 'yyyy-MM-dd HH:mm:ss') 終了コード $code ==="
 
 # 30日より古い記録は消す（このフォルダの agy-*.log だけ）
