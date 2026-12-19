@@ -1,8 +1,25 @@
 {
   "category": "safety",
   "label": "安全・リスク・行政処分",
-  "updated_at": "2026-12-19T14:46:56+09:00",
+  "updated_at": "2026-12-19T15:35:15+09:00",
   "items": [
+    {
+      "id": "prtimes-bfcce222f27ffeea",
+      "title": "的場浩司 特別防犯支援官が特殊詐欺対策を呼びかけ！被害が高止まりしている“ニセ警察詐欺”の手口を解説",
+      "link": "https://prtimes.jp/main/html/rd/p/000000297.000046264.html",
+      "published": "2026-12-19T13:40:34+09:00",
+      "summary": "[「ストップ・オレオレ詐欺47～家族の絆作戦～」プロジェクトチーム] 「ストップ・オレオレ詐欺47～家族の絆作戦～」プロジェクトチーム（略称：SOS47）は、全国で被害が相次ぐ特殊詐欺に関する知識や被害防止策を分かりやすく伝え、被害を防止するため、2018年より、全国47都道府県...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "safety",
+      "matched_keywords": [
+        "詐欺"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-19T15:35:15+09:00"
+    },
     {
       "id": "caa-97d144493cc2f2b9",
       "title": "家庭用冷蔵庫の部品の自主回収のお知らせ",
@@ -95,8 +112,11 @@
       "source_kind": "政府",
       "category": "safety",
       "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
+      "important": true,
+      "important_reasons": [
+        "規制:機能性表示食品",
+        "規制:特定保健用食品"
+      ],
       "decided_by": "agent",
       "collected_at": "2026-12-18T10:12:54+09:00"
     },
@@ -601,8 +621,10 @@
       "matched_keywords": [
         "アレルギー"
       ],
-      "important": false,
-      "important_reasons": [],
+      "important": true,
+      "important_reasons": [
+        "規制:アレルギー表示"
+      ],
       "decided_by": "rule",
       "collected_at": "2026-12-15T09:23:08+09:00"
     },
@@ -1051,8 +1073,13 @@
       "matched_keywords": [
         "アレルゲン"
       ],
-      "important": false,
-      "important_reasons": [],
+      "important": true,
+      "important_reasons": [
+        "規制:アレルゲン",
+        "規制:表示基準",
+        "規制:食品表示",
+        "規制:食品表示法"
+      ],
       "decided_by": "rule",
       "collected_at": "2026-12-07T10:28:27+09:00"
     },
@@ -2016,8 +2043,10 @@
       "source_kind": "政府",
       "category": "safety",
       "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
+      "important": true,
+      "important_reasons": [
+        "規制:遺伝子組換え"
+      ],
       "decided_by": "agent",
       "collected_at": "2026-12-06T11:26:02+09:00"
     },

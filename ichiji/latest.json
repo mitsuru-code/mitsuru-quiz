@@ -1,10 +1,73 @@
 {
-  "fetched_at": "2026-12-19T14:36:05+09:00",
+  "fetched_at": "2026-12-19T15:35:15+09:00",
   "sources": {
+    "kantei": {
+      "name": "首相官邸",
+      "ok": true,
+      "fetched": 25,
+      "new": 0,
+      "skipped": 0
+    },
+    "egov_pcm": {
+      "name": "e-Gov パブリックコメント",
+      "ok": true,
+      "fetched": 19,
+      "new": 0,
+      "skipped": 0
+    },
+    "digital": {
+      "name": "デジタル庁",
+      "ok": true,
+      "fetched": 25,
+      "new": 0,
+      "skipped": 4
+    },
+    "meti": {
+      "name": "経済産業省",
+      "ok": true,
+      "fetched": 20,
+      "new": 0,
+      "skipped": 0
+    },
+    "mlit": {
+      "name": "国土交通省",
+      "ok": true,
+      "fetched": 15,
+      "new": 0,
+      "skipped": 0
+    },
+    "soumu": {
+      "name": "総務省",
+      "ok": true,
+      "fetched": 20,
+      "new": 0,
+      "skipped": 3
+    },
+    "mhlw": {
+      "name": "厚生労働省",
+      "ok": true,
+      "fetched": 40,
+      "new": 0,
+      "skipped": 4
+    },
+    "maff": {
+      "name": "農林水産省",
+      "ok": true,
+      "fetched": 40,
+      "new": 0,
+      "skipped": 0
+    },
     "caa": {
       "name": "消費者庁",
       "ok": true,
       "fetched": 20,
+      "new": 0,
+      "skipped": 0
+    },
+    "fsa": {
+      "name": "金融庁",
+      "ok": true,
+      "fetched": 15,
       "new": 0,
       "skipped": 0
     },
@@ -14,6 +77,13 @@
       "fetched": 367,
       "new": 0,
       "skipped": 106
+    },
+    "prtimes": {
+      "name": "PR TIMES",
+      "ok": true,
+      "fetched": 60,
+      "new": 10,
+      "skipped": 29
     },
     "fsc": {
       "name": "食品安全委員会",
@@ -32,10 +102,186 @@
   },
   "new_counts": {
     "policy": 0,
-    "product": 0,
-    "corporate": 0,
+    "product": 6,
+    "corporate": 3,
     "stats": 0,
-    "safety": 0
+    "safety": 1
   },
-  "new_items": []
+  "new_items": [
+    {
+      "id": "prtimes-a78767b98fe3d17e",
+      "title": "エキュートエディション御茶ノ水限定「オチャノバカプセル Vol.4」12月21日（月）より発売決定！",
+      "link": "https://prtimes.jp/main/html/rd/p/000000176.000166988.html",
+      "published": "2026-12-19T14:15:17+09:00",
+      "summary": "[株式会社ケンエレファント] アート雑貨メーカーの株式会社ケンエレファント（本社：東京都千代田区、代表取締役社長：石山 健三）は、文筆家／甲斐みのりさん監修のもと、“建築”をテーマにしたエキュートエディション御茶ノ水限定のカプセル...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "発売"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-19T15:35:15+09:00"
+    },
+    {
+      "id": "prtimes-4f50b221fdb24f6a",
+      "title": "【札幌・定山渓温泉 章月グランドホテル】北海道の冬の味覚「たちぽん」を12月21日（予定）より夕食時の追加メニューとして提供開始",
+      "link": "https://prtimes.jp/main/html/rd/p/000002229.000019483.html",
+      "published": "2026-12-19T14:15:17+09:00",
+      "summary": "[野口観光マネジメント株式会社] 野口観光マネジメント株式会社 札幌・定山渓温泉 章月グランドホテル （北海道札幌市南区定山渓温泉東3-239/支配人 村田 初美/客室数50室） [画像: https://prcdn.freetls.fastly.net/release_image/19483/2229/1...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "提供開始"
+      ],
+      "important": true,
+      "important_reasons": [
+        "提供開始"
+      ],
+      "decided_by": "rule",
+      "collected_at": "2026-12-19T15:35:15+09:00"
+    },
+    {
+      "id": "prtimes-bfcce222f27ffeea",
+      "title": "的場浩司 特別防犯支援官が特殊詐欺対策を呼びかけ！被害が高止まりしている“ニセ警察詐欺”の手口を解説",
+      "link": "https://prtimes.jp/main/html/rd/p/000000297.000046264.html",
+      "published": "2026-12-19T13:40:34+09:00",
+      "summary": "[「ストップ・オレオレ詐欺47～家族の絆作戦～」プロジェクトチーム] 「ストップ・オレオレ詐欺47～家族の絆作戦～」プロジェクトチーム（略称：SOS47）は、全国で被害が相次ぐ特殊詐欺に関する知識や被害防止策を分かりやすく伝え、被害を防止するため、2018年より、全国47都道府県...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "safety",
+      "matched_keywords": [
+        "詐欺"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-19T15:35:15+09:00"
+    },
+    {
+      "id": "prtimes-dbb63b4a105660b3",
+      "title": "GRIP SWANY×Orange、現代的なシルエットにアップデートした別注MA-1を発売",
+      "link": "https://prtimes.jp/main/html/rd/p/000000095.000110273.html",
+      "published": "2026-12-19T13:40:34+09:00",
+      "summary": "[株式会社ミモナ] アウトドアブランド「GRIP SWANY（グリップスワニー）」と、和歌山県発のアウトドアショップ「Orange（オレンジ）」による別注モデル「MA-1 JACKET」が登場。 アメリカンミリタリーを代表するMA-1フライトジャ...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "発売",
+        "登場"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-19T15:35:15+09:00"
+    },
+    {
+      "id": "prtimes-cbd557ef1fe2fd60",
+      "title": "【塚田農場】クリスマス限定～1本180円の骨付きフライドチキンが390で円で食べ放題に～お得な飲み放題も実施",
+      "link": "https://prtimes.jp/main/html/rd/p/000000717.000004635.html",
+      "published": "2026-12-19T13:40:34+09:00",
+      "summary": "[APHD] 株式会社エー・ピーホールディングス（本社：東京都豊島区、代表取締役会長 兼 社長：米山久、以下当社）が運営する「宮崎県日南市 塚田農場」、「宮崎県日向市 塚田農場」、「鹿児島県霧島市 塚田農場」では2026...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-19T15:35:15+09:00"
+    },
+    {
+      "id": "prtimes-67a8ca9f2f728322",
+      "title": "12月18日(金) 第94回全日本アイスホッケー選手権大会 2回戦 試合結果 王座奪還へ好調のスタート、DYNAXに7-1で勝利！",
+      "link": "https://prtimes.jp/main/html/rd/p/000000367.000038561.html",
+      "published": "2026-12-19T13:40:34+09:00",
+      "summary": "[株式会社栃木日光アイスバックス] H.C.栃木日光アイスバックスは（運営会社：株式会社栃木日光アイスバックス、日光市、代表取締役・土田英二、以下日光アイスバックス） 、本日12月18日（金）、長野市若里多目的スポーツアリーナ ビッグハットに...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-19T15:35:15+09:00"
+    },
+    {
+      "id": "prtimes-5c1e5269669a0bb3",
+      "title": "極寒のニセコに登場！『#肉といえば松田』冬季限定キッチンカーで絶品和牛カツサンドを提供",
+      "link": "https://prtimes.jp/main/html/rd/p/000000001.000196806.html",
+      "published": "2026-12-19T13:40:34+09:00",
+      "summary": "[株式会社ｍｅａｔ ｐｉｎｅ] [画像1: https://prcdn.freetls.fastly.net/release_image/196806/1/196806-1-ab6a9e8a919a38bc7b59a76be3127817-851x315.png?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "登場"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-19T15:35:15+09:00"
+    },
+    {
+      "id": "prtimes-5ad57f771a176509",
+      "title": "『永久不滅版 FOR3VER 長嶋茂雄』 の巨大モニュメントが紀伊國屋書店新宿本店に登場！",
+      "link": "https://prtimes.jp/main/html/rd/p/000000109.000065430.html",
+      "published": "2026-12-19T13:40:34+09:00",
+      "summary": "[株式会社 中央公論新社] [画像1: https://prcdn.freetls.fastly.net/release_image/65430/109/65430-109-0e86cf44f349d68e3c3563d35dcade76-1663x1247.png?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "登場"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-19T15:35:15+09:00"
+    },
+    {
+      "id": "prtimes-6ca46e8bcf669377",
+      "title": "【原宿発｜プロテインであることを、忘れるおいしさ。】パーソナルトレーニングジム「FRACTAL WORKOUT」、飲み比べて選び抜いたプロテイン（チョコレート風味）の「お試し5包」を販売開始",
+      "link": "https://prtimes.jp/main/html/rd/p/000000309.000118106.html",
+      "published": "2026-12-19T13:40:34+09:00",
+      "summary": "[フラクタルワークアウト株式会社] [画像1: https://prcdn.freetls.fastly.net/release_image/118106/309/118106-309-b6005dbe219f67363b9e517ae77cb059-1672x941.png?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "販売開始"
+      ],
+      "important": true,
+      "important_reasons": [
+        "販売開始"
+      ],
+      "decided_by": "rule",
+      "collected_at": "2026-12-19T15:35:15+09:00"
+    },
+    {
+      "id": "prtimes-87c9556b72d58043",
+      "title": "【店頭＆オンラインで同時販売】描き下ろしイラストグッズが当たる！【PSYЯEN -サイレン- WEBくじ】",
+      "link": "https://prtimes.jp/main/html/rd/p/000000780.000006779.html",
+      "published": "2026-12-19T13:40:34+09:00",
+      "summary": "[株式会社ディ・テクノ] 株式会社ディ・テクノ（本社：東京都港区 代表取締役：市原高明）は 2026年12月19日より、【PSYЯEN -サイレン- WEBくじ】の販売を開始いたしました。 [画像1: https://prcdn.freetls.fastly.net/release_image/6...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-19T15:35:15+09:00"
+    }
+  ]
 }

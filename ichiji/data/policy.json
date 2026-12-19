@@ -1,7 +1,7 @@
 {
   "category": "policy",
   "label": "政策・法令",
-  "updated_at": "2026-12-19T14:46:56+09:00",
+  "updated_at": "2026-12-19T15:35:15+09:00",
   "items": [
     {
       "id": "kantei-e6bb2cdc3a6965ee",
@@ -1103,8 +1103,13 @@
         "改正",
         "告示"
       ],
-      "important": false,
-      "important_reasons": [],
+      "important": true,
+      "important_reasons": [
+        "規制:残留基準",
+        "規制:残留農薬",
+        "規制:添加物",
+        "規制:規格基準"
+      ],
       "decided_by": "rule",
       "collected_at": "2026-12-18T11:12:05+09:00"
     },
@@ -3429,8 +3434,10 @@
       "matched_keywords": [
         "改正"
       ],
-      "important": false,
-      "important_reasons": [],
+      "important": true,
+      "important_reasons": [
+        "規制:遺伝子組換え"
+      ],
       "decided_by": "rule",
       "collected_at": "2026-12-16T04:50:44+09:00"
     },
@@ -3446,8 +3453,10 @@
       "matched_keywords": [
         "改正"
       ],
-      "important": false,
-      "important_reasons": [],
+      "important": true,
+      "important_reasons": [
+        "規制:遺伝子組換え"
+      ],
       "decided_by": "rule",
       "collected_at": "2026-12-16T04:50:44+09:00"
     },
@@ -7638,8 +7647,13 @@
         "改正",
         "意見募集"
       ],
-      "important": false,
-      "important_reasons": [],
+      "important": true,
+      "important_reasons": [
+        "規制:アレルゲン",
+        "規制:表示基準",
+        "規制:食品表示",
+        "規制:食品表示法"
+      ],
       "decided_by": "rule",
       "collected_at": "2026-12-07T10:28:27+09:00"
     },
@@ -7655,8 +7669,10 @@
       "matched_keywords": [
         "改正"
       ],
-      "important": false,
-      "important_reasons": [],
+      "important": true,
+      "important_reasons": [
+        "規制:成分規格"
+      ],
       "decided_by": "rule",
       "collected_at": "2026-12-07T10:28:27+09:00"
     },
@@ -7676,7 +7692,8 @@
       ],
       "important": true,
       "important_reasons": [
-        "施行"
+        "施行",
+        "規制:食品衛生法"
       ],
       "decided_by": "rule",
       "collected_at": "2026-12-08T20:15:25+09:00"
@@ -7713,7 +7730,8 @@
       ],
       "important": true,
       "important_reasons": [
-        "施行"
+        "施行",
+        "規制:食品衛生法"
       ],
       "decided_by": "rule",
       "collected_at": "2026-12-08T20:15:25+09:00"
@@ -7728,8 +7746,10 @@
       "source_kind": "政府",
       "category": "policy",
       "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
+      "important": true,
+      "important_reasons": [
+        "規制:規格基準"
+      ],
       "decided_by": "agent",
       "collected_at": "2026-12-07T10:28:27+09:00"
     },
