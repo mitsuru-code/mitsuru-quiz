@@ -253,6 +253,10 @@ def check():
     if base is None:
         print("[error] ICHIJI_DRIVE_DIR（Google ドライブの連携フォルダ）が設定されていません", file=sys.stderr)
         return 1
+    if not base.is_dir():
+        # サンドボックス内などで見えないときに「0件」と誤報しない（エージェントが権限を切り替えて再実行できるように）
+        print(f"[error] ICHIJI_DRIVE_DIR にアクセスできません: {base}", file=sys.stderr)
+        return 1
     req_dir, ans_dir, res_dir = (base / SUBDIRS[k] for k in ("request", "answer", "result"))
     stems = sorted(p.stem for p in req_dir.glob("escalation-*.md")) if req_dir.exists() else []
     answered, waiting = [], []

@@ -57,6 +57,8 @@ if ($dirty.Count -gt 0) {
 Run-Git "pull --rebase"
 Run-Git "log -1 --oneline"
 $headBefore = (& cmd.exe /c "git rev-parse HEAD") -join ''
+# 連携フォルダの状況（未処理の回答・指示・設定）を、サンドボックスの外から確かめて記録に残す
+if ($env:ICHIJI_DRIVE_DIR) { Write-Log '> python ichiji/escalate.py --check'; Write-Log ((& cmd.exe /c "python ichiji/escalate.py --check 2>&1") -join "`n") }
 
 $prompt = @'
 mitsuru-quiz リポジトリで一次情報の定期収集を行う。ichiji/ANTIGRAVITY.md の §6「毎日の流れ」に従い、まず連携チェック（スキル ichiji-escalate の A）で Claude からの回答・指示を処理し、続けてスキル ichiji-browser を実行する（クラウドで拾えなかったサイトだけブラウザで補う→取り込み→見直し→コミット→報告）。ブラウザが使えない場合はスキル ichiji-collect だけを実行し、その旨を報告に書く。
@@ -74,12 +76,26 @@ Write-Log (($out | ForEach-Object { "$_" }) -join "`n")
 Write-Log '--- 実行後の状態 ---'
 Run-Git "status --short"
 Run-Git "log -3 --oneline"
+# 試験と、ドライブへの写し（ダイジェスト・検索用データベース）はサンドボックスの外のここで必ず行う
+# （エージェントのサンドボックスからは G:\ に書けず、空振りしても気付けないため。2026-12-19 に発生）
+Write-Log '> python -m unittest discover -s ichiji'
+$testOut = @(& cmd.exe /c "python -m unittest discover -s ichiji -p ""test_*.py"" 2>&1")
+$testCode = $LASTEXITCODE
+Write-Log (($testOut | Select-Object -Last 3) -join "`n")
+$exportCode = $null
+if ($env:ICHIJI_DRIVE_DIR) {
+    Write-Log '> python ichiji/collect.py --export （ドライブ）'
+    Write-Log ((& cmd.exe /c "python ichiji/collect.py --export ""$env:ICHIJI_DRIVE_DIR"" 2>&1") -join "`n")
+    $exportCode = $LASTEXITCODE
+}
 # 結果の判定（agy の終了コードが 0 でもコミットできていないことがあるため、git の状態で判定する）
 $headAfter = (& cmd.exe /c "git rev-parse HEAD") -join ''
 $unpushed = (& cmd.exe /c "git rev-list --count @{u}..HEAD 2>nul") -join ''
 $leftover = @(& cmd.exe /c "git status --porcelain -- ichiji .agents" | Where-Object { $_ })
 if ($headAfter -eq $headBefore) { $verdict = 'コミットなし' } elseif ($unpushed -and $unpushed -ne '0') { $verdict = "コミットあり・未push $unpushed 件" } else { $verdict = 'コミット・push 済み' }
 if ($leftover.Count -gt 0) { $verdict += "・未コミットの変更 $($leftover.Count) 件" }
+if ($testCode -ne 0) { $verdict += '・試験 不合格' }
+if ($null -eq $exportCode) { $verdict += '・ドライブ なし' } elseif ($exportCode -ne 0) { $verdict += '・ドライブ書き出し 失敗' } else { $verdict += '・ドライブ更新 済み' }
 Write-Log "判定: $verdict"
 Write-Log "=== 終了 $(Get-Date -Format 'yyyy-MM-dd HH:mm:ss') 終了コード $code ==="
 

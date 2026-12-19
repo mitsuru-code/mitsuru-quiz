@@ -3,6 +3,7 @@
 見出しは 2026-12-05 に各フィードで実際に配信されていたものを使用（分類の試験セットを兼ねる）。
 """
 import json
+import os
 import shutil
 import sys
 import tempfile
@@ -13,6 +14,20 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import collect  # noqa: E402
+
+
+_SAVED_DRIVE = None
+
+
+def setUpModule():
+    """PC で ICHIJI_DRIVE_DIR が設定されたまま試験を流しても、本物のドライブに書き込まないように外しておく。"""
+    global _SAVED_DRIVE
+    _SAVED_DRIVE = os.environ.pop("ICHIJI_DRIVE_DIR", None)
+
+
+def tearDownModule():
+    if _SAVED_DRIVE is not None:
+        os.environ["ICHIJI_DRIVE_DIR"] = _SAVED_DRIVE
 
 NOW = datetime(2026, 12, 5, 12, 0, tzinfo=collect.JST)
 
@@ -512,6 +527,12 @@ class CollectorTest(unittest.TestCase):
         self.assertEqual(sorted(p.name for p in (out / "データベース").iterdir()),
                          sorted(f"一次情報DB-{k}.txt" for k in ("policy", "product", "corporate", "stats", "safety")))
 
+
+    def test_export_fails_when_drive_is_not_writable(self):
+        """書き出し先に書けないときは 1 を返す（無人実行で失敗を見逃さないため）。"""
+        blocker = self.tmp / "file"
+        blocker.write_text("x", encoding="utf-8")
+        self.assertEqual(collect.main(["--export", str(blocker / "sub")]), 1)
     def test_agent_review_roundtrip(self):
         import io
         from contextlib import redirect_stdout
