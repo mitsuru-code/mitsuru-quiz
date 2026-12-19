@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-19T12:32:18+00:00",
-  "now_ms": 1797683538138,
+  "fetched_at": "2026-12-19T17:39:49+00:00",
+  "now_ms": 1797701989773,
   "counts": {
     "Yahoo!ニュース": 8,
     "時事ドットコム": 10,
@@ -10,34 +10,28 @@
   },
   "candidates": [
     {
-      "doc_id": "yahoo-c92ae969cfa2826c",
-      "title": "20日午後～ 関東の山沿い大雪恐れ",
+      "doc_id": "yahoo-94ec34c53ae5a92d",
+      "title": "地震続発の恐れ 調査委「注意を」",
       "source": "Yahoo!ニュース",
-      "link": "https://news.yahoo.co.jp/pickup/6606850"
+      "link": "https://news.yahoo.co.jp/pickup/6606873"
     },
     {
-      "doc_id": "yahoo-7db75206944d1707",
-      "title": "ウ大統領 一時停戦は「良い機会」",
+      "doc_id": "yahoo-074c385f47444c3f",
+      "title": "20日関東で積雪恐れ 路面凍結注意",
       "source": "Yahoo!ニュース",
-      "link": "https://news.yahoo.co.jp/pickup/6606855"
+      "link": "https://news.yahoo.co.jp/pickup/6606879"
     },
     {
-      "doc_id": "yahoo-b9dfff22489965c6",
-      "title": "公園に車 女性死亡し女児が穴転落",
+      "doc_id": "yahoo-d32d99df67352f35",
+      "title": "27年度の防衛省予算案 全容が判明",
       "source": "Yahoo!ニュース",
-      "link": "https://news.yahoo.co.jp/pickup/6606842"
+      "link": "https://news.yahoo.co.jp/pickup/6606877"
     },
     {
-      "doc_id": "yahoo-4831f00e55383488",
-      "title": "AI利用料が増大 企業の悩みの種に",
+      "doc_id": "yahoo-d3f3a2d8c5d4a9c8",
+      "title": "私的訓練 陸自で死亡通知出されず",
       "source": "Yahoo!ニュース",
-      "link": "https://news.yahoo.co.jp/pickup/6606856"
-    },
-    {
-      "doc_id": "yahoo-b83c658f801a00cb",
-      "title": "利上げ決定 住宅購入者「想定外」",
-      "source": "Yahoo!ニュース",
-      "link": "https://news.yahoo.co.jp/pickup/6606851"
+      "link": "https://news.yahoo.co.jp/pickup/6606868"
     },
     {
       "doc_id": "yahoo-66878a1928b5e6f2",
@@ -46,16 +40,22 @@
       "link": "https://news.yahoo.co.jp/pickup/6606858"
     },
     {
-      "doc_id": "yahoo-f8d5f287e7a9fefc",
-      "title": "パンチくん飼育の園 電話やまず",
+      "doc_id": "yahoo-fab90c4cb4a60878",
+      "title": "織田の巨人入り ドラフト巡る疑問",
       "source": "Yahoo!ニュース",
-      "link": "https://news.yahoo.co.jp/pickup/6606845"
+      "link": "https://news.yahoo.co.jp/pickup/6606880"
     },
     {
-      "doc_id": "yahoo-f91024a294d51a56",
-      "title": "コナン初 視聴者の推理採点企画",
+      "doc_id": "yahoo-ac37fa87a4885bef",
+      "title": "湯婆婆役の安達祐実 台湾の客称賛",
       "source": "Yahoo!ニュース",
-      "link": "https://news.yahoo.co.jp/pickup/6606854"
+      "link": "https://news.yahoo.co.jp/pickup/6606874"
+    },
+    {
+      "doc_id": "yahoo-3375e888d87843db",
+      "title": "モー娘。2年間で7人目の卒業発表",
+      "source": "Yahoo!ニュース",
+      "link": "https://news.yahoo.co.jp/pickup/6606878"
     },
     {
       "doc_id": "jiji-e0708745c685e435",
@@ -64,16 +64,34 @@
       "link": "https://www.jiji.com/jc/article?k=2026121900177&g=soc"
     },
     {
+      "doc_id": "jiji-dee0f2d63eedd3c8",
+      "title": "丸山希、今季初優勝 伊藤有希は４位―Ｗ杯ジャンプ女子",
+      "source": "時事ドットコム",
+      "link": "https://www.jiji.com/jc/article?k=2026121900573&g=spo"
+    },
+    {
+      "doc_id": "jiji-53c5cba566dec391",
+      "title": "点取り屋、ピッチに別れ 小林「ぼろぼろまでやり切った」―Ｊリーグ・川崎",
+      "source": "時事ドットコム",
+      "link": "https://www.jiji.com/jc/article?k=2026121900519&g=spo"
+    },
+    {
+      "doc_id": "jiji-1b99631bd69eed1a",
+      "title": "「笑顔で終われた」 小林悠の一問一答―Ｊリーグ・川崎",
+      "source": "時事ドットコム",
+      "link": "https://www.jiji.com/jc/article?k=2026121900545&g=spo"
+    },
+    {
+      "doc_id": "jiji-c485fd647448eff2",
+      "title": "帝京大、攻守で圧倒 全国大学ラグビー",
+      "source": "時事ドットコム",
+      "link": "https://www.jiji.com/jc/article?k=2026121900522&g=spo"
+    },
+    {
       "doc_id": "jiji-c0e1ca5e04650437",
       "title": "ゼレンスキー氏、日本の追加支援に謝意 「人命保護に直結」",
       "source": "時事ドットコム",
       "link": "https://www.jiji.com/jc/article?k=2026121900508&g=int"
-    },
-    {
-      "doc_id": "jiji-c96d882dff8eae62",
-      "title": "Ｇ大阪、終盤にゴール Ｊリーグ・Ｇ大阪１ー０町田",
-      "source": "時事ドットコム",
-      "link": "https://www.jiji.com/jc/article?k=2026121900472&g=spo"
     },
     {
       "doc_id": "jiji-7d761bfbbc12fa70",
@@ -82,40 +100,22 @@
       "link": "https://www.jiji.com/jc/article?k=2026121900497&g=soc"
     },
     {
-      "doc_id": "jiji-f44a6c88ad95a4d5",
-      "title": "在韓米軍駐留は「不公平」 貿易赤字批判、撤収示唆―米大統領",
+      "doc_id": "jiji-e751bccdaab2f779",
+      "title": "広島が２位浮上 中断前最後の試合―Ｊ１",
       "source": "時事ドットコム",
-      "link": "https://www.jiji.com/jc/article?k=2026121900264&g=int"
+      "link": "https://www.jiji.com/jc/article?k=2026121900484&g=spo"
     },
     {
-      "doc_id": "jiji-00e922727be1ac6d",
-      "title": "再結集「年内に結論を」 枝野氏、立民存続を要望",
+      "doc_id": "jiji-1b8ebc37b491ef90",
+      "title": "田口麗斗投手、レンジャーズとマイナー契約へ プロ野球",
       "source": "時事ドットコム",
-      "link": "https://www.jiji.com/jc/article?k=2026121900448&g=pol"
+      "link": "https://www.jiji.com/jc/article?k=2026121900406&g=spo"
     },
     {
-      "doc_id": "jiji-4b51ffee88e36a8e",
-      "title": "ＭＥＲＳ感染を確認 １５年以来初、１人死亡―中国",
+      "doc_id": "jiji-57397fd6b08b1fbb",
+      "title": "「後発地震注意情報」発表 北海道東方沖の震度５強地震で―７道県で１週間、備え呼び掛け・気象庁",
       "source": "時事ドットコム",
-      "link": "https://www.jiji.com/jc/article?k=2026121900370&g=int"
-    },
-    {
-      "doc_id": "jiji-d725688903941227",
-      "title": "決勝はアランマーレと熊本 ハンド女子日本選手権",
-      "source": "時事ドットコム",
-      "link": "https://www.jiji.com/jc/article?k=2026121900449&g=spo"
-    },
-    {
-      "doc_id": "jiji-6195cffdb9481f2e",
-      "title": "パンチ悼む声、海外からも続々 やまぬ電話、飼育員への気遣いも―千葉県市川市",
-      "source": "時事ドットコム",
-      "link": "https://www.jiji.com/jc/article?k=2026121900170&g=soc"
-    },
-    {
-      "doc_id": "jiji-20edd469f0d88e33",
-      "title": "明大、帝京大が準決勝へ 全国大学ラグビー",
-      "source": "時事ドットコム",
-      "link": "https://www.jiji.com/jc/article?k=2026121900457&g=spo"
+      "link": "https://www.jiji.com/jc/article?k=2026121900025&g=soc"
     },
     {
       "doc_id": "nhk-6710cbefeb7abcbd",
@@ -142,16 +142,16 @@
       "link": "https://news.web.nhk/newsweb/na/nd-20261219de94188"
     },
     {
-      "doc_id": "nhk-4aa4cc48b346f901",
-      "title": "米商務省 AI関連日本企業3社などを輸出規制対象に追加",
-      "source": "NHK",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261219de94380"
-    },
-    {
       "doc_id": "nhk-f2edf790c1b444a8",
       "title": "容疑者が生成AIでねつ造の証拠を提出か 検察庁捜査の脱税事件",
       "source": "NHK",
       "link": "https://news.web.nhk/newsweb/na/nd-20261219de94303"
+    },
+    {
+      "doc_id": "nhk-4b08d586ea6c725f",
+      "title": "東京 杉並区 アパートで火事 男性1人死亡",
+      "source": "NHK",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261219de94400"
     },
     {
       "doc_id": "nhk-70dce5846105f2e5",
