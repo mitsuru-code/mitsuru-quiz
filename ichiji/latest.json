@@ -1,10 +1,87 @@
 {
-  "fetched_at": "2026-12-21T00:05:59+09:00",
+  "fetched_at": "2026-12-21T01:05:09+09:00",
   "sources": {
+    "kantei": {
+      "name": "首相官邸",
+      "ok": true,
+      "fetched": 25,
+      "new": 0,
+      "skipped": 0
+    },
+    "egov_pcm": {
+      "name": "e-Gov パブリックコメント",
+      "ok": true,
+      "fetched": 19,
+      "new": 0,
+      "skipped": 0
+    },
+    "digital": {
+      "name": "デジタル庁",
+      "ok": true,
+      "fetched": 25,
+      "new": 0,
+      "skipped": 4
+    },
+    "meti": {
+      "name": "経済産業省",
+      "ok": true,
+      "fetched": 20,
+      "new": 0,
+      "skipped": 0
+    },
+    "mlit": {
+      "name": "国土交通省",
+      "ok": true,
+      "fetched": 15,
+      "new": 0,
+      "skipped": 0
+    },
+    "soumu": {
+      "name": "総務省",
+      "ok": true,
+      "fetched": 20,
+      "new": 0,
+      "skipped": 3
+    },
+    "mhlw": {
+      "name": "厚生労働省",
+      "ok": true,
+      "fetched": 40,
+      "new": 0,
+      "skipped": 4
+    },
+    "maff": {
+      "name": "農林水産省",
+      "ok": true,
+      "fetched": 40,
+      "new": 0,
+      "skipped": 0
+    },
     "caa": {
       "name": "消費者庁",
       "ok": true,
       "fetched": 20,
+      "new": 0,
+      "skipped": 0
+    },
+    "fsa": {
+      "name": "金融庁",
+      "ok": true,
+      "fetched": 15,
+      "new": 0,
+      "skipped": 0
+    },
+    "mof": {
+      "name": "財務省",
+      "ok": true,
+      "fetched": 40,
+      "new": 0,
+      "skipped": 13
+    },
+    "boj": {
+      "name": "日本銀行",
+      "ok": true,
+      "fetched": 40,
       "new": 0,
       "skipped": 0
     },
@@ -15,10 +92,31 @@
       "new": 0,
       "skipped": 0
     },
+    "prtimes": {
+      "name": "PR TIMES",
+      "ok": true,
+      "fetched": 60,
+      "new": 5,
+      "skipped": 29
+    },
+    "stat": {
+      "name": "総務省統計局",
+      "ok": true,
+      "fetched": 13,
+      "new": 0,
+      "skipped": 0
+    },
     "fsc": {
       "name": "食品安全委員会",
       "ok": true,
       "fetched": 19,
+      "new": 0,
+      "skipped": 0
+    },
+    "estat": {
+      "name": "e-Stat 新着統計",
+      "ok": true,
+      "fetched": 20,
       "new": 0,
       "skipped": 0
     },
@@ -32,10 +130,101 @@
   },
   "new_counts": {
     "policy": 0,
-    "product": 0,
-    "corporate": 0,
+    "product": 3,
+    "corporate": 2,
     "stats": 0,
     "safety": 0
   },
-  "new_items": []
+  "new_items": [
+    {
+      "id": "prtimes-aa94e2b1531051cc",
+      "title": "【 豊川市 × eiicon 】新規事業に挑む豊川市内企業2社が決定！既存技術・サービスを活かして新たな価値創出を目指す オープンイノベーションプログラム『とよかわBLEND』",
+      "link": "https://prtimes.jp/main/html/rd/p/000001058.000037194.html",
+      "published": "2026-12-21T00:40:02+09:00",
+      "summary": "[株式会社eiicon] 日本最大級のオープンイノベーションプラットフォーム「AUBA（アウバ）」を運営する株式会社eiicon（エイコン、本社所在地：東京都港区虎ノ門、代表取締役社長：中村亜由子、以下「eiicon」）は、豊川市が主催...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-21T01:05:09+09:00"
+    },
+    {
+      "id": "prtimes-16537d9c514ebbce",
+      "title": "「何でも屋」の社長を卒業する組織づくりへ――『小さな会社 No.2の選び方・育て方』著者が、期間限定『無料・オンライン組織診断枠（先着20社）』を新設",
+      "link": "https://prtimes.jp/main/html/rd/p/000000002.000183312.html",
+      "published": "2026-12-21T00:40:02+09:00",
+      "summary": "[ドリエス・コンサルティング株式会社] ドリエス・コンサルティング株式会社（本社：愛知県名古屋市、代表取締役：榊原英晃）は、2027年春の組織体制づくりを控える中小企業経営者を支援するため、2026年12月20日（日）～2027年1月31日（日）の期間限定...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "期間限定"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-21T01:05:09+09:00"
+    },
+    {
+      "id": "prtimes-4913e0466c90d9b8",
+      "title": "フェイスネットワークのいまを伝える 会報誌『THE FAITH』Vol.04一般配布開始のお知らせ",
+      "link": "https://prtimes.jp/main/html/rd/p/000000437.000026725.html",
+      "published": "2026-12-21T00:40:02+09:00",
+      "summary": "[(株)フェイスネットワーク] 東京の城南３区（世田谷区、目黒区、渋谷区）を中心に高級賃貸レジデンスなどの開発を手掛けるデベロッパーの株式会社フェイスネットワーク（本社：東京都渋谷区、代表取締役社長：蜂谷二郎、以下「当社」）は...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-21T01:05:09+09:00"
+    },
+    {
+      "id": "prtimes-0617dc1f2cfd394f",
+      "title": "【濃厚抹茶チョコアソート＆数量限定福袋】MAMIDORIの新商品と2027年の福袋が同時予約販売開始！",
+      "link": "https://prtimes.jp/main/html/rd/p/000000060.000120051.html",
+      "published": "2026-12-21T00:10:02+09:00",
+      "summary": "[合同会社firstfan] [画像1: https://prcdn.freetls.fastly.net/release_image/120051/60/120051-60-6f6659fcaed84e7c630bc2c565ba8d8b-1920x1280.png?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "新商品",
+        "販売開始",
+        "数量限定"
+      ],
+      "important": true,
+      "important_reasons": [
+        "新商品",
+        "販売開始"
+      ],
+      "decided_by": "rule",
+      "collected_at": "2026-12-21T01:05:09+09:00"
+    },
+    {
+      "id": "prtimes-44f68c82f4a9c8bb",
+      "title": "新年度の習い事選びに！東京都文京区・水道橋駅徒歩3分の子ども体操教室「ウィンゲートキッズ」が期間限定入会キャンペーンを実施！指定ウェアをプレゼント",
+      "link": "https://prtimes.jp/main/html/rd/p/000000024.000130609.html",
+      "published": "2026-12-20T22:10:02+09:00",
+      "summary": "[株式会社ウィンゲート] スポーツ医・科学に基づく運動指導。 ラントレーニング・体育種目・リズム運動を組み合わせた60分のプログラム 株式会社ウィンゲート（代表取締役：遠山健太、博士／スポーツ健康科学）が運営する子ども体操教室...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "期間限定"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-21T01:05:09+09:00"
+    }
+  ]
 }
