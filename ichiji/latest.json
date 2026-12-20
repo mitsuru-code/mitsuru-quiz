@@ -1,10 +1,87 @@
 {
-  "fetched_at": "2026-12-21T06:12:17+09:00",
+  "fetched_at": "2026-12-21T07:11:45+09:00",
   "sources": {
+    "kantei": {
+      "name": "首相官邸",
+      "ok": true,
+      "fetched": 25,
+      "new": 0,
+      "skipped": 0
+    },
+    "egov_pcm": {
+      "name": "e-Gov パブリックコメント",
+      "ok": true,
+      "fetched": 19,
+      "new": 0,
+      "skipped": 0
+    },
+    "digital": {
+      "name": "デジタル庁",
+      "ok": true,
+      "fetched": 25,
+      "new": 0,
+      "skipped": 4
+    },
+    "meti": {
+      "name": "経済産業省",
+      "ok": true,
+      "fetched": 20,
+      "new": 0,
+      "skipped": 0
+    },
+    "mlit": {
+      "name": "国土交通省",
+      "ok": true,
+      "fetched": 15,
+      "new": 0,
+      "skipped": 0
+    },
+    "soumu": {
+      "name": "総務省",
+      "ok": true,
+      "fetched": 20,
+      "new": 0,
+      "skipped": 3
+    },
+    "mhlw": {
+      "name": "厚生労働省",
+      "ok": true,
+      "fetched": 40,
+      "new": 0,
+      "skipped": 4
+    },
+    "maff": {
+      "name": "農林水産省",
+      "ok": true,
+      "fetched": 40,
+      "new": 0,
+      "skipped": 0
+    },
     "caa": {
       "name": "消費者庁",
       "ok": true,
       "fetched": 20,
+      "new": 0,
+      "skipped": 0
+    },
+    "fsa": {
+      "name": "金融庁",
+      "ok": true,
+      "fetched": 15,
+      "new": 0,
+      "skipped": 0
+    },
+    "mof": {
+      "name": "財務省",
+      "ok": true,
+      "fetched": 40,
+      "new": 0,
+      "skipped": 13
+    },
+    "boj": {
+      "name": "日本銀行",
+      "ok": true,
+      "fetched": 40,
       "new": 0,
       "skipped": 0
     },
@@ -15,10 +92,31 @@
       "new": 0,
       "skipped": 0
     },
+    "prtimes": {
+      "name": "PR TIMES",
+      "ok": true,
+      "fetched": 60,
+      "new": 0,
+      "skipped": 26
+    },
+    "stat": {
+      "name": "総務省統計局",
+      "ok": true,
+      "fetched": 13,
+      "new": 0,
+      "skipped": 0
+    },
     "fsc": {
       "name": "食品安全委員会",
       "ok": true,
       "fetched": 19,
+      "new": 0,
+      "skipped": 0
+    },
+    "estat": {
+      "name": "e-Stat 新着統計",
+      "ok": true,
+      "fetched": 20,
       "new": 0,
       "skipped": 0
     },
