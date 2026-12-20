@@ -1,7 +1,7 @@
 {
   "category": "policy",
   "label": "政策・法令",
-  "updated_at": "2026-12-20T00:36:13+09:00",
+  "updated_at": "2026-12-20T12:40:34+09:00",
   "items": [
     {
       "id": "prtimes-4476f7d87c756316",
@@ -223,6 +223,23 @@
       "collected_at": "2026-12-18T23:58:28+09:00"
     },
     {
+      "id": "fsa-52f0e2423da36711",
+      "title": "金融審議会「ディスクロージャーワーキング・グループ」（第８回）議事次第について公表しました。",
+      "link": "https://www.fsa.go.jp/singi/singi_kinyu/disclosure_wg/shiryou/20261221.html",
+      "published": "2026-12-18T19:00:00+09:00",
+      "summary": "",
+      "source": "金融庁",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [
+        "審議会"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-20T12:40:34+09:00"
+    },
+    {
       "id": "tdnet-40cff2d00d4fba6a",
       "title": "アイモバイル:令和９年度税制改正大綱におけるふるさと納税制度の見直しについて",
       "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261218599606.pdf=",
@@ -296,6 +313,21 @@
       "collected_at": "2026-12-18T20:06:57+09:00"
     },
     {
+      "id": "fsa-9243860864bba75f",
+      "title": "その他,「諸外国のプライベートデットの実態に関する調査」報告書について公表しました。",
+      "link": "https://www.fsa.go.jp/common/about/research/20261218-2/20261218.html",
+      "published": "2026-12-18T18:00:00+09:00",
+      "summary": "",
+      "source": "金融庁",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-20T12:40:34+09:00"
+    },
+    {
       "id": "tdnet-979c894e1fc7c6b0",
       "title": "ハイマックス:株主優待制度の一部変更（優待品目の変更）に関するお知らせ",
       "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261216597710.pdf=",
@@ -360,6 +392,21 @@
       "important_reasons": [],
       "decided_by": "agent",
       "collected_at": "2026-12-18T17:09:10+09:00"
+    },
+    {
+      "id": "fsa-2c6c56b921ea1f1a",
+      "title": "「デジタル・分散型金融への対応のあり方等に関する研究会」（第４回）議事次第について公表しました。",
+      "link": "https://www.fsa.go.jp/singi/digital_2026/shiryo/20261218.html",
+      "published": "2026-12-18T17:00:00+09:00",
+      "summary": "",
+      "source": "金融庁",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-20T12:40:34+09:00"
     },
     {
       "id": "boj-20ce38e970e73a0f",
@@ -434,6 +481,21 @@
       "important_reasons": [],
       "decided_by": "rule",
       "collected_at": "2026-12-19T00:57:49+09:00"
+    },
+    {
+      "id": "fsa-ea1d2a1d3a26641a",
+      "title": "その他,「ウェルスマネジメントサービスの提供に向けた環境整備に関する調査」報告書について公表しました。",
+      "link": "https://www.fsa.go.jp/common/about/research/20261218/20261218.html",
+      "published": "2026-12-18T16:30:00+09:00",
+      "summary": "",
+      "source": "金融庁",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-20T12:40:34+09:00"
     },
     {
       "id": "tdnet-cf26b162b9ea13b1",
