@@ -1,6 +1,6 @@
 # 一次情報ダイジェスト
 
-最終更新: 2026-12-20 12:40 JST　／　今回の新着 22 件
+最終更新: 2026-12-20 15:38 JST　／　今回の新着 6 件
 
 政府機関・企業の発表元から直接集めた情報です。⭐は重要（法律の成立・施行、業績修正、M&A、リコール等）。
 
@@ -18,7 +18,7 @@
 - ⭐ 2026-12-07 [食品衛生法施行規則に係る情報通信技術を活用した行政の推進等に関する省令案に関する御意見の募集について](https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260289&Mode=0)（e-Gov パブリックコメント）
 - ⭐ 2026-12-07 [サプリメント食品に係る規格基準の策定等に関する御意見の募集について](https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=235110036&Mode=0)（e-Gov パブリックコメント）
 
-## 政策・法令（新着 4 件／保存 466 件）
+## 政策・法令（新着 1 件／保存 467 件）
 
 **重要**
 
@@ -35,6 +35,7 @@
 
 **最新**
 
+- 2026-12-20 [EAJ中国・四国支部立ち上げ準備委員会企画「創発的研究支援事業」等の研究資金制度活用セミナー〔12/21,月 オンライン開催〕](https://prtimes.jp/main/html/rd/p/000004428.000072793.html)（PR TIMES）
 - 2026-12-19 [ベター・プレイス、2026年の成長をまとめたインフォグラフィックスを公開](https://prtimes.jp/main/html/rd/p/000000200.000074850.html)（PR TIMES）
 - 2026-12-19 [ファベル（220A）PayPayマネーライトやAmazonギフトカードなど29品目から選べる、株主優待「デジタルギフト(R)」の受取先を決定](https://prtimes.jp/main/html/rd/p/000000359.000031263.html)（PR TIMES）
 - 2026-12-19 [アトム法律税務グループ、東京大学「法曹講演会」に2年連続で登壇](https://prtimes.jp/main/html/rd/p/000000169.000103921.html)（PR TIMES）
@@ -49,12 +50,12 @@
 - 2026-12-18 [片山財務大臣兼内閣府特命担当大臣記者会見の概要(令和8年12月17日(木曜日))](https://www.mof.go.jp/public_relations/conference/my20261217.html)（財務省）
 - 2026-12-18 [金融審議会「ディスクロージャーワーキング・グループ」（第８回）議事次第について公表しました。](https://www.fsa.go.jp/singi/singi_kinyu/disclosure_wg/shiryou/20261221.html)（金融庁）
 - ⭐ 2026-12-18 [アイモバイル:令和９年度税制改正大綱におけるふるさと納税制度の見直しについて](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261218599606.pdf=)（TDnet適時開示）
-- 2026-12-18 [堀井長官記者会見要旨(12月17日)](https://www.caa.go.jp/notice/entry/048591/)（消費者庁）
 
-## 新商品・サービス（新着 12 件／保存 439 件）
+## 新商品・サービス（新着 4 件／保存 443 件）
 
 **重要**
 
+- ⭐ 2026-12-20 [「エンジニアを、スポットで気軽に頼める社会へ」Sanavia、社内システム・AI活用を最短1か月で形にする「エンスポット」提供開始](https://prtimes.jp/main/html/rd/p/000000003.000196071.html)（PR TIMES）
 - ⭐ 2026-12-20 [忙しい現代女性の心と体を満たすウェルネスブランド「AMANE WELLNESS（アマネ ウェルネス）」誕生。第一弾となるEMSヒップウェアを販売開始。](https://prtimes.jp/main/html/rd/p/000000114.000034407.html)（PR TIMES）
 - ⭐ 2026-12-20 [【新商品】SUBARU公式ライセンス商品「RETRO CLASSICS」Tシャツが登場！SUBARUのクラシックカーをレトロなイラストで、やさしいオートミールカラーの一枚に](https://prtimes.jp/main/html/rd/p/000001596.000040971.html)（PR TIMES）
 - ⭐ 2026-12-20 [株式会社HelloCloud、プロンプトを保存しないLLM推論API「ZDR router」で、100万トークンの入力に対応した「Muse-Glimmer-1.5-30B」を国内最速で提供開始](https://prtimes.jp/main/html/rd/p/000000056.000098195.html)（PR TIMES）
@@ -64,10 +65,13 @@
 - ⭐ 2026-12-19 [【原宿発｜プロテインであることを、忘れるおいしさ。】パーソナルトレーニングジム「FRACTAL WORKOUT」、飲み比べて選び抜いたプロテイン（チョコレート風味）の「お試し5包」を販売開始](https://prtimes.jp/main/html/rd/p/000000309.000118106.html)（PR TIMES）
 - ⭐ 2026-12-19 [「イノバス鶴舞フロント」販売開始のお知らせ](https://prtimes.jp/main/html/rd/p/000001088.000024241.html)（PR TIMES）
 - ⭐ 2026-12-19 [『一番くじ 〈トイ・ストーリー〉Toys' Glorious Memories』がセブン‐イレブンにて12月19日（土）より新発売『トイ・ストーリー』の世界観をイメージしたアイテムが勢揃い！](https://prtimes.jp/main/html/rd/p/000001440.000155396.html)（PR TIMES）
-- ⭐ 2026-12-19 [ERPC、Solana のトランザクションをステーク接続で送る「SWQoS Premium」を提供開始 QUIC で直接、または ERPC SDK から接続](https://prtimes.jp/main/html/rd/p/000000502.000105962.html)（PR TIMES）
 
 **最新**
 
+- 2026-12-20 [女優・山田杏奈、芸能活動15周年を記念した最新写真集の表紙画像＆タイトルを解禁！](https://prtimes.jp/main/html/rd/p/000003647.000006568.html)（PR TIMES）
+- ⭐ 2026-12-20 [「エンジニアを、スポットで気軽に頼める社会へ」Sanavia、社内システム・AI活用を最短1か月で形にする「エンスポット」提供開始](https://prtimes.jp/main/html/rd/p/000000003.000196071.html)（PR TIMES）
+- 2026-12-20 [ハワイ発パワーストーン専門店「マルラニハワイ」より、天然石や空間の浄化に最適な「ホワイトセージ」が新登場！](https://prtimes.jp/main/html/rd/p/000001783.000006302.html)（PR TIMES）
+- 2026-12-20 [日向坂46下田衣珠季さんとのコラボレーションが来春より決定！](https://prtimes.jp/main/html/rd/p/000000014.000164378.html)（PR TIMES）
 - ⭐ 2026-12-20 [忙しい現代女性の心と体を満たすウェルネスブランド「AMANE WELLNESS（アマネ ウェルネス）」誕生。第一弾となるEMSヒップウェアを販売開始。](https://prtimes.jp/main/html/rd/p/000000114.000034407.html)（PR TIMES）
 - 2026-12-20 [2027年のサミットオリジナル干支ぬいぐるみは「おもち」と「こむぎ」](https://prtimes.jp/main/html/rd/p/000000469.000047928.html)（PR TIMES）
 - ⭐ 2026-12-20 [【新商品】SUBARU公式ライセンス商品「RETRO CLASSICS」Tシャツが登場！SUBARUのクラシックカーをレトロなイラストで、やさしいオートミールカラーの一枚に](https://prtimes.jp/main/html/rd/p/000001596.000040971.html)（PR TIMES）
@@ -79,12 +83,8 @@
 - 2026-12-20 [元月組トップスター・瀬奈じゅんが「カフェブレイクライブ」に初登場！『カフェブレイクライブ～瀬奈じゅんトークサロン～』2027年2月25日（木）日本プレスセンターにて昼夜2公演開催決定！](https://prtimes.jp/main/html/rd/p/000000380.000122205.html)（PR TIMES）
 - 2026-12-20 [人気バラエティ番組『アルコ＆ピースとSTU48の一発当てたい！』とUP-Tがコラボレーション！限定オリジナルグッズショップがオープン！](https://prtimes.jp/main/html/rd/p/000001031.000066462.html)（PR TIMES）
 - 2026-12-20 [【12月20日～31日限定】じゃらんのお得な10日間！東京都内の観光名所をサムライや忍者、人気キャラクターのコスチュームに着替えてドライブ！](https://prtimes.jp/main/html/rd/p/000000009.000187584.html)（PR TIMES）
-- ⭐ 2026-12-20 [株式会社HelloCloud、プロンプトを保存しないLLM推論API「ZDR router」で、100万トークンの入力に対応した「Muse-Glimmer-1.5-30B」を国内最速で提供開始](https://prtimes.jp/main/html/rd/p/000000056.000098195.html)（PR TIMES）
-- 2026-12-19 [【東大阪市】全国高校ラグビー開幕に合わせ、花園を訪れる応援客をまちぐるみで歓迎！セカイホテル大阪布施が期間限定のおもてなし企画を実施](https://prtimes.jp/main/html/rd/p/000000050.000026458.html)（PR TIMES）
-- ⭐ 2026-12-19 [キヤノンITSがStrobes Security社のCTEMプラットフォーム「Strobes」の提供開始 AIによるリスク分析と攻撃者視点の検証で効果的なセキュリティ対策を支援](https://prtimes.jp/main/html/rd/p/000001070.000001375.html)（PR TIMES）
-- ⭐ 2026-12-19 [社員食堂・社宅・社員寮のある企業リスト販売開始！](https://prtimes.jp/main/html/rd/p/000002302.000080271.html)（PR TIMES）
 
-## 企業情報（決算・IR）（新着 6 件／保存 1500 件）
+## 企業情報（決算・IR）（新着 1 件／保存 1500 件）
 
 **重要**
 
@@ -101,6 +101,7 @@
 
 **最新**
 
+- 2026-12-20 [『CHINTAI presents きゃりーぱみゅぱみゅ Chapter #0』 記念すべき放送300回！](https://prtimes.jp/main/html/rd/p/000000240.000003782.html)（PR TIMES）
 - 2026-12-20 [元日本代表・国際大会優勝経験者が直接指導！千葉JPFドームで自転車競技練習会を開催](https://prtimes.jp/main/html/rd/p/000000125.000166147.html)（PR TIMES）
 - 2026-12-20 [【新店舗】いーふらん、愛知県名古屋市に「高価買取おたからや名古屋金山店」を出店！｜2026年12月14日（月）オープン！｜金・腕時計・ブランドバッグなどの査定・買取は「高価買取おたからや」へ！](https://prtimes.jp/main/html/rd/p/000000548.000080252.html)（PR TIMES）
 - 2026-12-20 [【新店舗】高価買取おたからやが東京都狛江市の「Odakyu OX 狛江店」に進出！｜「高価買取おたからやOdakyu OX 狛江店」2026年12月14日（月）オープン！](https://prtimes.jp/main/html/rd/p/000000547.000080252.html)（PR TIMES）
@@ -115,7 +116,6 @@
 - 2026-12-19 [「D&I AWARD 2026」大賞受賞企業が決定 ― チェンジウェーブグループ取締役・酒井穣が審査員を務めました](https://prtimes.jp/main/html/rd/p/000000268.000038460.html)（PR TIMES）
 - 2026-12-19 [「iFreeETF 日本債券インデックス（DBI総合）（718A）」上場のお知らせ](https://prtimes.jp/main/html/rd/p/000000171.000118152.html)（PR TIMES）
 - 2026-12-19 [みらい創造インベストメンツ、3号ファンドにみずほ証券・アズビルが新たに参画](https://prtimes.jp/main/html/rd/p/000000076.000048803.html)（PR TIMES）
-- 2026-12-19 [高耐久UVコーティング「レッドコートUV」開発のお知らせ](https://prtimes.jp/main/html/rd/p/000000010.000147704.html)（PR TIMES）
 
 ## 統計・経済指標（新着 0 件／保存 334 件）
 
