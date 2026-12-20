@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-20T18:28:03+00:00",
-  "now_ms": 1797791283499,
+  "fetched_at": "2026-12-20T22:27:24+00:00",
+  "now_ms": 1797805644029,
   "counts": {
     "Yahoo!ニュース": 8,
     "時事ドットコム": 10,
@@ -10,10 +10,10 @@
   },
   "candidates": [
     {
-      "doc_id": "yahoo-b53dd41aad296d18",
-      "title": "関東甲信 朝にかけて積雪に注意",
+      "doc_id": "yahoo-1cf0f351e917d19a",
+      "title": "関東で積雪 21日朝は路面凍結注意",
       "source": "Yahoo!ニュース",
-      "link": "https://news.yahoo.co.jp/pickup/6607000"
+      "link": "https://news.yahoo.co.jp/pickup/6607008"
     },
     {
       "doc_id": "yahoo-b798c532d17ddc14",
@@ -28,16 +28,10 @@
       "link": "https://news.yahoo.co.jp/pickup/6606992"
     },
     {
-      "doc_id": "yahoo-12b9af42b41ff342",
-      "title": "死亡陸尉 主催OBに違約金支払う",
+      "doc_id": "yahoo-ae2f7dc86ca23f2f",
+      "title": "MUFG 貯蓄預金の受け付け再開へ",
       "source": "Yahoo!ニュース",
-      "link": "https://news.yahoo.co.jp/pickup/6606990"
-    },
-    {
-      "doc_id": "yahoo-edae436ba107d978",
-      "title": "市営住宅火災で9人を搬送 大阪市",
-      "source": "Yahoo!ニュース",
-      "link": "https://news.yahoo.co.jp/pickup/6607005"
+      "link": "https://news.yahoo.co.jp/pickup/6607007"
     },
     {
       "doc_id": "yahoo-f8df491df8aa0116",
@@ -46,22 +40,34 @@
       "link": "https://news.yahoo.co.jp/pickup/6606984"
     },
     {
-      "doc_id": "yahoo-f913e0f40bc7dbfa",
-      "title": "主要なお笑い賞レース 吉本が独占",
+      "doc_id": "yahoo-e9670e29b74081cb",
+      "title": "朝乃山が関脇に復帰 初場所新番付",
       "source": "Yahoo!ニュース",
-      "link": "https://news.yahoo.co.jp/pickup/6607002"
+      "link": "https://news.yahoo.co.jp/pickup/6607010"
     },
     {
-      "doc_id": "yahoo-f6d523512df9b548",
-      "title": "M-1優勝 豪快キャプテンとは",
+      "doc_id": "yahoo-ddbbe9537b6b41c4",
+      "title": "ちゃんぴおんず M-1意地の2本目",
       "source": "Yahoo!ニュース",
-      "link": "https://news.yahoo.co.jp/pickup/6606996"
+      "link": "https://news.yahoo.co.jp/pickup/6607006"
     },
     {
-      "doc_id": "jiji-fd8471711ed23ec5",
-      "title": "【独自】保護猫、市長「秘書官」に 里親募集が一転、ＳＮＳで反響―岡山県総社市",
+      "doc_id": "yahoo-b164cd09c19e2f04",
+      "title": "大江千里&藤井隆 ユニットを結成",
+      "source": "Yahoo!ニュース",
+      "link": "https://news.yahoo.co.jp/pickup/6607009"
+    },
+    {
+      "doc_id": "jiji-59cccb9c32dcf2f5",
+      "title": "新政権に大規模抗議デモ ネタニヤフ氏呼び掛け、４５人拘束―イスラエル",
       "source": "時事ドットコム",
-      "link": "https://www.jiji.com/jc/article?k=2026122000094&g=pol"
+      "link": "https://www.jiji.com/jc/article?k=2026122000374&g=int"
+    },
+    {
+      "doc_id": "jiji-42b26bc35c0357fd",
+      "title": "首相動静（１２月２０日）",
+      "source": "時事ドットコム",
+      "link": "https://www.jiji.com/jc/article?k=2026122000176&g=pol"
     },
     {
       "doc_id": "jiji-6caba9eba9247731",
@@ -70,10 +76,34 @@
       "link": "https://www.jiji.com/jc/article?k=2026122000446&g=pol"
     },
     {
-      "doc_id": "jiji-46813fd7fa021abf",
-      "title": "京産大、スクラムで圧倒 全国大学ラグビー",
+      "doc_id": "jiji-05e32c7a5a1dca16",
+      "title": "議員とスタッフの性的関係禁止 米上院、不祥事受け規則改正",
       "source": "時事ドットコム",
-      "link": "https://www.jiji.com/jc/article?k=2026122000385&g=spo"
+      "link": "https://www.jiji.com/jc/article?k=2026122100136&g=int"
+    },
+    {
+      "doc_id": "jiji-fd8471711ed23ec5",
+      "title": "【独自】保護猫、市長「秘書官」に 里親募集が一転、ＳＮＳで反響―岡山県総社市",
+      "source": "時事ドットコム",
+      "link": "https://www.jiji.com/jc/article?k=2026122000094&g=pol"
+    },
+    {
+      "doc_id": "jiji-16610e88da30ee0a",
+      "title": "朝乃山、西関脇で三役復帰 旭富士が最速新入幕―大相撲初場所",
+      "source": "時事ドットコム",
+      "link": "https://www.jiji.com/jc/article?k=2026122100133&g=spo"
+    },
+    {
+      "doc_id": "jiji-e51cbcb139318355",
+      "title": "清掃員のはずが軍事訓練 比人、ロシアから救出訴え",
+      "source": "時事ドットコム",
+      "link": "https://www.jiji.com/jc/article?k=2026122000254&g=int"
+    },
+    {
+      "doc_id": "jiji-bc16c64243816d9d",
+      "title": "安倍元首相の銅像建立 道教施設で除幕式―台湾・台南",
+      "source": "時事ドットコム",
+      "link": "https://www.jiji.com/jc/article?k=2026122000266&g=int"
     },
     {
       "doc_id": "jiji-e092905ca9db83b8",
@@ -88,76 +118,46 @@
       "link": "https://www.jiji.com/jc/article?k=2026121900177&g=soc"
     },
     {
-      "doc_id": "jiji-d36bba4dab7a2938",
-      "title": "日本ハムの達は倍増超える８８００万円 プロ野球・契約更改",
-      "source": "時事ドットコム",
-      "link": "https://www.jiji.com/jc/article?k=2026122000309&g=spo"
-    },
-    {
-      "doc_id": "jiji-e51cbcb139318355",
-      "title": "清掃員のはずが軍事訓練 比人、ロシアから救出訴え",
-      "source": "時事ドットコム",
-      "link": "https://www.jiji.com/jc/article?k=2026122000254&g=int"
-    },
-    {
-      "doc_id": "jiji-3324e326b798fc52",
-      "title": "減量目的「命に関わる危険」 マンジャロ、厚労省が警告強化―「薬のリテラシー高めて」",
-      "source": "時事ドットコム",
-      "link": "https://www.jiji.com/jc/article?k=2026122000092&g=soc"
-    },
-    {
-      "doc_id": "jiji-15d536cc57d7b2e6",
-      "title": "日中韓、気候変動で協力強化 中国は局長が代理出席―環境相会合",
-      "source": "時事ドットコム",
-      "link": "https://www.jiji.com/jc/article?k=2026122000279&g=soc"
-    },
-    {
-      "doc_id": "jiji-bc16c64243816d9d",
-      "title": "安倍元首相の銅像建立 道教施設で除幕式―台湾・台南",
-      "source": "時事ドットコム",
-      "link": "https://www.jiji.com/jc/article?k=2026122000266&g=int"
-    },
-    {
       "doc_id": "nhk-26ee66b98ecc5647",
-      "title": "【最新情報】東京都心で初雪 関東南部平地積雪か 交通影響注意",
+      "title": "【最新】関東甲信 雪のピーク過ぎる 路面凍結 交通影響に注意",
       "source": "NHK",
       "link": "https://news.web.nhk/newsweb/na/nd-20261220de94758"
     },
     {
-      "doc_id": "nhk-47dbfe9e82932913",
-      "title": "雪 首都圏の鉄道など交通機関に影響 高速道路は予防的通行止め",
+      "doc_id": "nhk-0eaf5f75609ed763",
+      "title": "陸自隊員死亡「私的な訓練」夜間含め断続的に暴行か 経緯捜査",
       "source": "NHK",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261220de94449"
+      "link": "https://news.web.nhk/newsweb/na/nd-20261220de94756"
+    },
+    {
+      "doc_id": "nhk-b7de132275c41bde",
+      "title": "福岡県議会 百条委員会 きょう藏内前議長の証人尋問",
+      "source": "NHK",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261220de94722"
+    },
+    {
+      "doc_id": "nhk-87cc7f2c79bd2f44",
+      "title": "昭和南海地震から80年 次の巨大地震のエネルギー蓄積の可能性",
+      "source": "NHK",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261220de94743"
+    },
+    {
+      "doc_id": "nhk-32f2ebddee90c636",
+      "title": "雪 鉄道や空の便など交通機関の状況は 予防的通行止めも",
+      "source": "NHK",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261221de94789"
+    },
+    {
+      "doc_id": "nhk-873a0cdbd09a15cc",
+      "title": "延長国会 あさって会期末 定数削減法案めぐり与野党調整へ",
+      "source": "NHK",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261220de94765"
     },
     {
       "doc_id": "nhk-a330fc03e1636848",
       "title": "佐賀県知事選挙 2026 現職の山口祥義氏が4回目の当選",
       "source": "NHK",
       "link": "https://news.web.nhk/newsweb/na/nd-20261220de94520"
-    },
-    {
-      "doc_id": "nhk-03d002530d9080fb",
-      "title": "佐賀県知事選挙 2026 出口調査の結果は",
-      "source": "NHK",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261220de94528"
-    },
-    {
-      "doc_id": "nhk-d1adeacb8b2f4805",
-      "title": "福岡県議会 海外活動でゴルフの2県議の辞職勧告決議案提出へ",
-      "source": "NHK",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261220de94735"
-    },
-    {
-      "doc_id": "nhk-4e090fa4ecf2bcf5",
-      "title": "陸自隊員死亡事件 「私的な訓練」で背後から集中的に暴行か",
-      "source": "NHK",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261220de94668"
-    },
-    {
-      "doc_id": "nhk-32236833297b820a",
-      "title": "【動画】東京都心で初雪観測 23区でも積雪おそれ 予報士解説",
-      "source": "NHK",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261220de94690"
     },
     {
       "doc_id": "itmedia-af4b735c2e29e65b",
@@ -232,6 +232,12 @@
       "link": "https://www.itmedia.co.jp/news/article/2612/19/2000004199/"
     },
     {
+      "doc_id": "nazology-6a66cd79324bf2f5",
+      "title": "「うんちが出るまでの時間」は体の健康と結びついていた",
+      "source": "ナゾロジー",
+      "link": "https://nazology.kusuguru.co.jp/archives/218167"
+    },
+    {
       "doc_id": "nazology-27a4d3ed99936dca",
       "title": "顔料と染料の違いは？ 溶けない色の粉と、30万年前から続く赤い土の歴史",
       "source": "ナゾロジー",
@@ -284,12 +290,6 @@
       "title": "「心臓が作れない」マウスが幹細胞から育った心臓で大人になった",
       "source": "ナゾロジー",
       "link": "https://nazology.kusuguru.co.jp/archives/218276"
-    },
-    {
-      "doc_id": "nazology-3c35d0fa35d9f4fe",
-      "title": "4万2000年前の人類が「生きたワラビー」を海の向こうへ運んでいた",
-      "source": "ナゾロジー",
-      "link": "https://nazology.kusuguru.co.jp/archives/218252"
     }
   ]
 }
