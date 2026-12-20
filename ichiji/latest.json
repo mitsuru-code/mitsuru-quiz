@@ -1,10 +1,87 @@
 {
-  "fetched_at": "2026-12-20T17:36:55+09:00",
+  "fetched_at": "2026-12-20T18:36:05+09:00",
   "sources": {
+    "kantei": {
+      "name": "首相官邸",
+      "ok": true,
+      "fetched": 25,
+      "new": 0,
+      "skipped": 0
+    },
+    "egov_pcm": {
+      "name": "e-Gov パブリックコメント",
+      "ok": true,
+      "fetched": 19,
+      "new": 0,
+      "skipped": 0
+    },
+    "digital": {
+      "name": "デジタル庁",
+      "ok": true,
+      "fetched": 25,
+      "new": 0,
+      "skipped": 4
+    },
+    "meti": {
+      "name": "経済産業省",
+      "ok": true,
+      "fetched": 20,
+      "new": 0,
+      "skipped": 0
+    },
+    "mlit": {
+      "name": "国土交通省",
+      "ok": true,
+      "fetched": 15,
+      "new": 0,
+      "skipped": 0
+    },
+    "soumu": {
+      "name": "総務省",
+      "ok": true,
+      "fetched": 20,
+      "new": 0,
+      "skipped": 3
+    },
+    "mhlw": {
+      "name": "厚生労働省",
+      "ok": true,
+      "fetched": 40,
+      "new": 0,
+      "skipped": 4
+    },
+    "maff": {
+      "name": "農林水産省",
+      "ok": true,
+      "fetched": 40,
+      "new": 0,
+      "skipped": 0
+    },
     "caa": {
       "name": "消費者庁",
       "ok": true,
       "fetched": 20,
+      "new": 0,
+      "skipped": 0
+    },
+    "fsa": {
+      "name": "金融庁",
+      "ok": true,
+      "fetched": 15,
+      "new": 0,
+      "skipped": 0
+    },
+    "mof": {
+      "name": "財務省",
+      "ok": true,
+      "fetched": 40,
+      "new": 0,
+      "skipped": 13
+    },
+    "boj": {
+      "name": "日本銀行",
+      "ok": true,
+      "fetched": 40,
       "new": 0,
       "skipped": 0
     },
@@ -15,10 +92,31 @@
       "new": 0,
       "skipped": 0
     },
+    "prtimes": {
+      "name": "PR TIMES",
+      "ok": true,
+      "fetched": 60,
+      "new": 10,
+      "skipped": 33
+    },
+    "stat": {
+      "name": "総務省統計局",
+      "ok": true,
+      "fetched": 13,
+      "new": 0,
+      "skipped": 0
+    },
     "fsc": {
       "name": "食品安全委員会",
       "ok": true,
       "fetched": 19,
+      "new": 0,
+      "skipped": 0
+    },
+    "estat": {
+      "name": "e-Stat 新着統計",
+      "ok": true,
+      "fetched": 20,
       "new": 0,
       "skipped": 0
     },
@@ -32,10 +130,187 @@
   },
   "new_counts": {
     "policy": 0,
-    "product": 0,
-    "corporate": 0,
+    "product": 5,
+    "corporate": 5,
     "stats": 0,
     "safety": 0
   },
-  "new_items": []
+  "new_items": [
+    {
+      "id": "prtimes-4b9c7bbc98a2482f",
+      "title": "貴金属・ジュエリー・古銭の買取が昨対130％以上に急増！埼玉県8店舗で約9億円の買取！",
+      "link": "https://prtimes.jp/main/html/rd/p/000000434.000024989.html",
+      "published": "2026-12-20T17:15:17+09:00",
+      "summary": "[株式会社TOYO EVERYDAY HOLDINGS] 「笑顔創造業」を経営理念とする株式会社南洋（埼玉県桶川市/代表取締役中村秀夫）が運営するリユースショップ「エブリデイゴールドラッシュ（以下、GR）」は、2026年間買取実績を1月から11月まで集計し、買取金...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-20T18:36:05+09:00"
+    },
+    {
+      "id": "prtimes-38da3ba13e84f3bb",
+      "title": "SUNNYDAY株式会社（SUNNYDAYINC.）が中華民国（台湾）の教育機関と人材協定締結へ",
+      "link": "https://prtimes.jp/main/html/rd/p/000000015.000121747.html",
+      "published": "2026-12-20T17:15:17+09:00",
+      "summary": "[SUNNYDAY株式会社] SUNNYDAY株式会社（本社：東京都狛江市東和泉1-36-8-301、代表取締役：小林 祐喜）と崑山科技大學（所在地：71070臺南市永康區崑大路195號 、董事長：曾韋龍）は、相互協力し日台連携の教育事業を推進する。 [画...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-20T18:36:05+09:00"
+    },
+    {
+      "id": "prtimes-03b2df7db6c5210b",
+      "title": "imase、活動再開後初のライブ！ LINE CUBE SHIBUYAで開催される単独公演をJOYSOUND「みるハコ」で生配信！",
+      "link": "https://prtimes.jp/main/html/rd/p/000002967.000004747.html",
+      "published": "2026-12-20T16:40:02+09:00",
+      "summary": "[株式会社エクシング] USEN＆U-NEXT GROUPの株式会社エクシングが展開する通信カラオケ「JOYSOUND」の映像視聴サービス「みるハコ」に、今年9月に活動を再開したimaseの単独公演が登場！2027年3月22日（月・祝）にLINE CUBE SHIBUYAで...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "登場"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-20T18:36:05+09:00"
+    },
+    {
+      "id": "prtimes-1f31b9545e4127a2",
+      "title": "12月19日(土) 第94回全日本アイスホッケー選手権大会 準決勝 試合結果 #18古橋真来、#81鈴木健斗が共に2得点の大活躍！ 東洋大学に7-0で勝利！",
+      "link": "https://prtimes.jp/main/html/rd/p/000000368.000038561.html",
+      "published": "2026-12-20T16:40:02+09:00",
+      "summary": "[株式会社栃木日光アイスバックス] H.C.栃木日光アイスバックスは（運営会社：株式会社栃木日光アイスバックス、日光市、代表取締役・土田英二、以下日光アイスバックス） 、本日12月19日（土）、長野市若里多目的スポーツアリーナ ビッグハットに...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-20T18:36:05+09:00"
+    },
+    {
+      "id": "prtimes-3fe588f16d9f07ef",
+      "title": "【MOTTERU】12/19（土) 20:00スタート「楽天大感謝祭」にて新商品・人気商品を最大約60%OFFで販売",
+      "link": "https://prtimes.jp/main/html/rd/p/000000380.000078304.html",
+      "published": "2026-12-20T16:40:02+09:00",
+      "summary": "[株式会社MOTTERU] 株式会社MOTTERU（モッテル）（本社：神奈川県海老名市、代表取締役：櫻田良太）は、12月19日(土)より開催される楽天市場『楽天大感謝祭』に合わせ、人気製品などのアイテム98点を最大約60%オフで販売いたします...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "新商品"
+      ],
+      "important": true,
+      "important_reasons": [
+        "新商品"
+      ],
+      "decided_by": "rule",
+      "collected_at": "2026-12-20T18:36:05+09:00"
+    },
+    {
+      "id": "prtimes-5d67455355f014af",
+      "title": "【開催レポート】人手不足やコスト高に追われる年の瀬、あえて3日間現場を離れ「経営の原点」に立ち返る。全国485名の中小企業経営者が集結した特別講座",
+      "link": "https://prtimes.jp/main/html/rd/p/000000675.000002398.html",
+      "published": "2026-12-20T16:40:02+09:00",
+      "summary": "[アチーブメント株式会社] アチーブメント株式会社（所在地：東京都江東区、代表取締役会長 兼 社長：青木仁志）は、2026年12月16日（水）から18日（金）までの3日間、経営者および事業承継予定者を対象とした『頂点への道』講座アチーブメ...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-20T18:36:05+09:00"
+    },
+    {
+      "id": "prtimes-f59b23247c39e8db",
+      "title": "ゲームの世界の鉱物が、食べられるお菓子に！『アークナイツ：エンドフィールド』×ハラペコラボのコラボレーション「こうぶつヲカシ」が登場！",
+      "link": "https://prtimes.jp/main/html/rd/p/000000194.000089127.html",
+      "published": "2026-12-20T16:40:02+09:00",
+      "summary": "[メルティングポットハラペコラボ株式会社] 「ArtなFoodであそぶ」をコンセプトに、福岡から食とアートを融合したプロダクトを発信するメルティングポットハラペコラボ株式会社（所在地：福岡県福岡市、代表取締役：野尻知美、以下ハラペコラボ）は、3Dリア...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "登場",
+        "コラボ"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-20T18:36:05+09:00"
+    },
+    {
+      "id": "prtimes-d024210ace01e945",
+      "title": "【LINE投票で選ばれた新色】ミラノ発「プパキオッティ」の本革犬用ハーネスに「パウダーブルー」「サクラ」が登場。12月18日（金）より販売開始",
+      "link": "https://prtimes.jp/main/html/rd/p/000000019.000147099.html",
+      "published": "2026-12-20T16:15:18+09:00",
+      "summary": "[株式会社Blue Sky] 株式会社Blue Sky（東京都足立区、代表：川崎直人）は、イタリア・ミラノに本店を持つドッグブランド『プパキオッティ』のミラノスタンダードハーネスおよびリーシュに、新色「パウダーブルー」と「サクラ」を追...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "販売開始",
+        "登場"
+      ],
+      "important": true,
+      "important_reasons": [
+        "販売開始"
+      ],
+      "decided_by": "rule",
+      "collected_at": "2026-12-20T18:36:05+09:00"
+    },
+    {
+      "id": "prtimes-d71ed145fbd763fe",
+      "title": "【徳島県】シティ・ハウジング株式会社が日本赤十字社「銀色有功章」を受章 長年にわたる継続的な献血推進活動および社会貢献活動への貢献が評価",
+      "link": "https://prtimes.jp/main/html/rd/p/000000007.000185694.html",
+      "published": "2026-12-20T16:15:18+09:00",
+      "summary": "[シティホールディングス株式会社] 徳島県内において総合不動産事業を展開するシティ・ハウジング株式会社（本社：徳島県徳島市、代表取締役：川角 良太）は、これまでの日本赤十字社への献血等の活動協力および社会貢献・支援実績が評価され、日本...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-20T18:36:05+09:00"
+    },
+    {
+      "id": "prtimes-e8d7585a4f51217a",
+      "title": "【コミックマーケット109】にきゃらON！が出展！『僕の心のヤバイやつ』描き下ろし・先行販売の商品情報を公開！",
+      "link": "https://prtimes.jp/main/html/rd/p/000000890.000080345.html",
+      "published": "2026-12-20T16:10:02+09:00",
+      "summary": "[株式会社アズメーカー] [画像1: https://prcdn.freetls.fastly.net/release_image/80345/890/80345-890-6e82f6e82e810af61db593f49e0aebd4-1494x1560.jpg?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "先行販売"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-20T18:36:05+09:00"
+    }
+  ]
 }
