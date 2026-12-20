@@ -1,73 +1,10 @@
 {
-  "fetched_at": "2026-12-20T15:38:07+09:00",
+  "fetched_at": "2026-12-20T16:37:46+09:00",
   "sources": {
-    "kantei": {
-      "name": "首相官邸",
-      "ok": true,
-      "fetched": 25,
-      "new": 0,
-      "skipped": 0
-    },
-    "egov_pcm": {
-      "name": "e-Gov パブリックコメント",
-      "ok": true,
-      "fetched": 19,
-      "new": 0,
-      "skipped": 0
-    },
-    "digital": {
-      "name": "デジタル庁",
-      "ok": true,
-      "fetched": 25,
-      "new": 0,
-      "skipped": 4
-    },
-    "meti": {
-      "name": "経済産業省",
-      "ok": true,
-      "fetched": 20,
-      "new": 0,
-      "skipped": 0
-    },
-    "mlit": {
-      "name": "国土交通省",
-      "ok": true,
-      "fetched": 15,
-      "new": 0,
-      "skipped": 0
-    },
-    "soumu": {
-      "name": "総務省",
-      "ok": true,
-      "fetched": 20,
-      "new": 0,
-      "skipped": 3
-    },
-    "mhlw": {
-      "name": "厚生労働省",
-      "ok": true,
-      "fetched": 40,
-      "new": 0,
-      "skipped": 4
-    },
-    "maff": {
-      "name": "農林水産省",
-      "ok": true,
-      "fetched": 40,
-      "new": 0,
-      "skipped": 0
-    },
     "caa": {
       "name": "消費者庁",
       "ok": true,
       "fetched": 20,
-      "new": 0,
-      "skipped": 0
-    },
-    "fsa": {
-      "name": "金融庁",
-      "ok": true,
-      "fetched": 15,
       "new": 0,
       "skipped": 0
     },
@@ -77,13 +14,6 @@
       "fetched": 0,
       "new": 0,
       "skipped": 0
-    },
-    "prtimes": {
-      "name": "PR TIMES",
-      "ok": true,
-      "fetched": 60,
-      "new": 6,
-      "skipped": 30
     },
     "fsc": {
       "name": "食品安全委員会",
@@ -101,117 +31,11 @@
     }
   },
   "new_counts": {
-    "policy": 1,
-    "product": 4,
-    "corporate": 1,
+    "policy": 0,
+    "product": 0,
+    "corporate": 0,
     "stats": 0,
     "safety": 0
   },
-  "new_items": [
-    {
-      "id": "prtimes-b2fd1441cbfb5d63",
-      "title": "女優・山田杏奈、芸能活動15周年を記念した最新写真集の表紙画像＆タイトルを解禁！",
-      "link": "https://prtimes.jp/main/html/rd/p/000003647.000006568.html",
-      "published": "2026-12-20T15:10:02+09:00",
-      "summary": "[株式会社東京ニュース通信社] 「TVガイド」「B.L.T.」などを発行する東京ニュース通信社は、「山田杏奈写真集 感光」を2027年1月8日（金）に発売いたします。全国の書店、ネット書店でご予約いただけます。 [画像1: https://prcdn.freetls.fa...",
-      "source": "PR TIMES",
-      "source_kind": "企業発表",
-      "category": "product",
-      "matched_keywords": [
-        "発売"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-20T15:38:07+09:00"
-    },
-    {
-      "id": "prtimes-84b1a828c77e5882",
-      "title": "「エンジニアを、スポットで気軽に頼める社会へ」Sanavia、社内システム・AI活用を最短1か月で形にする「エンスポット」提供開始",
-      "link": "https://prtimes.jp/main/html/rd/p/000000003.000196071.html",
-      "published": "2026-12-20T14:18:22+09:00",
-      "summary": "[株式会社Sanavia] 株式会社Sanavia（本社：東京都港区）は、エンジニアが企業の業務に入り込み、課題の発見から開発・改善までを一緒に進める業務システム開発・AI活用支援サービス「エンスポット（Engineering Spot）」の提供を開...",
-      "source": "PR TIMES",
-      "source_kind": "企業発表",
-      "category": "product",
-      "matched_keywords": [
-        "提供開始"
-      ],
-      "important": true,
-      "important_reasons": [
-        "提供開始"
-      ],
-      "decided_by": "rule",
-      "collected_at": "2026-12-20T15:38:07+09:00"
-    },
-    {
-      "id": "prtimes-608b27e212bfa859",
-      "title": "EAJ中国・四国支部立ち上げ準備委員会企画「創発的研究支援事業」等の研究資金制度活用セミナー〔12/21,月 オンライン開催〕",
-      "link": "https://prtimes.jp/main/html/rd/p/000004428.000072793.html",
-      "published": "2026-12-20T14:15:16+09:00",
-      "summary": "[国立大学法人岡山大学] [画像1: https://prcdn.freetls.fastly.net/release_image/72793/4428/72793-4428-c52de693cadda62d78efcb94a2a30701-556x800.jpg?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&...",
-      "source": "PR TIMES",
-      "source_kind": "企業発表",
-      "category": "policy",
-      "matched_keywords": [
-        "制度"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-20T15:38:07+09:00"
-    },
-    {
-      "id": "prtimes-90a10762413bdc5d",
-      "title": "ハワイ発パワーストーン専門店「マルラニハワイ」より、天然石や空間の浄化に最適な「ホワイトセージ」が新登場！",
-      "link": "https://prtimes.jp/main/html/rd/p/000001783.000006302.html",
-      "published": "2026-12-20T14:00:00+09:00",
-      "summary": "[H1GLOBAL株式会社] [画像1: https://prcdn.freetls.fastly.net/release_image/6302/1783/6302-1783-b405a430e05988c6b7ba0ea0110bb9ad-1080x601.png?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&a...",
-      "source": "PR TIMES",
-      "source_kind": "企業発表",
-      "category": "product",
-      "matched_keywords": [
-        "登場",
-        "新登場"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-20T15:38:07+09:00"
-    },
-    {
-      "id": "prtimes-46f06fffa70b7dff",
-      "title": "日向坂46下田衣珠季さんとのコラボレーションが来春より決定！",
-      "link": "https://prtimes.jp/main/html/rd/p/000000014.000164378.html",
-      "published": "2026-12-20T13:40:40+09:00",
-      "summary": "[伊豆急行株式会社] 伊豆急行株式会社（本社：静岡県伊東市、取締役社長：清水栄一）は、開業65周年を記念し、日向坂46の下田衣珠季さんとのコラボレーションを実施することが決定しましたので、お知らせいたします。 伊豆急行線の...",
-      "source": "PR TIMES",
-      "source_kind": "企業発表",
-      "category": "product",
-      "matched_keywords": [
-        "コラボ"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-20T15:38:07+09:00"
-    },
-    {
-      "id": "prtimes-912a0f866f5ac55c",
-      "title": "『CHINTAI presents きゃりーぱみゅぱみゅ Chapter #0』 記念すべき放送300回！",
-      "link": "https://prtimes.jp/main/html/rd/p/000000240.000003782.html",
-      "published": "2026-12-20T13:40:40+09:00",
-      "summary": "[株式会社CHINTAI] 賃貸探しのリーディングカンパニー株式会社CHINTAI（本社：東京都港区、代表取締役社長：奥田倫也、以下 CHINTAI）が番組提供を行うラジオ番組『CHINTAI presents きゃりーぱみゅぱみゅ Chapter #0 ～Touch Your ...",
-      "source": "PR TIMES",
-      "source_kind": "企業発表",
-      "category": "corporate",
-      "matched_keywords": [
-        "代表取締役"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-20T15:38:07+09:00"
-    }
-  ]
+  "new_items": []
 }
