@@ -1,6 +1,62 @@
 {
-  "fetched_at": "2026-12-21T12:08:07+09:00",
+  "fetched_at": "2026-12-21T13:07:18+09:00",
   "sources": {
+    "kantei": {
+      "name": "首相官邸",
+      "ok": true,
+      "fetched": 25,
+      "new": 0,
+      "skipped": 0
+    },
+    "egov_pcm": {
+      "name": "e-Gov パブリックコメント",
+      "ok": true,
+      "fetched": 18,
+      "new": 0,
+      "skipped": 0
+    },
+    "digital": {
+      "name": "デジタル庁",
+      "ok": true,
+      "fetched": 26,
+      "new": 0,
+      "skipped": 4
+    },
+    "meti": {
+      "name": "経済産業省",
+      "ok": true,
+      "fetched": 20,
+      "new": 0,
+      "skipped": 0
+    },
+    "mlit": {
+      "name": "国土交通省",
+      "ok": true,
+      "fetched": 15,
+      "new": 0,
+      "skipped": 0
+    },
+    "soumu": {
+      "name": "総務省",
+      "ok": true,
+      "fetched": 20,
+      "new": 2,
+      "skipped": 3
+    },
+    "mhlw": {
+      "name": "厚生労働省",
+      "ok": true,
+      "fetched": 40,
+      "new": 6,
+      "skipped": 2
+    },
+    "maff": {
+      "name": "農林水産省",
+      "ok": true,
+      "fetched": 40,
+      "new": 1,
+      "skipped": 0
+    },
     "caa": {
       "name": "消費者庁",
       "ok": true,
@@ -8,18 +64,60 @@
       "new": 0,
       "skipped": 0
     },
+    "fsa": {
+      "name": "金融庁",
+      "ok": true,
+      "fetched": 15,
+      "new": 0,
+      "skipped": 0
+    },
+    "mof": {
+      "name": "財務省",
+      "ok": true,
+      "fetched": 40,
+      "new": 2,
+      "skipped": 13
+    },
+    "boj": {
+      "name": "日本銀行",
+      "ok": true,
+      "fetched": 40,
+      "new": 3,
+      "skipped": 0
+    },
     "tdnet": {
       "name": "TDnet適時開示",
       "ok": true,
-      "fetched": 31,
-      "new": 8,
-      "skipped": 10
+      "fetched": 0,
+      "new": 0,
+      "skipped": 0
+    },
+    "prtimes": {
+      "name": "PR TIMES",
+      "ok": true,
+      "fetched": 60,
+      "new": 37,
+      "skipped": 23
+    },
+    "stat": {
+      "name": "総務省統計局",
+      "ok": true,
+      "fetched": 13,
+      "new": 0,
+      "skipped": 0
     },
     "fsc": {
       "name": "食品安全委員会",
       "ok": true,
       "fetched": 19,
       "new": 0,
+      "skipped": 0
+    },
+    "estat": {
+      "name": "e-Stat 新着統計",
+      "ok": true,
+      "fetched": 20,
+      "new": 1,
       "skipped": 0
     },
     "jftc": {
@@ -31,151 +129,889 @@
     }
   },
   "new_counts": {
-    "policy": 0,
-    "product": 0,
-    "corporate": 7,
-    "stats": 1,
+    "policy": 9,
+    "product": 22,
+    "corporate": 13,
+    "stats": 8,
     "safety": 0
   },
   "new_items": [
     {
-      "id": "tdnet-d7587548838bf98e",
-      "title": "Ｅ－ＳＳＧＡ－ＳＩＮ:アジア国債・公債ＥＴＦ（正式名称：ＡＢＦ汎アジア債券インデックス・ファンド）に関する日々の開示事項",
-      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261221599899.pdf=",
-      "published": "2026-12-21T11:35:00+09:00",
-      "summary": "アジア国債・公債ＥＴＦ（正式名称：ＡＢＦ汎アジア債券インデックス・ファンド）に関する日々の開示事項",
-      "source": "TDnet適時開示",
-      "source_kind": "決算・開示",
+      "id": "mhlw-1bef1abda5a7631d",
+      "title": "第219回労働政策審議会労働条件分科会（資料）",
+      "link": "https://www.mhlw.go.jp/stf/newpage_78210.html",
+      "published": "2026-12-21T13:00:00+09:00",
+      "summary": "",
+      "source": "厚生労働省",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [
+        "審議会"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-21T13:07:18+09:00"
+    },
+    {
+      "id": "boj-f59b35aa521264b8",
+      "title": "（金研ニュースレター）Economics of Payments XV conference",
+      "link": "http://www.boj.or.jp/about/release_2026/rel261221a.htm",
+      "published": "2026-12-21T13:00:00+09:00",
+      "summary": "",
+      "source": "日本銀行",
+      "source_kind": "政府",
       "category": "stats",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-21T13:07:18+09:00"
+    },
+    {
+      "id": "prtimes-63021a007253881f",
+      "title": "rom&ndからこの春\"血色モルモル\"メイクを提案！ フルーツサンドをイメージした「ジューシーサンド」エディションを2027年2月に発売",
+      "link": "https://prtimes.jp/main/html/rd/p/000000482.000076505.html",
+      "published": "2026-12-21T12:40:33+09:00",
+      "summary": "[株式会社韓国高麗人蔘社] [画像1: https://prcdn.freetls.fastly.net/release_image/76505/482/76505-482-c50449ac012639488283e918d77d92ab-1600x800.png?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&a...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
       "matched_keywords": [
-        "国債"
+        "発売"
       ],
       "important": false,
       "important_reasons": [],
       "decided_by": "rule",
-      "collected_at": "2026-12-21T12:08:07+09:00"
+      "collected_at": "2026-12-21T13:07:18+09:00"
     },
     {
-      "id": "tdnet-0c66e405c98f8833",
-      "title": "Ｎ－三菱ＵＦＪ証ＨＤ:上場ETN（発行者：三菱UFJ証券ホールディングス株式会社）に関する日々の開示事項",
-      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261221599857.pdf=",
-      "published": "2026-12-21T11:30:00+09:00",
-      "summary": "上場ETN（発行者：三菱UFJ証券ホールディングス株式会社）に関する日々の開示事項",
-      "source": "TDnet適時開示",
-      "source_kind": "決算・開示",
-      "category": "corporate",
+      "id": "prtimes-228bc9bcc3e6ba1d",
+      "title": "ウェルネスツーリズムに注目が集まる今“旅先で整える”新しい旅のスタイルをご提案『ココロとカラダが整う ウェルネス旅 首都圏版』2026年12月21日（月）発売",
+      "link": "https://prtimes.jp/main/html/rd/p/000000685.000024732.html",
+      "published": "2026-12-21T12:40:33+09:00",
+      "summary": "[株式会社JTBパブリッシング] JTB グループで旅行・ライフスタイル情報を提供する株式会社JTB パブリッシング（東京都江東区、代表取締役 社長執行役員：盛崎宏行）は、首都圏在住の女性に向けて、JTBのMOOK『ココロとカラダが整う ウェルネス...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
       "matched_keywords": [
-        "上場"
+        "発売"
       ],
       "important": false,
       "important_reasons": [],
       "decided_by": "rule",
-      "collected_at": "2026-12-21T12:08:07+09:00"
+      "collected_at": "2026-12-21T13:07:18+09:00"
     },
     {
-      "id": "tdnet-6cf80297e7165d62",
-      "title": "Ｇ－ＨＡＮＡＴＯＵＲ:月次業績速報 2026年11月",
-      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261218599662.pdf=",
-      "published": "2026-12-21T11:30:00+09:00",
-      "summary": "月次業績速報 2026年11月",
-      "source": "TDnet適時開示",
-      "source_kind": "決算・開示",
-      "category": "corporate",
+      "id": "prtimes-bca32f03ab1e59db",
+      "title": "『終天教団』×「灸場メロ」のコラボレーションアイテムなどの予約を開始！！アニメ・漫画のオリジナルグッズを販売する「AMNIBUS」にて",
+      "link": "https://prtimes.jp/main/html/rd/p/000009999.000016064.html",
+      "published": "2026-12-21T12:40:33+09:00",
+      "summary": "[株式会社arma bianca] 株式会社アルマビアンカはオリジナルグッズを展開する通販サイト、「AMNIBUS」にて『終天教団』×「灸場メロ」のコラボレーションアイテムなどの予約を開始いたします。 株式会社アルマビアンカ（本社：東京都中...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
       "matched_keywords": [
-        "業績"
+        "コラボ"
       ],
       "important": false,
       "important_reasons": [],
       "decided_by": "rule",
-      "collected_at": "2026-12-21T12:08:07+09:00"
+      "collected_at": "2026-12-21T13:07:18+09:00"
     },
     {
-      "id": "tdnet-f5d19883f02e9549",
-      "title": "Ｇ－ＨＡＮＡＴＯＵＲ:よくある質問と回答（2026年12月期3Q決算）",
-      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261218599666.pdf=",
-      "published": "2026-12-21T11:30:00+09:00",
-      "summary": "よくある質問と回答（2026年12月期3Q決算）",
-      "source": "TDnet適時開示",
-      "source_kind": "決算・開示",
-      "category": "corporate",
+      "id": "prtimes-ef3233347bbd24be",
+      "title": "腹部の脂肪・血糖値・コレステロール対策 機能性表示食品「スマートブラック」に毎日続けやすい大容量タイプが登場！ 「スマートブラック」スタンドパウチタイプ 60日分を新発売",
+      "link": "https://prtimes.jp/main/html/rd/p/000000406.000021555.html",
+      "published": "2026-12-21T12:40:33+09:00",
+      "summary": "[ダイドードリンコ株式会社] [画像1: https://prcdn.freetls.fastly.net/release_image/21555/406/21555-406-b95822302813e8c4d70bb34380ea9b87-3558x1863.png?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
       "matched_keywords": [
-        "決算"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-21T12:08:07+09:00"
-    },
-    {
-      "id": "tdnet-f3890cdc11e2b62f",
-      "title": "図研:代表取締役の異動（社長交代）に関するお知らせ",
-      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261221599843.pdf=",
-      "published": "2026-12-21T11:30:00+09:00",
-      "summary": "代表取締役の異動（社長交代）に関するお知らせ",
-      "source": "TDnet適時開示",
-      "source_kind": "決算・開示",
-      "category": "corporate",
-      "matched_keywords": [
-        "代表取締役",
-        "異動"
+        "新発売",
+        "発売",
+        "登場"
       ],
       "important": true,
       "important_reasons": [
-        "代表取締役の異動"
+        "新発売"
       ],
       "decided_by": "rule",
-      "collected_at": "2026-12-21T12:08:07+09:00"
+      "collected_at": "2026-12-21T13:07:18+09:00"
     },
     {
-      "id": "tdnet-99c20642fca81df7",
-      "title": "サイボー:自己株式立会外買付取引（ToSTNeT-3）による自己株式の取得結果及び自己株式の取得終了に関するお知らせ",
-      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261218599013.pdf=",
-      "published": "2026-12-21T10:30:00+09:00",
-      "summary": "自己株式立会外買付取引（ToSTNeT-3）による自己株式の取得結果及び自己株式の取得終了に関するお知らせ",
-      "source": "TDnet適時開示",
-      "source_kind": "決算・開示",
-      "category": "corporate",
+      "id": "prtimes-4513e7d6ea9466d9",
+      "title": "【大阪マリオット都ホテル】芳醇なカカオとスパイスが織りなす贅沢な多層仕立ての「ショコラ・パフェ」が登場！バレンタインシーズンはハートのチョコレート細工を散りばめた特別仕様に",
+      "link": "https://prtimes.jp/main/html/rd/p/000002465.000023303.html",
+      "published": "2026-12-21T12:40:33+09:00",
+      "summary": "[都ホテルズ＆リゾーツ] [画像1: https://prcdn.freetls.fastly.net/release_image/23303/2465/23303-2465-2940899b36d11539c09f7ad82b16ad04-1966x1311.jpg?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bound...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
       "matched_keywords": [
-        "自己株式"
+        "登場"
       ],
       "important": false,
       "important_reasons": [],
       "decided_by": "rule",
-      "collected_at": "2026-12-21T12:08:07+09:00"
+      "collected_at": "2026-12-21T13:07:18+09:00"
     },
     {
-      "id": "tdnet-e841132fe22c0a73",
-      "title": "モリ工業:自己株式立会外買付取引（ToSTNeT-3）による自己株式の取得結果のお知らせ",
-      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261218599600.pdf=",
-      "published": "2026-12-21T10:30:00+09:00",
-      "summary": "自己株式立会外買付取引（ToSTNeT-3）による自己株式の取得結果のお知らせ",
-      "source": "TDnet適時開示",
-      "source_kind": "決算・開示",
+      "id": "prtimes-d2e806c6bb8f18b8",
+      "title": "GMOコネクト、総務省「通信分野におけるPQC移行に向けた調査の請負」を受託",
+      "link": "https://prtimes.jp/main/html/rd/p/000005599.000000136.html",
+      "published": "2026-12-21T12:40:33+09:00",
+      "summary": "[GMOインターネットグループ] GMOインターネットグループのGMOコネクト株式会社（代表取締役CEO：安田 暁史、以下 GMOコネクト）は、総務省が総合評価落札方式で実施した一般競争入札「通信分野におけるPQC移行に向けた調査の請負」（調達番...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
       "category": "corporate",
       "matched_keywords": [
-        "自己株式"
+        "代表取締役"
       ],
       "important": false,
       "important_reasons": [],
       "decided_by": "rule",
-      "collected_at": "2026-12-21T12:08:07+09:00"
+      "collected_at": "2026-12-21T13:07:18+09:00"
     },
     {
-      "id": "tdnet-71c5166eba386a59",
-      "title": "滋賀銀:自己株式立会外買付取引（ToSTNeT-3）による自己株式の取得結果に関するお知らせ（会社法第165条第2項の規定による定款の定めに基づく自己株式の取得）",
-      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261221599813.pdf=",
-      "published": "2026-12-21T10:30:00+09:00",
-      "summary": "自己株式立会外買付取引（ToSTNeT-3）による自己株式の取得結果に関するお知らせ（会社法第165条第2項の規定による定款の定めに基づく自己株式の取得）",
-      "source": "TDnet適時開示",
-      "source_kind": "決算・開示",
-      "category": "corporate",
+      "id": "prtimes-035b34ec1ae051cc",
+      "title": "爆獲れクレーンゲーム専門店「ツカモーヨ」で、期間限定の冬イベントが開催決定！ ウィンター福袋の登場や、冬の大抽選会も！",
+      "link": "https://prtimes.jp/main/html/rd/p/000006218.000013450.html",
+      "published": "2026-12-21T12:40:33+09:00",
+      "summary": "[株式会社カプコン] [画像1: https://prcdn.freetls.fastly.net/release_image/13450/6218/13450-6218-7519855ebb03b331f98251222e580345-1024x1024.png?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bound...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
       "matched_keywords": [
-        "自己株式"
+        "登場",
+        "期間限定"
       ],
       "important": false,
       "important_reasons": [],
       "decided_by": "rule",
-      "collected_at": "2026-12-21T12:08:07+09:00"
+      "collected_at": "2026-12-21T13:07:18+09:00"
+    },
+    {
+      "id": "prtimes-b093ef3aa752caea",
+      "title": "STARAYの新作3Dプリントシューズ「VESTA」を発売開始！カスタマイズに注目【APPLE TREE株式会社】",
+      "link": "https://prtimes.jp/main/html/rd/p/000000296.000030909.html",
+      "published": "2026-12-21T12:40:33+09:00",
+      "summary": "[APPLE TREE 株式会社] [画像1: https://prcdn.freetls.fastly.net/release_image/30909/296/30909-296-4db5d0fe17a9f17b42fa427c55baa9ac-1280x720.jpg?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&a...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "発売"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-21T13:07:18+09:00"
+    },
+    {
+      "id": "prtimes-b65d03269fc40497",
+      "title": "セガ ラッキーくじオンライン TVアニメ『ダイヤのA actII -Second Season-』発売",
+      "link": "https://prtimes.jp/main/html/rd/p/000000877.000016101.html",
+      "published": "2026-12-21T12:40:33+09:00",
+      "summary": "[株式会社セガ フェイブ] [画像1: https://prcdn.freetls.fastly.net/release_image/16101/877/16101-877-600c1dbf96eb96abd84741522d15686a-1920x1080.jpg?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "発売"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-21T13:07:18+09:00"
+    },
+    {
+      "id": "prtimes-c48d2919fe0c5b99",
+      "title": "「設備は入ったのに動かない海外工場」から「現地の人と工程を育てる量産立ち上げ」へ｜『海外事業❛実践’MBA：工場立ち上げ（後編）』Eラーニング新講座提供開始（INSIGHT ACADEMY）",
+      "link": "https://prtimes.jp/main/html/rd/p/000000658.000077877.html",
+      "published": "2026-12-21T12:40:33+09:00",
+      "summary": "[インサイトアカデミー株式会社] [画像1: https://prcdn.freetls.fastly.net/release_image/77877/658/77877-658-ade6c0bc177c5755839f753dec0d1445-1280x720.png?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&a...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "提供開始"
+      ],
+      "important": true,
+      "important_reasons": [
+        "提供開始"
+      ],
+      "decided_by": "rule",
+      "collected_at": "2026-12-21T13:07:18+09:00"
+    },
+    {
+      "id": "prtimes-afaf93bad48c2a2b",
+      "title": "「AICASモデルの実態調査」2026年6月・11月比較｜生成AI時代の購買行動モデル「AICAS」の浸透が進む",
+      "link": "https://prtimes.jp/main/html/rd/p/000000750.000003149.html",
+      "published": "2026-12-21T12:40:33+09:00",
+      "summary": "[ネオマーケティング] 株式会社ネオマーケティング（本社：東京都渋谷区、代表取締役：橋本 光伸）は、生成AI時代の生活者の購買行動を把握するため、2026年6月に続き、11月に「AICASモデルの実態調査」を実施しました。 ＜AICASモデ...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-21T13:07:18+09:00"
+    },
+    {
+      "id": "prtimes-52ea9ab8d253a2a5",
+      "title": "「産直ドミノ基金(R)」全国30団体の子ども食堂へ、あたたかいピザをクリスマスプレゼントとしてお届け",
+      "link": "https://prtimes.jp/main/html/rd/p/000000552.000029053.html",
+      "published": "2026-12-21T12:40:33+09:00",
+      "summary": "[株式会社ドミノ・ピザ ジャパン] 株式会社ドミノ・ピザ ジャパン（代表取締役兼CEO：ディーター・ハーベル、本社：東京都品川区、以下：ドミノ・ピザ）が展開する国内店舗数No.1を誇る宅配ピザチェーン ドミノ・ピザは、2026年12月3日（木）から1...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-21T13:07:18+09:00"
+    },
+    {
+      "id": "prtimes-a5dfc11160235a8a",
+      "title": "2018年以来、「遊☆戯☆王」と再びコラボレーション！新規描き下ろしイラストを含む全30種のレア仕様カードからランダムで1枚がついてくる『遊☆戯☆王チップス うすしお味』",
+      "link": "https://prtimes.jp/main/html/rd/p/000002024.000030525.html",
+      "published": "2026-12-21T12:40:33+09:00",
+      "summary": "[カルビー株式会社] カルビー株式会社(本社:東京都千代田区、代表取締役社長兼CEO:江原 信)は、株式会社コナミデジタルエンタテインメントが展開する「遊戯王オフィシャルカードゲーム デュエルモンスターズ（以下、遊戯王OCG）」と...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "コラボ"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-21T13:07:18+09:00"
+    },
+    {
+      "id": "prtimes-0c0127d2fc066a5c",
+      "title": "【震災から15年】東北の牡蠣一盛り880円を大阪で味わう！「出張カキ小屋 牡蠣奉行」がセブンパーク天美に今年も期間限定で開催！",
+      "link": "https://prtimes.jp/main/html/rd/p/000000401.000110396.html",
+      "published": "2026-12-21T12:40:33+09:00",
+      "summary": "[LH 株式会社] 東北の牡蠣を全国の人に食べてもらいたい。 牡蠣小屋実行委員会（運営：LH株式会社）は、2027年1月8日（金）～2月14日（日）の期間限定で、大阪府松原市セブンパーク天美の...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "期間限定"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-21T13:07:18+09:00"
+    },
+    {
+      "id": "prtimes-6a8571a3b28639a3",
+      "title": "日本発のオーダーメイド医療機器に海外も注目。「ベビーバンド」ブースに4日間で約200人が来場 ドイツ「MEDICA 2026」出展レポート",
+      "link": "https://prtimes.jp/main/html/rd/p/000000111.000113536.html",
+      "published": "2026-12-21T12:40:33+09:00",
+      "summary": "[株式会社Berry] 株式会社Berry（本社：東京都台東区、代表取締役社長：中野 裕士、以下「Berry」）は、2026年11月16日（月）～19日（木）にドイツ・デュッセルドルフで開催された国際医療機器見本市「MEDICA 2026」に、日本貿易...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-21T13:07:18+09:00"
+    },
+    {
+      "id": "prtimes-c19030aba7137511",
+      "title": "インフラ運用保守の株式会社GOOYA、AIを“作って終わり”にしないAI人材（FDE）支援を本格展開 コーポレートサイトを全面リニューアル",
+      "link": "https://prtimes.jp/main/html/rd/p/000000014.000183331.html",
+      "published": "2026-12-21T12:40:33+09:00",
+      "summary": "[株式会社GOOYA Holdings] [画像1: https://prcdn.freetls.fastly.net/release_image/183331/14/183331-14-443b21ebf078d7269881ef0b498c614c-1733x907.png?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&a…",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "リニューアル"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-21T13:07:18+09:00"
+    },
+    {
+      "id": "prtimes-c13d39fa2c367469",
+      "title": "女性活躍推進「進んだ」51.8％、一方で約半数が昇進を希望せず｜企業の次なる課題は“管理職候補者不足” ー【女性管理職意識調査2026】調査結果報告書を刊行",
+      "link": "https://prtimes.jp/main/html/rd/p/000000376.000078820.html",
+      "published": "2026-12-21T12:40:33+09:00",
+      "summary": "[一般社団法人日本経営協会（NOMA）] [画像1: https://prcdn.freetls.fastly.net/release_image/78820/376/78820-376-0032606d34153625505e084db00113ba-1536x1024.png?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&…",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "stats",
+      "matched_keywords": [
+        "調査結果"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-21T13:07:18+09:00"
+    },
+    {
+      "id": "prtimes-0e96e0fd07dec056",
+      "title": "空中に浮かぶアスカネットのバーチャル社員とお話し！「テクノバフェス2026 in HAPPINESS ARENA」に空中ディスプレイ「浮空ライブステージ小粋」を展示",
+      "link": "https://prtimes.jp/main/html/rd/p/000000209.000018498.html",
+      "published": "2026-12-21T12:40:33+09:00",
+      "summary": "[株式会社アスカネット] 株式会社アスカネット（代表取締役社長：村上大吉朗、広島県広島市、東証グロース 銘柄コード：2438、以下：アスカネット）は、2026年12月26日（土）・27日（日）に長崎スタジアムシティ HAPPINESS ARENAで開催...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-21T13:07:18+09:00"
+    },
+    {
+      "id": "prtimes-29b80ef8bf7599c0",
+      "title": "「医療機関を守る診療記録」と題して、棚瀬法律事務所 弁護士 沖山 英毅氏によるセミナーを2027年1月25日(月)に開催!!",
+      "link": "https://prtimes.jp/main/html/rd/p/000004868.000032407.html",
+      "published": "2026-12-21T12:40:33+09:00",
+      "summary": "[株式会社 新社会システム総合研究所] [画像: https://prcdn.freetls.fastly.net/release_image/32407/4868/32407-4868-d039925b7e72ab833ec360c6dcfdeb25-1672x941.jpg?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&.…",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "policy",
+      "matched_keywords": [
+        "法律"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-21T13:07:18+09:00"
+    },
+    {
+      "id": "prtimes-014a1786c3366fbb",
+      "title": "【新刊】突然の四肢麻痺で「寝たきり宣告」を受けた大学准教授が「鬼コーチ」な妻の支えで人間らしさを取り戻す、笑いと涙の自伝的小説『ほぼ廃人』発売！",
+      "link": "https://prtimes.jp/main/html/rd/p/000000668.000046294.html",
+      "published": "2026-12-21T12:40:33+09:00",
+      "summary": "[パレードブックス] [画像1: https://prcdn.freetls.fastly.net/release_image/46294/668/46294-668-bf88767587b9258cf020f8bd04f392e1-1362x2000.jpg?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "発売"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-21T13:07:18+09:00"
+    },
+    {
+      "id": "prtimes-37ddb6bbc7ba5fde",
+      "title": "【根元 八幡屋礒五郎】今年も登場！第22弾目となる2027年イヤーモデルは《東京↔長野缶》1月1日から発売",
+      "link": "https://prtimes.jp/main/html/rd/p/000000041.000130955.html",
+      "published": "2026-12-21T12:40:33+09:00",
+      "summary": "[株式会社 八幡屋礒五郎] 株式会社 八幡屋礒五郎（本社：長野県 代表取締役：九代目 室賀栄助）は、2027年1月1日（金）より2027年イヤーモデル《東京↔長野缶》を発売いたします。 1997年、新幹線が東京と長野を結び、高速道路も長野県内...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "発売",
+        "登場"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-21T13:07:18+09:00"
+    },
+    {
+      "id": "prtimes-ad2135f003bf8d12",
+      "title": "株式会社ピックユー、フリマアプリ「メルカリ」とのコラボオークション企画を実施。SNS総閲覧数150万回突破、落札価格は開始価格の最大70倍を記録",
+      "link": "https://prtimes.jp/main/html/rd/p/000000048.000139104.html",
+      "published": "2026-12-21T12:40:33+09:00",
+      "summary": "[株式会社ピックユー] インフルエンサーが出品するフリマアプリ『Pickyou』と、6,000名以上のクリエイターを起用したPR広告事業『Pickyou PR』を運営する株式会社ピックユー（本社：東京都世田谷区、代表取締役：冨田理央、以下「ピッ...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "コラボ"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-21T13:07:18+09:00"
+    },
+    {
+      "id": "prtimes-8001d904cb9b3851",
+      "title": "【しゃぶ葉】5日間限定！「全コース※10％OFFクーポン」を特別配信！～クリスマスは、あたたかいお鍋とお肉の食べ放題をお得に満喫～",
+      "link": "https://prtimes.jp/main/html/rd/p/000000778.000017486.html",
+      "published": "2026-12-21T12:40:33+09:00",
+      "summary": "[株式会社すかいらーくホールディングス] 株式会社すかいらーくレストランツ（本社・東京都武蔵野市、代表取締役社長 崎田 晴義）が運営する「しゃぶ葉」では、2026年12月23日（水）から12月27日（日）までの5日間限定で、すかいらーく公式アプリで、...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-21T13:07:18+09:00"
+    },
+    {
+      "id": "prtimes-fa053aff1f4d55fd",
+      "title": "ルートインBCリーグ、選手の「挑戦」と「その先」に責任を持つ セカンドキャリア支援を「現役中から始まる」仕組みへ",
+      "link": "https://prtimes.jp/main/html/rd/p/000000099.000033224.html",
+      "published": "2026-12-21T12:40:33+09:00",
+      "summary": "[株式会社ジャパン・ベースボール・マーケティング] 株式会社ジャパン・ベースボール・マーケティング（本社：東京都練馬区、代表取締役社長：上野馨太）は、運営する地域プロ野球リーグ「ルートインBCリーグ」で行っているセカンドキャリア事業について、これまで...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-21T13:07:18+09:00"
+    },
+    {
+      "id": "prtimes-7f593896f6250e46",
+      "title": "川崎市の会社の税理士の乗り換え12件、顧問料を理由にした会社は0件。8件は年商5,000万円以上",
+      "link": "https://prtimes.jp/main/html/rd/p/000000011.000170137.html",
+      "published": "2026-12-21T12:40:33+09:00",
+      "summary": "[株式会社タックスコム] 税理士紹介サービス「税理士コンシェルジュ」を運営する株式会社タックスコム（本社：東京都港区、代表取締役：山下健一）は、直近でご相談いただいた記録のうち、所在地が神奈川県川崎市の会社26件を集計しまし...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-21T13:07:18+09:00"
+    },
+    {
+      "id": "prtimes-4209db92954eb805",
+      "title": "旅行メディア「旅色」で「オーベルジュ飛騨の森」が提供する宿泊プランの販売を開始しました",
+      "link": "https://prtimes.jp/main/html/rd/p/000000111.000181930.html",
+      "published": "2026-12-21T12:40:33+09:00",
+      "summary": "[旅色トラベル] 旅行メディア「旅色（https://tabiiro.jp/）」の宿泊予約サービスを運営する株式会社旅色トラベル（本社：東京都渋谷区、代表取締役社長：澤田 裕）は、「オーベルジュ飛騨の森」が提供する宿泊プランの販売を開...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-21T13:07:18+09:00"
+    },
+    {
+      "id": "prtimes-354f74f965de159a",
+      "title": "【新シリーズ】古着deワクチンKids＆Babyサービス開始",
+      "link": "https://prtimes.jp/main/html/rd/p/000000055.000058034.html",
+      "published": "2026-12-21T12:40:33+09:00",
+      "summary": "[日本リユースシステム株式会社] 日本リユースシステム株式会社(本社：東京都港区、代表取締役：山田 正人)は、2026年12月 自立支援型・寄付つきお片づけ商品「古着deワクチンKids＆Baby」（専用回収キット税込み5,500円）の販売を開始しました。...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "サービス開始"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-21T13:07:18+09:00"
+    },
+    {
+      "id": "prtimes-b6a308ed024a47aa",
+      "title": "コラボスタイル、「Slack」との連携オプション「コラボフロー for Slack」を提供開始",
+      "link": "https://prtimes.jp/main/html/rd/p/000000164.000016116.html",
+      "published": "2026-12-21T12:40:33+09:00",
+      "summary": "[株式会社コラボスタイル] 株式会社コラボスタイル（所在地：愛知県名古屋市、代表取締役社長 兼 CEO：松本 洋介、以下 コラボスタイル）は株式会社セールスフォース・ジャパンが提供するコミュニケーションツール「Slack」との連携オプシ...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "提供開始",
+        "コラボ"
+      ],
+      "important": true,
+      "important_reasons": [
+        "提供開始"
+      ],
+      "decided_by": "rule",
+      "collected_at": "2026-12-21T13:07:18+09:00"
+    },
+    {
+      "id": "prtimes-df95a67a4318bc28",
+      "title": "TVアニメ『鬼の花嫁』のAni-Scent お香(インセンススティック)などの受注を開始！！アニメ・漫画のオリジナルグッズを販売する「AMNIBUS」にて",
+      "link": "https://prtimes.jp/main/html/rd/p/000009988.000016064.html",
+      "published": "2026-12-21T12:40:33+09:00",
+      "summary": "[株式会社arma bianca] 株式会社アルマビアンカはオリジナルグッズを展開する通販サイト、「AMNIBUS」にてTVアニメ『鬼の花嫁』の商品7種の受注を開始いたします。 株式会社アルマビアンカ（本社：東京都中野区、代表取締役：坂井智成...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-21T13:07:18+09:00"
+    },
+    {
+      "id": "prtimes-7f8fd25543e6d876",
+      "title": "【レーヴェ横浜】 自社アパレルブランド「L:（エルツ―）」、川崎市サッカー協会のスタッフ用ウェアに採用",
+      "link": "https://prtimes.jp/main/html/rd/p/000000028.000180282.html",
+      "published": "2026-12-21T12:40:33+09:00",
+      "summary": "[株式会社レーヴェ横浜] ビーチサッカークラブ「レーヴェ横浜」（本拠地：神奈川県横浜市瀬谷区）を運営する株式会社レーヴェ横浜（本社：神奈川県横浜市、代表取締役：松川弘也）の自社アパレルブランドである「L:（エルツ―）」が、去る...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-21T13:07:18+09:00"
+    },
+    {
+      "id": "prtimes-20518da4640ea3d1",
+      "title": "札幌駅前に『リージャス札幌駅西口ビジネスセンター』を2027年2月に開設予定",
+      "link": "https://prtimes.jp/main/html/rd/p/000000107.000115946.html",
+      "published": "2026-12-21T12:40:33+09:00",
+      "summary": "[日本リージャス株式会社] 三菱地所グループの日本リージャス株式会社（本社：東京都新宿区、代表取締役CEO：西岡真吾、以下「当社」）は、2027年2月、札幌市中央区の複合施設「JR55 SAPPORO」において、『リージャス札幌駅西口ビジネスセ...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-21T13:07:18+09:00"
+    },
+    {
+      "id": "prtimes-07d4c876bc5d1b22",
+      "title": "TCL、高さ250mmのスリム設計とAI節電機能を搭載したルームエアコン「Pシリーズ」を発売",
+      "link": "https://prtimes.jp/main/html/rd/p/000000027.000121487.html",
+      "published": "2026-12-21T12:40:33+09:00",
+      "summary": "[TCL JAPAN] TCL JAPAN ELECTRONICS（本社：東京都中央区、以下TCL）は、高さ250mm(※1)のスリム設計とAI節電機能を搭載したPシリーズ「スリム＆スマートエアコン(6畳/8畳/10畳)」と「タフ＆スマートエアコン(14畳)」計４モデ...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "発売"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-21T13:07:18+09:00"
+    },
+    {
+      "id": "prtimes-0e7a3fa2ae5dc6f1",
+      "title": "『オンゲキ Re:Fresh』×「ana」のコラボレーションアイテム、『maimai でらっくす』の各種商品の受注を開始！！アニメ・漫画のオリジナルグッズを販売する「AMNIBUS」にて",
+      "link": "https://prtimes.jp/main/html/rd/p/000009997.000016064.html",
+      "published": "2026-12-21T12:40:33+09:00",
+      "summary": "[株式会社arma bianca] 株式会社アルマビアンカはオリジナルグッズを展開する通販サイト、「AMNIBUS」にて『オンゲキ Re:Fresh』×「ana」のコラボレーションアイテム、『maimai でらっくす』の商品12種の受注を開始いたします。 株式...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "コラボ"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-21T13:07:18+09:00"
+    },
+    {
+      "id": "prtimes-5bd60e33b1927659",
+      "title": "CCPJAPANが送る人気シリーズ MSS（ミドルサイズシリーズ）より、「DMM通販限定カラー」として「ヘドラ」と映画『ゴジラ-1.0』に登場する「ゴジラ（2023）」のレトロソフビが登場！",
+      "link": "https://prtimes.jp/main/html/rd/p/000000138.000136134.html",
+      "published": "2026-12-21T12:40:33+09:00",
+      "summary": "[CCPJAPAN株式会社] [画像1: https://prcdn.freetls.fastly.net/release_image/136134/138/136134-138-5e35b3cd94ba0b8bf26746c0f5719139-1600x667.jpg?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bound...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "登場"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-21T13:07:18+09:00"
+    },
+    {
+      "id": "prtimes-a71c16828246b2a4",
+      "title": "オープンエイト、独自データを活用したビジネス特化型の動画生成AIエージェントを提供開始",
+      "link": "https://prtimes.jp/main/html/rd/p/000000204.000013460.html",
+      "published": "2026-12-21T12:40:33+09:00",
+      "summary": "[株式会社オープンエイト] 株式会社オープンエイト（本社：東京都千代田区、代表取締役社長兼CEO 高松雄康、以下「オープンエイト」）は、独自に蓄積してきた3,200万件超のビジネスコンテキストデータ（※）を活用し、AIビジネス動画編集ク...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "提供開始"
+      ],
+      "important": true,
+      "important_reasons": [
+        "提供開始"
+      ],
+      "decided_by": "rule",
+      "collected_at": "2026-12-21T13:07:18+09:00"
+    },
+    {
+      "id": "prtimes-4a27d9685a4b8f3d",
+      "title": "TVアニメ「夏目友人帳」×「プラチナ万年筆」のコラボレーションアイテムの受注を開始！！アニメ・漫画のオリジナルグッズを販売する「AMNIBUS」にて",
+      "link": "https://prtimes.jp/main/html/rd/p/000009998.000016064.html",
+      "published": "2026-12-21T12:40:33+09:00",
+      "summary": "[株式会社arma bianca] 株式会社アルマビアンカはオリジナルグッズを展開する通販サイト、「AMNIBUS」にてTVアニメ「夏目友人帳」×「プラチナ万年筆」のコラボレーションアイテムの商品の受注を開始いたします。 株式会社アルマビアン...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "コラボ"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-21T13:07:18+09:00"
+    },
+    {
+      "id": "prtimes-ae52fd26e0bb06bb",
+      "title": "「来週の送迎表を作って」でAIが下書き。療育施設向け「デイロボ」が「送迎AI」の提供を開始",
+      "link": "https://prtimes.jp/main/html/rd/p/000000014.000158138.html",
+      "published": "2026-12-21T12:40:33+09:00",
+      "summary": "[株式会社U5WORKS] 株式会社U5WORKS（本社 東京都港区、代表取締役 坂田 一祥）は、児童発達支援・放課後等デイサービス向け業務支援AIサービス「デイロボ」をご利用の事業所を対象に、2026年12月17日から新機能「送迎AI」の提供を...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-21T13:07:18+09:00"
+    },
+    {
+      "id": "mhlw-85ced805e5356be1",
+      "title": "障害福祉分野のお仕事の世界",
+      "link": "https://www.mhlw.go.jp/shogaifukushi/",
+      "published": "2026-12-21T11:41:00+09:00",
+      "summary": "",
+      "source": "厚生労働省",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-21T13:07:18+09:00"
+    },
+    {
+      "id": "mhlw-83089248e12e95f6",
+      "title": "訟務官の募集について",
+      "link": "https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/ninkituki/ninki-shoumukan.html",
+      "published": "2026-12-21T11:30:00+09:00",
+      "summary": "",
+      "source": "厚生労働省",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-21T13:07:18+09:00"
+    },
+    {
+      "id": "mhlw-03ccb460c1b1534d",
+      "title": "令和８年12月21日付幹部名簿",
+      "link": "https://www.mhlw.go.jp/kouseiroudoushou/kanbumeibo/index.html",
+      "published": "2026-12-21T11:00:00+09:00",
+      "summary": "",
+      "source": "厚生労働省",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-21T13:07:18+09:00"
+    },
+    {
+      "id": "mof-4b0a96f6116fe6f7",
+      "title": "「EBPM研究会－政策分析と政策形成をどのようにつなげるか－」第２回会合を開催しました",
+      "link": "https://www.mof.go.jp/insideLink/20261218114301.html",
+      "published": "2026-12-21T11:00:00+09:00",
+      "summary": "",
+      "source": "財務省",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-21T13:07:18+09:00"
+    },
+    {
+      "id": "boj-780103bceaaf08c4",
+      "title": "（論文）金融研究所DPS：金融・財政の連関と意図せざる均衡",
+      "link": "http://www.boj.or.jp/research/imes/dps/dps261221b.htm",
+      "published": "2026-12-21T11:00:00+09:00",
+      "summary": "",
+      "source": "日本銀行",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-21T13:07:18+09:00"
+    },
+    {
+      "id": "boj-aaaa260b84bb678a",
+      "title": "（論文）金融研究所DPS：グローバル・バリュー・チェーンにおける供給ショックとインフレ圧力：ネットワーク中心性の役割",
+      "link": "http://www.boj.or.jp/research/imes/dps/dps261221a.htm",
+      "published": "2026-12-21T11:00:00+09:00",
+      "summary": "",
+      "source": "日本銀行",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-21T13:07:18+09:00"
+    },
+    {
+      "id": "maff-8513baae82a1f6f9",
+      "title": "農林水産省は「食を通じて、企業と農山漁村をつなぐ新たな可能性。」情報発信会を開催します！",
+      "link": "https://www.maff.go.jp/j/press/syouan/hyoji/261221.html",
+      "published": "2026-12-21T10:30:00+09:00",
+      "summary": "",
+      "source": "農林水産省",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-21T13:07:18+09:00"
+    },
+    {
+      "id": "mof-adeff0c7dd06fafd",
+      "title": "任期付職員の募集について（国際局調査課（投資企画審査室））",
+      "link": "https://www.mof.go.jp/about_mof/recruit/mof/ninkitsuki/20261201141809.html",
+      "published": "2026-12-21T10:00:00+09:00",
+      "summary": "",
+      "source": "財務省",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-21T13:07:18+09:00"
+    },
+    {
+      "id": "soumu-d0b3ebc32acd8ee2",
+      "title": "統計委員会 第10回デジタル部会",
+      "link": "https://www.soumu.go.jp/main_sosiki/singi/toukei/digital/kaigi/02shingi05_02000853.html",
+      "published": "2026-12-21T05:00:00+09:00",
+      "summary": "統計委員会 第10回デジタル部会",
+      "source": "総務省",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "統計"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-21T13:07:18+09:00"
+    },
+    {
+      "id": "estat-d583eb56beb310e4",
+      "title": "サービス産業動態統計調査",
+      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00200546",
+      "published": "2026-12-21T00:00:00+09:00",
+      "summary": "",
+      "source": "e-Stat 新着統計",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "統計"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-21T13:07:18+09:00"
+    },
+    {
+      "id": "mhlw-ff05c919bf528e74",
+      "title": "第17回厚生科学審議会結核部会 議事録",
+      "link": "https://www.mhlw.go.jp/stf/shingi2/000246207_00003.html",
+      "published": "2026-12-18T17:05:00+09:00",
+      "summary": "",
+      "source": "厚生労働省",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [
+        "審議会"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-21T13:07:18+09:00"
+    },
+    {
+      "id": "mhlw-9a17fb8635081031",
+      "title": "2026年 国連総会ハイレベルウィーク：国際保健関係の会合と成果",
+      "link": "https://www.mhlw.go.jp/stf/newpage_78169.html",
+      "published": "2026-12-18T09:26:00+09:00",
+      "summary": "",
+      "source": "厚生労働省",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-21T13:07:18+09:00"
+    },
+    {
+      "id": "soumu-be06a2b3a50599be",
+      "title": "情報通信審議会 情報通信技術分科会 陸上無線通信委員会 特定ラジオマイク作業班（第11回）",
+      "link": "https://www.soumu.go.jp/main_sosiki/joho_tsusin/policyreports/joho_tsusin/rikujou/02kiban14_04001389.html",
+      "published": "2026-12-18T05:00:00+09:00",
+      "summary": "情報通信審議会 情報通信技術分科会 陸上無線通信委員会 特定ラジオマイク作業班（第11回）",
+      "source": "総務省",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [
+        "審議会"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-21T13:07:18+09:00"
     }
   ]
 }
