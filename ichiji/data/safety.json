@@ -1,7 +1,7 @@
 {
   "category": "safety",
   "label": "安全・リスク・行政処分",
-  "updated_at": "2026-12-21T14:06:38+09:00",
+  "updated_at": "2026-12-21T16:14:23+09:00",
   "items": [
     {
       "id": "fsc-aec02b345ba8fad8",
@@ -36,6 +36,21 @@
       "important_reasons": [],
       "decided_by": "rule",
       "collected_at": "2026-12-21T14:06:38+09:00"
+    },
+    {
+      "id": "jftc-f991b326598a7228",
+      "title": "株式会社クリエイトエス・ディーに対する警告について",
+      "link": "https://www.jftc.go.jp/houdou/pressrelease/2026/dec/261221_yuuetsuTF.html",
+      "published": "2026-12-21T00:00:00+09:00",
+      "summary": "",
+      "source": "公正取引委員会",
+      "source_kind": "政府",
+      "category": "safety",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-21T16:14:23+09:00"
     },
     {
       "id": "prtimes-bfcce222f27ffeea",

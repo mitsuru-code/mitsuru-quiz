@@ -1,8 +1,42 @@
 {
   "category": "stats",
   "label": "統計・経済指標",
-  "updated_at": "2026-12-21T13:07:18+09:00",
+  "updated_at": "2026-12-21T16:14:23+09:00",
   "items": [
+    {
+      "id": "tdnet-850aee5d9e1b8bb8",
+      "title": "いい生活:2026年11月度 月次概況（速報）に関するお知らせ",
+      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261221599800.pdf=",
+      "published": "2026-12-21T15:30:00+09:00",
+      "summary": "2026年11月度 月次概況（速報）に関するお知らせ",
+      "source": "TDnet適時開示",
+      "source_kind": "決算・開示",
+      "category": "stats",
+      "matched_keywords": [
+        "速報"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-21T16:14:23+09:00"
+    },
+    {
+      "id": "tdnet-4903022bc1b2ed3b",
+      "title": "西松屋チェ:2027年２月期売上高前年比速報（12月度）",
+      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261221500045.pdf=",
+      "published": "2026-12-21T15:30:00+09:00",
+      "summary": "2027年２月期売上高前年比速報（12月度）",
+      "source": "TDnet適時開示",
+      "source_kind": "決算・開示",
+      "category": "stats",
+      "matched_keywords": [
+        "速報"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-21T16:14:23+09:00"
+    },
     {
       "id": "boj-f59b35aa521264b8",
       "title": "（金研ニュースレター）Economics of Payments XV conference",
