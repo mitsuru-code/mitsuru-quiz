@@ -1,8 +1,25 @@
 {
   "category": "stats",
   "label": "統計・経済指標",
-  "updated_at": "2026-12-21T10:09:23+09:00",
+  "updated_at": "2026-12-21T12:08:07+09:00",
   "items": [
+    {
+      "id": "tdnet-d7587548838bf98e",
+      "title": "Ｅ－ＳＳＧＡ－ＳＩＮ:アジア国債・公債ＥＴＦ（正式名称：ＡＢＦ汎アジア債券インデックス・ファンド）に関する日々の開示事項",
+      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261221599899.pdf=",
+      "published": "2026-12-21T11:35:00+09:00",
+      "summary": "アジア国債・公債ＥＴＦ（正式名称：ＡＢＦ汎アジア債券インデックス・ファンド）に関する日々の開示事項",
+      "source": "TDnet適時開示",
+      "source_kind": "決算・開示",
+      "category": "stats",
+      "matched_keywords": [
+        "国債"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-21T12:08:07+09:00"
+    },
     {
       "id": "soumu-acd2c9faf54dbb18",
       "title": "「サービス産業動態統計調査」2026年（令和8年）10月分（速報）",

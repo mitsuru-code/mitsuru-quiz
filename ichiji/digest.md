@@ -1,6 +1,6 @@
 # 一次情報ダイジェスト
 
-最終更新: 2026-12-21 10:09 JST　／　今回の新着 42 件
+最終更新: 2026-12-21 12:08 JST　／　今回の新着 8 件
 
 政府機関・企業の発表元から直接集めた情報です。⭐は重要（法律の成立・施行、業績修正、M&A、リコール等）。
 
@@ -18,7 +18,7 @@
 - ⭐ 2026-12-07 [食品衛生法施行規則に係る情報通信技術を活用した行政の推進等に関する省令案に関する御意見の募集について](https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260289&Mode=0)（e-Gov パブリックコメント）
 - ⭐ 2026-12-07 [サプリメント食品に係る規格基準の策定等に関する御意見の募集について](https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=235110036&Mode=0)（e-Gov パブリックコメント）
 
-## 政策・法令（新着 8 件／保存 475 件）
+## 政策・法令（新着 0 件／保存 475 件）
 
 **重要**
 
@@ -51,7 +51,7 @@
 - 2026-12-19 [臨時閣議の概要／新たな三文書の策定について](https://www.kantei.go.jp/jp/tyoukanpress/202612/18_p.html)（首相官邸）
 - 2026-12-19 [2月16日(火) AndTech「宇宙産業への参入・事業展開に向けた法規制の最新動向」Zoomセミナーを開講予定](https://prtimes.jp/main/html/rd/p/000001952.000080053.html)（PR TIMES）
 
-## 新商品・サービス（新着 8 件／保存 459 件）
+## 新商品・サービス（新着 0 件／保存 459 件）
 
 **重要**
 
@@ -84,10 +84,11 @@
 - 2026-12-20 [ゲームの世界の鉱物が、食べられるお菓子に！『アークナイツ：エンドフィールド』×ハラペコラボのコラボレーション「こうぶつヲカシ」が登場！](https://prtimes.jp/main/html/rd/p/000000194.000089127.html)（PR TIMES）
 - ⭐ 2026-12-20 [【LINE投票で選ばれた新色】ミラノ発「プパキオッティ」の本革犬用ハーネスに「パウダーブルー」「サクラ」が登場。12月18日（金）より販売開始](https://prtimes.jp/main/html/rd/p/000000019.000147099.html)（PR TIMES）
 
-## 企業情報（決算・IR）（新着 25 件／保存 1500 件）
+## 企業情報（決算・IR）（新着 7 件／保存 1500 件）
 
 **重要**
 
+- ⭐ 2026-12-21 [図研:代表取締役の異動（社長交代）に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261221599843.pdf=)（TDnet適時開示）
 - ⭐ 2026-12-19 [MIRAI X holdings、吸収合併・社名変更に合わせ約110名で全体研修を開催。経営方針の共有から役職別研修、新社名披露祝賀会までの2日間](https://prtimes.jp/main/html/rd/p/000000368.000096742.html)（PR TIMES）
 - ⭐ 2026-12-18 [株式会社パートナープロップ、才流が運営する「BtoB Forum」の共創会員として参画](https://prtimes.jp/main/html/rd/p/000000046.000022074.html)（PR TIMES）
 - ⭐ 2026-12-18 [かどや製油:（変更）「株式会社ITG-Gホールディングスによる当社株式に対する公開買付けに関する賛同の意見表明及び応募推奨のお知らせ」の一部変更に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261218599472.pdf=)（TDnet適時開示）
@@ -97,10 +98,16 @@
 - ⭐ 2026-12-18 [Ｇ－ペイクラウドＨＤ:当社連結子会社が提供するシステムへの不正アクセスに関するお知らせ（最終報：調査結果及び再発防止策について）](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261218599649.pdf=)（TDnet適時開示）
 - ⭐ 2026-12-18 [大崎電:不正アクセスによる情報漏えいに関するお詫びとお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261218599553.pdf=)（TDnet適時開示）
 - ⭐ 2026-12-18 [Ｇ－ハルメクＨＤ:連結子会社間の合併に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261206592259.pdf=)（TDnet適時開示）
-- ⭐ 2026-12-18 [Ｇ－ｋｕｂｅｌｌ:完全子会社の吸収合併に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261217598725.pdf=)（TDnet適時開示）
 
 **最新**
 
+- 2026-12-21 [Ｎ－三菱ＵＦＪ証ＨＤ:上場ETN（発行者：三菱UFJ証券ホールディングス株式会社）に関する日々の開示事項](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261221599857.pdf=)（TDnet適時開示）
+- 2026-12-21 [Ｇ－ＨＡＮＡＴＯＵＲ:月次業績速報 2026年11月](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261218599662.pdf=)（TDnet適時開示）
+- 2026-12-21 [Ｇ－ＨＡＮＡＴＯＵＲ:よくある質問と回答（2026年12月期3Q決算）](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261218599666.pdf=)（TDnet適時開示）
+- ⭐ 2026-12-21 [図研:代表取締役の異動（社長交代）に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261221599843.pdf=)（TDnet適時開示）
+- 2026-12-21 [サイボー:自己株式立会外買付取引（ToSTNeT-3）による自己株式の取得結果及び自己株式の取得終了に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261218599013.pdf=)（TDnet適時開示）
+- 2026-12-21 [モリ工業:自己株式立会外買付取引（ToSTNeT-3）による自己株式の取得結果のお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261218599600.pdf=)（TDnet適時開示）
+- 2026-12-21 [滋賀銀:自己株式立会外買付取引（ToSTNeT-3）による自己株式の取得結果に関するお知らせ（会社法第165条第2項の規定による定款の定めに基づく自己株式の取得）](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261221599813.pdf=)（TDnet適時開示）
 - 2026-12-21 [Ｅ－ブラックロック:上場ETF（管理会社：ブラックロック・ジャパン）に関する日々の開示事項](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261221599793.pdf=)（TDnet適時開示）
 - 2026-12-21 [Ｅ－シンプレクス:上場ＥＴＦ(管理会社：シンプレクス・アセット・マネジメント)に関する日々の開示事項](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261221599805.pdf=)（TDnet適時開示）
 - 2026-12-21 [Ｅ－ＪＡＭＰＦＭ:上場ETF（管理会社：JAMPファンド・マネジメント）に関する日々の開示事項](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261221599762.pdf=)（TDnet適時開示）
@@ -109,15 +116,8 @@
 - 2026-12-21 [ケーユーＨＤ:自己株式立会外買付取引（ToSTNeT-3）による自己株式の取得結果及び自己株式取得終了に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261221599757.pdf=)（TDnet適時開示）
 - 2026-12-21 [木徳神糧:自己株式立会外買付取引(ToSTNeT-3)による自己株式の取得結果及び取得終了に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261218599573.pdf=)（TDnet適時開示）
 - 2026-12-21 [大橋和也さんが巨大スマホで次々スワイプ！「賃貸探し、楽しすぎるやろ！」CHINTAI新CM公開](https://prtimes.jp/main/html/rd/p/000000239.000003782.html)（PR TIMES）
-- 2026-12-21 [夏焼雅が初プロデュース！1,000名超の応募者から選ばれた5人組アイドル「NUAGE MIE」誕生！Buono!「初恋サイダー」で夢の共演も実現](https://prtimes.jp/main/html/rd/p/000000050.000018481.html)（PR TIMES）
-- 2026-12-21 [12月20日(日) 第94回全日本アイスホッケー選手権大会 決勝 試合結果 レッドイーグルス北海道に4-2で勝利！ 王座奪還、通算9回目の日本一に輝きました！](https://prtimes.jp/main/html/rd/p/000000369.000038561.html)（PR TIMES）
-- 2026-12-21 [米国大企業の3割、日本大企業の16%。AIエージェントが公式サイトのトップページにすら入れない 日米320社を実測](https://prtimes.jp/main/html/rd/p/000000019.000195059.html)（PR TIMES）
-- 2026-12-21 [ワインを片手に新たなご縁を。参謀BAR初の「ワイン交流会」を12月26日(土)に新宿で開催](https://prtimes.jp/main/html/rd/p/000000276.000016218.html)（PR TIMES）
-- 2026-12-21 [いつもと違う装いで魅せる、魔王ちゃんの水着姿を立体化！](https://prtimes.jp/main/html/rd/p/000000113.000089834.html)（PR TIMES）
-- 2026-12-21 [岡山理科大学 森嘉久教授が「TechGALA Japan 2026: BEYOND」で超高圧SPS（UHP-SPS）の事業化をピッチ ― 会場から高い関心](https://prtimes.jp/main/html/rd/p/000000173.000140650.html)（PR TIMES）
-- 2026-12-21 [株式会社FLEXII Japan、Uber APACの創業メンバーで元Regional General ManagerのWarren Tseng氏が戦略アドバイザーに就任](https://prtimes.jp/main/html/rd/p/000000003.000192375.html)（PR TIMES）
 
-## 統計・経済指標（新着 1 件／保存 335 件）
+## 統計・経済指標（新着 1 件／保存 336 件）
 
 **重要**
 
@@ -134,6 +134,7 @@
 
 **最新**
 
+- 2026-12-21 [Ｅ－ＳＳＧＡ－ＳＩＮ:アジア国債・公債ＥＴＦ（正式名称：ＡＢＦ汎アジア債券インデックス・ファンド）に関する日々の開示事項](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261221599899.pdf=)（TDnet適時開示）
 - 2026-12-21 [「サービス産業動態統計調査」2026年（令和8年）10月分（速報）](https://www.soumu.go.jp/menu_news/s-news/01toukei05_01000352.html)（総務省）
 - 2026-12-19 [円普通預金金利を0.50％から0.60％へ 来年1/1より引き上げ](https://prtimes.jp/main/html/rd/p/000000365.000034650.html)（PR TIMES）
 - 2026-12-19 [「新経連株価指数」組入および除外予定の銘柄について](https://prtimes.jp/main/html/rd/p/000000211.000033658.html)（PR TIMES）
@@ -148,7 +149,6 @@
 - 2026-12-18 [広報誌「ファイナンス」12月号 特集 令和8年分の確定申告 スマホとマイナポータル連携でもっと便利に！](https://www.mof.go.jp/public_relations/finance/index.htm)（財務省）
 - 2026-12-18 [国庫歳入歳出状況（令和8年度 令和8年10月分）](https://www.mof.go.jp/insideLink/20261211143623.html)（財務省）
 - 2026-12-18 [令和８年 障害者雇用状況の集計結果](https://www.mhlw.go.jp/stf/newpage_78061.html)（厚生労働省）
-- 2026-12-18 [令和８年「高年齢者雇用状況等報告」の集計結果を公表します](https://www.mhlw.go.jp/stf/newpage_78028.html)（厚生労働省）
 
 ## 安全・リスク・行政処分（新着 0 件／保存 124 件）
 

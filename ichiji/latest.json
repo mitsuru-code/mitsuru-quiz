@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-21T11:08:57+09:00",
+  "fetched_at": "2026-12-21T12:08:07+09:00",
   "sources": {
     "caa": {
       "name": "消費者庁",
@@ -11,9 +11,9 @@
     "tdnet": {
       "name": "TDnet適時開示",
       "ok": true,
-      "fetched": 0,
-      "new": 0,
-      "skipped": 0
+      "fetched": 31,
+      "new": 8,
+      "skipped": 10
     },
     "fsc": {
       "name": "食品安全委員会",
@@ -33,9 +33,149 @@
   "new_counts": {
     "policy": 0,
     "product": 0,
-    "corporate": 0,
-    "stats": 0,
+    "corporate": 7,
+    "stats": 1,
     "safety": 0
   },
-  "new_items": []
+  "new_items": [
+    {
+      "id": "tdnet-d7587548838bf98e",
+      "title": "Ｅ－ＳＳＧＡ－ＳＩＮ:アジア国債・公債ＥＴＦ（正式名称：ＡＢＦ汎アジア債券インデックス・ファンド）に関する日々の開示事項",
+      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261221599899.pdf=",
+      "published": "2026-12-21T11:35:00+09:00",
+      "summary": "アジア国債・公債ＥＴＦ（正式名称：ＡＢＦ汎アジア債券インデックス・ファンド）に関する日々の開示事項",
+      "source": "TDnet適時開示",
+      "source_kind": "決算・開示",
+      "category": "stats",
+      "matched_keywords": [
+        "国債"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-21T12:08:07+09:00"
+    },
+    {
+      "id": "tdnet-0c66e405c98f8833",
+      "title": "Ｎ－三菱ＵＦＪ証ＨＤ:上場ETN（発行者：三菱UFJ証券ホールディングス株式会社）に関する日々の開示事項",
+      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261221599857.pdf=",
+      "published": "2026-12-21T11:30:00+09:00",
+      "summary": "上場ETN（発行者：三菱UFJ証券ホールディングス株式会社）に関する日々の開示事項",
+      "source": "TDnet適時開示",
+      "source_kind": "決算・開示",
+      "category": "corporate",
+      "matched_keywords": [
+        "上場"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-21T12:08:07+09:00"
+    },
+    {
+      "id": "tdnet-6cf80297e7165d62",
+      "title": "Ｇ－ＨＡＮＡＴＯＵＲ:月次業績速報 2026年11月",
+      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261218599662.pdf=",
+      "published": "2026-12-21T11:30:00+09:00",
+      "summary": "月次業績速報 2026年11月",
+      "source": "TDnet適時開示",
+      "source_kind": "決算・開示",
+      "category": "corporate",
+      "matched_keywords": [
+        "業績"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-21T12:08:07+09:00"
+    },
+    {
+      "id": "tdnet-f5d19883f02e9549",
+      "title": "Ｇ－ＨＡＮＡＴＯＵＲ:よくある質問と回答（2026年12月期3Q決算）",
+      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261218599666.pdf=",
+      "published": "2026-12-21T11:30:00+09:00",
+      "summary": "よくある質問と回答（2026年12月期3Q決算）",
+      "source": "TDnet適時開示",
+      "source_kind": "決算・開示",
+      "category": "corporate",
+      "matched_keywords": [
+        "決算"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-21T12:08:07+09:00"
+    },
+    {
+      "id": "tdnet-f3890cdc11e2b62f",
+      "title": "図研:代表取締役の異動（社長交代）に関するお知らせ",
+      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261221599843.pdf=",
+      "published": "2026-12-21T11:30:00+09:00",
+      "summary": "代表取締役の異動（社長交代）に関するお知らせ",
+      "source": "TDnet適時開示",
+      "source_kind": "決算・開示",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役",
+        "異動"
+      ],
+      "important": true,
+      "important_reasons": [
+        "代表取締役の異動"
+      ],
+      "decided_by": "rule",
+      "collected_at": "2026-12-21T12:08:07+09:00"
+    },
+    {
+      "id": "tdnet-99c20642fca81df7",
+      "title": "サイボー:自己株式立会外買付取引（ToSTNeT-3）による自己株式の取得結果及び自己株式の取得終了に関するお知らせ",
+      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261218599013.pdf=",
+      "published": "2026-12-21T10:30:00+09:00",
+      "summary": "自己株式立会外買付取引（ToSTNeT-3）による自己株式の取得結果及び自己株式の取得終了に関するお知らせ",
+      "source": "TDnet適時開示",
+      "source_kind": "決算・開示",
+      "category": "corporate",
+      "matched_keywords": [
+        "自己株式"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-21T12:08:07+09:00"
+    },
+    {
+      "id": "tdnet-e841132fe22c0a73",
+      "title": "モリ工業:自己株式立会外買付取引（ToSTNeT-3）による自己株式の取得結果のお知らせ",
+      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261218599600.pdf=",
+      "published": "2026-12-21T10:30:00+09:00",
+      "summary": "自己株式立会外買付取引（ToSTNeT-3）による自己株式の取得結果のお知らせ",
+      "source": "TDnet適時開示",
+      "source_kind": "決算・開示",
+      "category": "corporate",
+      "matched_keywords": [
+        "自己株式"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-21T12:08:07+09:00"
+    },
+    {
+      "id": "tdnet-71c5166eba386a59",
+      "title": "滋賀銀:自己株式立会外買付取引（ToSTNeT-3）による自己株式の取得結果に関するお知らせ（会社法第165条第2項の規定による定款の定めに基づく自己株式の取得）",
+      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261221599813.pdf=",
+      "published": "2026-12-21T10:30:00+09:00",
+      "summary": "自己株式立会外買付取引（ToSTNeT-3）による自己株式の取得結果に関するお知らせ（会社法第165条第2項の規定による定款の定めに基づく自己株式の取得）",
+      "source": "TDnet適時開示",
+      "source_kind": "決算・開示",
+      "category": "corporate",
+      "matched_keywords": [
+        "自己株式"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-21T12:08:07+09:00"
+    }
+  ]
 }
