@@ -1,8 +1,59 @@
 {
   "category": "policy",
   "label": "政策・法令",
-  "updated_at": "2026-12-21T16:14:23+09:00",
+  "updated_at": "2026-12-21T19:12:03+09:00",
   "items": [
+    {
+      "id": "kantei-14a120aa32369ca8",
+      "title": "高市総理は自由民主党・日本成長戦略本部による提言を受け取りました",
+      "link": "https://www.kantei.go.jp/jp/105/actions/202612/21teigen.html",
+      "published": "2026-12-21T20:00:00+09:00",
+      "summary": "",
+      "source": "首相官邸",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-21T19:12:03+09:00"
+    },
+    {
+      "id": "mhlw-d07e9213d53c7dcb",
+      "title": "上野厚生労働大臣 閣議後記者会見のお知らせ",
+      "link": "https://www.mhlw.go.jp/stf/newpage_78238.html",
+      "published": "2026-12-21T17:37:00+09:00",
+      "summary": "",
+      "source": "厚生労働省",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [
+        "閣議",
+        "記者会見"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-21T19:12:03+09:00"
+    },
+    {
+      "id": "mof-ccdfaa217589dbe9",
+      "title": "片山財務大臣兼内閣府特命担当大臣閣議後記者会見の概要(令和8年12月18日(金曜日))",
+      "link": "https://www.mof.go.jp/public_relations/conference/my20261218.html",
+      "published": "2026-12-21T17:05:00+09:00",
+      "summary": "",
+      "source": "財務省",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [
+        "閣議",
+        "記者会見"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-21T19:12:03+09:00"
+    },
     {
       "id": "mhlw-49854c8acc9ca762",
       "title": "第３９回厚生科学審議会がん登録部会の開催について（オンライン開催）",
@@ -117,6 +168,23 @@
       "important_reasons": [],
       "decided_by": "fallback",
       "collected_at": "2026-12-21T16:14:23+09:00"
+    },
+    {
+      "id": "boj-cc2c10ad6a2e64c8",
+      "title": "【記者会見】植田総裁（12月18日分）",
+      "link": "http://www.boj.or.jp/about/press/kaiken_2026/kk261221a.pdf",
+      "published": "2026-12-21T14:10:00+09:00",
+      "summary": "",
+      "source": "日本銀行",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [
+        "記者会見"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-21T19:12:03+09:00"
     },
     {
       "id": "mhlw-3df840261d28a389",
@@ -539,6 +607,72 @@
       "collected_at": "2026-12-21T16:14:23+09:00"
     },
     {
+      "id": "soumu-b78ba45baa12b629",
+      "title": "巧妙化・複雑化するサイバー攻撃への対策の在り方に関する検討会（第7回）",
+      "link": "https://www.soumu.go.jp/main_sosiki/kenkyu/komyoka_fukuzatsukasuru/02cyber01_04000001_00362.html",
+      "published": "2026-12-21T05:00:00+09:00",
+      "summary": "巧妙化・複雑化するサイバー攻撃への対策の在り方に関する検討会（第7回）",
+      "source": "総務省",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-21T19:12:03+09:00"
+    },
+    {
+      "id": "soumu-afec80b16e3e326b",
+      "title": "情報通信審議会 情報通信技術分科会 電波利用環境委員会 CISPR I作業班(第22回)配付資料",
+      "link": "https://www.soumu.go.jp/main_sosiki/joho_tsusin/policyreports/joho_tsusin/denpa_kankyou/cispr_i/02kiban16_04000985.html",
+      "published": "2026-12-21T05:00:00+09:00",
+      "summary": "情報通信審議会 情報通信技術分科会 電波利用環境委員会 CISPR I作業班(第22回)配付資料",
+      "source": "総務省",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [
+        "審議会"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-21T19:12:03+09:00"
+    },
+    {
+      "id": "soumu-0fc9bfe28b37fa01",
+      "title": "情報通信審議会 情報通信技術分科会 電波利用環境委員会 CISPR H作業班(第22回)配付資料",
+      "link": "https://www.soumu.go.jp/main_sosiki/joho_tsusin/policyreports/joho_tsusin/denpa_kankyou/cispr_h/02kiban16_04000984.html",
+      "published": "2026-12-21T05:00:00+09:00",
+      "summary": "情報通信審議会 情報通信技術分科会 電波利用環境委員会 CISPR H作業班(第22回)配付資料",
+      "source": "総務省",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [
+        "審議会"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-21T19:12:03+09:00"
+    },
+    {
+      "id": "soumu-87cc5583f69aa837",
+      "title": "情報通信審議会 情報通信技術分科会 電波利用環境委員会 CISPR B作業班(第30回)配付資料",
+      "link": "https://www.soumu.go.jp/main_sosiki/joho_tsusin/policyreports/joho_tsusin/denpa_kankyou/cispr_b/02kiban16_04000979.html",
+      "published": "2026-12-21T05:00:00+09:00",
+      "summary": "情報通信審議会 情報通信技術分科会 電波利用環境委員会 CISPR B作業班(第30回)配付資料",
+      "source": "総務省",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [
+        "審議会"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-21T19:12:03+09:00"
+    },
+    {
       "id": "egov_pcm-e476cbe71f33f3ce",
       "title": "科学技術・イノベーション創出の活性化に関する法律の一部を改正する法律の施行に伴う関係政令の整備に関する政令",
       "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=095260990&Mode=0",
@@ -657,6 +791,21 @@
       "important_reasons": [],
       "decided_by": "rule",
       "collected_at": "2026-12-21T16:14:23+09:00"
+    },
+    {
+      "id": "meti-f47f4b7da0d1d56f",
+      "title": "髙木経済産業副大臣がブルネイ・ダルサラーム国のワン・ハドフィ駐日特命全権大使と会談を行いました",
+      "link": "https://www.meti.go.jp/press/2026/12/20261221003.html",
+      "published": "2026-12-21T00:00:00+09:00",
+      "summary": "",
+      "source": "経済産業省",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-21T19:12:03+09:00"
     },
     {
       "id": "prtimes-608b27e212bfa859",
@@ -8316,157 +8465,6 @@
       "important_reasons": [],
       "decided_by": "rule",
       "collected_at": "2026-12-07T10:28:27+09:00"
-    },
-    {
-      "id": "prtimes-daba9b10b33665a6",
-      "title": "Stayway、静岡県島田市へ「補助金クラウド for Gov」を提供。地域企業へ補助金制度を迅速かつ的確に届ける支援体制を構築",
-      "link": "https://prtimes.jp/main/html/rd/p/000000403.000028016.html",
-      "published": "2026-12-07T08:00:00+09:00",
-      "summary": "[株式会社Stayway] [画像1: https://prcdn.freetls.fastly.net/release_image/28016/403/28016-403-9fd951dc8613771279255df5496dc123-2560x1440.png?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&...",
-      "source": "PR TIMES",
-      "source_kind": "企業発表",
-      "category": "policy",
-      "matched_keywords": [
-        "補助金",
-        "制度"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-07T10:28:27+09:00"
-    },
-    {
-      "id": "prtimes-9e44bf986a809339",
-      "title": "補助金で設備を入れる前に、法人税・固定資産税の負担を減らす手続きを！YKフューチャーコンサルティングが「経営力向上計画」「先端設備等導入計画」の申請支援を正式開始",
-      "link": "https://prtimes.jp/main/html/rd/p/000000076.000122927.html",
-      "published": "2026-12-07T08:00:00+09:00",
-      "summary": "[YKFC] 株式会社YKフューチャーコンサルティング（本社：東京都渋谷区、代表取締役：河村裕司、以下「YKFC」）は、中小企業が設備投資を行う際の税制優遇措置を受けるための「経営力向上計画」および「先端設備等導入計...",
-      "source": "PR TIMES",
-      "source_kind": "企業発表",
-      "category": "policy",
-      "matched_keywords": [
-        "税制",
-        "補助金"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-07T10:28:27+09:00"
-    },
-    {
-      "id": "soumu-7c23d73f46e32f01",
-      "title": "情報通信審議会 情報通信技術分科会ITU部会（第27回） 開催案内",
-      "link": "https://www.soumu.go.jp/main_sosiki/joho_tsusin/policyreports/joho_tsusin/kaisai/02tsushin04_04000271.html",
-      "published": "2026-12-07T05:00:00+09:00",
-      "summary": "情報通信審議会 情報通信技術分科会ITU部会（第27回） 開催案内",
-      "source": "総務省",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [
-        "審議会"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-07T19:30:17+09:00"
-    },
-    {
-      "id": "soumu-4031e3152a53a047",
-      "title": "放送システム委員会報告（案）に対する意見募集",
-      "link": "https://www.soumu.go.jp/menu_news/s-news/01ryutsu08_02000336.html",
-      "published": "2026-12-07T05:00:00+09:00",
-      "summary": "放送システム委員会報告（案）に対する意見募集",
-      "source": "総務省",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [
-        "意見募集"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-07T19:30:17+09:00"
-    },
-    {
-      "id": "soumu-f2df2edadb90942d",
-      "title": "情報通信審議会 情報通信技術分科会 陸上無線通信委員会 特定ラジオマイク作業班（第10回）",
-      "link": "https://www.soumu.go.jp/main_sosiki/joho_tsusin/policyreports/joho_tsusin/rikujou/02kiban14_04001384.html",
-      "published": "2026-12-07T05:00:00+09:00",
-      "summary": "情報通信審議会 情報通信技術分科会 陸上無線通信委員会 特定ラジオマイク作業班（第10回）",
-      "source": "総務省",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [
-        "審議会"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-08T09:00:29+09:00"
-    },
-    {
-      "id": "soumu-772609366c607158",
-      "title": "不適正利用対策に関するワーキンググループ（第18回）",
-      "link": "https://www.soumu.go.jp/main_sosiki/kenkyu/ICT_services/02kiban18_02000530.html",
-      "published": "2026-12-07T05:00:00+09:00",
-      "summary": "不適正利用対策に関するワーキンググループ（第18回）",
-      "source": "総務省",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "agent",
-      "collected_at": "2026-12-07T19:30:17+09:00"
-    },
-    {
-      "id": "soumu-24bab9de60deb523",
-      "title": "地方公共団体における人材育成に関する研究会（第3回）",
-      "link": "https://www.soumu.go.jp/main_sosiki/kenkyu/chiho_jinzai_ikusei_r08/dai03kai.html",
-      "published": "2026-12-07T05:00:00+09:00",
-      "summary": "地方公共団体における人材育成に関する研究会（第3回）",
-      "source": "総務省",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "agent",
-      "collected_at": "2026-12-07T19:30:17+09:00"
-    },
-    {
-      "id": "prtimes-9399b0347dd31231",
-      "title": "【中央アジアと取引する企業へ】モノリス法律事務所、ロシア企業と取引がなくても生じる制裁リスクへの法務支援を強化",
-      "link": "https://prtimes.jp/main/html/rd/p/000000040.000053149.html",
-      "published": "2026-12-07T03:10:02+09:00",
-      "summary": "[弁護士法人モノリス法律事務所] IT・インターネット・クロスボーダー法務領域に強みを持つ弁護士法人モノリス法律事務所（東京都千代田区、代表弁護士：河瀬 季）は、カザフスタン・ウズベキスタンなどの中央アジア企業と取引する日本企業に向け...",
-      "source": "PR TIMES",
-      "source_kind": "企業発表",
-      "category": "policy",
-      "matched_keywords": [
-        "法律"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-07T04:29:32+09:00"
-    },
-    {
-      "id": "prtimes-f3cdedc804a8aa0e",
-      "title": "【京都府舞鶴市】株式会社ポルテックより企業版ふるさと納税の寄付を受領、感謝状を贈呈",
-      "link": "https://prtimes.jp/main/html/rd/p/000000299.000049369.html",
-      "published": "2026-12-07T02:40:02+09:00",
-      "summary": "[舞鶴市] 舞鶴市は、株式会社ポルテック（本社：東京都）より令和８年９月２９日に企業版ふるさと納税（地方創生応援税制）による寄付をいただいたことから、12月2日（水）、同社代表取締役社長の伊藤博信 様、関西支店支...",
-      "source": "PR TIMES",
-      "source_kind": "企業発表",
-      "category": "policy",
-      "matched_keywords": [
-        "税制"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-07T04:29:32+09:00"
     }
   ]
 }
