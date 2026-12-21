@@ -1,6 +1,6 @@
 # 一次情報ダイジェスト
 
-最終更新: 2026-12-21 14:06 JST　／　今回の新着 1 件
+最終更新: 2026-12-21 15:15 JST　／　今回の新着 18 件
 
 政府機関・企業の発表元から直接集めた情報です。⭐は重要（法律の成立・施行、業績修正、M&A、リコール等）。
 
@@ -84,38 +84,38 @@
 - 2026-12-21 [【根元 八幡屋礒五郎】今年も登場！第22弾目となる2027年イヤーモデルは《東京↔長野缶》1月1日から発売](https://prtimes.jp/main/html/rd/p/000000041.000130955.html)（PR TIMES）
 - 2026-12-21 [株式会社ピックユー、フリマアプリ「メルカリ」とのコラボオークション企画を実施。SNS総閲覧数150万回突破、落札価格は開始価格の最大70倍を記録](https://prtimes.jp/main/html/rd/p/000000048.000139104.html)（PR TIMES）
 
-## 企業情報（決算・IR）（新着 0 件／保存 1500 件）
+## 企業情報（決算・IR）（新着 18 件／保存 1500 件）
 
 **重要**
 
+- ⭐ 2026-12-21 [オーウイル:連結子会社の異動（株式譲渡）及び特別損失の計上に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261218599635.pdf=)（TDnet適時開示）
+- ⭐ 2026-12-21 [オーウイル:業績予想の修正に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261218599631.pdf=)（TDnet適時開示）
+- ⭐ 2026-12-21 [Ｇ－インフォネットＧ:当社子会社が運用するinfoCMSへの不正アクセスに関するお知らせ（第4報）](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261221599803.pdf=)（TDnet適時開示）
+- ⭐ 2026-12-21 [スターツ出版:当社サービス「オズモール」への不正アクセスに関するお知らせ（第二報）](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261221599941.pdf=)（TDnet適時開示）
+- ⭐ 2026-12-21 [ＡＯＫＩ ＨＤ:不正アクセスによる個人情報漏えいに関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261217598739.pdf=)（TDnet適時開示）
 - ⭐ 2026-12-21 [図研:代表取締役の異動（社長交代）に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261221599843.pdf=)（TDnet適時開示）
 - ⭐ 2026-12-19 [MIRAI X holdings、吸収合併・社名変更に合わせ約110名で全体研修を開催。経営方針の共有から役職別研修、新社名披露祝賀会までの2日間](https://prtimes.jp/main/html/rd/p/000000368.000096742.html)（PR TIMES）
 - ⭐ 2026-12-18 [株式会社パートナープロップ、才流が運営する「BtoB Forum」の共創会員として参画](https://prtimes.jp/main/html/rd/p/000000046.000022074.html)（PR TIMES）
 - ⭐ 2026-12-18 [かどや製油:（変更）「株式会社ITG-Gホールディングスによる当社株式に対する公開買付けに関する賛同の意見表明及び応募推奨のお知らせ」の一部変更に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261218599472.pdf=)（TDnet適時開示）
 - ⭐ 2026-12-18 [かどや製油:（株）ITG-Gホールディングスによる公開買付届出書の訂正に伴う「かどや製油（株）の普通株式に対する公開買付けの開始に関するお知らせ」の変更について](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261218599669.pdf=)（TDnet適時開示）
-- ⭐ 2026-12-18 [Ｇ－勤次郎:当社運営サービスへの不正アクセスおよび一部サービスの停止に関するお知らせ（第二報）](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261218599571.pdf=)（TDnet適時開示）
-- ⭐ 2026-12-18 [コレックＨＤ:当社グループサーバーへの不正アクセスに関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261218599673.pdf=)（TDnet適時開示）
-- ⭐ 2026-12-18 [Ｇ－ペイクラウドＨＤ:当社連結子会社が提供するシステムへの不正アクセスに関するお知らせ（最終報：調査結果及び再発防止策について）](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261218599649.pdf=)（TDnet適時開示）
-- ⭐ 2026-12-18 [大崎電:不正アクセスによる情報漏えいに関するお詫びとお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261218599553.pdf=)（TDnet適時開示）
-- ⭐ 2026-12-18 [Ｇ－ハルメクＨＤ:連結子会社間の合併に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261206592259.pdf=)（TDnet適時開示）
 
 **最新**
 
+- 2026-12-21 [マクニカＨＤ:自己株式の消却に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261217598831.pdf=)（TDnet適時開示）
+- ⭐ 2026-12-21 [オーウイル:連結子会社の異動（株式譲渡）及び特別損失の計上に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261218599635.pdf=)（TDnet適時開示）
+- ⭐ 2026-12-21 [オーウイル:業績予想の修正に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261218599631.pdf=)（TDnet適時開示）
+- 2026-12-21 [アイビーシー:臨時株主総会招集のための基準日設定に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261218599133.pdf=)（TDnet適時開示）
+- 2026-12-21 [Ｉｎｅ:臨時株主総会招集のための基準日設定に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261221599830.pdf=)（TDnet適時開示）
+- 2026-12-21 [ニチリン:自己株式取得状況および取得終了に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261221599997.pdf=)（TDnet適時開示）
+- 2026-12-21 [ＰＥＧＡＳＵＳ:従業員持株会向け譲渡制限付株式インセンティブとしての自己株式の処分に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261221599786.pdf=)（TDnet適時開示）
+- 2026-12-21 [住友鉱:自己株式の消却に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261221500112.pdf=)（TDnet適時開示）
+- 2026-12-21 [トモニＨＤ:自己株式の取得状況及び取得終了に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261217598138.pdf=)（TDnet適時開示）
+- 2026-12-21 [日フエルト:自己株式取得に係る事項の決定に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261221500007.pdf=)（TDnet適時開示）
+- 2026-12-21 [クボタ:自己株式の消却に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261217598670.pdf=)（TDnet適時開示）
+- 2026-12-21 [早稲田学習研究会:剰余金の配当に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261221500041.pdf=)（TDnet適時開示）
+- ⭐ 2026-12-21 [Ｇ－インフォネットＧ:当社子会社が運用するinfoCMSへの不正アクセスに関するお知らせ（第4報）](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261221599803.pdf=)（TDnet適時開示）
 - 2026-12-21 [GMOコネクト、総務省「通信分野におけるPQC移行に向けた調査の請負」を受託](https://prtimes.jp/main/html/rd/p/000005599.000000136.html)（PR TIMES）
 - 2026-12-21 [「AICASモデルの実態調査」2026年6月・11月比較｜生成AI時代の購買行動モデル「AICAS」の浸透が進む](https://prtimes.jp/main/html/rd/p/000000750.000003149.html)（PR TIMES）
-- 2026-12-21 [「産直ドミノ基金(R)」全国30団体の子ども食堂へ、あたたかいピザをクリスマスプレゼントとしてお届け](https://prtimes.jp/main/html/rd/p/000000552.000029053.html)（PR TIMES）
-- 2026-12-21 [日本発のオーダーメイド医療機器に海外も注目。「ベビーバンド」ブースに4日間で約200人が来場 ドイツ「MEDICA 2026」出展レポート](https://prtimes.jp/main/html/rd/p/000000111.000113536.html)（PR TIMES）
-- 2026-12-21 [空中に浮かぶアスカネットのバーチャル社員とお話し！「テクノバフェス2026 in HAPPINESS ARENA」に空中ディスプレイ「浮空ライブステージ小粋」を展示](https://prtimes.jp/main/html/rd/p/000000209.000018498.html)（PR TIMES）
-- 2026-12-21 [【しゃぶ葉】5日間限定！「全コース※10％OFFクーポン」を特別配信！～クリスマスは、あたたかいお鍋とお肉の食べ放題をお得に満喫～](https://prtimes.jp/main/html/rd/p/000000778.000017486.html)（PR TIMES）
-- 2026-12-21 [ルートインBCリーグ、選手の「挑戦」と「その先」に責任を持つ セカンドキャリア支援を「現役中から始まる」仕組みへ](https://prtimes.jp/main/html/rd/p/000000099.000033224.html)（PR TIMES）
-- 2026-12-21 [川崎市の会社の税理士の乗り換え12件、顧問料を理由にした会社は0件。8件は年商5,000万円以上](https://prtimes.jp/main/html/rd/p/000000011.000170137.html)（PR TIMES）
-- 2026-12-21 [旅行メディア「旅色」で「オーベルジュ飛騨の森」が提供する宿泊プランの販売を開始しました](https://prtimes.jp/main/html/rd/p/000000111.000181930.html)（PR TIMES）
-- 2026-12-21 [TVアニメ『鬼の花嫁』のAni-Scent お香(インセンススティック)などの受注を開始！！アニメ・漫画のオリジナルグッズを販売する「AMNIBUS」にて](https://prtimes.jp/main/html/rd/p/000009988.000016064.html)（PR TIMES）
-- 2026-12-21 [【レーヴェ横浜】 自社アパレルブランド「L:（エルツ―）」、川崎市サッカー協会のスタッフ用ウェアに採用](https://prtimes.jp/main/html/rd/p/000000028.000180282.html)（PR TIMES）
-- 2026-12-21 [札幌駅前に『リージャス札幌駅西口ビジネスセンター』を2027年2月に開設予定](https://prtimes.jp/main/html/rd/p/000000107.000115946.html)（PR TIMES）
-- 2026-12-21 [「来週の送迎表を作って」でAIが下書き。療育施設向け「デイロボ」が「送迎AI」の提供を開始](https://prtimes.jp/main/html/rd/p/000000014.000158138.html)（PR TIMES）
-- 2026-12-21 [Ｎ－三菱ＵＦＪ証ＨＤ:上場ETN（発行者：三菱UFJ証券ホールディングス株式会社）に関する日々の開示事項](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261221599857.pdf=)（TDnet適時開示）
-- 2026-12-21 [Ｇ－ＨＡＮＡＴＯＵＲ:月次業績速報 2026年11月](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261218599662.pdf=)（TDnet適時開示）
 
 ## 統計・経済指標（新着 0 件／保存 344 件）
 
@@ -150,7 +150,7 @@
 - 2026-12-18 [令和8年産米の相対取引価格・数量について（令和8年11月）](https://www.maff.go.jp/j/press/nousan/kikaku/261218.html)（農林水産省）
 - 2026-12-18 [米に関するマンスリーレポート（令和8年12月号）の公表について](https://www.maff.go.jp/j/press/nousan/kikaku/261218_1.html)（農林水産省）
 
-## 安全・リスク・行政処分（新着 1 件／保存 125 件）
+## 安全・リスク・行政処分（新着 0 件／保存 125 件）
 
 **重要**
 
