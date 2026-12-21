@@ -1,8 +1,26 @@
 {
   "category": "stats",
   "label": "統計・経済指標",
-  "updated_at": "2026-12-19T14:46:56+09:00",
+  "updated_at": "2026-12-21T10:09:23+09:00",
   "items": [
+    {
+      "id": "soumu-acd2c9faf54dbb18",
+      "title": "「サービス産業動態統計調査」2026年（令和8年）10月分（速報）",
+      "link": "https://www.soumu.go.jp/menu_news/s-news/01toukei05_01000352.html",
+      "published": "2026-12-21T05:00:00+09:00",
+      "summary": "「サービス産業動態統計調査」2026年（令和8年）10月分（速報）",
+      "source": "総務省",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "統計",
+        "速報"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-21T10:09:23+09:00"
+    },
     {
       "id": "prtimes-680d33bc3f33662f",
       "title": "円普通預金金利を0.50％から0.60％へ 来年1/1より引き上げ",
