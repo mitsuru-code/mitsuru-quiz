@@ -1,8 +1,94 @@
 {
   "category": "corporate",
   "label": "企業情報（決算・IR）",
-  "updated_at": "2026-12-22T07:59:01+09:00",
+  "updated_at": "2026-12-22T08:58:39+09:00",
   "items": [
+    {
+      "id": "tdnet-52327418edb7b57d",
+      "title": "Ｅ－ＷｉｓｄｏｍＴｒ:上場ETF（管理会社：WisdomTree、外国投資法人：MSL）に関する日々の開示事項",
+      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261222500399.pdf=",
+      "published": "2026-12-22T08:30:00+09:00",
+      "summary": "上場ETF（管理会社：WisdomTree、外国投資法人：MSL）に関する日々の開示事項",
+      "source": "TDnet適時開示",
+      "source_kind": "決算・開示",
+      "category": "corporate",
+      "matched_keywords": [
+        "上場"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-22T08:58:39+09:00"
+    },
+    {
+      "id": "tdnet-4fd2f6a992ae2dc9",
+      "title": "Ｅ－ＷｉｓｄｏｍＴｒ:上場ETF（管理会社：WisdomTree、外国投資法人：CSL）に関する日々の開示事項",
+      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261222500400.pdf=",
+      "published": "2026-12-22T08:30:00+09:00",
+      "summary": "上場ETF（管理会社：WisdomTree、外国投資法人：CSL）に関する日々の開示事項",
+      "source": "TDnet適時開示",
+      "source_kind": "決算・開示",
+      "category": "corporate",
+      "matched_keywords": [
+        "上場"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-22T08:58:39+09:00"
+    },
+    {
+      "id": "tdnet-d7fec601752d90a2",
+      "title": "タムロン:（開示事項の経過）ソニー株式会社による当社の完全子会社化の提案に関する検討終了のお知らせ",
+      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261222500421.pdf=",
+      "published": "2026-12-22T08:30:00+09:00",
+      "summary": "（開示事項の経過）ソニー株式会社による当社の完全子会社化の提案に関する検討終了のお知らせ",
+      "source": "TDnet適時開示",
+      "source_kind": "決算・開示",
+      "category": "corporate",
+      "matched_keywords": [
+        "子会社"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-22T08:58:39+09:00"
+    },
+    {
+      "id": "tdnet-c1fc0a80dd880d3f",
+      "title": "Ｇ－アストロスケール:当社米国連結子会社のイスラエル子会社による事業資産の譲渡完了に関するお知らせ",
+      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261222500422.pdf=",
+      "published": "2026-12-22T08:15:00+09:00",
+      "summary": "当社米国連結子会社のイスラエル子会社による事業資産の譲渡完了に関するお知らせ",
+      "source": "TDnet適時開示",
+      "source_kind": "決算・開示",
+      "category": "corporate",
+      "matched_keywords": [
+        "子会社"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-22T08:58:39+09:00"
+    },
+    {
+      "id": "tdnet-69b0262bf45f9062",
+      "title": "ユニテックフーズ:東京証券取引所スタンダード市場への上場に伴う当社決算情報等のお知らせ",
+      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261221599864.pdf=",
+      "published": "2026-12-22T08:00:00+09:00",
+      "summary": "東京証券取引所スタンダード市場への上場に伴う当社決算情報等のお知らせ",
+      "source": "TDnet適時開示",
+      "source_kind": "決算・開示",
+      "category": "corporate",
+      "matched_keywords": [
+        "決算",
+        "上場"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-22T08:58:39+09:00"
+    },
     {
       "id": "prtimes-2c9d3b5a2e933d9e",
       "title": "ゴミ屋敷・汚部屋片付けの『オカタシ！』、女性のためのお片付けドキュメンタリーYouTubeチャンネルを開設",
@@ -26478,93 +26564,6 @@
       "important_reasons": [
         "代表取締役の異動"
       ],
-      "decided_by": "rule",
-      "collected_at": "2026-12-11T13:43:37+09:00"
-    },
-    {
-      "id": "tdnet-fde12660d1344033",
-      "title": "ＣＣＩグループ:自己株式の取得状況に関するお知らせ",
-      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261210594366.pdf=",
-      "published": "2026-12-11T13:00:00+09:00",
-      "summary": "自己株式の取得状況に関するお知らせ",
-      "source": "TDnet適時開示",
-      "source_kind": "決算・開示",
-      "category": "corporate",
-      "matched_keywords": [
-        "自己株式"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-11T13:43:37+09:00"
-    },
-    {
-      "id": "tdnet-a3f26f57070bb693",
-      "title": "上村工業:子会社の解散及び清算に関するお知らせ",
-      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261210594850.pdf=",
-      "published": "2026-12-11T12:30:00+09:00",
-      "summary": "子会社の解散及び清算に関するお知らせ",
-      "source": "TDnet適時開示",
-      "source_kind": "決算・開示",
-      "category": "corporate",
-      "matched_keywords": [
-        "子会社"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-11T13:43:37+09:00"
-    },
-    {
-      "id": "tdnet-8b6615738d110417",
-      "title": "Ｇ－デジタルグリッド:決算説明会のご質問とご回答（2027年７月期 第１四半期）",
-      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261211595171.pdf=",
-      "published": "2026-12-11T12:15:00+09:00",
-      "summary": "決算説明会のご質問とご回答（2027年７月期 第１四半期）",
-      "source": "TDnet適時開示",
-      "source_kind": "決算・開示",
-      "category": "corporate",
-      "matched_keywords": [
-        "決算",
-        "四半期"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-11T13:43:37+09:00"
-    },
-    {
-      "id": "tdnet-634426dd256b1eb7",
-      "title": "ハンワホームズ:関西ホーム株式会社の株式取得（子会社化）に関するお知らせ",
-      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261211594953.pdf=",
-      "published": "2026-12-11T12:00:00+09:00",
-      "summary": "関西ホーム株式会社の株式取得（子会社化）に関するお知らせ",
-      "source": "TDnet適時開示",
-      "source_kind": "決算・開示",
-      "category": "corporate",
-      "matched_keywords": [
-        "子会社"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-11T13:43:37+09:00"
-    },
-    {
-      "id": "tdnet-26fc9ef9afe3e37a",
-      "title": "Ｊ・エスコムＨＤ:第三者割当引受による子会社の異動（子会社化）に関するお知らせ",
-      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261210594773.pdf=",
-      "published": "2026-12-11T12:00:00+09:00",
-      "summary": "第三者割当引受による子会社の異動（子会社化）に関するお知らせ",
-      "source": "TDnet適時開示",
-      "source_kind": "決算・開示",
-      "category": "corporate",
-      "matched_keywords": [
-        "子会社",
-        "異動"
-      ],
-      "important": false,
-      "important_reasons": [],
       "decided_by": "rule",
       "collected_at": "2026-12-11T13:43:37+09:00"
     }

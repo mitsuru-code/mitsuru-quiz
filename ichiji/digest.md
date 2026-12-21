@@ -1,6 +1,6 @@
 # 一次情報ダイジェスト
 
-最終更新: 2026-12-22 07:59 JST　／　今回の新着 4 件
+最終更新: 2026-12-22 08:58 JST　／　今回の新着 5 件
 
 政府機関・企業の発表元から直接集めた情報です。⭐は重要（法律の成立・施行、業績修正、M&A、リコール等）。
 
@@ -13,7 +13,7 @@
 - ⭐ 2026-12-15 [「農林水産大臣がその生産又は流通を所管する遺伝子組換え植物に係る第一種使用規程の承認の申請について」の一部改正案についての意見・情報の募集について](https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=550004451&Mode=0)（e-Gov パブリックコメント）
 - ⭐ 2026-12-11 [第9回食物アレルギー表示に関するアドバイザー会議の開催について](https://www.caa.go.jp/notice/entry/048373/)（消費者庁）
 
-## 政策・法令（新着 1 件／保存 500 件）
+## 政策・法令（新着 0 件／保存 500 件）
 
 **重要**
 
@@ -79,7 +79,7 @@
 - 2026-12-21 [『アズールプロミリア』より、「シャル」がフィギュアとなって登場。あみあみにて予約受付中。](https://prtimes.jp/main/html/rd/p/000004069.000025615.html)（PR TIMES）
 - 2026-12-21 [【作品PV＆特設サイト初公開】寝落ち推奨・究極の睡眠導入小説がついに発売！TVドラマ化された『さよならの向う側』 著者最新作・疲れた心に「おやすみ」を届ける『スリープストーリー』12月21日発売](https://prtimes.jp/main/html/rd/p/000002917.000048095.html)（PR TIMES）
 
-## 企業情報（決算・IR）（新着 3 件／保存 1500 件）
+## 企業情報（決算・IR）（新着 5 件／保存 1500 件）
 
 **重要**
 
@@ -96,6 +96,11 @@
 
 **最新**
 
+- 2026-12-22 [Ｅ－ＷｉｓｄｏｍＴｒ:上場ETF（管理会社：WisdomTree、外国投資法人：MSL）に関する日々の開示事項](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261222500399.pdf=)（TDnet適時開示）
+- 2026-12-22 [Ｅ－ＷｉｓｄｏｍＴｒ:上場ETF（管理会社：WisdomTree、外国投資法人：CSL）に関する日々の開示事項](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261222500400.pdf=)（TDnet適時開示）
+- 2026-12-22 [タムロン:（開示事項の経過）ソニー株式会社による当社の完全子会社化の提案に関する検討終了のお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261222500421.pdf=)（TDnet適時開示）
+- 2026-12-22 [Ｇ－アストロスケール:当社米国連結子会社のイスラエル子会社による事業資産の譲渡完了に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261222500422.pdf=)（TDnet適時開示）
+- 2026-12-22 [ユニテックフーズ:東京証券取引所スタンダード市場への上場に伴う当社決算情報等のお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261221599864.pdf=)（TDnet適時開示）
 - 2026-12-22 [ゴミ屋敷・汚部屋片付けの『オカタシ！』、女性のためのお片付けドキュメンタリーYouTubeチャンネルを開設](https://prtimes.jp/main/html/rd/p/000000009.000182360.html)（PR TIMES）
 - 2026-12-22 [みちのくコカ・コーラボトリングとユニバース、地域の水資源保全と環境学習につながる共同企画を実施](https://prtimes.jp/main/html/rd/p/000000195.000077174.html)（PR TIMES）
 - 2026-12-22 [クラスメソッド、Anthropicの「Claude Mythos」を活用した侵入テストサービスを提供予定](https://prtimes.jp/main/html/rd/p/000000468.000014901.html)（PR TIMES）
@@ -106,11 +111,6 @@
 - 2026-12-22 [Earth hacks、富士見高校と「人の行動を変える仕組み」をテーマにした探究学習を実施！生徒の約6割が脱炭素を「自分ごと化」、日常生活での実践にも変化](https://prtimes.jp/main/html/rd/p/000000177.000122970.html)（PR TIMES）
 - 2026-12-22 [系統用蓄電池の恒久接続ルールはどうなるのか――計画値制御とリアルタイム制御の二つの候補を読み解くウェビナーを開催](https://prtimes.jp/main/html/rd/p/000000312.000181124.html)（PR TIMES）
 - 2026-12-22 [QommonsAI活用研修を鹿児島県伊佐市で実施 - 全職員向け・管理職向け研修を通じて、生成AIの業務活用を学ぶ](https://prtimes.jp/main/html/rd/p/000000849.000088829.html)（PR TIMES）
-- 2026-12-22 [カクトク、外部のプロ営業人材を活用した営業支援事例を公開！](https://prtimes.jp/main/html/rd/p/000000074.000019612.html)（PR TIMES）
-- 2026-12-22 [【 神奈川県 × eiicon 】脱炭素・DX・地域活性化など全10社・全20プロジェクトの共創成果が一堂に「KANAGAWA INNOVATION DAYS Meetup Fes 2027」開催決定](https://prtimes.jp/main/html/rd/p/000001061.000037194.html)（PR TIMES）
-- 2026-12-22 [【開催レポート】バルコス（名証NXT7790）山本社長が語る、TPMから名証への2段階上場とM&Aの成長戦略](https://prtimes.jp/main/html/rd/p/000000361.000054393.html)（PR TIMES）
-- 2026-12-22 [「電子契約を選ぶと、まちのDXが前に進む。」ＮＸワンビシアーカイブズ、宮崎市内企業の「WAN-Sign」利用料の一部を宮崎市の地域DX推進事業へ寄付](https://prtimes.jp/main/html/rd/p/000000220.000047901.html)（PR TIMES）
-- 2026-12-22 [AtoJ、「第2回 病院経営イノベーションピッチ（主催：株式会社日本経営）」にて２つの医療法人からPoC賞を受賞](https://prtimes.jp/main/html/rd/p/000000035.000126490.html)（PR TIMES）
 
 ## 統計・経済指標（新着 0 件／保存 356 件）
 
