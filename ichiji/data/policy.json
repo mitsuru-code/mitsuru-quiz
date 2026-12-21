@@ -1,8 +1,53 @@
 {
   "category": "policy",
   "label": "政策・法令",
-  "updated_at": "2026-12-21T19:12:03+09:00",
+  "updated_at": "2026-12-22T01:08:12+09:00",
   "items": [
+    {
+      "id": "kantei-2b4c8226334bb518",
+      "title": "高市総理は月例経済報告等に関する関係閣僚会議に出席しました",
+      "link": "https://www.kantei.go.jp/jp/105/actions/202612/21getsurei.html",
+      "published": "2026-12-22T02:40:00+09:00",
+      "summary": "",
+      "source": "首相官邸",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-22T01:08:12+09:00"
+    },
+    {
+      "id": "kantei-d4ce4af0ee32d1c4",
+      "title": "高市総理は政労使の意見交換に出席しました",
+      "link": "https://www.kantei.go.jp/jp/105/actions/202612/21seiroushi.html",
+      "published": "2026-12-22T01:15:00+09:00",
+      "summary": "",
+      "source": "首相官邸",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-22T01:08:12+09:00"
+    },
+    {
+      "id": "kantei-93f05e706443c2fc",
+      "title": "高市総理は第１９回ＧＸ実行会議を開催しました",
+      "link": "https://www.kantei.go.jp/jp/105/actions/202612/21gx.html",
+      "published": "2026-12-22T00:30:00+09:00",
+      "summary": "",
+      "source": "首相官邸",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-22T01:08:12+09:00"
+    },
     {
       "id": "kantei-14a120aa32369ca8",
       "title": "高市総理は自由民主党・日本成長戦略本部による提言を受け取りました",
@@ -8418,53 +8463,6 @@
       "important_reasons": [],
       "decided_by": "agent",
       "collected_at": "2026-12-07T19:30:17+09:00"
-    },
-    {
-      "id": "mhlw-88d217b5b7eba189",
-      "title": "第24回年金広報検討会",
-      "link": "https://www.mhlw.go.jp/stf/newpage_77567.html",
-      "published": "2026-12-07T12:00:00+09:00",
-      "summary": "",
-      "source": "厚生労働省",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "agent",
-      "collected_at": "2026-12-07T19:30:17+09:00"
-    },
-    {
-      "id": "mhlw-3b3130e74f0b2518",
-      "title": "第14回自殺総合対策の推進に関する有識者会議資料",
-      "link": "https://www.mhlw.go.jp/stf/newpage_77846.html",
-      "published": "2026-12-07T10:00:00+09:00",
-      "summary": "",
-      "source": "厚生労働省",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "agent",
-      "collected_at": "2026-12-07T10:28:27+09:00"
-    },
-    {
-      "id": "mhlw-c77d3c922067948a",
-      "title": "第140回社会保障審議会介護保険部会の資料について",
-      "link": "https://www.mhlw.go.jp/stf/newpage_77820.html",
-      "published": "2026-12-07T09:30:00+09:00",
-      "summary": "",
-      "source": "厚生労働省",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [
-        "審議会"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-07T10:28:27+09:00"
     }
   ]
 }
