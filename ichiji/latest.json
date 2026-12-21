@@ -1,10 +1,73 @@
 {
-  "fetched_at": "2026-12-22T03:06:53+09:00",
+  "fetched_at": "2026-12-22T04:06:06+09:00",
   "sources": {
+    "kantei": {
+      "name": "首相官邸",
+      "ok": true,
+      "fetched": 25,
+      "new": 0,
+      "skipped": 0
+    },
+    "egov_pcm": {
+      "name": "e-Gov パブリックコメント",
+      "ok": true,
+      "fetched": 18,
+      "new": 0,
+      "skipped": 0
+    },
+    "digital": {
+      "name": "デジタル庁",
+      "ok": true,
+      "fetched": 26,
+      "new": 0,
+      "skipped": 3
+    },
+    "meti": {
+      "name": "経済産業省",
+      "ok": true,
+      "fetched": 20,
+      "new": 0,
+      "skipped": 0
+    },
+    "mlit": {
+      "name": "国土交通省",
+      "ok": true,
+      "fetched": 14,
+      "new": 0,
+      "skipped": 0
+    },
+    "soumu": {
+      "name": "総務省",
+      "ok": true,
+      "fetched": 20,
+      "new": 0,
+      "skipped": 1
+    },
+    "mhlw": {
+      "name": "厚生労働省",
+      "ok": true,
+      "fetched": 40,
+      "new": 0,
+      "skipped": 1
+    },
+    "maff": {
+      "name": "農林水産省",
+      "ok": true,
+      "fetched": 40,
+      "new": 0,
+      "skipped": 0
+    },
     "caa": {
       "name": "消費者庁",
       "ok": true,
       "fetched": 20,
+      "new": 0,
+      "skipped": 0
+    },
+    "fsa": {
+      "name": "金融庁",
+      "ok": true,
+      "fetched": 15,
       "new": 0,
       "skipped": 0
     },
@@ -14,6 +77,13 @@
       "fetched": 180,
       "new": 0,
       "skipped": 69
+    },
+    "prtimes": {
+      "name": "PR TIMES",
+      "ok": true,
+      "fetched": 60,
+      "new": 18,
+      "skipped": 35
     },
     "fsc": {
       "name": "食品安全委員会",
@@ -32,10 +102,327 @@
   },
   "new_counts": {
     "policy": 0,
-    "product": 0,
-    "corporate": 0,
+    "product": 6,
+    "corporate": 12,
     "stats": 0,
     "safety": 0
   },
-  "new_items": []
+  "new_items": [
+    {
+      "id": "prtimes-a20cfa9e5c31697d",
+      "title": "JEPLAN、鹿児島県垂水市・エスオーシーとともに「循環型社会の構築に向けた連携協定」を締結",
+      "link": "https://prtimes.jp/main/html/rd/p/000000218.000031188.html",
+      "published": "2026-12-22T03:40:02+09:00",
+      "summary": "[株式会社JEPLAN] 株式会社JEPLAN（代表取締役 執行役員社長：高尾 正樹、以下「JEPLAN」）は、鹿児島県垂水市（市長：尾脇 雅弥）、エスオーシー株式会社（代表取締役：草間 茂行、以下「エスオーシー」）と、「循環型社会の構築...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役",
+        "役員"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-22T04:06:06+09:00"
+    },
+    {
+      "id": "prtimes-a2e5b801a56300da",
+      "title": "妊活・妊娠・産後の無料アプリ「ミマル」、アメリカとフィリピンでも提供開始 ― App StoreとGoogle Playで入手可能",
+      "link": "https://prtimes.jp/main/html/rd/p/000000206.000059603.html",
+      "published": "2026-12-22T03:40:02+09:00",
+      "summary": "[医療法人社団福美会] [画像1: https://prcdn.freetls.fastly.net/release_image/59603/206/59603-206-21741a25ca6249b735778a6c15f10c05-1600x900.jpg?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&a...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "提供開始"
+      ],
+      "important": true,
+      "important_reasons": [
+        "提供開始"
+      ],
+      "decided_by": "rule",
+      "collected_at": "2026-12-22T04:06:06+09:00"
+    },
+    {
+      "id": "prtimes-3fd5b4abf2b6752d",
+      "title": "上場企業の決算説明資料を、ページ単位で検索できる「無料AI資料検索」の提供を開始",
+      "link": "https://prtimes.jp/main/html/rd/p/000000004.000193742.html",
+      "published": "2026-12-22T03:40:02+09:00",
+      "summary": "[インベスター・コミュニケーションズ株式会社] 約3,300社・約6,000件・約20万ページから、キーワードに当たるページを一覧で表示 登録するだけで無料で利用でき、検索語・閲覧履歴は保存しません IR・SR領域におけるAIの活用を推進するインベスター・コミュニ...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "決算",
+        "上場"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-22T04:06:06+09:00"
+    },
+    {
+      "id": "prtimes-fd8f6a3c49f4541e",
+      "title": "【12月24日発売】平日はOLとして働く人気コスプレイヤー・ないる、初の本格デジタル写真集を幻冬舎より2冊同時リリース！",
+      "link": "https://prtimes.jp/main/html/rd/p/000001212.000007254.html",
+      "published": "2026-12-22T03:40:02+09:00",
+      "summary": "[株式会社 幻冬舎] 平日はOLとして働きながら活動する人気コスプレイヤー・ないるが、自身初の本格デジタル写真集を幻冬舎より2冊同時発売いたします。 本作のテーマは、「2冊で魅せる、ないるの両面」。 ファンの前で見せる鮮やか...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "発売"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-22T04:06:06+09:00"
+    },
+    {
+      "id": "prtimes-2cb6c663f224de88",
+      "title": "アイデム、三社の連携によりインドネシアで特定技能「物流倉庫」の人材育成スキームを構築 ～国営の空港管理会社アンカサプラ・インドネシア社や日本語教育機関と覚書を締結 ～",
+      "link": "https://prtimes.jp/main/html/rd/p/000001759.000002663.html",
+      "published": "2026-12-22T03:10:02+09:00",
+      "summary": "[株式会社アイデム] 株式会社アイデム(東京都新宿区 代表取締役社長：椛山哲)が展開するアイデムグローバルは、インドネシア人材の特定技能「物流倉庫」における育成と日本での就労機会創出を目的に、インドネシア国営の空港管理会社...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-22T04:06:06+09:00"
+    },
+    {
+      "id": "prtimes-306f9f288fc0a7d6",
+      "title": "【12月24日発売】万バズ連発のコスプレイヤー・僕のプリン、初の本格デジタル写真集を幻冬舎より2冊同時リリース！",
+      "link": "https://prtimes.jp/main/html/rd/p/000001213.000007254.html",
+      "published": "2026-12-22T03:10:02+09:00",
+      "summary": "[株式会社 幻冬舎] そのコスプレ再現度の高さからSNSで“万バズ”を連発する人気コスプレイヤー・僕のプリンが、自身初の本格デジタル写真集を幻冬舎より2冊同時発売いたします。 本作のテーマは、「甘さと刺激の二面性」。 柔らかな...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "発売"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-22T04:06:06+09:00"
+    },
+    {
+      "id": "prtimes-4d67584016bc237a",
+      "title": "Supership、リテールAI協会の「リテールAIアワード2026」でベンダー部門を受賞",
+      "link": "https://prtimes.jp/main/html/rd/p/000000253.000026286.html",
+      "published": "2026-12-22T03:10:02+09:00",
+      "summary": "[Supership] Supership株式会社（本社：東京都港区、代表取締役社長CEO：稲葉 真吾、以下、Supership）は、一般社団法人リテールAI協会（以下、リテールAI協会）が主催する「リテールAIアワード2026」において、ベンダー部門...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-22T04:06:06+09:00"
+    },
+    {
+      "id": "prtimes-abf39d13604fe857",
+      "title": "Earth hacks、富士見高校と「人の行動を変える仕組み」をテーマにした探究学習を実施！生徒の約6割が脱炭素を「自分ごと化」、日常生活での実践にも変化",
+      "link": "https://prtimes.jp/main/html/rd/p/000000177.000122970.html",
+      "published": "2026-12-22T03:10:02+09:00",
+      "summary": "[Earth hacks株式会社] 生活者の声をもとに、脱炭素関連商品・サービスや事業の開発を目指す生活者共創型プラットフォームを展開するEarth hacks株式会社（本社：東京都渋谷区、代表取締役社長CEO：関根澄人、以下「Earth hacks」）は...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-22T04:06:06+09:00"
+    },
+    {
+      "id": "prtimes-f16c134aaabdb893",
+      "title": "系統用蓄電池の恒久接続ルールはどうなるのか――計画値制御とリアルタイム制御の二つの候補を読み解くウェビナーを開催",
+      "link": "https://prtimes.jp/main/html/rd/p/000000312.000181124.html",
+      "published": "2026-12-22T03:10:02+09:00",
+      "summary": "[ジャパンブランディング株式会社] 蓄電システムの企画・設計から運営までを手がけるジャパンブランディング株式会社（本店：愛知県犬山市、代表取締役：前田雄吉、以下「当社」）は、GUS Technology（格斯科技）蓄電池の日本総代理店として、再生...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-22T04:06:06+09:00"
+    },
+    {
+      "id": "prtimes-48cf340bde926b97",
+      "title": "QommonsAI活用研修を鹿児島県伊佐市で実施 - 全職員向け・管理職向け研修を通じて、生成AIの業務活用を学ぶ",
+      "link": "https://prtimes.jp/main/html/rd/p/000000849.000088829.html",
+      "published": "2026-12-22T03:10:02+09:00",
+      "summary": "[ポリミル] 生成AIの社会実装を牽引するPolimill株式会社（本社：東京都港区／代表取締役：伊藤あやめ・谷口野乃花）は2026年12月10日、鹿児島県伊佐市の職員を対象に、自治体向け生成AI「QommonsAI（コモンズAI）」の活用研...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-22T04:06:06+09:00"
+    },
+    {
+      "id": "prtimes-5a292b21c0486734",
+      "title": "カクトク、外部のプロ営業人材を活用した営業支援事例を公開！",
+      "link": "https://prtimes.jp/main/html/rd/p/000000074.000019612.html",
+      "published": "2026-12-22T03:10:02+09:00",
+      "summary": "[カクトク株式会社] 日本最大級の営業マッチングプラットフォーム「カクトク」を運営するカクトク株式会社（本社：大分県別府市、代表取締役：満田 聖也、以下「カクトク」）は、「カクトク」を活用するイオンリテール株式会社(本...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-22T04:06:06+09:00"
+    },
+    {
+      "id": "prtimes-76c96d0551bd0ebf",
+      "title": "【 神奈川県 × eiicon 】脱炭素・DX・地域活性化など全10社・全20プロジェクトの共創成果が一堂に「KANAGAWA INNOVATION DAYS Meetup Fes 2027」開催決定",
+      "link": "https://prtimes.jp/main/html/rd/p/000001061.000037194.html",
+      "published": "2026-12-22T02:10:02+09:00",
+      "summary": "[株式会社eiicon] 日本最大級のオープンイノベーションプラットフォーム「AUBA（アウバ）」を運営する株式会社eiicon（エイコン、本社：東京都港区虎ノ門、代表取締役社長：中村 亜由子、以下 eiicon）は、神奈川県（主催）およ...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-22T04:06:06+09:00"
+    },
+    {
+      "id": "prtimes-b10219c4122aa01a",
+      "title": "12月25日よりシーズン1開幕『モンスターハンターアウトランダーズ』「ルガ・エアルダ」に異変が！？新たなエリアや冒険者にも注目！",
+      "link": "https://prtimes.jp/main/html/rd/p/000000163.000120153.html",
+      "published": "2026-12-22T02:10:02+09:00",
+      "summary": "[Level Infinite] ◆1月1日からは、変貌を遂げたオリジナル古龍「ルガ・エアルダ」に挑戦 ◆チャージアックス使いの新冒険者「ユーミア」とランス使いの「ヴィトラーナ」が期間限定で登場 ◆新たなエリア「溶流湖」が開放され、「ジン...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "登場",
+        "期間限定"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-22T04:06:06+09:00"
+    },
+    {
+      "id": "prtimes-3ee0dfbb1bc022fe",
+      "title": "【開催レポート】バルコス（名証NXT7790）山本社長が語る、TPMから名証への2段階上場とM&Aの成長戦略",
+      "link": "https://prtimes.jp/main/html/rd/p/000000361.000054393.html",
+      "published": "2026-12-22T01:10:02+09:00",
+      "summary": "[IR Robotics] 株式会社IR Robotics（本社：東京都千代田区、代表取締役：金 成柱、HP：https://ir-robotics.co.jp/）は当社で運営する、本気でIPOを実現したい企業のための会員制コミュニティ「Next IPO Club」で、11月19日（...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "M&A",
+        "代表取締役",
+        "上場"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-22T04:06:06+09:00"
+    },
+    {
+      "id": "prtimes-6d34209f59f9ae23",
+      "title": "「電子契約を選ぶと、まちのDXが前に進む。」ＮＸワンビシアーカイブズ、宮崎市内企業の「WAN-Sign」利用料の一部を宮崎市の地域DX推進事業へ寄付",
+      "link": "https://prtimes.jp/main/html/rd/p/000000220.000047901.html",
+      "published": "2026-12-22T01:10:02+09:00",
+      "summary": "[株式会社ＮＸワンビシアーカイブズ] 株式会社ＮＸワンビシアーカイブズ（本社：東京都、代表取締役社長：高橋 豊、以下、ＮＸワンビシアーカイブズ）は、宮崎市内に所在する企業が電子契約サービス「WAN-Sign（ワンサイン）」を利用したことによる売...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-22T04:06:06+09:00"
+    },
+    {
+      "id": "prtimes-d4da8feafd3d671e",
+      "title": "デカいだけじゃ物足りない！あの名銃がさらなる迫力を手に入れる！アルミ削り出しの『デザートイーグル.50AE CO2用 メタルアウターバレル 10inch』2026年12月下旬発売！",
+      "link": "https://prtimes.jp/main/html/rd/p/000000220.000070919.html",
+      "published": "2026-12-22T01:10:02+09:00",
+      "summary": "[有限会社ライラクス] [画像1: https://prcdn.freetls.fastly.net/release_image/70919/220/70919-220-e838816fad21b1aa1690519763a9deb1-1448x1086.png?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "発売"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-22T04:06:06+09:00"
+    },
+    {
+      "id": "prtimes-135fd90e44f73282",
+      "title": "ChillStack、ラクスとの協業を拡大し、AI不正経費自動検知クラウド「Stena Expense」をラクスが販売開始",
+      "link": "https://prtimes.jp/main/html/rd/p/000000099.000046548.html",
+      "published": "2026-12-22T01:10:02+09:00",
+      "summary": "[株式会社ChillStack] AIとセキュリティで民間企業から官公庁まで幅広い挑戦を支える株式会社ChillStack（本社：東京都渋谷区、代表取締役：伊東 道明、以下「ChillStack」）は、株式会社ラクス（本社：東京都渋谷区、代表取締役：中村...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "販売開始"
+      ],
+      "important": true,
+      "important_reasons": [
+        "不正",
+        "販売開始"
+      ],
+      "decided_by": "rule",
+      "collected_at": "2026-12-22T04:06:06+09:00"
+    },
+    {
+      "id": "prtimes-4b12dd28f3e562ad",
+      "title": "AtoJ、「第2回 病院経営イノベーションピッチ（主催：株式会社日本経営）」にて２つの医療法人からPoC賞を受賞",
+      "link": "https://prtimes.jp/main/html/rd/p/000000035.000126490.html",
+      "published": "2026-12-22T01:10:02+09:00",
+      "summary": "[株式会社AtoJ] オンライン紛争解決（ODR）プラットフォーム「OneNegotiation（ワンネゴ）」を運営する株式会社AtoJ（本社：大阪市北区、代表取締役CEO：冨田 信雄、以下「AtoJ」）は、2026年11月28日にTAKANAWA GATEWAY Conve...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-22T04:06:06+09:00"
+    }
+  ]
 }
