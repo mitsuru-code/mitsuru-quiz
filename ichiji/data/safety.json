@@ -1,7 +1,7 @@
 {
   "category": "safety",
   "label": "安全・リスク・行政処分",
-  "updated_at": "2026-12-20T00:36:13+09:00",
+  "updated_at": "2026-12-21T14:06:38+09:00",
   "items": [
     {
       "id": "fsc-aec02b345ba8fad8",
@@ -19,6 +19,23 @@
       "important_reasons": [],
       "decided_by": "rule",
       "collected_at": "2026-12-20T00:36:13+09:00"
+    },
+    {
+      "id": "caa-a9196e1f89c5f571",
+      "title": "食品中の放射性物質の調査結果(令和8年2～3月調査分)",
+      "link": "https://www.caa.go.jp/notice/entry/048499/",
+      "published": "2026-12-21T14:00:00+09:00",
+      "summary": "食品中の放射性物質の調査結果(令和8年2～3月調査分)",
+      "source": "消費者庁",
+      "source_kind": "政府",
+      "category": "safety",
+      "matched_keywords": [
+        "放射性物質"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-21T14:06:38+09:00"
     },
     {
       "id": "prtimes-bfcce222f27ffeea",

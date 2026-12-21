@@ -1,6 +1,6 @@
 # 一次情報ダイジェスト
 
-最終更新: 2026-12-21 13:07 JST　／　今回の新着 52 件
+最終更新: 2026-12-21 14:06 JST　／　今回の新着 1 件
 
 政府機関・企業の発表元から直接集めた情報です。⭐は重要（法律の成立・施行、業績修正、M&A、リコール等）。
 
@@ -18,7 +18,7 @@
 - ⭐ 2026-12-07 [食品衛生法施行規則に係る情報通信技術を活用した行政の推進等に関する省令案に関する御意見の募集について](https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260289&Mode=0)（e-Gov パブリックコメント）
 - ⭐ 2026-12-07 [サプリメント食品に係る規格基準の策定等に関する御意見の募集について](https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=235110036&Mode=0)（e-Gov パブリックコメント）
 
-## 政策・法令（新着 9 件／保存 484 件）
+## 政策・法令（新着 0 件／保存 484 件）
 
 **重要**
 
@@ -51,7 +51,7 @@
 - ⭐ 2026-12-21 [厚生年金保険の保険給付及び保険料の納付の特例等に関する法律施行規則の一部を改正する省令案に関する御意見の募集について](https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260311&Mode=0)（e-Gov パブリックコメント）
 - 2026-12-20 [EAJ中国・四国支部立ち上げ準備委員会企画「創発的研究支援事業」等の研究資金制度活用セミナー〔12/21,月 オンライン開催〕](https://prtimes.jp/main/html/rd/p/000004428.000072793.html)（PR TIMES）
 
-## 新商品・サービス（新着 22 件／保存 481 件）
+## 新商品・サービス（新着 0 件／保存 481 件）
 
 **重要**
 
@@ -84,7 +84,7 @@
 - 2026-12-21 [【根元 八幡屋礒五郎】今年も登場！第22弾目となる2027年イヤーモデルは《東京↔長野缶》1月1日から発売](https://prtimes.jp/main/html/rd/p/000000041.000130955.html)（PR TIMES）
 - 2026-12-21 [株式会社ピックユー、フリマアプリ「メルカリ」とのコラボオークション企画を実施。SNS総閲覧数150万回突破、落札価格は開始価格の最大70倍を記録](https://prtimes.jp/main/html/rd/p/000000048.000139104.html)（PR TIMES）
 
-## 企業情報（決算・IR）（新着 13 件／保存 1500 件）
+## 企業情報（決算・IR）（新着 0 件／保存 1500 件）
 
 **重要**
 
@@ -117,7 +117,7 @@
 - 2026-12-21 [Ｎ－三菱ＵＦＪ証ＨＤ:上場ETN（発行者：三菱UFJ証券ホールディングス株式会社）に関する日々の開示事項](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261221599857.pdf=)（TDnet適時開示）
 - 2026-12-21 [Ｇ－ＨＡＮＡＴＯＵＲ:月次業績速報 2026年11月](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261218599662.pdf=)（TDnet適時開示）
 
-## 統計・経済指標（新着 8 件／保存 344 件）
+## 統計・経済指標（新着 0 件／保存 344 件）
 
 **重要**
 
@@ -150,7 +150,7 @@
 - 2026-12-18 [令和8年産米の相対取引価格・数量について（令和8年11月）](https://www.maff.go.jp/j/press/nousan/kikaku/261218.html)（農林水産省）
 - 2026-12-18 [米に関するマンスリーレポート（令和8年12月号）の公表について](https://www.maff.go.jp/j/press/nousan/kikaku/261218_1.html)（農林水産省）
 
-## 安全・リスク・行政処分（新着 0 件／保存 124 件）
+## 安全・リスク・行政処分（新着 1 件／保存 125 件）
 
 **重要**
 
@@ -168,6 +168,7 @@
 **最新**
 
 - 2026-12-22 [食品安全委員会（第1046回）の開催について【開催】](https://www.fsc.go.jp/iinkai_annai/annai/annai1046.html)（食品安全委員会）
+- 2026-12-21 [食品中の放射性物質の調査結果(令和8年2～3月調査分)](https://www.caa.go.jp/notice/entry/048499/)（消費者庁）
 - 2026-12-19 [的場浩司 特別防犯支援官が特殊詐欺対策を呼びかけ！被害が高止まりしている“ニセ警察詐欺”の手口を解説](https://prtimes.jp/main/html/rd/p/000000297.000046264.html)（PR TIMES）
 - ⭐ 2026-12-18 [家庭用冷蔵庫の部品の自主回収のお知らせ](https://www.caa.go.jp/notice/entry/048297/)（消費者庁）
 - ⭐ 2026-12-18 [アドバンスクリエイト:証券取引等監視委員会による課徴金納付命令の勧告についてのお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261218599640.pdf=)（TDnet適時開示）
@@ -181,5 +182,4 @@
 - 2026-12-18 [「Food Safety」（食品安全委員会電子ジャーナル）Vol.14, No.4を掲載しました](https://www.jstage.jst.go.jp/browse/foodsafetyfscj/14/4/_contents/-char/en)（食品安全委員会）
 - 2026-12-18 [スマホ法競争監視報告2026の公表について](https://www.jftc.go.jp/houdou/pressrelease/2026/dec/261218_sumaho_kyousou.html)（公正取引委員会）
 - 2026-12-17 [消費者安全法の重大事故等に係る公表について(12月17日)](https://www.caa.go.jp/notice/entry/048563/)（消費者庁）
-- 2026-12-17 [「日本版包装前面栄養表示 導入のためのハンドブック」の公表について](https://www.caa.go.jp/notice/entry/048424/)（消費者庁）
 
