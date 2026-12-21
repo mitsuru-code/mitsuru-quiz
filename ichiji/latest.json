@@ -1,11 +1,11 @@
 {
-  "fetched_at": "2026-12-21T17:13:40+09:00",
+  "fetched_at": "2026-12-21T18:12:52+09:00",
   "sources": {
     "caa": {
       "name": "消費者庁",
       "ok": true,
       "fetched": 20,
-      "new": 1,
+      "new": 0,
       "skipped": 0
     },
     "tdnet": {
@@ -35,23 +35,7 @@
     "product": 0,
     "corporate": 0,
     "stats": 0,
-    "safety": 1
+    "safety": 0
   },
-  "new_items": [
-    {
-      "id": "caa-a1c4be3717ce99ef",
-      "title": "「BEYOND SDGs エコプロ2026」に出展しました。(令和8年12月2日～4日)",
-      "link": "https://www.caa.go.jp/notice/entry/048598/",
-      "published": "2026-12-21T16:30:00+09:00",
-      "summary": "「BEYOND SDGs エコプロ2026」に出展しました。(令和8年12月2日～4日)",
-      "source": "消費者庁",
-      "source_kind": "政府",
-      "category": "safety",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-21T17:13:40+09:00"
-    }
-  ]
+  "new_items": []
 }
