@@ -1,8 +1,25 @@
 {
   "category": "policy",
   "label": "政策・法令",
-  "updated_at": "2026-12-23T03:15:04+09:00",
+  "updated_at": "2026-12-23T06:12:57+09:00",
   "items": [
+    {
+      "id": "prtimes-1f18d104d929abe1",
+      "title": "【速報】臨時国会最終盤、内閣支持率はどう変動した？防衛費、自衛官死亡事件対応に関する世論は？2026年12月電話×ネット意識調査",
+      "link": "https://prtimes.jp/main/html/rd/p/000000389.000019431.html",
+      "published": "2026-12-23T05:40:02+09:00",
+      "summary": "[イチニ株式会社] [画像1: https://prcdn.freetls.fastly.net/release_image/19431/389/19431-389-45dd816a4bfc704830756993cc106e90-720x480.jpg?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&am...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "policy",
+      "matched_keywords": [
+        "国会"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-23T06:12:57+09:00"
+    },
     {
       "id": "kantei-b53129929bf4296b",
       "title": "高市総理は自由民主党・責任ある積極財政を推進する議員連盟による申入れを受けました",
@@ -8453,24 +8470,6 @@
       "important_reasons": [],
       "decided_by": "agent",
       "collected_at": "2026-12-08T20:15:25+09:00"
-    },
-    {
-      "id": "egov_pcm-84476735a1089295",
-      "title": "エネルギー源の環境適合利用に関する石油精製業者の判断の基準 の一部を改正する告示案について",
-      "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=620340107&Mode=0",
-      "published": "2026-12-09T00:00:00+09:00",
-      "summary": "案の公示日：2026/12/09 受付締切日時：2027/01/13 18:00 カテゴリー：その他 問合せ先（所管省庁・部局名等）：経済産業省資源エネルギー庁資源・燃料部燃料供給基盤整備課",
-      "source": "e-Gov パブリックコメント",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [
-        "改正",
-        "告示"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-10T20:32:40+09:00"
     }
   ]
 }

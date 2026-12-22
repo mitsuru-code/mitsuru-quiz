@@ -1,10 +1,73 @@
 {
-  "fetched_at": "2026-12-23T05:13:44+09:00",
+  "fetched_at": "2026-12-23T06:12:57+09:00",
   "sources": {
+    "kantei": {
+      "name": "首相官邸",
+      "ok": true,
+      "fetched": 25,
+      "new": 0,
+      "skipped": 0
+    },
+    "egov_pcm": {
+      "name": "e-Gov パブリックコメント",
+      "ok": true,
+      "fetched": 12,
+      "new": 0,
+      "skipped": 0
+    },
+    "digital": {
+      "name": "デジタル庁",
+      "ok": true,
+      "fetched": 29,
+      "new": 0,
+      "skipped": 4
+    },
+    "meti": {
+      "name": "経済産業省",
+      "ok": true,
+      "fetched": 20,
+      "new": 0,
+      "skipped": 0
+    },
+    "mlit": {
+      "name": "国土交通省",
+      "ok": true,
+      "fetched": 15,
+      "new": 0,
+      "skipped": 0
+    },
+    "soumu": {
+      "name": "総務省",
+      "ok": true,
+      "fetched": 20,
+      "new": 0,
+      "skipped": 6
+    },
+    "mhlw": {
+      "name": "厚生労働省",
+      "ok": true,
+      "fetched": 40,
+      "new": 0,
+      "skipped": 1
+    },
+    "maff": {
+      "name": "農林水産省",
+      "ok": true,
+      "fetched": 40,
+      "new": 0,
+      "skipped": 0
+    },
     "caa": {
       "name": "消費者庁",
       "ok": true,
       "fetched": 20,
+      "new": 0,
+      "skipped": 0
+    },
+    "fsa": {
+      "name": "金融庁",
+      "ok": true,
+      "fetched": 15,
       "new": 0,
       "skipped": 0
     },
@@ -14,6 +77,13 @@
       "fetched": 241,
       "new": 0,
       "skipped": 81
+    },
+    "prtimes": {
+      "name": "PR TIMES",
+      "ok": true,
+      "fetched": 60,
+      "new": 15,
+      "skipped": 28
     },
     "fsc": {
       "name": "食品安全委員会",
@@ -31,11 +101,274 @@
     }
   },
   "new_counts": {
-    "policy": 0,
-    "product": 0,
-    "corporate": 0,
+    "policy": 1,
+    "product": 7,
+    "corporate": 7,
     "stats": 0,
     "safety": 0
   },
-  "new_items": []
+  "new_items": [
+    {
+      "id": "prtimes-625797dd3745a27f",
+      "title": "abc株式会社、韓国の産業用AI企業ONE AI社と協業を開始",
+      "link": "https://prtimes.jp/main/html/rd/p/000000161.000153230.html",
+      "published": "2026-12-23T05:40:02+09:00",
+      "summary": "[abc株式会社] abc株式会社（本社：東京都港区、代表取締役社長：神野 純孝、証券コード：8783、以下「当社」）は、韓国の産業用AI企業ONE AI Co., Ltd.（本社：大韓民国大邱広域市、CEO兼CTO：In Chan Baek、以下「ONE AI社」...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-23T06:12:57+09:00"
+    },
+    {
+      "id": "prtimes-b1fa62a89549072b",
+      "title": "「どこどこJP」に、不審なアクセスへの対策を支援する新機能「どこどこJP盾」を追加決定",
+      "link": "https://prtimes.jp/main/html/rd/p/000000099.000023824.html",
+      "published": "2026-12-23T05:40:02+09:00",
+      "summary": "[株式会社Geolocation Technology] 株式会社Geolocation Technology（本社：静岡県三島市／代表取締役社長：山本敬介／証券コード：4018）は、当社が提供する「どこどこJP」の新機能として、不審なアクセスへの対策を支援する「どこどこJP盾」を提...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-23T06:12:57+09:00"
+    },
+    {
+      "id": "prtimes-3066b32ba9619c01",
+      "title": "船橋市とＳＯＭＰＯ、中小企業の介護離職防止と労災防止へ共同取組みを開始",
+      "link": "https://prtimes.jp/main/html/rd/p/000000023.000175480.html",
+      "published": "2026-12-23T05:40:02+09:00",
+      "summary": "[SOMPOウェルビーイング株式会社] ＳＯＭＰＯウェルビーイング株式会社（代表取締役社長：大場康弘、以下「ＳＯＭＰＯウェルビーイング」）および損害保険ジャパン株式会社（代表取締役社長：石川耕治、以下「損保ジャパン」）は、損保ジャパンと...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-23T06:12:57+09:00"
+    },
+    {
+      "id": "prtimes-0bfaf8267e2eae70",
+      "title": "【本日発売】5万部の著者・Relicグループ代表 北嶋貴朗の最新刊『事業共創経営』、Amazon売れ筋ランキング「投資・金融・会社経営」カテゴリー1位ほか、計13部門で1位獲得",
+      "link": "https://prtimes.jp/main/html/rd/p/000000568.000016318.html",
+      "published": "2026-12-23T05:40:02+09:00",
+      "summary": "[Relic] [画像1: https://prcdn.freetls.fastly.net/release_image/16318/568/16318-568-b4c1e3aa7f109edaaf473655d90e903b-1200x630.png?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&a...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "発売"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-23T06:12:57+09:00"
+    },
+    {
+      "id": "prtimes-8578648fe4d7e934",
+      "title": "重点業務から始めて、基幹業務となる全体最適へ。需要予測・生産管理・人事などの単一サービス「あなたの」シリーズを提供開始",
+      "link": "https://prtimes.jp/main/html/rd/p/000000030.000128857.html",
+      "published": "2026-12-23T05:40:02+09:00",
+      "summary": "[株式会社パートナーズ] 株式会社パートナーズ（本社：愛知県豊橋市 AI所管：東京都千代田区、以下「パートナーズ」）は、業務ごとに単独で使える「あなたの」シリーズを提供開始しました。需要予測、生産管理、物流、人事、備品管理な...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "提供開始"
+      ],
+      "important": true,
+      "important_reasons": [
+        "提供開始"
+      ],
+      "decided_by": "rule",
+      "collected_at": "2026-12-23T06:12:57+09:00"
+    },
+    {
+      "id": "prtimes-5ed15deb173c57a8",
+      "title": "「絶景の旅先×ピアノ」で旅の喜びが増幅する体験 ヤマハ「LovePiano(R)」とのコラボレーション企画 本シリーズのフィナーレを、瀬戸内海に面したグランドプリンスホテル広島で開催",
+      "link": "https://prtimes.jp/main/html/rd/p/000004247.000024668.html",
+      "published": "2026-12-23T05:40:02+09:00",
+      "summary": "[株式会社西武・プリンスホテルズワールドワイド] 株式会社西武・プリンスホテルズワールドワイド(本社：東京都豊島区南池袋1-16-15、代表取締役社長：金田 佳季)は、株式会社ヤマハミュージックジャパンとのコラボレーション企画「#たびきみ～旅先で君が奏でる物...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "コラボ"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-23T06:12:57+09:00"
+    },
+    {
+      "id": "prtimes-04aadab2b8b0e2f5",
+      "title": "石巻の歴史を受け継ぐ温浴施設が、非日常の癒し空間へ全面リニューアル！「ゆ～とぴあ温泉 YU NO WA -湯の輪-」が12月26日（土）グランドオープン！",
+      "link": "https://prtimes.jp/main/html/rd/p/000000013.000172722.html",
+      "published": "2026-12-23T05:40:02+09:00",
+      "summary": "[株式会社ベガスベガス] [画像1: https://prcdn.freetls.fastly.net/release_image/172722/13/172722-13-de41963bd91cec9529bc00f96bd4556c-3900x2178.jpg?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "リニューアル"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-23T06:12:57+09:00"
+    },
+    {
+      "id": "prtimes-e0afd40a6c9e1f77",
+      "title": "創業70年、宅配クリーニング「リナビス」が『輝くオンリーワン・ナンバーワン企業 2026年版』に掲載",
+      "link": "https://prtimes.jp/main/html/rd/p/000000023.000084864.html",
+      "published": "2026-12-23T05:40:02+09:00",
+      "summary": "[株式会社リナビス] 宅配クリーニングサービス「リナビス」を運営する株式会社リナビス（本社：兵庫県西脇市、代表取締役社長：河野晃久）は、2026年12月18日に発売の株式会社ぎょうけい新聞社の書籍『輝くオンリーワン・ナンバーワ...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "発売"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-23T06:12:57+09:00"
+    },
+    {
+      "id": "prtimes-b3ec80ab3773e316",
+      "title": "人気コイン「パンダ銀貨」歴代デザインを楽しめる年代別セット商品が登場！5枚・10枚セットなど多彩なラインナップが入荷！",
+      "link": "https://prtimes.jp/main/html/rd/p/000000178.000130354.html",
+      "published": "2026-12-23T05:40:02+09:00",
+      "summary": "[株式会社コインパレス] [画像1: https://prcdn.freetls.fastly.net/release_image/130354/178/130354-178-148d5cb89fe0534df7f2edf08d022195-1920x1080.jpg?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bound...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "登場"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-23T06:12:57+09:00"
+    },
+    {
+      "id": "prtimes-bd55735d41bb18dd",
+      "title": "2026年12月期の米国預託株式（ADS）の配当基準日設定に関するお知らせ",
+      "link": "https://prtimes.jp/main/html/rd/p/000000152.000101475.html",
+      "published": "2026-12-23T05:40:02+09:00",
+      "summary": "[リーフラス株式会社] リーフラス株式会社（本社：東京都渋谷区、代表取締役CEO：伊藤清隆、NasdaqCapitalMarket上場、米国証券コード：LFS、以下「当社」）は、2026年12月期の配当を実施する場合における米国預託株式（以下「ADS」）...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "配当",
+        "代表取締役",
+        "上場"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-23T06:12:57+09:00"
+    },
+    {
+      "id": "prtimes-1f18d104d929abe1",
+      "title": "【速報】臨時国会最終盤、内閣支持率はどう変動した？防衛費、自衛官死亡事件対応に関する世論は？2026年12月電話×ネット意識調査",
+      "link": "https://prtimes.jp/main/html/rd/p/000000389.000019431.html",
+      "published": "2026-12-23T05:40:02+09:00",
+      "summary": "[イチニ株式会社] [画像1: https://prcdn.freetls.fastly.net/release_image/19431/389/19431-389-45dd816a4bfc704830756993cc106e90-720x480.jpg?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&am...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "policy",
+      "matched_keywords": [
+        "国会"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-23T06:12:57+09:00"
+    },
+    {
+      "id": "prtimes-94a3ae98b6bc7c55",
+      "title": "【BtoBマーケティング特化型プラットフォーム「IGC」をリニューアル】",
+      "link": "https://prtimes.jp/main/html/rd/p/000000040.000052411.html",
+      "published": "2026-12-23T05:40:02+09:00",
+      "summary": "[シンフォニーマーケティング株式会社] [画像: https://prcdn.freetls.fastly.net/release_image/52411/40/52411-40-dd862eaa064447120f7ca924367648cb-1200x630.png?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "リニューアル"
+      ],
+      "important": true,
+      "important_reasons": [
+        "TOB"
+      ],
+      "decided_by": "rule",
+      "collected_at": "2026-12-23T06:12:57+09:00"
+    },
+    {
+      "id": "prtimes-5e76c225898fcbbe",
+      "title": "「まとめて金利優遇」の対象サービスを拡充",
+      "link": "https://prtimes.jp/main/html/rd/p/000000563.000026860.html",
+      "published": "2026-12-23T05:40:02+09:00",
+      "summary": "[auじぶん銀行] auじぶん銀行株式会社（本社：東京都中央区、代表取締役社長：田中 健二、以下 auじぶん銀行）は、2026年12月21日より「まとめて金利優遇」の円普通預金金利年0.10％上乗せとなる対象サービスを拡充します。 「ま...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-23T06:12:57+09:00"
+    },
+    {
+      "id": "prtimes-3dd5730c2cf16240",
+      "title": "OfferBoxPLUS、オンライン就活セミナー「28卒対象 明日から使える！面接対策基礎講座」を開催",
+      "link": "https://prtimes.jp/main/html/rd/p/000000259.000041771.html",
+      "published": "2026-12-23T05:40:02+09:00",
+      "summary": "[株式会社i-plug] 株式会社i-plug（本社：大阪市北区、代表取締役社長 CEO：山田 雅人）が運営する、新卒オファー型人材紹介サービス「OfferBoxPLUS（オファーボックス プラス）」は、2028年卒業予定の学生を対象としたオンライン...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-23T06:12:57+09:00"
+    },
+    {
+      "id": "prtimes-d54df7e8fed69c99",
+      "title": "「2027年のQUICKサプライズ予想」を公表",
+      "link": "https://prtimes.jp/main/html/rd/p/000000059.000152643.html",
+      "published": "2026-12-23T05:40:02+09:00",
+      "summary": "[株式会社QUICK] 株式会社QUICK（本社：東京都中央区、代表取締役社長：松本元裕、以下QUICK）は、金融市場関係者と上場企業を対象としたアンケート調査「2027年のQUICKサプライズ予想」を公表しました。 もうすぐ2027年。干支（...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役",
+        "上場"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-23T06:12:57+09:00"
+    }
+  ]
 }
