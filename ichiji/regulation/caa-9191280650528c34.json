@@ -1,0 +1,244 @@
+{
+  "id": "caa-9191280650528c34",
+  "title": "食品表示基準の改正（令和7年3月28日内閣府令第26号）栄養強化の目的で使用する添加物の表示",
+  "link": "https://www.caa.go.jp/policies/policy/food_labeling/food_labeling_act/assets/food_labeling_cms201_250328_1012.pdf#page=3",
+  "published": "2025-03-28",
+  "source": "消費者庁",
+  "stage": "施行",
+  "what": "加工食品の添加物の表示で、「栄養強化の目的で使用されるもの」（特別用途食品及び機能性表示食品を除く）を表示しなくてよいとする規定を削った。栄養強化のために使ったビタミン類・ミネラル類・アミノ酸類なども、物質名の表示が必要になる。乾めん類・即席めん・マカロニ類・調理冷凍食品など、別表第四に決まりがあった一部の食品は、改正前から表示が必要だった。加工助剤とキャリーオーバーの免除は残る。業務用加工食品（仕入れる原材料）の添加物の表示も、同じ第三条の方法に従う。",
+  "effective": "2025-03-28（公布の日から施行）。経過措置: 2030-03-31 までに製造・加工・輸入される加工食品（業務用加工食品を除く）と、同日までに販売される業務用加工食品の表示は、従前の例によることができる",
+  "deadline": "",
+  "targets": [
+    {
+      "type": "表示項目",
+      "name": "栄養強化の目的で使用される添加物",
+      "aliases": [
+        "栄養強化",
+        "強化剤"
+      ],
+      "detail": "添加物の表示の免除を廃止（第三条第一項の表 添加物の項1）。対象の範囲は通知の別添 添加物１－５（ビタミン類33品目・ミネラル類34品目・アミノ酸類24品目）など。アミノ酸類は24品目のうち21品目が調味料の範囲（別添 添加物１－４）にもあり、名前では目的を見分けられないので、影響キーに入れていない"
+    },
+    {
+      "type": "添加物",
+      "name": "ビタミン類",
+      "aliases": [
+        "ビタミン",
+        "アスコルビン酸",
+        "V.C",
+        "エルゴカルシフェロール",
+        "V.D",
+        "カロチン",
+        "カロチノイド",
+        "カロテン",
+        "カロテノイド",
+        "コレカルシフェロール",
+        "チアミン",
+        "V.B1",
+        "ニコチン酸",
+        "ナイアシン",
+        "パントテン酸カルシウム",
+        "パントテン酸Ca",
+        "パントテン酸ナトリウム",
+        "パントテン酸Na",
+        "ビオチン",
+        "V.A",
+        "レチノールエステル",
+        "ピリドキシン",
+        "V.B6",
+        "ヘスペリジン",
+        "V.P",
+        "葉酸",
+        "リボフラビン",
+        "V.B2",
+        "イノシトール",
+        "イノシット",
+        "酵素処理ルチン",
+        "糖転移ルチン",
+        "シアノコバラミン",
+        "トコフェロール",
+        "V.E",
+        "V.K",
+        "メナキノン"
+      ],
+      "detail": "通知の別添 添加物１－５のビタミン類33品目と、別添 添加物２－１で用途が「強化剤」のもの（名前と簡略名）。栄養強化以外の目的（酸化防止・着色など）で使う場合は、前から表示が必要"
+    },
+    {
+      "type": "添加物",
+      "name": "ミネラル類",
+      "aliases": [
+        "グルコン酸亜鉛",
+        "硫酸亜鉛",
+        "亜セレン酸ナトリウム",
+        "亜セレン酸Na",
+        "塩化カルシウム",
+        "塩化Ca",
+        "塩化第二鉄",
+        "塩化鉄",
+        "塩化マグネシウム",
+        "塩化Mg",
+        "クエン酸カルシウム",
+        "クエン酸Ca",
+        "クエン酸第一鉄ナトリウム",
+        "クエン酸鉄",
+        "グルコン酸カルシウム",
+        "グルコン酸Ca",
+        "グルコン酸第一鉄",
+        "酢酸カルシウム",
+        "酢酸Ca",
+        "酸化カルシウム",
+        "酸化Ca",
+        "酸化マグネシウム",
+        "酸化Mg",
+        "炭酸カルシウム",
+        "炭酸Ca",
+        "炭酸マグネシウム",
+        "炭酸Mg",
+        "グルコン酸銅",
+        "硫酸銅",
+        "乳酸カルシウム",
+        "乳酸Ca",
+        "乳酸鉄",
+        "ピロリン酸第二鉄",
+        "ピロリン酸鉄",
+        "硫酸カルシウム",
+        "硫酸Ca",
+        "硫酸第一鉄",
+        "硫酸鉄",
+        "硫酸マグネシウム",
+        "硫酸Mg",
+        "リン酸三カルシウム",
+        "リン酸カルシウム",
+        "リン酸Ca",
+        "リン酸三マグネシウム",
+        "リン酸マグネシウム",
+        "リン酸Mg",
+        "リン酸一水素カルシウム",
+        "リン酸一水素マグネシウム",
+        "リン酸二水素カルシウム",
+        "焼成カルシウム",
+        "焼成Ca",
+        "うに殻カルシウム",
+        "うに殻Ca",
+        "貝カルシウム",
+        "貝Ca",
+        "骨カルシウム",
+        "骨Ca",
+        "コーラルカルシウム",
+        "コーラルCa",
+        "サンゴカルシウム",
+        "サンゴCa",
+        "卵殻カルシウム",
+        "卵殻Ca",
+        "ヘム鉄",
+        "真珠層カルシウム",
+        "真珠層Ca"
+      ],
+      "detail": "通知の別添 添加物１－５のミネラル類34品目と、別添 添加物２－１で用途が「強化剤」のもの（名前と簡略名。1文字の「鉄」は照合に使えないので除く）。栄養強化以外の目的（製造用剤など）で使う場合は、前から表示が必要"
+    }
+  ],
+  "relevance": "中",
+  "relevance_reason": "冷蔵・常温の惣菜や調理めんなど、個別の決まりが無い食品に新しく掛かる表示の義務。消費者庁の調査では、弁当・おにぎり・調理パンなどにも栄養強化の目的の添加物が使われている。表示を省略していたのは回答122のうち10社なので、直す商品は限られる見込み",
+  "evidence": [
+    {
+      "url": "https://www.caa.go.jp/policies/policy/food_labeling/food_labeling_act/assets/food_labeling_cms201_250328_1012.pdf",
+      "where": "新旧対照条文 PDF 3ページ 第三条第一項の表 添加物の項1",
+      "quote": "［号を削る。］ 一 栄養強化の目的で使用されるもの（特別用途食品及び機能性表示食品を除く。）"
+    },
+    {
+      "url": "https://www.caa.go.jp/policies/policy/food_labeling/food_labeling_act/assets/food_labeling_cms201_261001_04.pdf",
+      "where": "改正概要 2ページ 令和７年３月28日 食品添加物に係る表示",
+      "quote": "一般用加工食品の横断的義務表示における添加物の免除規定のうち、栄養強化の目的で使用されるものに関する記述を削除。"
+    },
+    {
+      "url": "https://www.caa.go.jp/policies/policy/food_labeling/food_labeling_act/assets/food_labeling_cms201_261001_01.pdf",
+      "where": "現行の本則 14ページ 第三条第一項の表 添加物の項1（表示を除くもの）",
+      "quote": "加工助剤（食品の加工の際に添加されるものであって"
+    },
+    {
+      "url": "https://www.caa.go.jp/policies/policy/food_labeling/food_labeling_act/assets/food_labeling_cms201_261001_01.pdf",
+      "where": "現行の本則 15ページ 第三条第一項の表 添加物の項1（表示を除くもの）",
+      "quote": "キャリーオーバー（食品の原材料の製造又は加工の過程において使用され"
+    },
+    {
+      "url": "https://www.caa.go.jp/policies/policy/food_labeling/food_labeling_act/assets/food_labeling_cms201_261001_01.pdf",
+      "where": "現行の本則 88ページ 第十条（業務用加工食品）",
+      "quote": "次の各号に掲げる表示事項がそれぞれ第三条及び第四条に定める表示の方法に従い表示されなければならない。"
+    },
+    {
+      "url": "https://www.caa.go.jp/policies/policy/food_labeling/food_labeling_act/assets/food_labeling_cms201_261001_01.pdf",
+      "where": "現行の本則 88ページ 第十条（業務用加工食品の表示事項）",
+      "quote": "四 原材料名 五 添加物"
+    },
+    {
+      "url": "https://www.caa.go.jp/policies/policy/food_labeling/food_labeling_act/assets/food_labeling_cms201_261001_06.pdf",
+      "where": "通知「食品表示基準について」 PDF 7ページ 添加物 オ",
+      "quote": "栄養強化の目的で使用されたものと認められる添加物の範囲は、別添 添加物１－５のとおりであること。"
+    },
+    {
+      "url": "https://www.caa.go.jp/policies/policy/food_labeling/food_labeling_act/assets/food_labeling_cms201_260401_09.pdf",
+      "where": "通知の別添 添加物関係 PDF 23ページ 添加物１－５",
+      "quote": "栄養強化の目的が考えられる添加物の範囲 （１）ビタミン類（33 品目）"
+    },
+    {
+      "url": "https://www.caa.go.jp/policies/policy/food_labeling/food_labeling_act/assets/food_labeling_cms201_260401_09.pdf",
+      "where": "通知の別添 添加物関係 PDF 23ページ 添加物１－５",
+      "quote": "（２）ミネラル類（34 品目）"
+    },
+    {
+      "url": "https://www.caa.go.jp/policies/policy/food_labeling/food_labeling_act/assets/food_labeling_cms201_260401_09.pdf",
+      "where": "通知の別添 添加物関係 PDF 24ページ 添加物１－５",
+      "quote": "（３）アミノ酸類（24 品目）"
+    },
+    {
+      "url": "https://www.caa.go.jp/policies/policy/food_labeling/food_labeling_act/assets/food_labeling_cms201_260401_09.pdf",
+      "where": "通知の別添 添加物関係 PDF 19ページ 添加物１－４ 10 調味料",
+      "quote": "以下の添加物を調味料としての目的で使用する場合"
+    },
+    {
+      "url": "https://www.caa.go.jp/policies/policy/food_labeling/food_labeling_act/assets/food_labeling_cms201_260401_09.pdf",
+      "where": "通知の別添 添加物関係 PDF 43ページ 添加物２－１（用途の欄に「強化剤」とある例）",
+      "quote": "未焼成カルシウム 未焼成Ca 強化剤"
+    },
+    {
+      "url": "https://www.caa.go.jp/policies/policy/food_labeling/meeting_materials/assets/food_labeling_cms201_240130_02.pdf",
+      "where": "栄養強化目的で使用した添加物の表示について（令和6年1月 消費者庁） PDF 2ページ（改正前から表示が必要な食品）",
+      "quote": "農産物漬物、ジャム類、乾めん類、即席めん、マカロニ類、ハム類"
+    },
+    {
+      "url": "https://www.caa.go.jp/policies/policy/food_labeling/meeting_materials/assets/food_labeling_cms201_240130_02.pdf",
+      "where": "栄養強化目的で使用した添加物の表示について（令和6年1月 消費者庁） PDF 2ページ（改正前から表示が必要な食品）",
+      "quote": "魚肉ハム及び魚肉ソーセージ、ウスターソース類、乾燥スープ、食用植物油脂、マーガリン類、調理冷凍食品"
+    },
+    {
+      "url": "https://www.caa.go.jp/policies/policy/food_labeling/meeting_materials/assets/food_labeling_cms201_240130_02.pdf",
+      "where": "栄養強化目的で使用した添加物の表示について（令和6年1月 消費者庁） PDF 2ページ",
+      "quote": "ビタミン、ミネラル、アミノ酸等を栄養強化の目的以外に使用する場合にあっては、他の食品添加物と同一に取り扱うことが適当"
+    },
+    {
+      "url": "https://www.caa.go.jp/policies/policy/food_labeling/meeting_materials/assets/food_labeling_cms201_240130_02.pdf",
+      "where": "栄養強化目的で使用した添加物の表示について（令和6年1月 消費者庁） PDF 6ページ 実態調査",
+      "quote": "「表示を省略している」のは回答数122のうち10社(8.3％)"
+    },
+    {
+      "url": "https://www.caa.go.jp/policies/policy/food_labeling/meeting_materials/assets/food_labeling_cms201_240130_02.pdf",
+      "where": "栄養強化目的で使用した添加物の表示について（令和6年1月 消費者庁） PDF 6ページ 実態調査 問２",
+      "quote": "主食的調理食品（弁当、おにぎり、調理パンなど） 19 11.4"
+    },
+    {
+      "url": "https://www.caa.go.jp/policies/policy/food_labeling/meeting_materials/assets/food_labeling_cms201_241213_07.pdf",
+      "where": "「個別品目ごとの表示ルール見直し分科会について」（令和6年12月 消費者庁） PDF 16ページ 流通形態による表示の違い（ぎょうざの例）",
+      "quote": "上記以外（冷蔵・常温など）は、個別ルールがないため横断ルールにより表示"
+    },
+    {
+      "url": "https://www.caa.go.jp/policies/policy/food_labeling/food_labeling_act/assets/food_labeling_cms201_250328_1012.pdf",
+      "where": "新旧対照条文 PDF 146ページ 附則第一条",
+      "quote": "この府令は、公布の日から施行する。ただし、食品表示基準別表第三調理冷凍食品の項の改正規定"
+    },
+    {
+      "url": "https://www.caa.go.jp/policies/policy/food_labeling/food_labeling_act/assets/food_labeling_cms201_250328_1012.pdf",
+      "where": "新旧対照条文 PDF 146ページ 附則第二条",
+      "quote": "令和十二年三月三十一日までに製造され、加工され、又は輸入される加工食品（業務用加工食品を除く。）並びに同日までに販売される生鮮食品及び業務用加工食品の表示"
+    }
+  ],
+  "extracted_at": "2026-12-23T07:58+09:00"
+}

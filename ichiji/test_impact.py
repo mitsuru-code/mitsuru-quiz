@@ -82,12 +82,16 @@ class ImpactTest(unittest.TestCase):
     def test_only_recent_and_relevant_regulations(self):
         d = self.tmp / "reg"
         d.mkdir()
-        for r in (reg("new", [{"type": "アレルゲン", "name": "くるみ"}]),
-                  reg("old", [{"type": "アレルゲン", "name": "くるみ"}], published="2026-01-01"),
-                  reg("low", [{"type": "アレルゲン", "name": "くるみ"}], relevance="低"),
-                  reg("none", [])):
+        key = [{"type": "アレルゲン", "name": "くるみ"}]
+        for r in (reg("new", key),
+                  reg("old", key, published="2026-01-01"),
+                  reg("low", key, relevance="低"),
+                  reg("none", []),  # 影響キーが無くても、関係度 高・中 なら担当者の確認に回す
+                  dict(reg("ongoing", key, published="2025-03-28"), stage="施行", effective="2025-03-28（公布の日から施行）。経過措置: 2026-12-19 まで"),  # 今日が最終日
+                  dict(reg("over", key, published="2025-03-28"), stage="施行", effective="2025-03-28（公布の日から施行）。経過措置: 2026-12-18 まで"),
+                  dict(reg("plan", key, published="2025-03-28"), stage="案（意見募集）", effective="2030-04-01")):  # 案は期間だけで選ぶ
             (d / f"{r['id']}.json").write_text(json.dumps(r, ensure_ascii=False), encoding="utf-8")
-        self.assertEqual([r["id"] for r in match.load_regulations(60, NOW, d)], ["new"])
+        self.assertEqual([r["id"] for r in match.load_regulations(60, NOW, d)], ["new", "none", "ongoing"])
 
     def test_refuses_repo_output_and_other_divisions(self):
         bad = dict(self.cfg, out_dir=str(match.REPO / "ichiji" / "inbox"))
@@ -102,17 +106,22 @@ class ImpactTest(unittest.TestCase):
     def test_writes_list_outside_and_prints_counts_only(self):
         d = self.tmp / "reg"
         d.mkdir()
-        (d / "r1.json").write_text(json.dumps(reg("r1", [{"type": "アレルゲン", "name": "くるみ"}]), ensure_ascii=False), encoding="utf-8")
+        today = datetime.now(match.JST).strftime("%Y-%m-%d")  # main は今日の日付で選ぶので、固定の日付にすると後で落ちる
+        for r in (reg("r1", [{"type": "アレルゲン", "name": "くるみ"}], published=today), reg("r2", [], published=today)):
+            (d / f"{r['id']}.json").write_text(json.dumps(r, ensure_ascii=False), encoding="utf-8")
         orig = match.REGULATION_DIR
         match.REGULATION_DIR = d
         try:
-            buf = io.StringIO()
-            with redirect_stdout(buf):
-                self.assertEqual(match.main(["--config", str(self.cfg_path)]), 0)
+            code, out = self.run_main(match, ["--config", str(self.cfg_path)])
+            (d / "r1.json").unlink()  # 影響キーの無い規制だけでも、一覧は書く
+            self.cfg_path.write_text(json.dumps(dict(self.cfg, out_dir=str(self.tmp / "出力2")), ensure_ascii=False), encoding="utf-8")
+            only = self.run_main(match, ["--config", str(self.cfg_path)])[1]
         finally:
             match.REGULATION_DIR = orig
-        out = buf.getvalue()
-        self.assertIn("要確認 1 件", out)
+        self.assertEqual(code, 0)
+        self.assertIn("要確認 1 件（1 行）・商品の表示で確認する規制 1 件", out)
+        self.assertIn("要確認 0 件（0 行）・商品の表示で確認する規制 1 件", only)
+        self.assertEqual(len(list((self.tmp / "出力2").glob("*.csv"))), 1)
         for secret in ("A001", "クルミ", "a.xlsm"):
             self.assertNotIn(secret, out)  # 画面・記録には実データを出さない
         files = list(self.out.glob("要確認リスト_コンビニ事業_*.csv"))
@@ -120,6 +129,7 @@ class ImpactTest(unittest.TestCase):
         with open(files[0], encoding="utf-8-sig", newline="") as f:
             rows = list(csv.reader(f))
         self.assertEqual(rows[1][7], "A001")
+        self.assertEqual((rows[2][0], rows[2][3], len(rows[2])), ("r2", match.NO_KEY_NOTE, len(rows[0])))
 
     def run_main(self, module, argv):
         buf = io.StringIO()
