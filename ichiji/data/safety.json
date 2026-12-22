@@ -1,7 +1,7 @@
 {
   "category": "safety",
   "label": "安全・リスク・行政処分",
-  "updated_at": "2026-12-22T11:56:21+09:00",
+  "updated_at": "2026-12-22T15:49:33+09:00",
   "items": [
     {
       "id": "fsc-0535862599169917",
@@ -32,6 +32,28 @@
       "important_reasons": [],
       "decided_by": "fallback",
       "collected_at": "2026-12-22T01:08:12+09:00"
+    },
+    {
+      "id": "caa-63bae23664a6c5b5",
+      "title": "消費生活用製品の重大製品事故:長期使用の扇風機についての注意喚起等(12月22日)",
+      "link": "https://www.caa.go.jp/notice/entry/048615/",
+      "published": "2026-12-22T15:30:00+09:00",
+      "summary": "消費生活用製品の重大製品事故:長期使用の扇風機についての注意喚起等(12月22日)",
+      "source": "消費者庁",
+      "source_kind": "政府",
+      "category": "safety",
+      "matched_keywords": [
+        "重大製品事故",
+        "製品事故",
+        "注意喚起",
+        "事故"
+      ],
+      "important": true,
+      "important_reasons": [
+        "重大製品事故"
+      ],
+      "decided_by": "rule",
+      "collected_at": "2026-12-22T15:49:33+09:00"
     },
     {
       "id": "tdnet-70e9332137d7c9d6",

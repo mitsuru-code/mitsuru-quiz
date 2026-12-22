@@ -1,6 +1,6 @@
 # 一次情報ダイジェスト
 
-最終更新: 2026-12-22 13:50 JST　／　今回の新着 40 件
+最終更新: 2026-12-22 15:49 JST　／　今回の新着 1 件
 
 政府機関・企業の発表元から直接集めた情報です。⭐は重要（法律の成立・施行、業績修正、M&A、リコール等）。
 
@@ -13,7 +13,7 @@
 - ⭐ 2026-12-15 [「農林水産大臣がその生産又は流通を所管する遺伝子組換え植物に係る第一種使用規程の承認の申請について」の一部改正案についての意見・情報の募集について](https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=550004451&Mode=0)（e-Gov パブリックコメント）
 - ⭐ 2026-12-11 [第9回食物アレルギー表示に関するアドバイザー会議の開催について](https://www.caa.go.jp/notice/entry/048373/)（消費者庁）
 
-## 政策・法令（新着 11 件／保存 500 件）
+## 政策・法令（新着 0 件／保存 500 件）
 
 **重要**
 
@@ -46,7 +46,7 @@
 - 2026-12-22 [情報通信審議会 電気通信事業政策部会 接続政策委員会(第88回) 配布資料](https://www.soumu.go.jp/main_sosiki/joho_tsusin/policyreports/joho_tsusin/setsuzoku_seisaku/02kiban03_04001209.html)（総務省）
 - 2026-12-22 [情報通信審議会 情報通信技術分科会 電波有効利用委員会 無線従事者制度の在り方検討作業班（第5回）](https://www.soumu.go.jp/main_sosiki/joho_tsusin/policyreports/joho_tsusin/denpa_yukoriyo/musenjujisha/02kiban09_04000754.html)（総務省）
 
-## 新商品・サービス（新着 18 件／保存 500 件）
+## 新商品・サービス（新着 0 件／保存 500 件）
 
 **重要**
 
@@ -79,7 +79,7 @@
 - ⭐ 2026-12-22 [アンデルセン小谷サービスエリア（上り線）限定「ひろしま、めぐる実り ハートのベイクドケーキ」 12月26日より新発売](https://prtimes.jp/main/html/rd/p/000000181.000009964.html)（PR TIMES）
 - 2026-12-22 [一般社団法人日本テレワーク協会（JTA）公式ホームページを全面リニューアル](https://prtimes.jp/main/html/rd/p/000000052.000113405.html)（PR TIMES）
 
-## 企業情報（決算・IR）（新着 9 件／保存 1500 件）
+## 企業情報（決算・IR）（新着 0 件／保存 1500 件）
 
 **重要**
 
@@ -112,7 +112,7 @@
 - 2026-12-22 [Ｇ－アストロスケール:米国子会社の新規防衛案件の受注に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261222500646.pdf=)（TDnet適時開示）
 - ⭐ 2026-12-22 [Ｐ－ハウジング・Ｓ:TOKYO PRO Market及びFukuoka PRO Marketにおける当社株式の上場廃止申請及び定款一部変更に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261222500541.pdf=)（TDnet適時開示）
 
-## 統計・経済指標（新着 2 件／保存 359 件）
+## 統計・経済指標（新着 0 件／保存 359 件）
 
 **重要**
 
@@ -145,10 +145,11 @@
 - 2026-12-21 [（論文）金融研究所DPS：金融・財政の連関と意図せざる均衡](http://www.boj.or.jp/research/imes/dps/dps261221b.htm)（日本銀行）
 - 2026-12-21 [（論文）金融研究所DPS：グローバル・バリュー・チェーンにおける供給ショックとインフレ圧力：ネットワーク中心性の役割](http://www.boj.or.jp/research/imes/dps/dps261221a.htm)（日本銀行）
 
-## 安全・リスク・行政処分（新着 0 件／保存 131 件）
+## 安全・リスク・行政処分（新着 1 件／保存 132 件）
 
 **重要**
 
+- ⭐ 2026-12-22 [消費生活用製品の重大製品事故:長期使用の扇風機についての注意喚起等(12月22日)](https://www.caa.go.jp/notice/entry/048615/)（消費者庁）
 - ⭐ 2026-12-18 [家庭用冷蔵庫の部品の自主回収のお知らせ](https://www.caa.go.jp/notice/entry/048297/)（消費者庁）
 - ⭐ 2026-12-18 [アドバンスクリエイト:証券取引等監視委員会による課徴金納付命令の勧告についてのお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261218599640.pdf=)（TDnet適時開示）
 - ⭐ 2026-12-18 [家庭用冷蔵庫の部品の自主回収のお知らせ（第１報）](https://www.mhlw.go.jp/stf/newpage_77696.html)（厚生労働省）
@@ -158,12 +159,12 @@
 - ⭐ 2026-12-16 [三菱重工業株式会社に対する勧告について](https://www.jftc.go.jp/houdou/pressrelease/2026/dec/261216_mhi.html)（公正取引委員会）
 - ⭐ 2026-12-15 [消費生活用製品の重大製品事故:リチウム電池内蔵充電器で火災等(12月15日)](https://www.caa.go.jp/notice/entry/048506/)（消費者庁）
 - ⭐ 2026-12-14 [CSF(豚熱)に関する情報(2026年12月14日更新)](https://www.caa.go.jp/notice/entry/048497/)（消費者庁）
-- ⭐ 2026-12-13 [山梨県における豚熱の患畜の確認（国内110例目）及び「農林水産省豚熱・アフリカ豚熱防疫対策本部」の持ち回り開催について](https://www.maff.go.jp/j/press/syouan/douei/261213.html)（農林水産省）
 
 **最新**
 
 - 2026-12-24 [プリオン専門調査会（第144回）の開催について【開催】](https://www.fsc.go.jp/senmon/prion/annai/prion_annai_144.html)（食品安全委員会）
 - 2026-12-24 [農薬第五専門調査会（第53回）の開催について（非公開）【開催】](https://www.fsc.go.jp/senmon/nouyaku/annai/nouyaku_annai_dai5_senmon_53.html)（食品安全委員会）
+- ⭐ 2026-12-22 [消費生活用製品の重大製品事故:長期使用の扇風機についての注意喚起等(12月22日)](https://www.caa.go.jp/notice/entry/048615/)（消費者庁）
 - 2026-12-22 [キッセイ薬:タブネオスの製造販売承認取消しを含む行政処分に関して](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261221500327.pdf=)（TDnet適時開示）
 - 2026-12-22 [医薬品医療機器等法に基づく行政処分について](https://www.mhlw.go.jp/stf/newpage_78212.html)（厚生労働省）
 - 2026-12-22 [食品安全委員会（第1046回）の開催について【開催】](https://www.fsc.go.jp/iinkai_annai/annai/annai1046.html)（食品安全委員会）
@@ -176,5 +177,4 @@
 - ⭐ 2026-12-18 [家庭用冷蔵庫の部品の自主回収のお知らせ（第１報）](https://www.mhlw.go.jp/stf/newpage_77696.html)（厚生労働省）
 - ⭐ 2026-12-18 [消費生活用製品の重大製品事故:リコール製品で火災等(リチウム電池内蔵充電器、液晶テレビ、スピーカー(充電式))(12月18日)](https://www.caa.go.jp/notice/entry/048578/)（消費者庁）
 - ⭐ 2026-12-18 [「令和7年度特別用途食品(特定保健用食品を除く。)、特定保健用食品及び機能性表示食品に関する買上調査」を掲載しました](https://www.caa.go.jp/notice/entry/048569/)（消費者庁）
-- ⭐ 2026-12-18 [マイナポイント第2弾事務局における情報漏えい事案](https://www.soumu.go.jp/menu_news/s-news/01gyosei07_02000190.html)（総務省）
 
