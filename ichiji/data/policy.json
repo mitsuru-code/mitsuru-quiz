@@ -1,8 +1,53 @@
 {
   "category": "policy",
   "label": "政策・法令",
-  "updated_at": "2026-12-22T20:26:22+09:00",
+  "updated_at": "2026-12-22T23:24:13+09:00",
   "items": [
+    {
+      "id": "kantei-b53129929bf4296b",
+      "title": "高市総理は自由民主党・責任ある積極財政を推進する議員連盟による申入れを受けました",
+      "link": "https://www.kantei.go.jp/jp/105/actions/202612/22moushiire.html",
+      "published": "2026-12-23T03:05:00+09:00",
+      "summary": "",
+      "source": "首相官邸",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-22T23:24:13+09:00"
+    },
+    {
+      "id": "kantei-1965fa5ea96681aa",
+      "title": "高市総理は第１０回地域未来戦略に関する関係副大臣等会議・地域未来戦略に関する総理報告に出席しました",
+      "link": "https://www.kantei.go.jp/jp/105/actions/202612/22chiikimirai.html",
+      "published": "2026-12-23T01:20:00+09:00",
+      "summary": "",
+      "source": "首相官邸",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-22T23:24:13+09:00"
+    },
+    {
+      "id": "kantei-38ad862a9479831d",
+      "title": "高市総理はパラオ共和国のスランゲル・Ｓ・ウィップス・ジュニア大統領と首脳会談を行いました",
+      "link": "https://www.kantei.go.jp/jp/105/actions/202612/22palau.html",
+      "published": "2026-12-23T00:30:00+09:00",
+      "summary": "",
+      "source": "首相官邸",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-22T23:24:13+09:00"
+    },
     {
       "id": "kantei-f771ea9fde523ae8",
       "title": "木原内閣官房長官は第５９回経協インフラ戦略会議を開催しました",
@@ -17,6 +62,57 @@
       "important_reasons": [],
       "decided_by": "fallback",
       "collected_at": "2026-12-22T20:26:22+09:00"
+    },
+    {
+      "id": "prtimes-30318afdc8a3f39c",
+      "title": "多様な働き方と次世代の店舗運営を実現する「短時間正社員制度」を導入",
+      "link": "https://prtimes.jp/main/html/rd/p/000000871.000017486.html",
+      "published": "2026-12-22T23:10:02+09:00",
+      "summary": "[株式会社すかいらーくホールディングス] [画像: https://prcdn.freetls.fastly.net/release_image/17486/871/17486-871-7ebc56b4e4a4a149e6029efbc5dc815d-252x48.png?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "policy",
+      "matched_keywords": [
+        "制度"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-22T23:24:13+09:00"
+    },
+    {
+      "id": "prtimes-d9453abb82a2bfee",
+      "title": "中小企業に勤める人のうち73.0%が「デザインのガイドラインがない・形骸化」",
+      "link": "https://prtimes.jp/main/html/rd/p/000000583.000010550.html",
+      "published": "2026-12-22T23:10:02+09:00",
+      "summary": "[ラクスル株式会社] ラクスル株式会社（本社：東京都港区、代表取締役社長 グループCEO：永見 世央、以下「ラクスル」）は、企業のデザイン制作ガバナンスに関する調査を実施し、販促物・社外向け制作物の作成、または作成の指示・発...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "policy",
+      "matched_keywords": [
+        "ガイドライン"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-22T23:24:13+09:00"
+    },
+    {
+      "id": "prtimes-c3fa9d2633abc242",
+      "title": "【予測 2027年人材調査】2027年4月開始の「育成就労制度」、準備を進めるホテル・旅館は5.4%",
+      "link": "https://prtimes.jp/main/html/rd/p/000000338.000034289.html",
+      "published": "2026-12-22T23:10:02+09:00",
+      "summary": "[株式会社ダイブグループ] 株式会社ダイブグループ（本社：東京都新宿区、代表取締役社長：庄子 潔）は、全国の取引先宿泊施設を対象に「予測 2027年人材調査」を実施しました。昨年の「予測 2026年人材調査」に続く2回目の調査で、今回は2...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "policy",
+      "matched_keywords": [
+        "制度"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-22T23:24:13+09:00"
     },
     {
       "id": "kantei-1a5b412d6e72cb14",
@@ -51,6 +147,23 @@
       "collected_at": "2026-12-22T16:49:31+09:00"
     },
     {
+      "id": "mhlw-89f55605d907cd1f",
+      "title": "労働政策審議会勤労者生活分科会とりまとめ文書",
+      "link": "https://www.mhlw.go.jp/stf/newpage_78235.html",
+      "published": "2026-12-22T21:00:00+09:00",
+      "summary": "",
+      "source": "厚生労働省",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [
+        "審議会"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-22T23:24:13+09:00"
+    },
+    {
       "id": "prtimes-95d3e79b8efa1954",
       "title": "【2026年11月受付開始】中小企業診断士が無料診断。補助金の不採択計画書を受かる計画書に！先着20社限定（1制度1回）、次回公募に向けた改善ポイントをフィードバック",
       "link": "https://prtimes.jp/main/html/rd/p/000000091.000122927.html",
@@ -69,6 +182,21 @@
       "collected_at": "2026-12-22T20:26:22+09:00"
     },
     {
+      "id": "mhlw-18da9f06716c112e",
+      "title": "第７回 医療関係職種の安定的な養成・確保に関する検討会：資料",
+      "link": "https://www.mhlw.go.jp/stf/newpage_78276.html",
+      "published": "2026-12-22T20:05:00+09:00",
+      "summary": "",
+      "source": "厚生労働省",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-22T23:24:13+09:00"
+    },
+    {
       "id": "kantei-184820bc659e0a1c",
       "title": "閣議の概要について",
       "link": "https://www.kantei.go.jp/jp/tyoukanpress/202612/22_a.html",
@@ -84,6 +212,21 @@
       "important_reasons": [],
       "decided_by": "rule",
       "collected_at": "2026-12-22T13:50:58+09:00"
+    },
+    {
+      "id": "kantei-9f21a2d754e30ac7",
+      "title": "高市総理は第１７回持続可能な開発目標（ＳＤＧｓ）推進本部を開催しました",
+      "link": "https://www.kantei.go.jp/jp/105/actions/202612/22sdgs.html",
+      "published": "2026-12-22T18:35:00+09:00",
+      "summary": "",
+      "source": "首相官邸",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-22T23:24:13+09:00"
     },
     {
       "id": "mhlw-239af14b2e578ecd",
@@ -8319,159 +8462,6 @@
       "important_reasons": [],
       "decided_by": "rule",
       "collected_at": "2026-12-08T20:15:25+09:00"
-    },
-    {
-      "id": "prtimes-c8b37c5ef621ef00",
-      "title": "令和８年度『企業版ふるさと納税に係る大臣表彰式』を開催。受賞３自治体と５団体の企業版ふるさと納税活用の優良事例を紹介。",
-      "link": "https://prtimes.jp/main/html/rd/p/000000004.000115012.html",
-      "published": "2026-12-08T17:45:21+09:00",
-      "summary": "[地方創生応援税制（企業版ふるさと納税）大臣表彰式事務局] 内閣府では、地方創生応援税制（企業版ふるさと納税）の活用促進を図ることを目的に、平成30年度から毎年度、その制度の活用において、特に顕著な功績を上げ、他の模範となると認められる活動を行った地方公共...",
-      "source": "PR TIMES",
-      "source_kind": "企業発表",
-      "category": "policy",
-      "matched_keywords": [
-        "税制",
-        "制度"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-08T20:15:25+09:00"
-    },
-    {
-      "id": "mhlw-48e25597b6c01119",
-      "title": "第65回社会保障審議会生活保護基準部会 資料",
-      "link": "https://www.mhlw.go.jp/stf/newpage_77881.html",
-      "published": "2026-12-08T17:40:00+09:00",
-      "summary": "",
-      "source": "厚生労働省",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [
-        "審議会"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-08T20:15:25+09:00"
-    },
-    {
-      "id": "fsa-31f127caeafa8b47",
-      "title": "金融審議会「保険制度ワーキング・グループ」（第３回）議事次第について公表しました。",
-      "link": "https://www.fsa.go.jp/singi/singi_kinyu/hokenseido_wg/gijishidai/20261209.html",
-      "published": "2026-12-08T17:00:00+09:00",
-      "summary": "",
-      "source": "金融庁",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [
-        "制度",
-        "審議会"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-10T20:32:40+09:00"
-    },
-    {
-      "id": "fsa-8686e7aa432b57e8",
-      "title": "国際関係,バーゼル銀行監督委員会によるプレス・リリースについて公表しました。",
-      "link": "https://www.fsa.go.jp/inter/bis/20261208/20261208.html",
-      "published": "2026-12-08T17:00:00+09:00",
-      "summary": "",
-      "source": "金融庁",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "agent",
-      "collected_at": "2026-12-10T20:32:40+09:00"
-    },
-    {
-      "id": "tdnet-9e50ca263846ccf5",
-      "title": "ＤＭ三井製糖:株主優待制度の一部変更に関するお知らせ",
-      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261208592960.pdf=",
-      "published": "2026-12-08T16:30:00+09:00",
-      "summary": "株主優待制度の一部変更に関するお知らせ",
-      "source": "TDnet適時開示",
-      "source_kind": "決算・開示",
-      "category": "policy",
-      "matched_keywords": [
-        "制度"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-08T20:15:25+09:00"
-    },
-    {
-      "id": "fsa-0a32d83039d0665f",
-      "title": "その他,「海外における再保険キャプティブ制度に関する調査」報告書について公表しました。",
-      "link": "https://www.fsa.go.jp/common/about/research/20261208/20261208.html",
-      "published": "2026-12-08T16:00:00+09:00",
-      "summary": "",
-      "source": "金融庁",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [
-        "制度"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-10T20:32:40+09:00"
-    },
-    {
-      "id": "mhlw-7ed6a805204d466d",
-      "title": "第１回高齢者の活躍促進と年齢区分等に関するプロジェクトチーム 資料",
-      "link": "https://www.mhlw.go.jp/stf/newpage_77888.html",
-      "published": "2026-12-08T16:00:00+09:00",
-      "summary": "",
-      "source": "厚生労働省",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "agent",
-      "collected_at": "2026-12-08T20:15:25+09:00"
-    },
-    {
-      "id": "fsa-a3cea03e8a3263b8",
-      "title": "「自己資本比率規制（第１の柱・第３の柱）に関する告示の一部改正（案）」について公表しました。",
-      "link": "https://www.fsa.go.jp/news/r8/ginkou/20261208.html",
-      "published": "2026-12-08T15:00:00+09:00",
-      "summary": "",
-      "source": "金融庁",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [
-        "改正",
-        "告示",
-        "規制"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-10T20:32:40+09:00"
-    },
-    {
-      "id": "caa-ff56e3525c3db122",
-      "title": "機能性表示食品制度届出データベース届出情報の更新 (12月8日)",
-      "link": "https://www.caa.go.jp/notice/entry/048432/",
-      "published": "2026-12-08T15:00:00+09:00",
-      "summary": "機能性表示食品制度届出データベース届出情報の更新 (12月8日)",
-      "source": "消費者庁",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [
-        "制度"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-15T09:23:08+09:00"
     }
   ]
 }
