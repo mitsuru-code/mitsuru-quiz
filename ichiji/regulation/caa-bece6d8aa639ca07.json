@@ -1,0 +1,62 @@
+{
+  "id": "caa-bece6d8aa639ca07",
+  "title": "食品表示基準の改正（令和8年4月1日内閣府令第34号）食物アレルギー表示",
+  "link": "https://www.caa.go.jp/policies/policy/food_labeling/food_labeling_act/assets/food_labeling_cms201_260401_07.pdf",
+  "published": "2026-04-01",
+  "source": "消費者庁",
+  "stage": "施行",
+  "what": "「特定原材料に準ずるもの」として任意の表示を奨励していた「カシューナッツ」を、義務表示となる「特定原材料」に移行した。あわせて「特定原材料に準ずるもの」に「ピスタチオ」を追加し、義務9品目・推奨20品目になった。同じ府令は個別品目ごとの表示も改正しているが（経過措置 2030-03-31 まで）、その論点はここに含めていない。",
+  "effective": "2026-04-01（公布の日から施行）。カシューナッツの経過措置: 2028-03-31 までに製造・加工・輸入される加工食品（業務用加工食品を除く）と、同日までに販売される業務用加工食品の表示は、従前の例によることができる",
+  "deadline": "",
+  "targets": [
+    {
+      "type": "アレルゲン",
+      "name": "カシューナッツ",
+      "aliases": [],
+      "detail": "表示義務のある「特定原材料」（食品表示基準 別表第十四）に追加"
+    },
+    {
+      "type": "アレルゲン",
+      "name": "ピスタチオ",
+      "aliases": [
+        "ピスタチオナッツ"
+      ],
+      "detail": "表示を推奨する「特定原材料に準ずるもの」に追加"
+    }
+  ],
+  "relevance": "高",
+  "relevance_reason": "アレルゲンの表示対象が変わる。カシューナッツかピスタチオを含む原材料を使う商品は、表示と規格書のアレルゲン欄の確認が要る",
+  "evidence": [
+    {
+      "url": "https://www.caa.go.jp/policies/policy/food_labeling/food_labeling_act/assets/food_labeling_cms201_260401_07.pdf",
+      "where": "新旧対照条文 92ページ 別表第十四（第三条関係）",
+      "quote": "カシューナッツ ［項を加える。］"
+    },
+    {
+      "url": "https://www.caa.go.jp/policies/policy/food_labeling/food_labeling_act/assets/food_labeling_cms201_260401_07.pdf",
+      "where": "新旧対照条文 135ページ 附則第一条",
+      "quote": "この府令は、公布の日から施行する。"
+    },
+    {
+      "url": "https://www.caa.go.jp/policies/policy/food_labeling/food_labeling_act/assets/food_labeling_cms201_260401_07.pdf",
+      "where": "新旧対照条文 135ページ 附則第二条",
+      "quote": "令和十年三月三十一日までに製造され、加工され、又は輸入される加工食品（業務用加工食品を除く。）及び同日までに販売される業務用加工食品の表示については"
+    },
+    {
+      "url": "https://www.caa.go.jp/policies/policy/food_labeling/food_labeling_act/assets/food_labeling_cms201_260401_07.pdf",
+      "where": "新旧対照条文 135ページ 附則第三条",
+      "quote": "令和十二年三月三十一日までに製造され、加工され、又は輸入される加工食品"
+    },
+    {
+      "url": "https://www.caa.go.jp/policies/policy/food_labeling/food_labeling_act/assets/food_labeling_cms201_261001_04.pdf",
+      "where": "改正概要 1ページ 令和８年４月１日 食物アレルギー表示",
+      "quote": "「カシューナッツ」について、義務表示となる「特定原材料」に移行。"
+    },
+    {
+      "url": "https://www.caa.go.jp/policies/policy/food_labeling/meeting_materials/assets/food_labeling_cms204_261218_03.pdf",
+      "where": "会議資料 23ページ 食物アレルギー表示に関する変遷（令和８年４月）",
+      "quote": "特定原材料に準ずるものに｢ピスタチオ｣を追加《義務９品目･推奨20品目》"
+    }
+  ],
+  "extracted_at": "2026-12-22T16:49+09:00"
+}
