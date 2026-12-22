@@ -165,6 +165,40 @@ class EscalateTest(unittest.TestCase):
             finally:
                 del os.environ["ICHIJI_DRIVE_DIR"]
 
+    def test_share_logs_lists_verdicts_and_recent_logs(self):
+        """毎朝の記録: 判定の一覧（止まった日・途中で終わった日も分かる）と直近の全文を1つにまとめ、記録/ に置く。"""
+        import io
+        from contextlib import redirect_stderr, redirect_stdout
+        orig = escalate.INBOX
+        with tempfile.TemporaryDirectory() as d:
+            escalate.INBOX = Path(d) / "inbox"
+            logs = escalate.INBOX / "logs"
+            logs.mkdir(parents=True)
+            os.environ["ICHIJI_DRIVE_DIR"] = str(Path(d) / "連携")
+            try:
+                with redirect_stderr(io.StringIO()):
+                    self.assertEqual(escalate.main(["--share-logs"]), 1)  # 記録が無い
+                for n in range(1, 8):
+                    (logs / f"agy-2026120{n}-0713.log").write_bytes(  # PowerShell 5.1 と同じ BOM・CRLF
+                        f"=== 開始 {n}日 ===\r\n判定: コミットなし・見直し残り {n} 件\r\n".encode("utf-8-sig"))
+                (logs / "agy-20261208-0713.log").write_text("[停止] 未コミットの変更がある\nGEMINI_API_KEY=abcd1234efgh\n", encoding="utf-8")
+                (logs / "agy-20261209-0713.log").write_text("=== 開始 9日 ===\n", encoding="utf-8")
+                (logs / "agy-cli-20261209-0713.log").write_text("agy 自身の詳細", encoding="utf-8")
+                with redirect_stdout(io.StringIO()):
+                    self.assertEqual(escalate.main(["--share-logs"]), 0)
+                text = (Path(d) / "連携" / "記録" / "毎朝の実行.md").read_text(encoding="utf-8")
+            finally:
+                del os.environ["ICHIJI_DRIVE_DIR"]
+                escalate.INBOX = orig
+        self.assertIn("- 20261209-0713: 途中で終わっている", text)
+        self.assertIn("- 20261208-0713: [停止] 未コミットの変更がある", text)
+        self.assertIn("- 20261201-0713: コミットなし・見直し残り 1 件", text)
+        self.assertLess(text.index("- 20261209"), text.index("- 20261201"))    # 新しい順
+        self.assertIn("=== 開始 5日 ===", text)
+        self.assertNotIn("=== 開始 4日 ===", text)                             # 全文は直近5回分だけ
+        self.assertNotIn("abcd1234efgh", text)                                 # 伏せ字
+        self.assertNotIn("agy 自身の詳細", text)
+
     def test_request_tells_claude_where_to_answer(self):
         doc = escalate.build(args(), NOW, "escalation-20261205-120000")
         self.assertIn("escalation-20261205-120000-answer.md", doc)

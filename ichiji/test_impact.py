@@ -2,15 +2,18 @@
 import csv
 import io
 import json
+import shutil
 import sys
 import tempfile
 import unittest
+import zipfile
 from contextlib import redirect_stdout
 from datetime import datetime
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent / "impact"))
 import match  # noqa: E402
+import probe  # noqa: E402
 
 NOW = datetime(2026, 12, 19, 9, 0, tzinfo=match.JST)
 DB = [["X社コード", "原材料名", "荷姿", "アレルゲン", "一般生菌", "納入期限", "使用期限", "開封後", "ソース", "最終更新日"],
@@ -26,9 +29,31 @@ def reg(rid, targets, relevance="高", published="2026-12-10"):
             "relevance": relevance, "targets": targets}
 
 
+def write_xlsx(path, sheets):
+    """試験用の最小の xlsx。文字列は共有文字列（1つ目はふりがな付き）で書く。"""
+    main = "http://schemas.openxmlformats.org/spreadsheetml/2006/main"
+    rel = "http://schemas.openxmlformats.org/officeDocument/2006/relationships"
+    texts = [t for _, cells in sheets for t in cells.values()]
+    with zipfile.ZipFile(path, "w") as z:
+        z.writestr("xl/workbook.xml", f'<workbook xmlns="{main}" xmlns:r="{rel}"><sheets>' + "".join(
+            f'<sheet name="{name}" sheetId="{n}" r:id="rId{n}"/>' for n, (name, _) in enumerate(sheets, 1)) + "</sheets></workbook>")
+        z.writestr("xl/_rels/workbook.xml.rels", '<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">' + "".join(
+            f'<Relationship Id="rId{n}" Target="worksheets/sheet{n}.xml"/>' for n in range(1, len(sheets) + 1)) + "</Relationships>")
+        z.writestr("xl/sharedStrings.xml", f'<sst xmlns="{main}">' + "".join(
+            f"<si><r><t>{t[:2]}</t></r><r><t>{t[2:]}</t></r><rPh sb=\"0\" eb=\"1\"><t>フリガナ</t></rPh></si>" for t in texts) + "</sst>")
+        at = 0
+        for n, (_, cells) in enumerate(sheets, 1):
+            body = ""
+            for ref in cells:
+                body += f'<row><c r="{ref}" t="s"><v>{at}</v></c></row>'
+                at += 1
+            z.writestr(f"xl/worksheets/sheet{n}.xml", f'<worksheet xmlns="{main}"><sheetData>{body}</sheetData></worksheet>')
+
+
 class ImpactTest(unittest.TestCase):
     def setUp(self):
         self.tmp = Path(tempfile.mkdtemp())
+        self.addCleanup(shutil.rmtree, self.tmp)
         self.db = self.tmp / "原材料DB.csv"
         with open(self.db, "w", encoding="utf-8-sig", newline="") as f:
             csv.writer(f).writerows(DB)
@@ -92,8 +117,72 @@ class ImpactTest(unittest.TestCase):
             self.assertNotIn(secret, out)  # 画面・記録には実データを出さない
         files = list(self.out.glob("要確認リスト_コンビニ事業_*.csv"))
         self.assertEqual(len(files), 1)
-        rows = list(csv.reader(open(files[0], encoding="utf-8-sig")))
+        with open(files[0], encoding="utf-8-sig", newline="") as f:
+            rows = list(csv.reader(f))
         self.assertEqual(rows[1][7], "A001")
+
+    def run_main(self, module, argv):
+        buf = io.StringIO()
+        with redirect_stdout(buf):
+            code = module.main(argv)
+        return code, buf.getvalue()
+
+    def test_init_finds_db_by_wildcard_and_header(self):
+        """設定を手で書かずに作る。フォルダ名は * で探し、列は見出しで決め、場所や見出しの原文は画面に出さない。"""
+        folder = self.tmp / "ZZZ原材料DB"
+        folder.mkdir()
+        moved = [[r[8], r[1], r[3], r[0], r[9]] for r in DB]  # 列の順番が変わっても見出しで見つける
+        with open(folder / "原材料DB.csv", "w", encoding="cp932", newline="") as f:
+            csv.writer(f).writerows(moved)
+        new = self.tmp / "new.json"
+        code, out = self.run_main(match, ["--init", str(self.tmp / "*原材料DB" / "原材料DB.csv"), "--out", str(self.out), "--config", str(new)])
+        self.assertEqual(code, 0)
+        cfg = match.load_config(new)
+        self.assertEqual(cfg["columns"], {"code": 4, "name": 2, "allergen": 3, "source": 1, "updated": 5})
+        self.assertEqual(cfg["encoding"], "cp932")
+        self.assertIn("原材料DB 5 行", out)
+        for secret in ("ZZZ", "X社", "A001", str(self.tmp)):
+            self.assertNotIn(secret, out)
+        self.assertEqual([r["code"] for r in match.read_db(cfg)[1]], ["A001", "A002", "A003", "A004", "A005"])
+        self.run_main(match, ["--init", str(folder / "原材料DB.csv"), "--out", str(self.out), "--config", str(new)])
+        self.assertEqual(len(list(self.tmp.glob("new.*.json"))), 1)  # 作り直すと前の設定が残る
+
+    def test_init_stops_when_unsure(self):
+        def init(pattern, out):
+            with self.assertRaises(SystemExit) as e:
+                match.init_config(str(pattern), str(out), self.tmp / "x.json")
+            return str(e.exception)
+        self.assertIn("0 件", init(self.tmp / "無い*" / "原材料DB.csv", self.out))
+        (self.tmp / "原材料DB2.csv").write_text("a", encoding="utf-8")
+        self.assertIn("2 件", init(self.tmp / "原材料DB*.csv", self.out))
+        self.assertIn("出力先", init(self.db, self.tmp / "無いフォルダ" / "出力"))
+        self.assertIn("リポジトリ", init(self.db, match.REPO / "ichiji" / "出力"))
+        self.assertIn("アレルゲン=見つからない", init(self.tmp / "原材料DB2.csv", self.out))
+        self.assertFalse((self.tmp / "x.json").exists())
+
+    def test_probe_prints_positions_not_values(self):
+        """規格書の作り: 見出しの位置と件数だけを出し、値・ファイル名・シート名の原文は出さない。"""
+        folder = self.tmp / "取り込み済み"
+        folder.mkdir()
+        for name in ("a.xlsm", "b.xlsm", "c.xlsm", "ヒミツ商事.xlsm"):  # 最後の1件は原材料DBに載っていない
+            write_xlsx(folder / name, [
+                ("ヒミツ商事 規格書", {"A1": "ヒミツ商事 御中", "B5": "原 材 料 名", "B6": "ヒミツ小麦粉", "B7": "ヒミツ食塩", "D5": "食品添加物", "D6": "ヒミツ色素"}),
+                ("アレルゲン一覧", {"C3": "アレルゲン"})])
+        (folder / "d.xlsx").write_bytes(b"not a zip")
+        (folder / "~$a.xlsm").write_bytes(b"lock")
+        (self.tmp / "退避").mkdir()
+        shutil.copy(folder / "a.xlsm", self.tmp / "退避" / "a.xlsm")
+        code, out = self.run_main(probe, ["--config", str(self.cfg_path)])
+        self.assertEqual(code, 0)
+        self.assertIn("原材料DB 5 行のうち、元の規格書が見つかった 4 行・見つからない 1 行・同じ名前が複数 1 行", out)
+        self.assertIn("規格書 4 件（読めた 3・読めない 1［暗号化または古い形式 1］）、作りの型 1 種", out)
+        self.assertIn("規格書 5 件", self.run_main(probe, ["--dir", str(folder)])[1])
+        self.assertIn("原材料名: シート1のB5＝3件（下に値 3件・中央値2行）", out)
+        self.assertIn("食品添加物: シート1のD5＝3件（下に値 3件・中央値1行）", out)
+        self.assertIn("アレルゲン: シート2のC3＝3件（下に値 0件・中央値0行）", out)
+        self.assertIn("［＊規格書｜アレルゲン一覧］", out)
+        for secret in ("ヒミツ", "色素", "小麦", "食塩", "xlsm", str(self.tmp)):
+            self.assertNotIn(secret, out)
 
 
 if __name__ == "__main__":

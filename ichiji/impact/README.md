@@ -12,9 +12,13 @@
 
 ## はじめに（PC で1回）
 
-1. `ichiji/impact/local.example.json` を同じ場所に `local.json` の名前で写す（`local.json` は git の対象外）
-2. `db_csv` に原材料DB.csv の実際の場所、`out_dir` に出力先フォルダを書く。`columns` は原材料DB.csv の何列目か（1から数える）
-3. `python ichiji/impact/match.py --dry-run` で件数だけ確かめる
+```
+python ichiji/impact/match.py --init "W:\（共有フォルダ）\*原材料DB\原材料DB.csv" --out "W:\（出力先の親フォルダ）\規制影響チェック_コンビニ"
+```
+
+- 原材料DB.csv を探し（フォルダ名の一部に `*` や `?` を使える）、何列目が原材料名・アレルゲンかを見出しで確かめて、設定 `ichiji/impact/local.json` を作る。`local.json` は git の対象外
+- ちょうど1件に決まらない、必要な列が無い、出力先の親フォルダが無い、出力先がこのリポジトリの中、のどれかなら、何も作らずに理由を表示して止まる
+- 作り直すと、前の設定は `local.日時.json` として残る（これも git の対象外）
 
 ## 使い方
 
@@ -23,6 +27,16 @@ python ichiji/impact/match.py              # 直近60日の規制の論点（関
 python ichiji/impact/match.py --days 365   # 期間を変える
 python ichiji/impact/match.py --dry-run    # 書き出さずに件数だけ
 ```
+
+## 規格書の作りを調べる（次の段階の準備）
+
+```
+python ichiji/impact/probe.py
+```
+
+原材料DBの「ソース」欄に書かれた規格書（xlsm・xlsx）を全件読み、「原材料名」「添加物」などの見出しが、何枚目のシートのどのセルにあるかを数えます。画面に出るのは、`probe.py` に書いた一般的な語・セルの位置・件数だけです。規格書の値とファイル名は出しません。シート名は、一般的な語のほかを「＊」にします。
+
+規格書を AI モデルに開かせずに作りを知るための道具です（モデルに読ませることは、実データの外部送信に当たります）。
 
 ## 照合のしかた
 

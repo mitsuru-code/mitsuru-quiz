@@ -55,6 +55,8 @@ STATE_PATH = BASE / "state.json"
 LATEST_PATH = BASE / "latest.json"
 DIGEST_PATH = BASE / "digest.md"
 INBOX_DIR = BASE / "inbox"           # git の対象外。エージェントとの受け渡し用
+REGULATION_DIR = BASE / "regulation"  # 抜き出した規制の論点（<記事のid>.json。スキル ichiji-regulation が書く）
+REGULATION_EXTRA = BASE / "regulation_extra.json"  # 規制ウォッチに手で足す記事（自動で拾えなかったもの）
 
 JST = timezone(timedelta(hours=9))
 UA = "Mozilla/5.0 (primary-source collector; RSS reader)"
@@ -670,7 +672,17 @@ def prune(items, cfg, key, now):
     future = (now + timedelta(days=2)).isoformat(timespec="seconds")  # 締切日・開催日を拾った未来の日付は捨てる
     kept = [it for it in items if limit <= sort_key(it) <= future]
     kept.sort(key=sort_key, reverse=True)
-    return kept[: cfg["categories"][key].get("max_items", cfg["max_items_per_category"])]
+    # 件数の上限で消すのは規制ウォッチ以外だけ。規制ウォッチの記事は保存期間（retention_days）いっぱい残す
+    # （政策・法令は500件が約2週間分しかなく、論点を抜き出す前に意見募集5件が消えていた。2026-12-22）
+    room = cfg["categories"][key].get("max_items", cfg["max_items_per_category"]) - sum(1 for it in kept if is_regulation(it))
+    out = []
+    for it in kept:
+        if not is_regulation(it):
+            if room <= 0:
+                continue
+            room -= 1
+        out.append(it)
+    return out
 
 
 def build_digest(store, cfg, now, run_new):
@@ -742,15 +754,35 @@ def regulation_items(store, now, days=14):
     return sorted(out, key=sort_key, reverse=True)
 
 
-def write_regulation(store, now, days=14, path=None):
-    """規制ウォッチの一覧を ichiji/inbox/regulation.json に書く（スキル ichiji-regulation が読む）。"""
-    path = Path(path) if path else INBOX_DIR / "regulation.json"
-    rows = [{"id": it["id"], "title": it["title"], "link": it["link"], "published": it.get("published") or "",
-             "source": it["source"], "keywords": [str(r)[3:] for r in it.get("important_reasons") or [] if str(r).startswith("規制:")]}
-            for it in regulation_items(store, now, days)]
+def regulation_extra(cfg):
+    """規制ウォッチに手で足した記事（ichiji/regulation_extra.json）。id は収集した記事と同じ作り方なので、二重にはならない。"""
+    names = {src["key"]: src["name"] for src in cfg.get("sources", [])}
+    out = []
+    for n, r in enumerate(load_json(REGULATION_EXTRA, {}).get("items", []), 1):
+        key, title, link = r.get("source_key"), (r.get("title") or "").strip(), (r.get("link") or "").strip()
+        if key not in names or not title or not link.startswith("https://"):
+            print(f"[warn] {REGULATION_EXTRA.name} の {n}件目は使えません（source_key・title・link を確認）", file=sys.stderr)
+            continue
+        out.append({"id": item_id(key, link), "title": title, "link": link, "published": r.get("published") or "",
+                    "summary": r.get("summary") or "", "source": names[key], "important_reasons": ["規制:手動で追加"]})
+    return out
+
+
+def write_regulation(store, cfg, now, days=None):
+    """規制ウォッチのうち、まだ論点を抜き出していない記事を古い順に ichiji/inbox/regulation.json に書く
+    （スキル ichiji-regulation が先頭から読む）。days を省くと、保存している全期間を対象にする。"""
+    items = {it["id"]: it for it in regulation_items(store, now, days or cfg["retention_days"])}
+    for it in regulation_extra(cfg):
+        items.setdefault(it["id"], it)
+    done = {p.stem for p in REGULATION_DIR.glob("*.json")}
+    rows = [{"id": it["id"], "title": it["title"], "link": it["link"], "published": (it.get("published") or "")[:10],
+             "source": it["source"], "summary": it.get("summary") or "",
+             "keywords": [str(r)[3:] for r in it.get("important_reasons") or [] if str(r).startswith("規制:")]}
+            for it in sorted(items.values(), key=sort_key) if it["id"] not in done]
+    path = INBOX_DIR / "regulation.json"
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(json.dumps(rows, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
-    print(f"規制ウォッチ: 直近{days}日 {len(rows)} 件 → {path}")
+    print(f"規制ウォッチ: 論点の抜き出し待ち {len(rows)} 件（抜き出し済み {len(items) - len(rows)} 件は除く）→ {path}")
     return rows
 
 
@@ -1120,12 +1152,13 @@ def main(argv=None):
     p.add_argument("--apply-review", metavar="FILE", help="見直し結果JSONを反映")
     p.add_argument("--validate", action="store_true", help="config.json の書き間違いを調べる")
     p.add_argument("--export", metavar="DIR", help="ダイジェストと検索用データベースを DIR に書き出す（連携フォルダと同じ構成）")
-    p.add_argument("--regulation", nargs="?", const=14, type=int, metavar="DAYS",
-                   help="規制ウォッチの直近 DAYS 日（既定14）の記事を ichiji/inbox/regulation.json に書き出す")
+    p.add_argument("--regulation", nargs="?", const=0, type=int, metavar="DAYS",
+                   help="規制ウォッチのうち論点を抜き出していない記事を、古い順に ichiji/inbox/regulation.json に書き出す"
+                        "（DAYS を付けると直近 DAYS 日だけ。省くと保存している全期間）")
     args = p.parse_args(argv)
     if args.regulation is not None:
         cfg = load_json(CONFIG_PATH, None)
-        write_regulation(load_store(cfg), datetime.now(JST), args.regulation)
+        write_regulation(load_store(cfg), cfg, datetime.now(JST), args.regulation)
         return 0
     if args.export:
         cfg = load_json(CONFIG_PATH, None)

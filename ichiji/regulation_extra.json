@@ -1,0 +1,47 @@
+{
+  "_説明": "規制ウォッチに手で足す記事。自動収集で拾えなかった、または保存から消えた官公庁の発表を、論点の抜き出し（スキル ichiji-regulation）の対象にする。書くのは公開情報だけ（自社・取引先のことは書かない）。source_key は config.json の sources の key、link は発表元の個別ページ。抜き出しが終わった記事は自動で対象から外れるので、消さなくてよい",
+  "items": [
+    {
+      "source_key": "egov_pcm",
+      "title": "食品表示基準及び食品表示法第六条第八項に規定するアレルゲン、消費期限、食品を安全に摂取するために加熱を要するかどうかの別その他の食品を摂取する際の安全性に重要な影響を及ぼす事項等を定める内閣府令の一部を改正する内閣府令（案）に関する意見募集について",
+      "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=235080089&Mode=0",
+      "published": "2026-12-07",
+      "summary": "案の公示日：2026/12/07 受付締切日時：2027/01/12 23:59 カテゴリー：国民生活の安全・安心の確保 問合せ先（所管省庁・部局名等）：消費者庁食品表示課 03-3507-9138"
+    },
+    {
+      "source_key": "egov_pcm",
+      "title": "「乳及び乳製品の成分規格等に関する命令の一部を改正する内閣府令（案）」に関する御意見の募集について",
+      "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=235110037&Mode=0",
+      "published": "2026-12-07",
+      "summary": "案の公示日：2026/12/07 受付締切日時：2027/01/12 23:59 カテゴリー：国民生活の安全・安心の確保 問合せ先（所管省庁・部局名等）：消費者庁食品衛生基準審査課乳肉水産基準係 電話：03-3507-9351"
+    },
+    {
+      "source_key": "egov_pcm",
+      "title": "食品衛生法施行規則の一部を改正する省令案に関する御意見の募集について",
+      "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260286&Mode=0",
+      "published": "2026-12-07",
+      "summary": "案の公示日：2026/12/07 受付締切日時：2027/01/12 23:59 カテゴリー：厚生 問合せ先（所管省庁・部局名等）：厚生労働省健康・生活衛生局食品監視安全課（03-5253-1111）"
+    },
+    {
+      "source_key": "egov_pcm",
+      "title": "食品衛生法施行規則に係る情報通信技術を活用した行政の推進等に関する省令案に関する御意見の募集について",
+      "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260289&Mode=0",
+      "published": "2026-12-07",
+      "summary": "案の公示日：2026/12/07 受付締切日時：2027/01/06 17:00 カテゴリー：厚生 問合せ先（所管省庁・部局名等）：厚生労働省健康・生活衛生局食品監視安全課（03-5253-1111）"
+    },
+    {
+      "source_key": "egov_pcm",
+      "title": "サプリメント食品に係る規格基準の策定等に関する御意見の募集について",
+      "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=235110036&Mode=0",
+      "published": "2026-12-07",
+      "summary": "案の公示日：2026/12/07 受付締切日時：2027/01/12 23:59 カテゴリー：国民生活の安全・安心の確保 問合せ先（所管省庁・部局名等）：消費者庁 食品衛生基準審査課 電話：03-3507-9351"
+    },
+    {
+      "source_key": "caa",
+      "title": "食品表示基準の改正（令和8年4月1日内閣府令第34号）食物アレルギー表示",
+      "link": "https://www.caa.go.jp/policies/policy/food_labeling/food_labeling_act/assets/food_labeling_cms201_260401_07.pdf",
+      "published": "2026-04-01",
+      "summary": "収集を始める前に公布された改正。経過措置が続いているため手で足した。出典: 消費者庁「これまでの食品表示基準の改正概要について」"
+    }
+  ]
+}
