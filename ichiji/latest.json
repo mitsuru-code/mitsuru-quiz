@@ -1,6 +1,62 @@
 {
-  "fetched_at": "2026-12-22T12:51:45+09:00",
+  "fetched_at": "2026-12-22T13:50:58+09:00",
   "sources": {
+    "kantei": {
+      "name": "首相官邸",
+      "ok": true,
+      "fetched": 25,
+      "new": 2,
+      "skipped": 0
+    },
+    "egov_pcm": {
+      "name": "e-Gov パブリックコメント",
+      "ok": true,
+      "fetched": 12,
+      "new": 0,
+      "skipped": 0
+    },
+    "digital": {
+      "name": "デジタル庁",
+      "ok": true,
+      "fetched": 26,
+      "new": 0,
+      "skipped": 4
+    },
+    "meti": {
+      "name": "経済産業省",
+      "ok": true,
+      "fetched": 20,
+      "new": 1,
+      "skipped": 0
+    },
+    "mlit": {
+      "name": "国土交通省",
+      "ok": true,
+      "fetched": 14,
+      "new": 0,
+      "skipped": 0
+    },
+    "soumu": {
+      "name": "総務省",
+      "ok": true,
+      "fetched": 20,
+      "new": 4,
+      "skipped": 1
+    },
+    "mhlw": {
+      "name": "厚生労働省",
+      "ok": true,
+      "fetched": 40,
+      "new": 1,
+      "skipped": 1
+    },
+    "maff": {
+      "name": "農林水産省",
+      "ok": true,
+      "fetched": 40,
+      "new": 1,
+      "skipped": 0
+    },
     "caa": {
       "name": "消費者庁",
       "ok": true,
@@ -8,17 +64,59 @@
       "new": 0,
       "skipped": 0
     },
+    "fsa": {
+      "name": "金融庁",
+      "ok": true,
+      "fetched": 15,
+      "new": 0,
+      "skipped": 0
+    },
+    "mof": {
+      "name": "財務省",
+      "ok": true,
+      "fetched": 40,
+      "new": 2,
+      "skipped": 11
+    },
+    "boj": {
+      "name": "日本銀行",
+      "ok": true,
+      "fetched": 40,
+      "new": 2,
+      "skipped": 0
+    },
     "tdnet": {
       "name": "TDnet適時開示",
       "ok": true,
-      "fetched": 248,
-      "new": 8,
-      "skipped": 94
+      "fetched": 180,
+      "new": 0,
+      "skipped": 69
+    },
+    "prtimes": {
+      "name": "PR TIMES",
+      "ok": true,
+      "fetched": 60,
+      "new": 27,
+      "skipped": 33
+    },
+    "stat": {
+      "name": "総務省統計局",
+      "ok": true,
+      "fetched": 14,
+      "new": 0,
+      "skipped": 0
     },
     "fsc": {
       "name": "食品安全委員会",
       "ok": true,
       "fetched": 21,
+      "new": 0,
+      "skipped": 0
+    },
+    "estat": {
+      "name": "e-Stat 新着統計",
+      "ok": true,
+      "fetched": 20,
       "new": 0,
       "skipped": 0
     },
@@ -31,156 +129,717 @@
     }
   },
   "new_counts": {
-    "policy": 0,
-    "product": 0,
-    "corporate": 7,
-    "stats": 1,
+    "policy": 11,
+    "product": 18,
+    "corporate": 9,
+    "stats": 2,
     "safety": 0
   },
   "new_items": [
     {
-      "id": "tdnet-358e8e5aa957aeab",
-      "title": "Ｅ－ＳＳＧＡ－ＳＩＮ:アジア国債・公債ＥＴＦ（正式名称：ＡＢＦ汎アジア債券インデックス・ファンド）に関する日々の開示事項",
-      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261222500738.pdf=",
-      "published": "2026-12-22T12:30:00+09:00",
-      "summary": "アジア国債・公債ＥＴＦ（正式名称：ＡＢＦ汎アジア債券インデックス・ファンド）に関する日々の開示事項",
-      "source": "TDnet適時開示",
-      "source_kind": "決算・開示",
-      "category": "stats",
+      "id": "kantei-184820bc659e0a1c",
+      "title": "閣議の概要について",
+      "link": "https://www.kantei.go.jp/jp/tyoukanpress/202612/22_a.html",
+      "published": "2026-12-22T18:40:00+09:00",
+      "summary": "",
+      "source": "首相官邸",
+      "source_kind": "政府",
+      "category": "policy",
       "matched_keywords": [
-        "国債"
+        "閣議"
       ],
       "important": false,
       "important_reasons": [],
       "decided_by": "rule",
-      "collected_at": "2026-12-22T12:51:45+09:00"
+      "collected_at": "2026-12-22T13:50:58+09:00"
     },
     {
-      "id": "tdnet-b94323afc91fcf0c",
-      "title": "ディア・ライフ:第22回定時株主総会決議のお知らせ",
-      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261221500146.pdf=",
-      "published": "2026-12-22T12:30:00+09:00",
-      "summary": "第22回定時株主総会決議のお知らせ",
-      "source": "TDnet適時開示",
-      "source_kind": "決算・開示",
-      "category": "corporate",
+      "id": "kantei-eac211b57263f1be",
+      "title": "高市総理は第６７回２０２６年報道写真展を訪問しました",
+      "link": "https://www.kantei.go.jp/jp/105/actions/202612/22houdou_photo.html",
+      "published": "2026-12-22T17:40:00+09:00",
+      "summary": "",
+      "source": "首相官邸",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-22T13:50:58+09:00"
+    },
+    {
+      "id": "prtimes-bdaec0bdbe85c133",
+      "title": "Acer、5Kの高精細表示とΔE＜1の色精度を備えた27インチプロフェッショナルモニター「ProDesigner PE270Xsmipruzx」を12月22日発売",
+      "link": "https://prtimes.jp/main/html/rd/p/000001112.000000640.html",
+      "published": "2026-12-22T13:40:52+09:00",
+      "summary": "[日本エイサー株式会社] [画像1: https://prcdn.freetls.fastly.net/release_image/640/1112/640-1112-ea4b07297bb1a0ddf6d3c09ce05cfe68-1080x608.png?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
       "matched_keywords": [
-        "株主総会"
+        "発売"
       ],
       "important": false,
       "important_reasons": [],
       "decided_by": "rule",
-      "collected_at": "2026-12-22T12:51:45+09:00"
+      "collected_at": "2026-12-22T13:50:58+09:00"
     },
     {
-      "id": "tdnet-75ddf993c5241372",
-      "title": "ディア・ライフ:役員人事に関するお知らせ",
-      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261221500147.pdf=",
-      "published": "2026-12-22T12:30:00+09:00",
-      "summary": "役員人事に関するお知らせ",
-      "source": "TDnet適時開示",
-      "source_kind": "決算・開示",
+      "id": "prtimes-8effa57328a4dd78",
+      "title": "水月雨（MOONDROP）初のアクティブHiFiスピーカー「MM3A」が12月24日（木）より販売開始",
+      "link": "https://prtimes.jp/main/html/rd/p/000000049.000170901.html",
+      "published": "2026-12-22T13:40:52+09:00",
+      "summary": "[MOONDROP株式会社] MOONDROP株式会社は、水月雨（MOONDROP）初となるスピーカー製品、5モード接続対応の多用途3インチ・アクティブHiFiスピーカー「MM3A」を、2026年12月24日（木）より日本国内にて正式発売いたします。 [画像1: ht...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "発売",
+        "販売開始"
+      ],
+      "important": true,
+      "important_reasons": [
+        "販売開始"
+      ],
+      "decided_by": "rule",
+      "collected_at": "2026-12-22T13:50:58+09:00"
+    },
+    {
+      "id": "prtimes-3d9f1707cf5eb58c",
+      "title": "Hexagon、接触式スキャンを強化した測定ソフトウェア「PC-DMIS」の最新版を国内提供開始",
+      "link": "https://prtimes.jp/main/html/rd/p/000000029.000148625.html",
+      "published": "2026-12-22T13:40:52+09:00",
+      "summary": "[Hexagon Manufacturing Intelligence株式会社] Hexagon Manufacturing Intelligence株式会社（本社：東京都港区、代表取締役社長：池谷望、以下「Hexagon」）は、PC-DMIS 2025.1および2025.2の新機能・機能向上を統合し品質を向上した「PC-DMIS 2026年版」の国...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "提供開始"
+      ],
+      "important": true,
+      "important_reasons": [
+        "提供開始"
+      ],
+      "decided_by": "rule",
+      "collected_at": "2026-12-22T13:50:58+09:00"
+    },
+    {
+      "id": "prtimes-0767f47c42c6e8bb",
+      "title": "「LLMOチェキ」、Googleの生成AI検索での表示回数とクリック数を毎日自動で取得する機能を提供開始",
+      "link": "https://prtimes.jp/main/html/rd/p/000000135.000177930.html",
+      "published": "2026-12-22T13:40:52+09:00",
+      "summary": "[株式会社Itera] [画像1: https://prcdn.freetls.fastly.net/release_image/177930/135/177930-135-aab7af8e343210fc253ce56874458877-1672x941.png?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "提供開始"
+      ],
+      "important": true,
+      "important_reasons": [
+        "提供開始"
+      ],
+      "decided_by": "rule",
+      "collected_at": "2026-12-22T13:50:58+09:00"
+    },
+    {
+      "id": "prtimes-3074d133179806d3",
+      "title": "前例のない仕事を任された、大企業のチームへ。実践ツール集「Muture Toolbox」をリニューアル",
+      "link": "https://prtimes.jp/main/html/rd/p/000000029.000156524.html",
+      "published": "2026-12-22T13:40:52+09:00",
+      "summary": "[Muture] [画像1: https://prcdn.freetls.fastly.net/release_image/156524/29/156524-29-a01d759ff622926f58b12e29f5511076-864x452.png?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&am...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "リニューアル"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-22T13:50:58+09:00"
+    },
+    {
+      "id": "prtimes-18cbb6c6c7ccddab",
+      "title": "ライフジェンス、AI エージェント搭載の業務アプリケーション基盤「Lifegence Cloud」を提供開始",
+      "link": "https://prtimes.jp/main/html/rd/p/000000003.000140848.html",
+      "published": "2026-12-22T13:40:52+09:00",
+      "summary": "[ライフジェンス株式会社] ライフジェンス株式会社（本社：東京都豊島区、代表取締役社長：野村 正和）は、オープンソースのノーコード／ローコード開発基盤「Frappe（フラッペ）」に統合された AI エージェントに適切な統制を組み込み、Pa...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "提供開始"
+      ],
+      "important": true,
+      "important_reasons": [
+        "提供開始"
+      ],
+      "decided_by": "rule",
+      "collected_at": "2026-12-22T13:50:58+09:00"
+    },
+    {
+      "id": "prtimes-49ae001814a32187",
+      "title": "ネクストジェン、経済産業省が定める「DX認定事業者」認定を更新（3期連続）",
+      "link": "https://prtimes.jp/main/html/rd/p/000000021.000177698.html",
+      "published": "2026-12-22T13:40:52+09:00",
+      "summary": "[株式会社ネクストジェン] 株式会社ネクストジェン（本社:東京都港区、代表取締役社長 執行役員 CEO:大西 新二）は2026年12月1日、経済産業省が定めるDX（デジタルトランスフォーメーション）認定制度に基づく「DX認定事業者」の認定を更...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
       "category": "corporate",
       "matched_keywords": [
-        "役員",
+        "代表取締役",
+        "役員"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-22T13:50:58+09:00"
+    },
+    {
+      "id": "prtimes-d2c4b1e748fbe8a3",
+      "title": "「新たな防衛戦略とベイカレントの挑戦」と題して、株式会社ベイカレント 執行役員 松本 恭典氏によるセミナーを2027年2月2日(火)に開催!!",
+      "link": "https://prtimes.jp/main/html/rd/p/000004875.000032407.html",
+      "published": "2026-12-22T13:40:52+09:00",
+      "summary": "[株式会社 新社会システム総合研究所] [画像: https://prcdn.freetls.fastly.net/release_image/32407/4875/32407-4875-6671fe2127d5c5d615fcb3d0fd041b89-1672x941.png?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&.…",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "役員"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-22T13:50:58+09:00"
+    },
+    {
+      "id": "prtimes-b112c91ed6e1a8e9",
+      "title": "季節限定のおいしさを家族みんなでお楽しみいただけます 季節限定「野菜生活100 完熟３種のももミックス」新発売",
+      "link": "https://prtimes.jp/main/html/rd/p/000000480.000099065.html",
+      "published": "2026-12-22T13:40:52+09:00",
+      "summary": "[カゴメ株式会社] [画像1: https://prcdn.freetls.fastly.net/release_image/99065/480/99065-480-ebbdcf78df1bd64581ddd60c6f153906-1280x853.jpg?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&a...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "新発売",
+        "発売"
+      ],
+      "important": true,
+      "important_reasons": [
+        "新発売"
+      ],
+      "decided_by": "rule",
+      "collected_at": "2026-12-22T13:50:58+09:00"
+    },
+    {
+      "id": "prtimes-00ed2af7f28b4242",
+      "title": "TVアニメ『文豪ストレイドッグス』十周年記念！2027年1月8日(金)より東京駅一番街いちばんプラザで期間限定POP UP SHOPを開催",
+      "link": "https://prtimes.jp/main/html/rd/p/000000360.000095831.html",
+      "published": "2026-12-22T13:40:52+09:00",
+      "summary": "[株式会社マリモクラフト] [画像1: https://prcdn.freetls.fastly.net/release_image/95831/360/95831-360-43203d62f7bd066eacfb917f1cb65042-1500x1500.jpg?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "期間限定"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-22T13:50:58+09:00"
+    },
+    {
+      "id": "prtimes-8c1a64a9df89c04e",
+      "title": "「LED電球」に関する市場調査《“日本初”検証調査》 結果",
+      "link": "https://prtimes.jp/main/html/rd/p/000000260.000053054.html",
+      "published": "2026-12-22T13:40:52+09:00",
+      "summary": "[株式会社未来トレンド研究機構] (株)未来トレンド研究機構（東京都千代田区、代表取締役：村岡 征晃）は、“「LED電球」に関する市場調査《“日本初”検証調査》”を実施した。 ■市場調査テーマ ・「LED電球」に関する市場調査 ■調査概要 ・本...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-22T13:50:58+09:00"
+    },
+    {
+      "id": "prtimes-eb41f542f5c14654",
+      "title": "三井住友カード、【Visa Infinite・プラチナプリファード・ゴールド会員限定！】Vトリップでのホテル予約でVポイント最大20％還元！冬のポイント還元キャンペーンを開催",
+      "link": "https://prtimes.jp/main/html/rd/p/000001051.000032321.html",
+      "published": "2026-12-22T13:40:52+09:00",
+      "summary": "[三井住友カード株式会社] 三井住友カード株式会社（本社：東京都江東区、代表取締役社長：佐々木 丈也 以下：「三井住友カード」）は、三井住友カード会員・V会員向け旅行予約サイト「Vトリップ」において、2026年12月7日（月）から2027...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-22T13:50:58+09:00"
+    },
+    {
+      "id": "prtimes-d0723f600dd7cbee",
+      "title": "サン宝石「ほっぺちゃん」×クラックスのプライズ景品コラボ、12月新作も色とりどりのラインナップで魅了！",
+      "link": "https://prtimes.jp/main/html/rd/p/000000141.000148433.html",
+      "published": "2026-12-22T13:40:52+09:00",
+      "summary": "[メモリーテックつくば株式会社] キャラクター雑貨の企画・販売を手がけるメモリーテックつくば株式会社インタラクティブコンテンツ事業部サン宝石（本社：茨城県筑西市／代表取締役：鈴木伸也 ）は、株式会社クラックス（本社：大阪市中央区／代...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "コラボ"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-22T13:50:58+09:00"
+    },
+    {
+      "id": "prtimes-852b876aa201e55e",
+      "title": "「TVアニメ『カリスマ』SANDWICH CAFE」2027年1月より東京＆大阪＆愛知にて開催決定！描き起こしミニキャラのコラボメニュー＆オリジナルグッズが登場",
+      "link": "https://prtimes.jp/main/html/rd/p/000000412.000048489.html",
+      "published": "2026-12-22T13:40:52+09:00",
+      "summary": "[Anique株式会社] [画像1: https://prcdn.freetls.fastly.net/release_image/48489/412/48489-412-ccbd02a6d0207c7999f160f453e064e6-3900x2935.png?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "登場",
+        "コラボ"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-22T13:50:58+09:00"
+    },
+    {
+      "id": "prtimes-47b359baa883f39d",
+      "title": "冬の推し活を甘く彩る！”いちご”モチーフの推し活アイテムがサンキューマートに新登場！1月下旬よりALL390円（税込429円）で発売",
+      "link": "https://prtimes.jp/main/html/rd/p/000000869.000002319.html",
+      "published": "2026-12-22T13:40:52+09:00",
+      "summary": "[エルソニック株式会社] 「Be Smile, Be Kawaii」をテーマに、キャラクターの限定アイテムを中心としたカワイイ推しグッズがいつ来てもALL390円で手に入るショップ「サンキューマート」（エルソニック株式会社）は、冬のイベントを“いち...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "発売",
+        "登場",
+        "新登場"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-22T13:50:58+09:00"
+    },
+    {
+      "id": "prtimes-526c28b5d2bca91f",
+      "title": "毎年恒例！「第4回にっこりーノ選抜総選挙」が12月26日（土）からスタート！ 選抜13シリーズ・全77キャラクターがエントリー！",
+      "link": "https://prtimes.jp/main/html/rd/p/000000051.000173164.html",
+      "published": "2026-12-22T13:40:52+09:00",
+      "summary": "[株式会社Qualia] 株式会社Qualia（本社：東京都、代表取締役：小川勇矢）が展開するぬいぐるみカプセルトイブランド「にっこりーノ」は、毎年恒例の人気企画「第4回にっこりーノ選抜総選挙」を開催いたします。 ファンの皆さまか...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-22T13:50:58+09:00"
+    },
+    {
+      "id": "prtimes-6e6c7db8817324ad",
+      "title": "【実態調査】CMSの拡張・外部連携で73.6％が失敗等を経験。担当者500名の調査から見えた実態",
+      "link": "https://prtimes.jp/main/html/rd/p/000000131.000045699.html",
+      "published": "2026-12-22T13:40:52+09:00",
+      "summary": "[株式会社ソフトフロントホールディングス] 株式会社ソフトフロントホールディングス（本社：東京都千代田区、代表取締役社長：時 慧）の子会社であり、商用CMSおよびWeb関連サービス・製品の企画・開発・販売などを手がける株式会社サイト・パブリス（本...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "子会社",
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-22T13:50:58+09:00"
+    },
+    {
+      "id": "prtimes-1ce99983a3f25c6a",
+      "title": "【アパマンショップ】クリスマスは、まだ終わらない！新豊洲で12月26日・27日、2日間限定のアンコール開催！",
+      "link": "https://prtimes.jp/main/html/rd/p/000000516.000049635.html",
+      "published": "2026-12-22T13:40:52+09:00",
+      "summary": "[APAMAN] クリスマスが終わっても、もう少しだけ、あのワクワクを。 「アパマンショップ」を展開するAPAMAN株式会社（本社：東京都中央区、代表取締役社長：山崎 戒）は、当社が運営する福岡県北九州市のポップカルチャー...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-22T13:50:58+09:00"
+    },
+    {
+      "id": "prtimes-f423ec227745333b",
+      "title": "DYM人事部主催「第24回 人事クラブ（人事交流会）」開催",
+      "link": "https://prtimes.jp/main/html/rd/p/000000583.000027235.html",
+      "published": "2026-12-22T13:40:52+09:00",
+      "summary": "[DYM] WEB事業、人材事業、海外医療事業などを中心に、M&A事業やスポーツ事業など多角的に事業を展開する株式会社DYM（読み：ディーワイエム、本社：東京都品川区、代表取締役社長：水谷佑毅）は、2026年12月10日（...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "M&A",
+        "代表取締役",
         "人事"
       ],
       "important": false,
       "important_reasons": [],
       "decided_by": "rule",
-      "collected_at": "2026-12-22T12:51:45+09:00"
+      "collected_at": "2026-12-22T13:50:58+09:00"
     },
     {
-      "id": "tdnet-f58f63b023874cb0",
-      "title": "マブチモーター:自己株式の消却日決定に関するお知らせ",
-      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261221599957.pdf=",
-      "published": "2026-12-22T12:30:00+09:00",
-      "summary": "自己株式の消却日決定に関するお知らせ",
-      "source": "TDnet適時開示",
-      "source_kind": "決算・開示",
-      "category": "corporate",
+      "id": "prtimes-f8e1cdd533c4e3bf",
+      "title": "企業サイト向けセキュアCMS「ゼロサバ」を提供開始― WordPressからの移行・静的化に対応。被害の連鎖を抑える環境分離と、AIによる運用効率化を両立",
+      "link": "https://prtimes.jp/main/html/rd/p/000000019.000122101.html",
+      "published": "2026-12-22T13:40:52+09:00",
+      "summary": "[Lab&Design株式会社] Lab&Design株式会社（本社：東京都目黒区、代表取締役社長：白方啓文）は、2026年12月21日より、セキュリティを重視した企業サイト向けCMS「ゼロサバ（ZERO SABA）」の提供を開始しました。 [画像1: https://...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
       "matched_keywords": [
-        "自己株式"
+        "提供開始"
+      ],
+      "important": true,
+      "important_reasons": [
+        "提供開始"
+      ],
+      "decided_by": "rule",
+      "collected_at": "2026-12-22T13:50:58+09:00"
+    },
+    {
+      "id": "prtimes-3e5880b4a40d88f9",
+      "title": "焼きたてパンの「PAR-BAKED」が贈る、もうひとつの冷凍スイーツ。ひんやりとろける生ドーナツ「ボンボローニ」4種が新登場！",
+      "link": "https://prtimes.jp/main/html/rd/p/000000059.000012404.html",
+      "published": "2026-12-22T13:40:52+09:00",
+      "summary": "[株式会社クリエイティブアルファ] 株式会社クリエイティブアルファ（所在地：東京都港区、代表取締役：田代 章）が率いるCAグループでベーカリー事業を営む株式会社鎌倉ベーカリーは、公式オンラインショップ「PAR-BAKED（パーベイク）」および「...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "登場",
+        "新登場"
       ],
       "important": false,
       "important_reasons": [],
       "decided_by": "rule",
-      "collected_at": "2026-12-22T12:51:45+09:00"
+      "collected_at": "2026-12-22T13:50:58+09:00"
     },
     {
-      "id": "tdnet-4c51449b79f83ecc",
-      "title": "Ｒ－福岡:福岡リート投資法人投資口に対する公開買付けの開始に関するお知らせ",
-      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261222500764.pdf=",
-      "published": "2026-12-22T12:30:00+09:00",
-      "summary": "福岡リート投資法人投資口に対する公開買付けの開始に関するお知らせ",
-      "source": "TDnet適時開示",
-      "source_kind": "決算・開示",
-      "category": "corporate",
+      "id": "prtimes-da5185eb48129df8",
+      "title": "アンデルセン小谷サービスエリア（上り線）限定「ひろしま、めぐる実り ハートのベイクドケーキ」 12月26日より新発売",
+      "link": "https://prtimes.jp/main/html/rd/p/000000181.000009964.html",
+      "published": "2026-12-22T13:40:52+09:00",
+      "summary": "[株式会社アンデルセン・パン生活文化研究所] [画像1: https://prcdn.freetls.fastly.net/release_image/9964/181/9964-181-3ff91d147c0a775a07c0495828f6b5e5-1080x1350.jpg?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&…",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
       "matched_keywords": [
-        "公開買付"
+        "新発売",
+        "発売"
       ],
       "important": true,
       "important_reasons": [
-        "公開買付"
+        "新発売"
       ],
       "decided_by": "rule",
-      "collected_at": "2026-12-22T12:51:45+09:00"
+      "collected_at": "2026-12-22T13:50:58+09:00"
     },
     {
-      "id": "tdnet-5308a7d51437b13a",
-      "title": "Ｇ－アストロスケール:米国子会社の新規防衛案件の受注に関するお知らせ",
-      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261222500646.pdf=",
-      "published": "2026-12-22T12:00:00+09:00",
-      "summary": "米国子会社の新規防衛案件の受注に関するお知らせ",
-      "source": "TDnet適時開示",
-      "source_kind": "決算・開示",
-      "category": "corporate",
+      "id": "prtimes-f7d97d4cd67d9994",
+      "title": "一般社団法人日本テレワーク協会（JTA）公式ホームページを全面リニューアル",
+      "link": "https://prtimes.jp/main/html/rd/p/000000052.000113405.html",
+      "published": "2026-12-22T13:40:52+09:00",
+      "summary": "[JTA] 一般社団法人日本テレワーク協会（所在地：東京都千代田区、以下「JTA」）は、アイ・モバイル株式会社（本社：東京都渋谷区、以下「アイ・モバイル」）が提供するホームページ作成サービス「Smartpage（スマート...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
       "matched_keywords": [
-        "子会社"
+        "リニューアル"
       ],
       "important": false,
       "important_reasons": [],
       "decided_by": "rule",
-      "collected_at": "2026-12-22T12:51:45+09:00"
+      "collected_at": "2026-12-22T13:50:58+09:00"
     },
     {
-      "id": "tdnet-a4af91858a860e85",
-      "title": "Ｐ－ハウジング・Ｓ:TOKYO PRO Market及びFukuoka PRO Marketにおける当社株式の上場廃止申請及び定款一部変更に関するお知らせ",
-      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261222500541.pdf=",
-      "published": "2026-12-22T12:00:00+09:00",
-      "summary": "TOKYO PRO Market及びFukuoka PRO Marketにおける当社株式の上場廃止申請及び定款一部変更に関するお知らせ",
-      "source": "TDnet適時開示",
-      "source_kind": "決算・開示",
+      "id": "prtimes-87bbde437024e8ca",
+      "title": "「まるで足元のダウンジャケット」スリッパシリーズ累計30,000足突破のmoophemから室内外兼用のキルティング冬用スリッパが新登場。発売記念30％OFFクーポン配布中",
+      "link": "https://prtimes.jp/main/html/rd/p/000001297.000079792.html",
+      "published": "2026-12-22T13:40:52+09:00",
+      "summary": "[Fun Standard株式会社] Fun Standard株式会社（株式会社RKB毎日ホールディングス グループ、本社：福岡県大野城市、代表取締役：大屋良介、笹森広貴）が展開するブランド「moophem（ムーフェム）」より、累計販売数30,000足を突破したス...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "発売",
+        "登場",
+        "新登場"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-22T13:50:58+09:00"
+    },
+    {
+      "id": "prtimes-14fc417ccf308e89",
+      "title": "ソルクシーズグループ イー・アイ・ソルNI パートナープログラムで「Platinum Partner 2027」に認定",
+      "link": "https://prtimes.jp/main/html/rd/p/000000084.000078806.html",
+      "published": "2026-12-22T13:40:52+09:00",
+      "summary": "[株式会社ソルクシーズ] 株式会社ソルクシーズ（本社:東京都港区、代表取締役社長:秋山博紀）のグループ会社である株式会社イー・アイ・ソル（本社:東京都港区、代表取締役社長:平澤 啓、以下 EISOL）は、米Emersonのテスト＆計測ビジネ...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
       "category": "corporate",
       "matched_keywords": [
-        "上場"
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-22T13:50:58+09:00"
+    },
+    {
+      "id": "prtimes-675c9495bb7e275c",
+      "title": "■「大阪／東京モーターサイクルショー」×「にじさんじ」コラボ決定！大人気ライバー「本間ひまわり」さんと「リゼ・ヘルエスタ」さんの二人をアンバサダーとして起用！",
+      "link": "https://prtimes.jp/main/html/rd/p/000000018.000047368.html",
+      "published": "2026-12-22T13:40:52+09:00",
+      "summary": "[一般社団法人 日本⼆輪車普及安全協会] 一般社団法人日本二輪車普及安全協会（専務理事：高橋 亮）は、「第43回大阪モーターサイクルショー2027」（2027年3月20日～22日＠インテックス大阪）及び「第54回東京モーターサイクルショー2027」（2027年3...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "コラボ"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-22T13:50:58+09:00"
+    },
+    {
+      "id": "prtimes-0412ba14b1243bd3",
+      "title": "AIエージェントにWeb運用を任せ、運用を重ねるほど自社に合った形へ進化させる「WebOps AI Platform」を提供開始",
+      "link": "https://prtimes.jp/main/html/rd/p/000000334.000000106.html",
+      "published": "2026-12-22T13:40:52+09:00",
+      "summary": "[メンバーズ] DX現場のデジタル実装パートナーである株式会社メンバーズ（本社：東京都中央区、代表取締役社長：高野 明彦、東証プライム：2130、以下「メンバーズ」）は、AIエージェントにWeb運用の一連の業務を任せ、運用を...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "提供開始"
       ],
       "important": true,
       "important_reasons": [
-        "上場廃止",
-        "廃止"
+        "提供開始"
       ],
       "decided_by": "rule",
-      "collected_at": "2026-12-22T12:51:45+09:00"
+      "collected_at": "2026-12-22T13:50:58+09:00"
     },
     {
-      "id": "tdnet-bc822b9f13166a5f",
-      "title": "Ｒ－東急ＲＥ:東急リアル・エステート投資法人投資口に対する公開買付けの開始に関するお知らせ",
-      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261222500724.pdf=",
-      "published": "2026-12-22T12:00:00+09:00",
-      "summary": "東急リアル・エステート投資法人投資口に対する公開買付けの開始に関するお知らせ",
-      "source": "TDnet適時開示",
-      "source_kind": "決算・開示",
-      "category": "corporate",
+      "id": "mof-b4519b5383af35d4",
+      "title": "関税・外国為替等審議会 関税分科会（令和8年11月20日開催）議事録",
+      "link": "https://www.mof.go.jp/about_mof/councils/customs_foreign_exchange/sub-of_customs/proceedings_customs/proceedings/kana20261120.html",
+      "published": "2026-12-22T13:10:00+09:00",
+      "summary": "",
+      "source": "財務省",
+      "source_kind": "政府",
+      "category": "policy",
       "matched_keywords": [
-        "公開買付"
+        "審議会"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-22T13:50:58+09:00"
+    },
+    {
+      "id": "mof-91514c8b996ef293",
+      "title": "関税・外国為替等審議会 関税分科会 特殊関税部会（令和8年11月20日開催）議事録",
+      "link": "https://www.mof.go.jp/about_mof/councils/customs_foreign_exchange/sub-of_customs/proceedings_tokusyu/proceedings/kanb20261120.html",
+      "published": "2026-12-22T13:10:00+09:00",
+      "summary": "",
+      "source": "財務省",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [
+        "審議会"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-22T13:50:58+09:00"
+    },
+    {
+      "id": "boj-37c8dac69d7979e0",
+      "title": "「第12回中央銀行デジタル通貨に関する連絡協議会」の開催について",
+      "link": "http://www.boj.or.jp/paym/digital/dig261222a.pdf",
+      "published": "2026-12-22T12:00:00+09:00",
+      "summary": "",
+      "source": "日本銀行",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-22T13:50:58+09:00"
+    },
+    {
+      "id": "maff-0c6a4e69c5097bab",
+      "title": "グリーンテック集中見本市の出展者が決定しました！",
+      "link": "https://www.maff.go.jp/j/press/nousan/kaki/261222.html",
+      "published": "2026-12-22T11:00:00+09:00",
+      "summary": "",
+      "source": "農林水産省",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-22T13:50:58+09:00"
+    },
+    {
+      "id": "boj-d53546e9f2502251",
+      "title": "営業毎旬報告（12月20日現在）",
+      "link": "http://www.boj.or.jp/statistics/boj/other/acmai/release/2026/ac261220.htm",
+      "published": "2026-12-22T10:00:00+09:00",
+      "summary": "",
+      "source": "日本銀行",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-22T13:50:58+09:00"
+    },
+    {
+      "id": "soumu-9337f341101909d6",
+      "title": "情報通信審議会 情報通信技術分科会 新世代モバイル通信システム委員会（第40回）",
+      "link": "https://www.soumu.go.jp/main_sosiki/joho_tsusin/policyreports/joho_tsusin/5th_generation/02kiban14_04001385.html",
+      "published": "2026-12-22T05:00:00+09:00",
+      "summary": "情報通信審議会 情報通信技術分科会 新世代モバイル通信システム委員会（第40回）",
+      "source": "総務省",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [
+        "審議会"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-22T13:50:58+09:00"
+    },
+    {
+      "id": "soumu-7cc13bc86de878f5",
+      "title": "フロンティアAI時代の通信事業におけるデータの保護・セキュリティの在り方に関する検討会（第6回）",
+      "link": "https://www.soumu.go.jp/main_sosiki/kenkyu/data_protection/02kiban18_02000540.html",
+      "published": "2026-12-22T05:00:00+09:00",
+      "summary": "フロンティアAI時代の通信事業におけるデータの保護・セキュリティの在り方に関する検討会（第6回）",
+      "source": "総務省",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-22T13:50:58+09:00"
+    },
+    {
+      "id": "soumu-3b6b2b0b6cd62bcd",
+      "title": "情報通信審議会 電気通信事業政策部会 接続政策委員会(第88回) 配布資料",
+      "link": "https://www.soumu.go.jp/main_sosiki/joho_tsusin/policyreports/joho_tsusin/setsuzoku_seisaku/02kiban03_04001209.html",
+      "published": "2026-12-22T05:00:00+09:00",
+      "summary": "情報通信審議会 電気通信事業政策部会 接続政策委員会(第88回) 配布資料",
+      "source": "総務省",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [
+        "審議会"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-22T13:50:58+09:00"
+    },
+    {
+      "id": "soumu-abdb97ca902580b4",
+      "title": "情報通信審議会 情報通信技術分科会 電波有効利用委員会 無線従事者制度の在り方検討作業班（第5回）",
+      "link": "https://www.soumu.go.jp/main_sosiki/joho_tsusin/policyreports/joho_tsusin/denpa_yukoriyo/musenjujisha/02kiban09_04000754.html",
+      "published": "2026-12-22T05:00:00+09:00",
+      "summary": "情報通信審議会 情報通信技術分科会 電波有効利用委員会 無線従事者制度の在り方検討作業班（第5回）",
+      "source": "総務省",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [
+        "制度",
+        "審議会"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-22T13:50:58+09:00"
+    },
+    {
+      "id": "meti-3efa0e99f712770c",
+      "title": "電気工事士法施行令の一部を改正する政令が閣議決定されました",
+      "link": "https://www.meti.go.jp/press/2026/12/20261222003.html",
+      "published": "2026-12-22T00:00:00+09:00",
+      "summary": "",
+      "source": "経済産業省",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [
+        "改正",
+        "施行",
+        "閣議決定",
+        "閣議",
+        "政令"
       ],
       "important": true,
       "important_reasons": [
-        "公開買付"
+        "施行",
+        "閣議決定"
       ],
       "decided_by": "rule",
-      "collected_at": "2026-12-22T12:51:45+09:00"
+      "collected_at": "2026-12-22T13:50:58+09:00"
+    },
+    {
+      "id": "mhlw-0d8275c279130cf5",
+      "title": "第26回 医薬品等行政評価・監視委員会資料",
+      "link": "https://www.mhlw.go.jp/stf/newpage_78225.html",
+      "published": "2026-12-21T13:30:00+09:00",
+      "summary": "",
+      "source": "厚生労働省",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-22T13:50:58+09:00"
     }
   ]
 }

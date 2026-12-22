@@ -1,7 +1,7 @@
 {
   "category": "stats",
   "label": "統計・経済指標",
-  "updated_at": "2026-12-22T12:51:45+09:00",
+  "updated_at": "2026-12-22T13:50:58+09:00",
   "items": [
     {
       "id": "tdnet-358e8e5aa957aeab",
@@ -19,6 +19,36 @@
       "important_reasons": [],
       "decided_by": "rule",
       "collected_at": "2026-12-22T12:51:45+09:00"
+    },
+    {
+      "id": "boj-37c8dac69d7979e0",
+      "title": "「第12回中央銀行デジタル通貨に関する連絡協議会」の開催について",
+      "link": "http://www.boj.or.jp/paym/digital/dig261222a.pdf",
+      "published": "2026-12-22T12:00:00+09:00",
+      "summary": "",
+      "source": "日本銀行",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-22T13:50:58+09:00"
+    },
+    {
+      "id": "boj-d53546e9f2502251",
+      "title": "営業毎旬報告（12月20日現在）",
+      "link": "http://www.boj.or.jp/statistics/boj/other/acmai/release/2026/ac261220.htm",
+      "published": "2026-12-22T10:00:00+09:00",
+      "summary": "",
+      "source": "日本銀行",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-22T13:50:58+09:00"
     },
     {
       "id": "mof-b8ce50812767ed49",
