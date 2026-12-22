@@ -1,8 +1,135 @@
 {
   "category": "corporate",
   "label": "企業情報（決算・IR）",
-  "updated_at": "2026-12-22T11:56:21+09:00",
+  "updated_at": "2026-12-22T12:51:45+09:00",
   "items": [
+    {
+      "id": "tdnet-b94323afc91fcf0c",
+      "title": "ディア・ライフ:第22回定時株主総会決議のお知らせ",
+      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261221500146.pdf=",
+      "published": "2026-12-22T12:30:00+09:00",
+      "summary": "第22回定時株主総会決議のお知らせ",
+      "source": "TDnet適時開示",
+      "source_kind": "決算・開示",
+      "category": "corporate",
+      "matched_keywords": [
+        "株主総会"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-22T12:51:45+09:00"
+    },
+    {
+      "id": "tdnet-75ddf993c5241372",
+      "title": "ディア・ライフ:役員人事に関するお知らせ",
+      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261221500147.pdf=",
+      "published": "2026-12-22T12:30:00+09:00",
+      "summary": "役員人事に関するお知らせ",
+      "source": "TDnet適時開示",
+      "source_kind": "決算・開示",
+      "category": "corporate",
+      "matched_keywords": [
+        "役員",
+        "人事"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-22T12:51:45+09:00"
+    },
+    {
+      "id": "tdnet-f58f63b023874cb0",
+      "title": "マブチモーター:自己株式の消却日決定に関するお知らせ",
+      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261221599957.pdf=",
+      "published": "2026-12-22T12:30:00+09:00",
+      "summary": "自己株式の消却日決定に関するお知らせ",
+      "source": "TDnet適時開示",
+      "source_kind": "決算・開示",
+      "category": "corporate",
+      "matched_keywords": [
+        "自己株式"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-22T12:51:45+09:00"
+    },
+    {
+      "id": "tdnet-4c51449b79f83ecc",
+      "title": "Ｒ－福岡:福岡リート投資法人投資口に対する公開買付けの開始に関するお知らせ",
+      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261222500764.pdf=",
+      "published": "2026-12-22T12:30:00+09:00",
+      "summary": "福岡リート投資法人投資口に対する公開買付けの開始に関するお知らせ",
+      "source": "TDnet適時開示",
+      "source_kind": "決算・開示",
+      "category": "corporate",
+      "matched_keywords": [
+        "公開買付"
+      ],
+      "important": true,
+      "important_reasons": [
+        "公開買付"
+      ],
+      "decided_by": "rule",
+      "collected_at": "2026-12-22T12:51:45+09:00"
+    },
+    {
+      "id": "tdnet-5308a7d51437b13a",
+      "title": "Ｇ－アストロスケール:米国子会社の新規防衛案件の受注に関するお知らせ",
+      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261222500646.pdf=",
+      "published": "2026-12-22T12:00:00+09:00",
+      "summary": "米国子会社の新規防衛案件の受注に関するお知らせ",
+      "source": "TDnet適時開示",
+      "source_kind": "決算・開示",
+      "category": "corporate",
+      "matched_keywords": [
+        "子会社"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-22T12:51:45+09:00"
+    },
+    {
+      "id": "tdnet-a4af91858a860e85",
+      "title": "Ｐ－ハウジング・Ｓ:TOKYO PRO Market及びFukuoka PRO Marketにおける当社株式の上場廃止申請及び定款一部変更に関するお知らせ",
+      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261222500541.pdf=",
+      "published": "2026-12-22T12:00:00+09:00",
+      "summary": "TOKYO PRO Market及びFukuoka PRO Marketにおける当社株式の上場廃止申請及び定款一部変更に関するお知らせ",
+      "source": "TDnet適時開示",
+      "source_kind": "決算・開示",
+      "category": "corporate",
+      "matched_keywords": [
+        "上場"
+      ],
+      "important": true,
+      "important_reasons": [
+        "上場廃止",
+        "廃止"
+      ],
+      "decided_by": "rule",
+      "collected_at": "2026-12-22T12:51:45+09:00"
+    },
+    {
+      "id": "tdnet-bc822b9f13166a5f",
+      "title": "Ｒ－東急ＲＥ:東急リアル・エステート投資法人投資口に対する公開買付けの開始に関するお知らせ",
+      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261222500724.pdf=",
+      "published": "2026-12-22T12:00:00+09:00",
+      "summary": "東急リアル・エステート投資法人投資口に対する公開買付けの開始に関するお知らせ",
+      "source": "TDnet適時開示",
+      "source_kind": "決算・開示",
+      "category": "corporate",
+      "matched_keywords": [
+        "公開買付"
+      ],
+      "important": true,
+      "important_reasons": [
+        "公開買付"
+      ],
+      "decided_by": "rule",
+      "collected_at": "2026-12-22T12:51:45+09:00"
+    },
     {
       "id": "tdnet-2a826403ba383223",
       "title": "Ｒ－コンフォリア:コンフォリア・レジデンシャル投資法人投資口に対する公開買付けの開始に関するお知らせ",
@@ -26406,135 +26533,6 @@
         "決算",
         "決算短信",
         "四半期"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-12T07:22:34+09:00"
-    },
-    {
-      "id": "tdnet-7f55c7046d0b8a01",
-      "title": "Ａｏｂａ‐ＢＢＴ:当社システムへの不正アクセスに関するお知らせ（第一報）",
-      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261211595524.pdf=",
-      "published": "2026-12-11T16:00:00+09:00",
-      "summary": "当社システムへの不正アクセスに関するお知らせ（第一報）",
-      "source": "TDnet適時開示",
-      "source_kind": "決算・開示",
-      "category": "corporate",
-      "matched_keywords": [
-        "不正"
-      ],
-      "important": true,
-      "important_reasons": [
-        "不正"
-      ],
-      "decided_by": "rule",
-      "collected_at": "2026-12-12T07:22:34+09:00"
-    },
-    {
-      "id": "tdnet-971d6109664bdaea",
-      "title": "アゼアス:2027年4月期第2四半期（中間期）決算短信〔日本基準〕（連結）",
-      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261208593499.pdf=",
-      "published": "2026-12-11T16:00:00+09:00",
-      "summary": "2027年4月期第2四半期（中間期）決算短信〔日本基準〕（連結）",
-      "source": "TDnet適時開示",
-      "source_kind": "決算・開示",
-      "category": "corporate",
-      "matched_keywords": [
-        "決算",
-        "決算短信",
-        "四半期"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-12T07:22:34+09:00"
-    },
-    {
-      "id": "tdnet-0a0afc7f610d92c4",
-      "title": "トーエル:2027年４月期第２四半期（中間期）決算短信〔日本基準〕(連結)",
-      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261211595287.pdf=",
-      "published": "2026-12-11T16:00:00+09:00",
-      "summary": "2027年４月期第２四半期（中間期）決算短信〔日本基準〕(連結)",
-      "source": "TDnet適時開示",
-      "source_kind": "決算・開示",
-      "category": "corporate",
-      "matched_keywords": [
-        "決算",
-        "決算短信",
-        "四半期"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-12T07:22:34+09:00"
-    },
-    {
-      "id": "tdnet-8485243c154349a7",
-      "title": "山岡家:2027年１月期 第３四半期決算短信〔日本基準〕（非連結）",
-      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261211595195.pdf=",
-      "published": "2026-12-11T16:00:00+09:00",
-      "summary": "2027年１月期 第３四半期決算短信〔日本基準〕（非連結）",
-      "source": "TDnet適時開示",
-      "source_kind": "決算・開示",
-      "category": "corporate",
-      "matched_keywords": [
-        "決算",
-        "決算短信",
-        "四半期"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-12T07:22:34+09:00"
-    },
-    {
-      "id": "tdnet-cac3b22e546d1122",
-      "title": "日東網:2027年４月期 第２四半期（中間期）決算短信〔日本基準〕（連結）",
-      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261208592941.pdf=",
-      "published": "2026-12-11T16:00:00+09:00",
-      "summary": "2027年４月期 第２四半期（中間期）決算短信〔日本基準〕（連結）",
-      "source": "TDnet適時開示",
-      "source_kind": "決算・開示",
-      "category": "corporate",
-      "matched_keywords": [
-        "決算",
-        "決算短信",
-        "四半期"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-12T07:22:34+09:00"
-    },
-    {
-      "id": "tdnet-a97b58a48345be32",
-      "title": "日本化:自己株式の取得状況及び取得終了に関するお知らせ",
-      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261211595186.pdf=",
-      "published": "2026-12-11T16:00:00+09:00",
-      "summary": "自己株式の取得状況及び取得終了に関するお知らせ",
-      "source": "TDnet適時開示",
-      "source_kind": "決算・開示",
-      "category": "corporate",
-      "matched_keywords": [
-        "自己株式"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-12T07:22:34+09:00"
-    },
-    {
-      "id": "tdnet-e85dbc301a713c1c",
-      "title": "Ｐ－ネクストハンズ:福岡証券取引所Fukuoka PRO Marketへの上場申請（重複上場）のお知らせ",
-      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261211595331.pdf=",
-      "published": "2026-12-11T16:00:00+09:00",
-      "summary": "福岡証券取引所Fukuoka PRO Marketへの上場申請（重複上場）のお知らせ",
-      "source": "TDnet適時開示",
-      "source_kind": "決算・開示",
-      "category": "corporate",
-      "matched_keywords": [
-        "上場"
       ],
       "important": false,
       "important_reasons": [],

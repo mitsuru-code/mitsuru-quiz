@@ -1,6 +1,6 @@
 # 一次情報ダイジェスト
 
-最終更新: 2026-12-22 11:56 JST　／　今回の新着 30 件
+最終更新: 2026-12-22 12:51 JST　／　今回の新着 8 件
 
 政府機関・企業の発表元から直接集めた情報です。⭐は重要（法律の成立・施行、業績修正、M&A、リコール等）。
 
@@ -13,7 +13,7 @@
 - ⭐ 2026-12-15 [「農林水産大臣がその生産又は流通を所管する遺伝子組換え植物に係る第一種使用規程の承認の申請について」の一部改正案についての意見・情報の募集について](https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=550004451&Mode=0)（e-Gov パブリックコメント）
 - ⭐ 2026-12-11 [第9回食物アレルギー表示に関するアドバイザー会議の開催について](https://www.caa.go.jp/notice/entry/048373/)（消費者庁）
 
-## 政策・法令（新着 1 件／保存 500 件）
+## 政策・法令（新着 0 件／保存 500 件）
 
 **重要**
 
@@ -79,10 +79,13 @@
 - 2026-12-22 [【12月24日発売】平日はOLとして働く人気コスプレイヤー・ないる、初の本格デジタル写真集を幻冬舎より2冊同時リリース！](https://prtimes.jp/main/html/rd/p/000001212.000007254.html)（PR TIMES）
 - 2026-12-22 [【12月24日発売】万バズ連発のコスプレイヤー・僕のプリン、初の本格デジタル写真集を幻冬舎より2冊同時リリース！](https://prtimes.jp/main/html/rd/p/000001213.000007254.html)（PR TIMES）
 
-## 企業情報（決算・IR）（新着 28 件／保存 1500 件）
+## 企業情報（決算・IR）（新着 7 件／保存 1500 件）
 
 **重要**
 
+- ⭐ 2026-12-22 [Ｒ－福岡:福岡リート投資法人投資口に対する公開買付けの開始に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261222500764.pdf=)（TDnet適時開示）
+- ⭐ 2026-12-22 [Ｐ－ハウジング・Ｓ:TOKYO PRO Market及びFukuoka PRO Marketにおける当社株式の上場廃止申請及び定款一部変更に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261222500541.pdf=)（TDnet適時開示）
+- ⭐ 2026-12-22 [Ｒ－東急ＲＥ:東急リアル・エステート投資法人投資口に対する公開買付けの開始に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261222500724.pdf=)（TDnet適時開示）
 - ⭐ 2026-12-22 [Ｒ－コンフォリア:コンフォリア・レジデンシャル投資法人投資口に対する公開買付けの開始に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261222500668.pdf=)（TDnet適時開示）
 - ⭐ 2026-12-22 [ゼンショーＨＤ:当社連結子会社(株式会社ココスジャパン)における不正アクセスによる個人情報漏えいに関するお詫びとお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261218599592.pdf=)（TDnet適時開示）
 - ⭐ 2026-12-22 [「第三者委員会ドットコム」、foxcaleが運営に参画しリニューアル 企業の不正・不祥事に関する公表資料2,210点をデータベース化、誰でも横断検索可能に。他社事案の原因・再発防止策を学べる場へ](https://prtimes.jp/main/html/rd/p/000000012.000121127.html)（PR TIMES）
@@ -90,12 +93,16 @@
 - ⭐ 2026-12-21 [ＧＭＯインターネット:特別損失の計上並びに通期連結業績予想及び期末配当予想の修正に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261221500256.pdf=)（TDnet適時開示）
 - ⭐ 2026-12-21 [Ｇ－ベーシック:当社サービス「ferret One」への不正アクセスによる外部サービス連携用認証情報の不正取得および 個人情報の漏えいに関するお知らせ（第一報）](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261221500200.pdf=)（TDnet適時開示）
 - ⭐ 2026-12-21 [Ｇ－日本ホスピス:代表取締役の異動（追加選定および役職変更）に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261207592874.pdf=)（TDnet適時開示）
-- ⭐ 2026-12-21 [ＲＥＶＯＬＵＴＩＯＮ:代表取締役の異動に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261221500128.pdf=)（TDnet適時開示）
-- ⭐ 2026-12-21 [ＲＥＶＯＬＵＴＩＯＮ:第三者委員会調査結果の開示時期変更、2026年10月期第３四半期決算短信及び2026年10月期決算短信の開示時期再変更、改善計画策定方針実施スケジュールの再々変更](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261221500132.pdf=)（TDnet適時開示）
-- ⭐ 2026-12-21 [Ｇ－ＧＭＯコマース:業績予想および配当予想の修正（上方修正・増配）に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261221599853.pdf=)（TDnet適時開示）
 
 **最新**
 
+- 2026-12-22 [ディア・ライフ:第22回定時株主総会決議のお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261221500146.pdf=)（TDnet適時開示）
+- 2026-12-22 [ディア・ライフ:役員人事に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261221500147.pdf=)（TDnet適時開示）
+- 2026-12-22 [マブチモーター:自己株式の消却日決定に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261221599957.pdf=)（TDnet適時開示）
+- ⭐ 2026-12-22 [Ｒ－福岡:福岡リート投資法人投資口に対する公開買付けの開始に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261222500764.pdf=)（TDnet適時開示）
+- 2026-12-22 [Ｇ－アストロスケール:米国子会社の新規防衛案件の受注に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261222500646.pdf=)（TDnet適時開示）
+- ⭐ 2026-12-22 [Ｐ－ハウジング・Ｓ:TOKYO PRO Market及びFukuoka PRO Marketにおける当社株式の上場廃止申請及び定款一部変更に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261222500541.pdf=)（TDnet適時開示）
+- ⭐ 2026-12-22 [Ｒ－東急ＲＥ:東急リアル・エステート投資法人投資口に対する公開買付けの開始に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261222500724.pdf=)（TDnet適時開示）
 - ⭐ 2026-12-22 [Ｒ－コンフォリア:コンフォリア・レジデンシャル投資法人投資口に対する公開買付けの開始に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261222500668.pdf=)（TDnet適時開示）
 - 2026-12-22 [Ｎ－三菱ＵＦＪ証ＨＤ:上場ETN（発行者：三菱UFJ証券ホールディングス株式会社）に関する日々の開示事項](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261222500618.pdf=)（TDnet適時開示）
 - 2026-12-22 [オカダアイヨン:（訂正・数値データ訂正）「2027年３月期 第２四半期（中間期）決算短信〔日本基準〕（連結）」の一部訂正について](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261221500172.pdf=)（TDnet適時開示）
@@ -104,15 +111,8 @@
 - 2026-12-22 [Ｐ－シーズクリエイト:自己株式立会外買付取引（ToSTNeT-３）による自己株式の取得結果及び取得終了に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261221599943.pdf=)（TDnet適時開示）
 - ⭐ 2026-12-22 [ゼンショーＨＤ:当社連結子会社(株式会社ココスジャパン)における不正アクセスによる個人情報漏えいに関するお詫びとお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261218599592.pdf=)（TDnet適時開示）
 - 2026-12-22 [Ｇ－クラシコム:自己株式立会外買付取引（ToSTNeT-3）による自己株式の取得結果及び自己株式の取得終了に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261221500073.pdf=)（TDnet適時開示）
-- 2026-12-22 [その症例、アライナーで進めますか。患者さんの資料を読み、論文で答えるAIへ](https://prtimes.jp/main/html/rd/p/000000008.000139222.html)（PR TIMES）
-- 2026-12-22 [【日本初】全国第1号の「KINUJO ROOM」認証施設が誕生！全室オーシャンフロントのアーバンリゾート『GRAND MONday Resort 東京ベイ舞浜』でワンランク上の美容体験を叶える特別客室](https://prtimes.jp/main/html/rd/p/000000054.000094687.html)（PR TIMES）
-- 2026-12-22 [WAKU、オイシックスのCVC「Future Food Fund」と新潟日報社から出資を受け、米どころ新潟での事業展開を加速](https://prtimes.jp/main/html/rd/p/000000022.000163969.html)（PR TIMES）
-- 2026-12-22 [株式会社ライブリンクス 福岡県初（第1号）のAIMS（ISO/IEC 42001）認定取得](https://prtimes.jp/main/html/rd/p/000000033.000083214.html)（PR TIMES）
-- 2026-12-22 [太陽化学が国内最大級の美の祭典「Tokyo Beauty Week 2026」に参加](https://prtimes.jp/main/html/rd/p/000000031.000076067.html)（PR TIMES）
-- 2026-12-22 [木のオブジェ「kiibo」初の企画展を、銀座・GINZA HAKKO 木の香で1月13日から開催。サタケシュンスケさんと木を焦がして描く、絵付けワークショップも](https://prtimes.jp/main/html/rd/p/000000002.000186002.html)（PR TIMES）
-- 2026-12-22 [新しい一年のはじまりを、王様のお菓子で。那須パラダイスヴィレッジ「Bartizan Bread Factory」新年の伝統菓子「ガレット・デ・ロワ 2027」予約受付中](https://prtimes.jp/main/html/rd/p/000000343.000014699.html)（PR TIMES）
 
-## 統計・経済指標（新着 0 件／保存 356 件）
+## 統計・経済指標（新着 1 件／保存 357 件）
 
 **重要**
 
@@ -129,6 +129,7 @@
 
 **最新**
 
+- 2026-12-22 [Ｅ－ＳＳＧＡ－ＳＩＮ:アジア国債・公債ＥＴＦ（正式名称：ＡＢＦ汎アジア債券インデックス・ファンド）に関する日々の開示事項](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261222500738.pdf=)（TDnet適時開示）
 - 2026-12-21 [国債市場特別参加者会合（第122回）議事要旨](https://www.mof.go.jp/about_mof/councils/meeting_of_jgbsp/proceedings/261214.html)（財務省）
 - 2026-12-21 [いい生活:2026年11月度 月次概況（速報）に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261221599800.pdf=)（TDnet適時開示）
 - 2026-12-21 [西松屋チェ:2027年２月期売上高前年比速報（12月度）](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261221500045.pdf=)（TDnet適時開示）
@@ -143,9 +144,8 @@
 - 2026-12-21 [（論文）金融研究所DPS：グローバル・バリュー・チェーンにおける供給ショックとインフレ圧力：ネットワーク中心性の役割](http://www.boj.or.jp/research/imes/dps/dps261221a.htm)（日本銀行）
 - 2026-12-21 [任期付職員の募集について（国際局調査課（投資企画審査室））](https://www.mof.go.jp/about_mof/recruit/mof/ninkitsuki/20261201141809.html)（財務省）
 - 2026-12-21 [「サービス産業動態統計調査」2026年（令和8年）10月分（速報）](https://www.soumu.go.jp/menu_news/s-news/01toukei05_01000352.html)（総務省）
-- 2026-12-21 [統計委員会 第10回デジタル部会](https://www.soumu.go.jp/main_sosiki/singi/toukei/digital/kaigi/02shingi05_02000853.html)（総務省）
 
-## 安全・リスク・行政処分（新着 1 件／保存 131 件）
+## 安全・リスク・行政処分（新着 0 件／保存 131 件）
 
 **重要**
 
