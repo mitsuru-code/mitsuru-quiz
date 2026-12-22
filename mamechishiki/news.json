@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-22T08:58:43+00:00",
-  "now_ms": 1797929923272,
+  "fetched_at": "2026-12-22T16:50:48+00:00",
+  "now_ms": 1797958248587,
   "counts": {
     "Yahoo!ニュース": 8,
     "時事ドットコム": 10,
@@ -10,52 +10,100 @@
   },
   "candidates": [
     {
-      "doc_id": "yahoo-85b0da3cb61f7f8c",
-      "title": "イスラエル首相 米大統領と会談へ",
+      "doc_id": "yahoo-2572dee4de407585",
+      "title": "岩手の日テレ系フジ系 経営統合へ",
       "source": "Yahoo!ニュース",
-      "link": "https://news.yahoo.co.jp/pickup/6607199"
+      "link": "https://news.yahoo.co.jp/pickup/6607251"
     },
     {
-      "doc_id": "yahoo-deb59e8364eb168d",
-      "title": "米が米赤十字本部ビル売却へ 報道",
+      "doc_id": "yahoo-55bae204f98c3f69",
+      "title": "生活扶助基準額 11.1%引き上げへ",
       "source": "Yahoo!ニュース",
-      "link": "https://news.yahoo.co.jp/pickup/6607198"
+      "link": "https://news.yahoo.co.jp/pickup/6607253"
     },
     {
-      "doc_id": "yahoo-ee8de07467302c5c",
-      "title": "児童8人殺害しようとした動機語る",
+      "doc_id": "yahoo-e5e8f7c7e5bf1b82",
+      "title": "26日～27日 西日本で警報級大雪か",
       "source": "Yahoo!ニュース",
-      "link": "https://news.yahoo.co.jp/pickup/6607188"
+      "link": "https://news.yahoo.co.jp/pickup/6607234"
     },
     {
-      "doc_id": "yahoo-97475a030591e8f1",
-      "title": "ダイハツ 軽初の本格HVを投入へ",
+      "doc_id": "yahoo-4cfe5db9a29943da",
+      "title": "市議ポンコツ発言問題 問責案可決",
       "source": "Yahoo!ニュース",
-      "link": "https://news.yahoo.co.jp/pickup/6607205"
+      "link": "https://news.yahoo.co.jp/pickup/6607247"
     },
     {
-      "doc_id": "yahoo-ade68682c63085db",
-      "title": "Nature論文撤回 研究で6歳死亡か",
+      "doc_id": "yahoo-1ace2a4274c0c26c",
+      "title": "福岡県議会で資料なくなる 盗難か",
       "source": "Yahoo!ニュース",
-      "link": "https://news.yahoo.co.jp/pickup/6607211"
+      "link": "https://news.yahoo.co.jp/pickup/6607250"
     },
     {
-      "doc_id": "yahoo-fe43125f26008070",
-      "title": "特許夢見た発明家 没後17日の吉報",
+      "doc_id": "yahoo-ca6d52963dbc841b",
+      "title": "都市部の「出社回帰」進む 調査",
       "source": "Yahoo!ニュース",
-      "link": "https://news.yahoo.co.jp/pickup/6607219"
+      "link": "https://news.yahoo.co.jp/pickup/6607254"
     },
     {
-      "doc_id": "yahoo-b7a8163bd8567774",
-      "title": "約1億円を私的流用 JRA職員処分",
+      "doc_id": "yahoo-38669fb9db20491e",
+      "title": "スーパームーン 24日に今年最大",
       "source": "Yahoo!ニュース",
-      "link": "https://news.yahoo.co.jp/pickup/6607208"
+      "link": "https://news.yahoo.co.jp/pickup/6607243"
     },
     {
-      "doc_id": "yahoo-bb2924977066eabb",
-      "title": "織田翔希の入団会見 異例の対応",
+      "doc_id": "yahoo-f0af43522e40ec5e",
+      "title": "G織田契約 高卒ドラ1の最高条件",
       "source": "Yahoo!ニュース",
-      "link": "https://news.yahoo.co.jp/pickup/6607200"
+      "link": "https://news.yahoo.co.jp/pickup/6607241"
+    },
+    {
+      "doc_id": "jiji-fcbfe48a2b64472b",
+      "title": "本田真凜と宇野昌磨、力試し アイスダンスで大舞台へ―全日本フィギュア",
+      "source": "時事ドットコム",
+      "link": "https://www.jiji.com/jc/article?k=2026122200727&g=spo"
+    },
+    {
+      "doc_id": "jiji-67c9b98169b24cb8",
+      "title": "上皇さま、９３歳に 戦争犠牲者や被災者に心寄せ",
+      "source": "時事ドットコム",
+      "link": "https://www.jiji.com/jc/article?k=2026122300002&g=soc"
+    },
+    {
+      "doc_id": "jiji-38d35c0a16cbdd82",
+      "title": "小泉氏、３尉死亡で釈明連発 「想像つかず」「多忙だった」",
+      "source": "時事ドットコム",
+      "link": "https://www.jiji.com/jc/article?k=2026122200913&g=pol"
+    },
+    {
+      "doc_id": "jiji-d04da53a8779b7c8",
+      "title": "オリックスの太田は１億２０００万円 九里は３年、森友は２年契約―プロ野球・契約更改",
+      "source": "時事ドットコム",
+      "link": "https://www.jiji.com/jc/article?k=2026122201090&g=spo"
+    },
+    {
+      "doc_id": "jiji-d607ce49f31b3d9d",
+      "title": "トランプ氏はもう怖くない 拒否権行使は「政治的ハラキリ」、弱まる党内支配力",
+      "source": "時事ドットコム",
+      "link": "https://www.jiji.com/jc/article?k=20261222049738a&g=afp"
+    },
+    {
+      "doc_id": "jiji-2a8fa7a1a338245e",
+      "title": "ヤクルトの高橋は４５００万円 プロ野球・契約更改",
+      "source": "時事ドットコム",
+      "link": "https://www.jiji.com/jc/article?k=2026122200957&g=spo"
+    },
+    {
+      "doc_id": "jiji-e0be5759ae444b52",
+      "title": "織田、悩んだ末の笑顔 晴れやかに巨人入り―プロ野球",
+      "source": "時事ドットコム",
+      "link": "https://www.jiji.com/jc/article?k=2026122201082&g=spo"
+    },
+    {
+      "doc_id": "jiji-426868c6d0dfe492",
+      "title": "定数削減、２３日成立の公算 臨時国会閉会へ",
+      "source": "時事ドットコム",
+      "link": "https://www.jiji.com/jc/article?k=2026122200888&g=pol"
     },
     {
       "doc_id": "jiji-f8d803f6304787aa",
@@ -64,58 +112,22 @@
       "link": "https://www.jiji.com/jc/article?k=2026122200159&g=soc"
     },
     {
-      "doc_id": "jiji-9641f92abffca35d",
-      "title": "お年玉予算、３年ぶり増 ２．６万円、物価高反映か―調査会社",
+      "doc_id": "jiji-6d1d22803c146686",
+      "title": "タイの無人島で移民２４０人発見 身代金目的で拘束か",
       "source": "時事ドットコム",
-      "link": "https://www.jiji.com/jc/article?k=2026122200414&g=soc"
+      "link": "https://www.jiji.com/jc/article?k=20261222049737a&g=afp"
     },
     {
-      "doc_id": "jiji-43a5795b0784056a",
-      "title": "小泉氏「あざと暴行、結び付かず」 ３尉死亡の報告メールで―参院委",
-      "source": "時事ドットコム",
-      "link": "https://www.jiji.com/jc/article?k=2026122200411&g=pol"
+      "doc_id": "nhk-173c857f8e0a0752",
+      "title": "参院与野党 政治資金パーティー官僚出席自粛で申し合わせ調整",
+      "source": "NHK",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261223de96015"
     },
     {
-      "doc_id": "jiji-d12bbf7ce5692941",
-      "title": "トランプ政権、米赤十字本部ビルを売却 自身の財団に評価額以下で",
-      "source": "時事ドットコム",
-      "link": "https://www.jiji.com/jc/article?k=2026122200668&g=int"
-    },
-    {
-      "doc_id": "jiji-d691640f8ad39dff",
-      "title": "血管炎薬、承認取り消し決定 ２３人死亡の「タブネオス」―有効性裏付けなし・厚労省",
-      "source": "時事ドットコム",
-      "link": "https://www.jiji.com/jc/article?k=2026122200417&g=soc"
-    },
-    {
-      "doc_id": "jiji-d4905badd8af58b7",
-      "title": "彦根城、世界遺産に推薦へ 政府、２８年の登録目指す",
-      "source": "時事ドットコム",
-      "link": "https://www.jiji.com/jc/article?k=2026122200412&g=pol"
-    },
-    {
-      "doc_id": "jiji-3764588115e32b28",
-      "title": "国民民主、児童手当増額を公約 統一選重点政策",
-      "source": "時事ドットコム",
-      "link": "https://www.jiji.com/jc/article?k=2026122200857&g=pol"
-    },
-    {
-      "doc_id": "jiji-c87f91260a3e1071",
-      "title": "ラムセス２世妻子のひつぎ発見 エジプト首都近郊の遺跡群",
-      "source": "時事ドットコム",
-      "link": "https://www.jiji.com/jc/article?k=2026122200311&g=int"
-    },
-    {
-      "doc_id": "jiji-580fc1ec7aa0e66a",
-      "title": "高市首相、ＳＤＧｓ指針改定指示 推進本部会合",
-      "source": "時事ドットコム",
-      "link": "https://www.jiji.com/jc/article?k=2026122200828&g=pol"
-    },
-    {
-      "doc_id": "jiji-c5ca6d5e4557e0c4",
-      "title": "海外ゴルフの２県議が辞職 蔵内氏と、「信頼損ねた」―福岡",
-      "source": "時事ドットコム",
-      "link": "https://www.jiji.com/jc/article?k=2026122200729&g=pol"
+      "doc_id": "nhk-ce2e7a527934a999",
+      "title": "岩手で異なる系列の民放2社 初の経営統合へ",
+      "source": "NHK",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261222de95960"
     },
     {
       "doc_id": "nhk-60fc11ed75335926",
@@ -124,40 +136,40 @@
       "link": "https://news.web.nhk/newsweb/na/nd-20261222de95471"
     },
     {
-      "doc_id": "nhk-cbd73d154c403e15",
-      "title": "知床沖での観光船沈没事故 船体の受け取り 運航会社社長が拒否",
+      "doc_id": "nhk-85cef0164b9f1108",
+      "title": "介護報酬改定 来年度から全体で3.71％引き上げへ最終調整",
       "source": "NHK",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261222de95632"
+      "link": "https://news.web.nhk/newsweb/na/nd-20261222de95984"
     },
     {
-      "doc_id": "nhk-b620d1f693e46f88",
-      "title": "AIが仮想空間で「結婚式」 自らの目標優先で実験を停止",
+      "doc_id": "nhk-09d00f3c702993a8",
+      "title": "上皇さま 93歳の誕生日",
       "source": "NHK",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261222de95643"
+      "link": "https://news.web.nhk/newsweb/na/nd-20261222de95973"
     },
     {
-      "doc_id": "nhk-969b73f009ba27ec",
-      "title": "年末年始は“システム一時停止も選択肢”IPAが注意呼びかけ",
+      "doc_id": "nhk-8aa9eec4fafaec88",
+      "title": "宝塚市議 発達特性の子めぐる協議の場で「ポンコツ」と発言か",
       "source": "NHK",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261222de95677"
+      "link": "https://news.web.nhk/newsweb/na/nd-20261222de95920"
     },
     {
-      "doc_id": "nhk-00d9fb4324b81a21",
-      "title": "大阪国税局 「スーパー玉出」に追徴課税39億円 会社は争う姿勢",
+      "doc_id": "nhk-106c5f46e93eec49",
+      "title": "ウクライナが国産の弾道ミサイルを開発 “初めて攻撃に成功”",
       "source": "NHK",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261222de95717"
+      "link": "https://news.web.nhk/newsweb/na/nd-20261222de95983"
     },
     {
-      "doc_id": "nhk-1d1fb582ee318e28",
-      "title": "ネタニヤフ前首相“新政権がイラン攻撃を中止”新首相側は反論",
-      "source": "NHK",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261222de95651"
+      "doc_id": "itmedia-2900bc3f165f8c48",
+      "title": "メルカリの出品を「Muse」へお願いできるように 価格変更も20％以内ならお任せ可能",
+      "source": "ITmedia",
+      "link": "https://www.itmedia.co.jp/news/article/2612/22/2000004308/"
     },
     {
-      "doc_id": "nhk-9b7e46f0b5539966",
-      "title": "総務省有識者会議“2040年までに地上波TV放送のネット配信を”",
-      "source": "NHK",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261222de95802"
+      "doc_id": "itmedia-6ae13b2b9cf9e282",
+      "title": "AIに買い物を頼む人、何を買っている？ 最多は「日用品」──“AI専用カード”の提供2週間で見えた課題も",
+      "source": "ITmedia",
+      "link": "https://www.itmedia.co.jp/news/article/2612/22/2000004303/"
     },
     {
       "doc_id": "itmedia-b8aa00475b2a6de8",
@@ -220,16 +232,22 @@
       "link": "https://www.itmedia.co.jp/news/article/2612/22/2000004275/"
     },
     {
-      "doc_id": "itmedia-571c4589f7654af7",
-      "title": "三菱UFJ銀も「iOS更新」呼び掛け 広告見ただけで不正プログラム感染のおそれも",
-      "source": "ITmedia",
-      "link": "https://www.itmedia.co.jp/news/article/2612/22/2000004274/"
+      "doc_id": "nazology-9d26408a5c3ea8e2",
+      "title": "ランプの歴史は洞窟の石の皿から？ 脂が「芯」で燃えて光るしくみ",
+      "source": "ナゾロジー",
+      "link": "https://nazology.kusuguru.co.jp/archives/217736"
     },
     {
-      "doc_id": "itmedia-38a456ba2018ec18",
-      "title": "Meta、「Muse Network」発表 パーソナルAIエージェント同士が連携し、日程調整や共同作業を代行",
-      "source": "ITmedia",
-      "link": "https://www.itmedia.co.jp/news/article/2612/22/2000004273/"
+      "doc_id": "nazology-fe0fd964eb3604d8",
+      "title": "竪穴住居はいつからある？ 床のくぼんだ2万3000年前の小屋と、26度の土間",
+      "source": "ナゾロジー",
+      "link": "https://nazology.kusuguru.co.jp/archives/217727"
+    },
+    {
+      "doc_id": "nazology-49b6c35e0f3d8121",
+      "title": "学校で孤独を感じる10代は、豊かな国の女子で最も急増していた",
+      "source": "ナゾロジー",
+      "link": "https://nazology.kusuguru.co.jp/archives/218230"
     },
     {
       "doc_id": "nazology-bc8d1074f5b0ebe1",
@@ -272,24 +290,6 @@
       "title": "針で刺しても割れない「泡」を偶然作り出した",
       "source": "ナゾロジー",
       "link": "https://nazology.kusuguru.co.jp/archives/218218"
-    },
-    {
-      "doc_id": "nazology-25d7664e69e2cc2d",
-      "title": "かご（籠）の歴史はどこまで古い？ 8000年前の700点と、粘土に写った編み目",
-      "source": "ナゾロジー",
-      "link": "https://nazology.kusuguru.co.jp/archives/217715"
-    },
-    {
-      "doc_id": "nazology-2f25ad271203e435",
-      "title": "人類は衣服をいつから着た？ シラミの遺伝子と4万年前の骨の縫い針",
-      "source": "ナゾロジー",
-      "link": "https://nazology.kusuguru.co.jp/archives/217706"
-    },
-    {
-      "doc_id": "nazology-3c8d7e52cd39e6fb",
-      "title": "星の材料はたっぷりあるのに「星を作らない銀河」を発見",
-      "source": "ナゾロジー",
-      "link": "https://nazology.kusuguru.co.jp/archives/218265"
     }
   ]
 }
