@@ -224,7 +224,7 @@ class CollectorTest(unittest.TestCase):
         copied = (drive / "ダイジェスト" / "一次情報ダイジェスト.md").read_text(encoding="utf-8")
         self.assertEqual(copied, (self.tmp / "digest.md").read_text(encoding="utf-8"))
         # 検索UI用のデータベース（1行1記事のJSON）が分類ごとにでき、件数が data/*.json と一致する
-        for k in ("policy", "product", "corporate", "stats", "safety"):
+        for k in ("policy", "product", "corporate", "stats", "safety", "trend"):
             lines = (drive / "データベース" / f"一次情報DB-{k}.txt").read_text(encoding="utf-8").splitlines()
             rows = [json.loads(x) for x in lines]
             self.assertEqual(len(rows), len(self.load(k)))
@@ -248,9 +248,11 @@ class CollectorTest(unittest.TestCase):
         bad["sources"].append(dict(bad["sources"][0]))                       # key 重複
         bad["sources"].append({"key": "x", "name": "x", "kind": "政府", "url": "ftp://x",
                                "default_category": "sports", "type": "browser"})  # url・分類・how
+        bad["sources"].append({"key": "y", "name": "y", "kind": "企業発表", "url": "https://example.com/y.xml",
+                               "default_category": "trend", "title_include": "("})  # 正規表現の誤り
         bad["watch_keywords"] = [""]
         errs = "\n".join(collect.validate(bad))
-        for word in ("重複", "http(s)", "sports", "how", "watch_keywords"):
+        for word in ("重複", "http(s)", "sports", "how", "watch_keywords", "title_include"):
             self.assertIn(word, errs)
 
     def test_dry_run_writes_nothing(self):
@@ -411,6 +413,42 @@ class CollectorTest(unittest.TestCase):
         self.assertIn("https://www.e-stat.go.jp/stat-search/files?toukei=1", links)
         self.assertNotIn("http://www.maff.go.jp/j/tokei/", links)  # 条件に合わない2つ目のリンクは拾わない
         self.assertNotIn("http://www.maff.go.jp/old", links)  # 保存済みの合わない記事も外れる
+
+    def add_trend_source(self, rows, **kw):
+        cfg = json.loads(collect.CONFIG_PATH.read_text(encoding="utf-8"))
+        cfg["sources"].append({"key": "trendlab", "name": "流行の調査元", "kind": "企業発表",
+                               "url": "https://example.com/t.xml", "default_category": "trend", **kw})
+        collect.CONFIG_PATH.write_text(json.dumps(cfg, ensure_ascii=False), encoding="utf-8")
+        self.urls["https://example.com/t.xml"] = (
+            '<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel>' + "".join(
+                f"<item><title>{t}</title><link>https://example.com/{i}</link><description>{d}</description>"
+                "<pubDate>Fri, 04 Dec 2026 10:00:00 +0900</pubDate></item>" for i, (t, d) in enumerate(rows))
+            + "</channel></rss>").encode("utf-8")
+
+    def test_title_include_takes_only_matching_titles(self):
+        ads = [(f"新店オープンのお知らせ その{i}", "トレンドの店") for i in range(45)]  # 要約の語では採らない
+        self.add_trend_source(ads + [("2027年の色発表", ""), ("この冬のトレンド予測を発表", "")], title_include="トレンド|年の色")
+        collect.run(self.args(), fetch=self.fetch, now=NOW)
+        got = {t: x for t, x in self.load("trend").items() if x["source"] == "流行の調査元"}
+        self.assertEqual(set(got), {"2027年の色発表", "この冬のトレンド予測を発表"})  # 41件目より後でも、条件に合えば採る
+        self.assertTrue(got["この冬のトレンド予測を発表"]["important"])
+        st = json.loads(collect.LATEST_PATH.read_text(encoding="utf-8"))["sources"]["trendlab"]
+        self.assertEqual((st["fetched"], st["new"], st["skipped"]), (2, 2, 45))
+
+    def test_title_include_keeps_default_category(self):
+        rows = [("2026年のトレンドを発表", "代表取締役のコメント。業績予想の修正と新発売の商品")]
+        self.add_trend_source(rows, title_include="トレンド")
+        collect.run(self.args(), fetch=self.fetch, now=NOW)
+        self.assertEqual(self.load("trend")["2026年のトレンドを発表"]["decided_by"], "rule")  # 見直し対象にもしない
+        self.assertNotIn("2026年のトレンドを発表", {**self.load("corporate"), **self.load("product")})
+
+    def test_trend_words_do_not_pull_other_items(self):
+        """流行の言葉は、ほかの情報源の新商品・統計の記事を横取りしない。強い言葉だけの見出しは流行へ入る。"""
+        cfg = json.loads(self.orig["CONFIG_PATH"].read_text(encoding="utf-8"))
+        pr = {"key": "prtimes", "name": "PR TIMES", "default_category": "product"}
+        for title, cat in (("トレンドのチェック柄マフラーを新発売", "product"), ("人気のファッションブランドが新店をオープン", "product"),
+                           ("2026年「今年の一皿」を発表", "trend"), ("この冬のトレンドカラーは紫", "trend")):
+            self.assertEqual(collect.classify({"title": title, "summary": ""}, pr, cfg)[0], cat, title)
 
     def test_broken_feed_sanitized_or_loose(self):
         bad = ('<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel>'
@@ -613,7 +651,7 @@ class CollectorTest(unittest.TestCase):
         self.assertEqual(collect.main(["--export", str(out)]), 0)
         self.assertTrue((out / "ダイジェスト" / "一次情報ダイジェスト.md").exists())
         self.assertEqual(sorted(p.name for p in (out / "データベース").iterdir()),
-                         sorted(f"一次情報DB-{k}.txt" for k in ("policy", "product", "corporate", "stats", "safety")))
+                         sorted(f"一次情報DB-{k}.txt" for k in ("policy", "product", "corporate", "stats", "safety", "trend")))
 
 
     def test_export_fails_when_drive_is_not_writable(self):

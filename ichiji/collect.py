@@ -1,5 +1,5 @@
 """
-一次情報コレクター。政府機関・企業発表・適時開示のRSSを定期的に集め、5つの分類に振り分けて保存する。
+一次情報コレクター。政府機関・企業発表・適時開示のRSSを定期的に集め、6つの分類に振り分けて保存する。
 
   分類: policy(政策・法令) / product(新商品・サービス) / corporate(企業情報・決算IR)
         / stats(統計・経済指標) / safety(安全・リスク・行政処分)
@@ -495,6 +495,8 @@ def classify(item, source, cfg):
         if score > best_score:
             best, best_score, best_hits = key, score, h
     decided_by = "rule" if best_score > 0 else "fallback"
+    if source.get("title_include"):  # 見出しの条件に合った時点で分類は決まり。要約にある別の語で他の分類へ移さない
+        best, best_hits, decided_by = default, scores[default][1], "rule"
     important = []
     for key, cat in cfg["categories"].items():
         important += hits(item["title"], cat.get("important_keywords", []))
@@ -878,8 +880,12 @@ def run(args, fetch=http_get, now=None):
 
     new_items = []
     for src, entries in batches:
-        entries = entries[: src.get("max_items", 40)]
         added = skipped = 0
+        if src.get("title_include"):  # 見出しが条件に合う記事だけを採る（告知の多い配信から、流行の調査だけを拾う等）
+            kept = [e for e in entries if re.search(src["title_include"], e["title"])]
+            skipped = len(entries) - len(kept)
+            entries = kept
+        entries = entries[: src.get("max_items", 40)]
         for e in entries:
             iid = item_id(src["key"], e["link"])
             if iid in seen:
@@ -1042,7 +1048,7 @@ def print_review(store, now):
 
 def apply_review(path, store, cfg, now, dry_run=False):
     """エージェントの判定（JSON配列）を反映する。
-    1件の形式: {"id": "...", "category": "policy|product|corporate|stats|safety|other", "important": true}
+    1件の形式: {"id": "...", "category": "policy|product|corporate|stats|safety|trend|other", "important": true}
     other は保存から外す。"""
     decisions = json.loads(Path(path).read_text(encoding="utf-8"))
     valid = set(cfg["categories"]) | {"other"}
@@ -1087,8 +1093,8 @@ def validate(cfg):
     """config.json の書き間違いを探す。戻り値はエラーの一覧（空なら問題なし）。"""
     errors = []
     cats = cfg.get("categories", {})
-    if set(cats) != {"policy", "product", "corporate", "stats", "safety"}:
-        errors.append(f"categories は policy/product/corporate/stats/safety の5つにする（今: {sorted(cats)}）")
+    if set(cats) != {"policy", "product", "corporate", "stats", "safety", "trend"}:
+        errors.append(f"categories は policy/product/corporate/stats/safety/trend の6つにする（今: {sorted(cats)}）")
     for k, c in cats.items():
         for f in ("label", "description", "keywords"):
             if not c.get(f):
@@ -1120,7 +1126,7 @@ def validate(cfg):
             errors.append(f"sources の key '{src.get('key')}' が重複しています")
         keys.add(src.get("key"))
         if src.get("default_category") and src["default_category"] not in cats:
-            errors.append(f"sources[{label}].default_category '{src['default_category']}' は5分類のどれでもありません")
+            errors.append(f"sources[{label}].default_category '{src['default_category']}' は6分類のどれでもありません")
         if src.get("url") and not str(src["url"]).startswith(("http://", "https://")):
             errors.append(f"sources[{label}].url が http(s) で始まっていません")
         if src.get("type") not in (None, "browser", "html"):
@@ -1132,17 +1138,18 @@ def validate(cfg):
         alt = src.get("alt_urls", [])
         if not (isinstance(alt, list) and all(isinstance(u, str) and u.startswith(("http://", "https://")) for u in alt)):
             errors.append(f"sources[{label}].alt_urls は http(s) で始まるURLのリストにしてください")
-        if src.get("link_include"):
-            try:
-                re.compile(src["link_include"])
-            except re.error:
-                errors.append(f"sources[{label}].link_include が正規表現として正しくありません")
+        for f in ("link_include", "title_include"):
+            if src.get(f):
+                try:
+                    re.compile(src[f])
+                except (re.error, TypeError):
+                    errors.append(f"sources[{label}].{f} が正規表現として正しくありません")
     return errors
 
 
 def main(argv=None):
     p = argparse.ArgumentParser(description="一次情報コレクター")
-    p.add_argument("--category", choices=["policy", "product", "corporate", "stats", "safety"])
+    p.add_argument("--category", choices=["policy", "product", "corporate", "stats", "safety", "trend"])
     p.add_argument("--force", action="store_true", help="更新間隔を無視して取得")
     p.add_argument("--dry-run", action="store_true", help="書き込まずに結果を表示")
     p.add_argument("--llm", action="store_true",

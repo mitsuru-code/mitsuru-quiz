@@ -66,7 +66,7 @@ INSTRUCTIONS = """\
 普段は Google Antigravity のエージェント（Antigravity CLI・アプリ）が運用していますが、下の問題で行き詰まったため相談します。
 
 ## ichiji の前提
-- 政府機関・企業の発表元・適時開示から一次情報を集め、5分類（policy/product/corporate/stats/safety）に振り分けて
+- 政府機関・企業の発表元・適時開示から一次情報を集め、6分類（policy/product/corporate/stats/safety/trend）に振り分けて
   ichiji/data/ に蓄積する。RSSは GitHub Actions が毎時取得、RSSの無いサイトは Antigravity がブラウザで集めて
   `collect.py --import` で取り込む。規則で分類できない記事は `--review` / `--apply-review` でエージェントが判定する
 - collect.py は標準ライブラリのみ（LLM判定の任意機能だけ anthropic / google-genai を使う）

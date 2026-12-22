@@ -39,6 +39,15 @@
       "every_hours": 1,
       "keywords": ["リコール", "自主回収", "回収", "重大製品事故", "製品事故", "食中毒", "食品安全", "異物混入", "アレルゲン", "アレルギー", "表示違反", "景品表示法", "措置命令", "課徴金", "行政処分", "業務停止", "業務改善命令", "指示処分", "注意喚起", "鳥インフルエンザ", "豚熱", "CSF", "口蹄疫", "感染症", "疑似患畜", "残留農薬", "放射性物質", "詐欺", "事故", "警報"],
       "important_keywords": ["リコール", "自主回収", "重大製品事故", "食中毒", "措置命令", "課徴金", "業務停止", "業務改善命令", "鳥インフルエンザ", "豚熱", "疑似患畜"]
+    },
+    "trend": {
+      "label": "ファッション・流行",
+      "description": "服・色・着こなしの流行、トレンドの予測・大賞・ランキング、流行語、ヒット商品など、調べた団体・企業が自分で発表した流行の情報（個別の商品・店・催事の宣伝は含めない）",
+      "every_hours": 6,
+      "retention_days": 365,
+      "max_items": 800,
+      "keywords": ["流行色", "年の色を発表", "トレンドカラー", "カラートレンド", "トレンド予測", "トレンドランキング", "トレンド大賞", "トレンドワード", "食トレンド", "流行語", "今年の新語", "今年の漢字", "今年の一皿", "ヒット番付", "検索大賞"],
+      "important_keywords": ["年の色発表", "トレンドカラー", "トレンド予測", "トレンド大賞", "トレンドランキング", "流行語大賞", "ヒット番付", "検索大賞", "今年の一皿"]
     }
   },
   "regulation_watch": {
@@ -68,6 +77,23 @@
     {"key": "fsc", "name": "食品安全委員会", "kind": "政府", "type": "html", "url": "https://www.fsc.go.jp/", "default_category": "safety", "how": "トップページの「主な更新情報及びお知らせ」欄。リスク評価結果・食中毒・家畜伝染病の情報"},
     {"key": "estat", "name": "e-Stat 新着統計", "kind": "政府", "type": "html", "url": "https://www.e-stat.go.jp/whats-new", "link_include": "e-stat\\.go\\.jp/stat-search", "default_category": "stats", "min_items": 3, "how": "新着情報の一覧（公開日・政府統計名・組織）。各府省の統計の公表。統計局の公表もここに出る"},
     {"key": "jftc", "name": "公正取引委員会", "kind": "政府", "type": "html", "url": "https://www.jftc.go.jp/houdou/pressrelease/index.html", "alt_urls": ["https://www.jftc.go.jp/houdou/pressrelease/{year}/index.html", "https://www.jftc.go.jp/houdou/index.html", "https://www.jftc.go.jp/"], "link_include": "jftc\\.go\\.jp/houdou/(pressrelease|teirei)/20\\d\\d/", "default_category": "safety", "how": "報道発表資料の各分野（独占禁止法・企業結合・取適法・景品表示法）の最新月ページ。排除措置命令・警告・企業結合審査"},
+    {"key": "jafca", "name": "日本流行色協会（JAFCA）", "kind": "団体", "type": "html", "url": "https://jafca.org/news/", "title_include": "年の色|COLOR|カラーを紹介|流行色", "default_category": "trend", "how": "ニュースの一覧。毎年12月の「○年の色」と、季節ごとのカラーの紹介だけを採る（部会員向け・休みのお知らせは採らない）"},
+    {"key": "shibuya109lab", "name": "SHIBUYA109 lab.", "kind": "企業発表", "url": "https://prtimes.jp/companyrdf.php?company_id=33586", "title_include": "SHIBUYA109 ?lab|トレンド|流行|[ZＺ]世代", "default_category": "trend", "note": "若い世代の流行の大賞・予測（服の色や柄・食べ物・遊び）。館の催事は採らない"},
+    {"key": "world", "name": "ワールド", "kind": "企業発表", "url": "https://prtimes.jp/companyrdf.php?company_id=2439", "title_include": "着こなし|着回し|トレンド|コート|ニット|ブラウス|ワンピース|今季", "default_category": "trend", "note": "季節の着こなしの特集（服の形・素材・色）。出店・コラボは採らない"},
+    {"key": "gu", "name": "ジーユー（GU）", "kind": "企業発表", "url": "https://prtimes.jp/companyrdf.php?company_id=11182", "title_include": "今季|トレンド", "default_category": "trend", "note": "今季の柄・形として打ち出した発表だけ。セール・活動の報告は採らない"},
+    {"key": "shimamura", "name": "しまむら", "kind": "企業発表", "url": "https://prtimes.jp/companyrdf.php?company_id=66095", "title_include": "今季トレンド", "default_category": "trend", "note": "「今季トレンド」と名付けた特集だけ（ファー・スポーツMIX など）"},
+    {"key": "yamato", "name": "きものやまと", "kind": "企業発表", "url": "https://prtimes.jp/companyrdf.php?company_id=15937", "title_include": "新作|コレクション|[Cc]ollection", "default_category": "trend", "note": "着物・浴衣・振袖の季節の新作（柄・素材）"},
+    {"key": "onward", "name": "オンワードホールディングス", "kind": "企業HP", "type": "html", "url": "https://www.onward-hd.co.jp/release/", "title_include": "^ファッション オンワードホールディングス .*(割|なぜ|調査|ニーズ|兆候|傾向|トレンド)", "default_category": "trend", "how": "ニュースリリースの一覧。「ファッション」の札が付いた、服についての意識調査だけを採る"},
+    {"key": "pinterest", "name": "Pinterest", "kind": "企業HP", "type": "html", "url": "https://newsroom.pinterest.com/ja/news/", "title_include": "Predicts|トレンド|流行", "default_category": "trend", "how": "日本語のニュースルームの一覧。毎年12月の翌年予測（服・暮らし・食べ物）と季節のトレンドだけを採る"},
+    {"key": "lycorp", "name": "LINEヤフー", "kind": "企業発表", "url": "https://prtimes.jp/companyrdf.php?company_id=129774", "title_include": "トレンド|流行|検索大賞", "default_category": "trend", "note": "Yahoo!検索大賞・ネクストトレンド予測・若年層の流行調査。サービスの告知は採らない"},
+    {"key": "mercari", "name": "メルカリ", "kind": "企業発表", "url": "https://prtimes.jp/companyrdf.php?company_id=26386", "title_include": "トレンド|流行", "default_category": "trend", "note": "検索や取引のデータから見た流行（物・服）"},
+    {"key": "rakuten", "name": "楽天グループ", "kind": "企業発表", "url": "https://prtimes.jp/companyrdf.php?company_id=5889", "title_include": "^(?!.*楽天モバイル).*(ヒット番付|トレンド|流行|年間.{0,12}ランキング)", "default_category": "trend", "note": "季節のトレンド予測と年間ランキング。携帯電話の告知は採らない"},
+    {"key": "mynavi_teens", "name": "マイナビティーンズラボ", "kind": "企業発表", "url": "https://prtimes.jp/companyrdf.php?company_id=2955", "title_include": "ティーンズ.*(トレンド|流行)|10代.*(トレンド|流行)", "default_category": "trend", "note": "10代の流行ランキング。就職・転職の調査は採らない"},
+    {"key": "amf", "name": "AMF（JC・JK流行語大賞）", "kind": "企業発表", "url": "https://prtimes.jp/companyrdf.php?company_id=17469", "title_include": "流行語|トレンド|流行", "default_category": "trend", "note": "中高生の流行（人・物・言葉）。6月と11月に発表"},
+    {"key": "lineresearch", "name": "LINEリサーチ", "kind": "調査", "url": "https://lineresearch-platform.blog.jp/index.rdf", "title_include": "流行|トレンド|人気|ランキング|TOP|1位", "default_category": "trend", "note": "若い世代の流行の定点調査と、食べ物・遊びの調査"},
+    {"key": "intage", "name": "インテージ 知るギャラリー", "kind": "調査", "url": "https://gallery.intage.co.jp/feed/", "title_include": "売れた|トレンド|流行|ブーム|人気|クリスマス|初詣|正月|バレンタイン|花見|ハロウィ", "default_category": "trend", "note": "売れたものランキングと、季節の行事の調査。調査手法の解説は採らない"},
+    {"key": "cookpad", "name": "クックパッド", "kind": "企業発表", "url": "https://prtimes.jp/companyrdf.php?company_id=27849", "title_include": "トレンド|流行|ブーム", "default_category": "trend", "note": "食トレンド大賞と翌年の予測"},
+    {"key": "gnavi", "name": "ぐるなび", "kind": "企業発表", "url": "https://prtimes.jp/companyrdf.php?company_id=1511", "title_include": "今年の一皿|トレンド|流行", "default_category": "trend", "note": "今年の一皿・トレンド鍋。店や催事の告知は採らない"},
     {"key": "example_company", "name": "（例）注目企業のニュースルーム", "kind": "企業HP", "url": "https://prtimes.jp/companyrdf.php?company_id=0000", "default_category": "product", "enabled": false, "note": "競合・取引先などのRSSを追加する場合はこの行を複製してURLを差し替え、enabled を外す。PR TIMESなら company_id を差し替える"}
   ]
 }
