@@ -1,7 +1,7 @@
 {
   "category": "policy",
   "label": "政策・法令",
-  "updated_at": "2026-12-23T00:23:30+09:00",
+  "updated_at": "2026-12-23T03:15:04+09:00",
   "items": [
     {
       "id": "kantei-b53129929bf4296b",
@@ -17,6 +17,40 @@
       "important_reasons": [],
       "decided_by": "fallback",
       "collected_at": "2026-12-22T23:24:13+09:00"
+    },
+    {
+      "id": "prtimes-fa8e73e080680e54",
+      "title": "KPMGコンサルティング、欧州サプライチェーン規制への横断的な対応支援サービスを開始",
+      "link": "https://prtimes.jp/main/html/rd/p/000000429.000088324.html",
+      "published": "2026-12-23T02:15:17+09:00",
+      "summary": "[KPMGコンサルティング株式会社] KPMGコンサルティング株式会社（本社：東京都千代田区、代表取締役：佐渡 誠、関 穣、田口 篤、以下、KPMGコンサルティング）は、EU市場における主要なサプライチェーン関連規制への横断的な対応に向けて、対象法...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "policy",
+      "matched_keywords": [
+        "規制"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-23T03:15:04+09:00"
+    },
+    {
+      "id": "prtimes-8a6be059082502b0",
+      "title": "【425人調査】2027年のお正月のおせちに関する意識調査",
+      "link": "https://prtimes.jp/main/html/rd/p/000000091.000044001.html",
+      "published": "2026-12-23T01:40:02+09:00",
+      "summary": "[ウェブスターマーケティング株式会社] 2027年のお正月、おせち料理はどうする予定ですか。手作りするか、市販品を買うか、それともおせちを食べないか、年末年始が近づくたびに迷う人も多いのではないでしょうか。家族との過ごし方や予算の考え方によ...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "policy",
+      "matched_keywords": [
+        "予算"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-23T03:15:04+09:00"
     },
     {
       "id": "kantei-1965fa5ea96681aa",
@@ -195,6 +229,23 @@
       "important_reasons": [],
       "decided_by": "fallback",
       "collected_at": "2026-12-22T23:24:13+09:00"
+    },
+    {
+      "id": "mhlw-10fe32c9c68eeddc",
+      "title": "第135回労働政策審議会労働条件分科会労災保険部会資料",
+      "link": "https://www.mhlw.go.jp/stf/newpage_78274.html",
+      "published": "2026-12-22T19:04:00+09:00",
+      "summary": "",
+      "source": "厚生労働省",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [
+        "審議会"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-23T03:15:04+09:00"
     },
     {
       "id": "kantei-184820bc659e0a1c",
@@ -8420,51 +8471,6 @@
       "important_reasons": [],
       "decided_by": "rule",
       "collected_at": "2026-12-10T20:32:40+09:00"
-    },
-    {
-      "id": "egov_pcm-b75decbd28e0fe8e",
-      "title": "デジタルガバナンス・コード4.0～AI時代における企業価値向上に向けて～（案）に対する意見公募要領について",
-      "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=595320129&Mode=0",
-      "published": "2026-12-09T00:00:00+09:00",
-      "summary": "案の公示日：2026/12/09 受付締切日時：2027/01/12 23:59 カテゴリー：IT社会化推進 問合せ先（所管省庁・部局名等）：経済産業省商務情報政策局情報経済課情報技術利用促進室（Tel:03-3501-1511）",
-      "source": "e-Gov パブリックコメント",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "agent",
-      "collected_at": "2026-12-10T20:32:40+09:00"
-    },
-    {
-      "id": "meti-3c22c360661bd749",
-      "title": "赤澤経済産業大臣がG7重要鉱物閣僚会合（オンライン）に出席しました",
-      "link": "https://www.meti.go.jp/press/2026/12/20261209004.html",
-      "published": "2026-12-09T00:00:00+09:00",
-      "summary": "",
-      "source": "経済産業省",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "agent",
-      "collected_at": "2026-12-16T12:15:10+09:00"
-    },
-    {
-      "id": "meti-76677ced4fda7fa6",
-      "title": "AX銘柄、AXセレクションを創設し、調査項目を公表します",
-      "link": "https://www.meti.go.jp/press/2026/12/20261209003.html",
-      "published": "2026-12-09T00:00:00+09:00",
-      "summary": "",
-      "source": "経済産業省",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "agent",
-      "collected_at": "2026-12-16T12:15:10+09:00"
     }
   ]
 }
