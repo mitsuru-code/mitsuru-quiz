@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-22T08:58:39+09:00",
+  "fetched_at": "2026-12-22T09:57:52+09:00",
   "sources": {
     "caa": {
       "name": "消費者庁",
@@ -11,9 +11,9 @@
     "tdnet": {
       "name": "TDnet適時開示",
       "ok": true,
-      "fetched": 199,
-      "new": 5,
-      "skipped": 83
+      "fetched": 180,
+      "new": 0,
+      "skipped": 69
     },
     "fsc": {
       "name": "食品安全委員会",
@@ -33,96 +33,9 @@
   "new_counts": {
     "policy": 0,
     "product": 0,
-    "corporate": 5,
+    "corporate": 0,
     "stats": 0,
     "safety": 0
   },
-  "new_items": [
-    {
-      "id": "tdnet-52327418edb7b57d",
-      "title": "Ｅ－ＷｉｓｄｏｍＴｒ:上場ETF（管理会社：WisdomTree、外国投資法人：MSL）に関する日々の開示事項",
-      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261222500399.pdf=",
-      "published": "2026-12-22T08:30:00+09:00",
-      "summary": "上場ETF（管理会社：WisdomTree、外国投資法人：MSL）に関する日々の開示事項",
-      "source": "TDnet適時開示",
-      "source_kind": "決算・開示",
-      "category": "corporate",
-      "matched_keywords": [
-        "上場"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-22T08:58:39+09:00"
-    },
-    {
-      "id": "tdnet-4fd2f6a992ae2dc9",
-      "title": "Ｅ－ＷｉｓｄｏｍＴｒ:上場ETF（管理会社：WisdomTree、外国投資法人：CSL）に関する日々の開示事項",
-      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261222500400.pdf=",
-      "published": "2026-12-22T08:30:00+09:00",
-      "summary": "上場ETF（管理会社：WisdomTree、外国投資法人：CSL）に関する日々の開示事項",
-      "source": "TDnet適時開示",
-      "source_kind": "決算・開示",
-      "category": "corporate",
-      "matched_keywords": [
-        "上場"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-22T08:58:39+09:00"
-    },
-    {
-      "id": "tdnet-d7fec601752d90a2",
-      "title": "タムロン:（開示事項の経過）ソニー株式会社による当社の完全子会社化の提案に関する検討終了のお知らせ",
-      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261222500421.pdf=",
-      "published": "2026-12-22T08:30:00+09:00",
-      "summary": "（開示事項の経過）ソニー株式会社による当社の完全子会社化の提案に関する検討終了のお知らせ",
-      "source": "TDnet適時開示",
-      "source_kind": "決算・開示",
-      "category": "corporate",
-      "matched_keywords": [
-        "子会社"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-22T08:58:39+09:00"
-    },
-    {
-      "id": "tdnet-c1fc0a80dd880d3f",
-      "title": "Ｇ－アストロスケール:当社米国連結子会社のイスラエル子会社による事業資産の譲渡完了に関するお知らせ",
-      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261222500422.pdf=",
-      "published": "2026-12-22T08:15:00+09:00",
-      "summary": "当社米国連結子会社のイスラエル子会社による事業資産の譲渡完了に関するお知らせ",
-      "source": "TDnet適時開示",
-      "source_kind": "決算・開示",
-      "category": "corporate",
-      "matched_keywords": [
-        "子会社"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-22T08:58:39+09:00"
-    },
-    {
-      "id": "tdnet-69b0262bf45f9062",
-      "title": "ユニテックフーズ:東京証券取引所スタンダード市場への上場に伴う当社決算情報等のお知らせ",
-      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261221599864.pdf=",
-      "published": "2026-12-22T08:00:00+09:00",
-      "summary": "東京証券取引所スタンダード市場への上場に伴う当社決算情報等のお知らせ",
-      "source": "TDnet適時開示",
-      "source_kind": "決算・開示",
-      "category": "corporate",
-      "matched_keywords": [
-        "決算",
-        "上場"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-22T08:58:39+09:00"
-    }
-  ]
+  "new_items": []
 }
