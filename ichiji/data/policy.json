@@ -1,8 +1,38 @@
 {
   "category": "policy",
   "label": "政策・法令",
-  "updated_at": "2026-12-22T16:49:31+09:00",
+  "updated_at": "2026-12-22T20:26:22+09:00",
   "items": [
+    {
+      "id": "kantei-f771ea9fde523ae8",
+      "title": "木原内閣官房長官は第５９回経協インフラ戦略会議を開催しました",
+      "link": "https://www.kantei.go.jp/jp/pages/20261222choukan_keikyou.html",
+      "published": "2026-12-22T23:30:00+09:00",
+      "summary": "",
+      "source": "首相官邸",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-22T20:26:22+09:00"
+    },
+    {
+      "id": "kantei-1a5b412d6e72cb14",
+      "title": "高市総理は内閣及び内閣府永年勤続者表彰式に出席しました",
+      "link": "https://www.kantei.go.jp/jp/105/actions/202612/22einen.html",
+      "published": "2026-12-22T23:00:00+09:00",
+      "summary": "",
+      "source": "首相官邸",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-22T20:26:22+09:00"
+    },
     {
       "id": "mhlw-0b3781adb5207c11",
       "title": "第230回労働政策審議会職業安定分科会を開催します",
@@ -21,6 +51,24 @@
       "collected_at": "2026-12-22T16:49:31+09:00"
     },
     {
+      "id": "prtimes-95d3e79b8efa1954",
+      "title": "【2026年11月受付開始】中小企業診断士が無料診断。補助金の不採択計画書を受かる計画書に！先着20社限定（1制度1回）、次回公募に向けた改善ポイントをフィードバック",
+      "link": "https://prtimes.jp/main/html/rd/p/000000091.000122927.html",
+      "published": "2026-12-22T20:10:02+09:00",
+      "summary": "[YKFC] 株式会社YKフューチャーコンサルティング（本社：東京都渋谷区、代表取締役：河村裕司、以下「YKFC」）は、2026年11月より、補助金の申請で不採択となった事業計画書を無料で診断する「不採択計画書セカンドオピ...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "policy",
+      "matched_keywords": [
+        "補助金",
+        "制度"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-22T20:26:22+09:00"
+    },
+    {
       "id": "kantei-184820bc659e0a1c",
       "title": "閣議の概要について",
       "link": "https://www.kantei.go.jp/jp/tyoukanpress/202612/22_a.html",
@@ -36,6 +84,21 @@
       "important_reasons": [],
       "decided_by": "rule",
       "collected_at": "2026-12-22T13:50:58+09:00"
+    },
+    {
+      "id": "mhlw-239af14b2e578ecd",
+      "title": "令和９年度介護報酬改定に関する審議報告",
+      "link": "https://www.mhlw.go.jp/stf/newpage_78273.html",
+      "published": "2026-12-22T18:30:00+09:00",
+      "summary": "",
+      "source": "厚生労働省",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-22T20:26:22+09:00"
     },
     {
       "id": "kantei-dfe6084f4dc9103d",
@@ -583,6 +646,40 @@
       "collected_at": "2026-12-22T16:49:31+09:00"
     },
     {
+      "id": "mlit-d306c091de47228e",
+      "title": "井林大臣会見要旨",
+      "link": "http://www.mlit.go.jp/report/interview/daijin261222.html",
+      "published": "2026-12-22T05:00:00+09:00",
+      "summary": "",
+      "source": "国土交通省",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [
+        "大臣会見"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-22T20:26:22+09:00"
+    },
+    {
+      "id": "soumu-94de1ffe975e782a",
+      "title": "第20回衆議院議員選挙区画定審議会",
+      "link": "https://www.soumu.go.jp/main_sosiki/singi/senkyoku/02gyosei14_04000286.html",
+      "published": "2026-12-22T05:00:00+09:00",
+      "summary": "第20回衆議院議員選挙区画定審議会",
+      "source": "総務省",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [
+        "審議会"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-22T20:26:22+09:00"
+    },
+    {
       "id": "kantei-2b4c8226334bb518",
       "title": "高市総理は月例経済報告等に関する関係閣僚会議に出席しました",
       "link": "https://www.kantei.go.jp/jp/105/actions/202612/21getsurei.html",
@@ -723,6 +820,23 @@
       "important_reasons": [],
       "decided_by": "fallback",
       "collected_at": "2026-12-22T16:49:31+09:00"
+    },
+    {
+      "id": "meti-1dd3aff26b72f121",
+      "title": "産業構造審議会 通商・貿易分科会 安全保障貿易管理小委員会において「中間報告」を取りまとめました",
+      "link": "https://www.meti.go.jp/press/2026/12/20261222002.html",
+      "published": "2026-12-22T00:00:00+09:00",
+      "summary": "",
+      "source": "経済産業省",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [
+        "審議会"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-22T20:26:22+09:00"
     },
     {
       "id": "kantei-14a120aa32369ca8",
@@ -8358,123 +8472,6 @@
       "important_reasons": [],
       "decided_by": "rule",
       "collected_at": "2026-12-15T09:23:08+09:00"
-    },
-    {
-      "id": "digital-d412bb69ee8d505c",
-      "title": "「ガバメントAI 源内 ガバナンス・セキュリティ・セーフティに関する基準（「源内基準」）」を更新しました",
-      "link": "https://www.digital.go.jp/policies/genai",
-      "published": "2026-12-08T15:00:00+09:00",
-      "summary": "",
-      "source": "デジタル庁",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "agent",
-      "collected_at": "2026-12-08T20:15:25+09:00"
-    },
-    {
-      "id": "mhlw-1918c0a8f017643a",
-      "title": "「第38回 労働政策審議会勤労者生活分科会」を開催します（開催案内）",
-      "link": "https://www.mhlw.go.jp/stf/newpage_77863.html",
-      "published": "2026-12-08T14:00:00+09:00",
-      "summary": "",
-      "source": "厚生労働省",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [
-        "審議会"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-08T20:15:25+09:00"
-    },
-    {
-      "id": "mhlw-c37f7a0a25ab1f73",
-      "title": "「社会福祉施設職員等退職手当共済制度の在り方に関する検討会」（第６回）を開催します",
-      "link": "https://www.mhlw.go.jp/stf/newpage_77833.html",
-      "published": "2026-12-08T14:00:00+09:00",
-      "summary": "",
-      "source": "厚生労働省",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [
-        "制度"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-08T20:15:25+09:00"
-    },
-    {
-      "id": "mhlw-ceb65a26a76651b7",
-      "title": "第28回成年後見制度利用促進専門家会議 開催案内",
-      "link": "https://www.mhlw.go.jp/stf/newpage_77794.html",
-      "published": "2026-12-08T14:00:00+09:00",
-      "summary": "",
-      "source": "厚生労働省",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [
-        "制度"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-08T20:15:25+09:00"
-    },
-    {
-      "id": "mhlw-b01c02eeabf565ac",
-      "title": "第218回労働政策審議会労働条件分科会 開催案内",
-      "link": "https://www.mhlw.go.jp/stf/newpage_77633.html",
-      "published": "2026-12-08T14:00:00+09:00",
-      "summary": "",
-      "source": "厚生労働省",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [
-        "審議会"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-08T20:15:25+09:00"
-    },
-    {
-      "id": "mhlw-ed89e76e95fd100a",
-      "title": "第１１３回社会保障審議会年金数理部会の開催について（ペーパーレス開催）",
-      "link": "https://www.mhlw.go.jp/stf/newpage_77085.html",
-      "published": "2026-12-08T14:00:00+09:00",
-      "summary": "",
-      "source": "厚生労働省",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [
-        "審議会"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-08T20:15:25+09:00"
-    },
-    {
-      "id": "mhlw-853e795d19017e3e",
-      "title": "第１１２回社会保障審議会年金数理部会の開催について（ペーパーレス開催）",
-      "link": "https://www.mhlw.go.jp/stf/newpage_77084.html",
-      "published": "2026-12-08T14:00:00+09:00",
-      "summary": "",
-      "source": "厚生労働省",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [
-        "審議会"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-08T20:15:25+09:00"
     }
   ]
 }
