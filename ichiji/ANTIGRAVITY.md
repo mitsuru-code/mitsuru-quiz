@@ -128,7 +128,7 @@ HTML 型（`"type": "html"`）は、一覧ページの中で「日付（令和8�
 | `id` | `情報源キー-URLのSHA1先頭16桁`。重複排除のキー |
 | `title` / `link` / `summary` | 見出し / 個別ページのURL（utm等は除去）/ 要約（RSSにあれば。200字まで） |
 | `published` | 発表日時（JST、ISO 8601）。不明なら null |
-| `source` / `source_kind` | 情報源名 / 政府・決算開示・企業発表・企業HP |
+| `source` / `source_kind` | 情報源名 / 政府・決算開示・企業発表・企業HP・団体・調査 |
 | `category` | 6分類のキー |
 | `matched_keywords` | 分類に効いたキーワード |
 | `important` / `important_reasons` | ⭐重要かどうか / 理由（当たった語、「エージェント判定」「LLM判定」） |
@@ -166,7 +166,7 @@ HTML 型（`"type": "html"`）は、一覧ページの中で「日付（令和8�
 1. 前提を確認する: `python3 --version`（3.10以上）、`git status`（ルートが `mitsuru-quiz`）、`git remote -v`（GitHubにpushできる認証があること。`git push --dry-run` で確認）
 2. `.agents/rules/ichiji.md` と `.agents/skills/` の2つのスキルが読み込まれていることを確認する（Customizations の一覧に出る）
 3. 作業フォルダを用意する: `mkdir -p ichiji/inbox`（`.gitignore` 済み）
-4. 試験を実行する: `python -m unittest discover -s ichiji -p "test_*.py"` → 全件合格（2026-12-23 時点で48件）
+4. 試験を実行する: `python -m unittest discover -s ichiji -p "test_*.py"` → 全件合格（2026-12-23 時点で49件）
 5. 書き込みなしで実際に取得してみる: `python ichiji/collect.py --force --dry-run` → 失敗した情報源があれば名前を控える
 6. §5-B をユーザーに案内し、完了を待つ
 7. §7 の受け入れ試験を実行する
@@ -178,13 +178,16 @@ HTML 型（`"type": "html"`）は、一覧ページの中で「日付（令和8�
 - **Antigravity App（個人アカウント）**: 内蔵ブラウザが使われるので準備不要
 - **Antigravity IDE で Chrome を使う場合**: Chrome 144以上を起動 → アドレス欄に `chrome://inspect/#remote-debugging` → 「Allow remote debugging for this browser instance」をオン。エージェントが接続するときに Chrome が許可を求めるので60秒以内に Allow。IDE側に Node.js が必要（`npx` を使うため）
 
-**(2) ブラウザの許可サイト**（クラウドで拾えなかったときの補完用） — Settings → Browser → Browser Subagent → Browser Actuation Rules → Execute URLs に次の4つを追加（確認なしで開けるようにする）
+**(2) ブラウザの許可サイト**（クラウドで拾えなかったときの補完用） — Settings → Browser → Browser Subagent → Browser Actuation Rules → Execute URLs に次の7つを追加（確認なしで開けるようにする）
 
 ```
 www.stat.go.jp
 www.e-stat.go.jp
 www.fsc.go.jp
 www.jftc.go.jp
+jafca.org
+www.onward-hd.co.jp
+newsroom.pinterest.com
 ```
 
 **(3) 毎朝の定期実行の登録（標準: CLI ＋タスクスケジューラ。アプリを開いていなくても動く）** — 下の (3') とは**両方登録しない**（二重に動く）
@@ -192,7 +195,7 @@ www.jftc.go.jp
 Antigravity CLI（`agy`）を入れてあれば、Windows のタスクスケジューラから毎朝 `ichiji/agy-daily.ps1` を呼びます。中身は `git pull --rebase` → (3') と同じ内容に「無人なので途中で止まらず最後まで実行する」注意を足したプロンプトを `agy -p` で実行（モデル `claude-sonnet-5-5-medium` 固定・`--mode auto`・最長60分）→ 記録を `ichiji/inbox/logs/agy-日時.log`（報告と実行後の git の状態）と `agy-cli-日時.log`（agy 自身の詳細）に残す、です。文字化けを防ぐためコンソールと Python を UTF-8 にして動かします。環境変数 `ICHIJI_DRIVE_DIR` が空のときは、既定の場所 `G:\マイドライブ\一次情報コレクター（ichiji）\連携` が実在すればそれを使い、記録に「ドライブ: <パス>」（無ければ「ドライブ: なし」）と書きます。別の場所に置いている場合はユーザー環境変数 `ICHIJI_DRIVE_DIR` に登録します。エージェントのサンドボックスからは G:\ に書けないため、連携フォルダの確認（`escalate.py --check`）、試験、ドライブへの写し（`collect.py --export`）はスクリプト自身が agy の前後に行い、記録に残します。試験はドライブの設定を外して動くので、本物のドライブに書き込みません。前回が途中で止まって収集結果のファイルが未コミットで残っていたら `git stash` に退避してから最新にし、それ以外の未コミットの変更があれば実行せずに記録に書いて止まります。Claude 系モデルは Antigravity の利用枠のうち Gemini とは別枠なので、アプリで使う Gemini の枠を減らしません。
 
 1. インストールと確認（初回のみ）: PowerShell で `irm https://antigravity.google/cli/install.ps1 | iex` → 開き直して `agy login` → `agy --version`。`agy` が見つからないときは `%LOCALAPPDATA%\agy\bin` を PATH に足す。リポジトリのフォルダで `git config user.name` と `git config user.email` が表示されることも確かめる（空ならコミットできないので、`git config user.name "名前"`・`git config user.email "メール"` で設定する。アプリは自分で名前を付けてコミットするが、CLI はこの設定を使う。未設定のときスクリプトは実行せずに記録に書いて止まる）
-2. 試運転: リポジトリのルートで `agy -p "ichiji/ANTIGRAVITY.md の §7 の表の #1 だけを実行し、結果を1行で報告して" --model claude-sonnet-5-5-medium --mode auto --print-timeout 10m` →「48件合格」が返る（終了コードが 1 でも、PowerShell の `InitializeDefaultDrives` 警告だけなら問題なし）
+2. 試運転: リポジトリのルートで `agy -p "ichiji/ANTIGRAVITY.md の §7 の表の #1 だけを実行し、結果を1行で報告して" --model claude-sonnet-5-5-medium --mode auto --print-timeout 10m` →「49件合格」が返る（終了コードが 1 でも、PowerShell の `InitializeDefaultDrives` 警告だけなら問題なし）
 3. タスクスケジューラに登録（PowerShell。パスは自分のリポジトリの場所に合わせる）:
    ```powershell
    $a = New-ScheduledTaskAction -Execute 'powershell.exe' -Argument '-NoProfile -ExecutionPolicy Bypass -File "C:\AG作業\mitsuru-quiz\ichiji\agy-daily.ps1"'
@@ -289,17 +292,17 @@ git add ichiji/ && git commit -m "ichiji: 一次情報を更新（Antigravity）
 
 | # | 確認内容 | 合格条件 |
 |---|---|---|
-| 1 | `python -m unittest discover -s ichiji -p "test_*.py"` | 全件合格（2026-12-23 時点で48件） |
+| 1 | `python -m unittest discover -s ichiji -p "test_*.py"` | 全件合格（2026-12-23 時点で49件） |
 | 2 | `python ichiji/collect.py --force --dry-run` | 情報源の成功が35件中31件以上。失敗した情報源の名前を報告 |
 | 2b | `python ichiji/collect.py --validate` | 「問題なし（RSS 28 / HTML 7 / ブラウザ 0 / …）」 |
-| 2c | HTML 型の取得 | #2 の結果で 経済産業省・e-Stat 新着統計・食品安全委員会・公正取引委員会 がそれぞれ min_items 件以上。0件の情報源は名前を報告（ブラウザ補完の対象になる） |
+| 2c | HTML 型の取得 | #2 の結果で 経済産業省・e-Stat 新着統計・食品安全委員会・公正取引委員会 がそれぞれ min_items 件以上、日本流行色協会・オンワードホールディングス・Pinterest が失敗していない。0件の情報源は名前を報告（ブラウザ補完の対象になる） |
 | 3 | ルールとスキルの読み込み | Customizations にルール `ichiji` とスキル4つ（ichiji-collect / ichiji-browser / ichiji-escalate / ichiji-regulation）が表示される |
 | 4 | ブラウザ収集（スキル ichiji-browser を1回、手動で実行） | 3つのサイトから各1件以上を `browser.json` に書けた。無作為の3件で見出し・日付がページと一致 |
 | 5 | 取り込み | `--import` で警告なし。新着が `ichiji/digest.md` に出る |
 | 6 | 見直し | `review.json` の件数が `review-src.json` と一致し、`--apply-review` が完了 |
 | 7 | コミット・push | GitHub上に「ichiji: 一次情報を更新（Antigravity）」のコミットが出る。`ichiji/` 以外の変更を含まない |
-| 8b | 検索用データベース | `ICHIJI_DRIVE_DIR` を設定した状態で収集（#5）した後、ドライブの `連携/データベース/` に `一次情報DB-policy.txt` など5ファイルがあり、各行数が `ichiji/data/<分類>.json` の件数と一致。一次情報センター（§14）で記事が表示される |
-| 8c | クラウド連携係・操作画面 | 一次情報センターの「状態」で「今すぐ更新」→ 数分後にドライブの `連携/クラウド/データベース/` に5ファイルと `連携/クラウド/状態.md` ができる。「指示を出す」で置いた指示書を、次の連携チェックで処理し `連携/結果/` に書く |
+| 8b | 検索用データベース | `ICHIJI_DRIVE_DIR` を設定した状態で収集（#5）した後、ドライブの `連携/データベース/` に `一次情報DB-policy.txt` など6ファイルがあり、各行数が `ichiji/data/<分類>.json` の件数と一致。一次情報センター（§14）で記事が表示される |
+| 8c | クラウド連携係・操作画面 | 一次情報センターの「状態」で「今すぐ更新」→ 数分後にドライブの `連携/クラウド/データベース/` に6ファイルと `連携/クラウド/状態.md` ができる。「指示を出す」で置いた指示書を、次の連携チェックで処理し `連携/結果/` に書く |
 | 8 | 連携（ドライブ） | `python ichiji/escalate.py --problem "受け入れ試験" --no-tests` で依頼がドライブの `連携/依頼/` に出る → Claude に「ichiji の連携フォルダの未回答の依頼に答えて」と頼み、`連携/回答/` に回答が出る → `--check` で「回答あり・未処理 1 件」→ `--result … --status 解決 --note "受け入れ試験"` で 0 件に戻る |
 | 9 | 毎朝の定期実行（§5-B (3)） | 翌朝7:13の実行後、`ichiji/inbox/logs/agy-日時.log` に「判定: コミット・push 済み・ドライブ更新 済み」の行があり、GitHub に「ichiji: 一次情報を更新（Antigravity）」のコミットが出ている（変更が無くコミットしない日は「判定: コミットなし」で、報告にその理由がある。「見直し残り N 件」が付いていたら、見直しをせずに終わっているので不合格。終了コード 0 だけでは合格にしない）。アプリの (3') を使う場合は、実行結果が会話一覧に残り #4〜#7 と同じ結果になっている |
 
@@ -435,7 +438,7 @@ Claude 側の手順は `ichiji/CLAUDE_SIDE.md`（ドライブでは「Claude用�
 - **統計局・公取委の工夫（2026-12-06）**: ①予備URL（`alt_urls`）を順に試す（統計局は「新着情報」一覧ページを先に、公取委は今年の報道発表ページ等を予備に）②ブラウザと同じ Accept 系の見出しを付ける（名乗りの User-Agent は変えない）③統計の公表を広く拾うため e-Stat 新着統計を追加 ④拾えなかったページの写しを `ichiji/debug/<key>.html` に自動保存。写しがあれば、Claude に「ichiji/debug の写しを見て抽出を直して」と頼むだけで直せる
 - **結果（2026-12-06 の2回目の Actions 実行）**: e-Stat 新着統計は40件取得（1件の公表に e-Stat と省庁の2つのリンクがあったため、`link_include` で e-Stat 側だけにした）。統計局は自動保存された写しから、トップページに **RSS（`/whatsnew/news.rdf`）** があると分かったので RSS 型に切り替えた。あわせて `<time datetime>` の日付を中のリンクに引き継ぐよう抽出を改良（写しの実ページで6件取れることを確認）
 - 公取委は、予備URLと見出しを付けても全URLが 403。GitHub のサーバー（海外のIP）を拒否していると考えられるため、Antigravity のブラウザ収集（PC は国内）で補う運用です。利用者になりすます User-Agent の偽装はしません
-- RSS 14件は最初の Actions 実行ですべて取得できました
+- 当初の RSS 14件は最初の Actions 実行ですべて取得できました（2026-12-22 に足した流行の RSS 14件は、足した後の最初の実行で確かめる）
 - **クラウド連携係の Google Drive コネクタ**: 定期タスクを Claude Code から登録した場合、コネクタが付かないことがあります。claude.ai のスケジュール（定期タスク）の画面で「ichiji クラウド連携係」に Google Drive コネクタを付けてください。付いていないと、連携係は「Google Drive コネクタが使えません」と報告して終わります
 - 一次情報センターは、ドライブのコネクタが本文を返すときの記号の扱いに合わせて読み込んでいます。読めなかった行があれば件数を画面上部に表示します。件数が多いときは Claude に相談してください（§11）
 - **未検証の点**: 次は Antigravity 上でまだ確かめていません。§7 の受け入れ試験で確かめてください

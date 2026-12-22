@@ -414,8 +414,17 @@ class CollectorTest(unittest.TestCase):
         self.assertNotIn("http://www.maff.go.jp/j/tokei/", links)  # 条件に合わない2つ目のリンクは拾わない
         self.assertNotIn("http://www.maff.go.jp/old", links)  # 保存済みの合わない記事も外れる
 
+    @staticmethod
+    def fix_words(cfg):
+        """言葉の一覧を試験用に固定する。config.json の言葉はいつ変えてもよく、変えただけで試験が落ちて収集が全部止まるのを防ぐ。"""
+        words = {"trend": (["トレンドカラー", "今年の一皿"], ["トレンド予測"]), "product": (["新発売"], []), "corporate": (["業績予想", "代表取締役"], [])}
+        for key, cat in cfg["categories"].items():
+            cat["keywords"], cat["important_keywords"] = words.get(key, ([], []))
+        cfg["exclude_keywords"] = cfg["watch_keywords"] = []
+        return cfg
+
     def add_trend_source(self, rows, **kw):
-        cfg = json.loads(collect.CONFIG_PATH.read_text(encoding="utf-8"))
+        cfg = self.fix_words(json.loads(collect.CONFIG_PATH.read_text(encoding="utf-8")))
         cfg["sources"].append({"key": "trendlab", "name": "流行の調査元", "kind": "企業発表",
                                "url": "https://example.com/t.xml", "default_category": "trend", **kw})
         collect.CONFIG_PATH.write_text(json.dumps(cfg, ensure_ascii=False), encoding="utf-8")
@@ -442,9 +451,18 @@ class CollectorTest(unittest.TestCase):
         self.assertEqual(self.load("trend")["2026年のトレンドを発表"]["decided_by"], "rule")  # 見直し対象にもしない
         self.assertNotIn("2026年のトレンドを発表", {**self.load("corporate"), **self.load("product")})
 
+    def test_import_ignores_title_include(self):
+        """ブラウザで補った記事は how を見て選んだものなので、見出しの条件に合わなくても取り込む。リンクの空白は開ける形に直す。"""
+        self.add_trend_source([], title_include="^ファッション .*調査")
+        path = self.tmp / "browser.json"
+        path.write_text(json.dumps([{"source_key": "trendlab", "title": "古着についての調査", "link": "https://example.com/2026/1204 .html", "published": "2026-12-04"}], ensure_ascii=False), encoding="utf-8")
+        self.assertEqual(collect.run(self.args(import_file=str(path)), fetch=self.fetch, now=NOW), 0)
+        got = self.load("trend")["古着についての調査"]
+        self.assertEqual((got["decided_by"], got["link"]), ("rule", "https://example.com/2026/1204%20.html"))
+
     def test_trend_words_do_not_pull_other_items(self):
-        """流行の言葉は、ほかの情報源の新商品・統計の記事を横取りしない。強い言葉だけの見出しは流行へ入る。"""
-        cfg = json.loads(self.orig["CONFIG_PATH"].read_text(encoding="utf-8"))
+        """流行の言葉に当たらない新商品・出店の見出しは、ほかの分類のまま。強い言葉がある見出しは流行へ入る。"""
+        cfg = self.fix_words(json.loads(self.orig["CONFIG_PATH"].read_text(encoding="utf-8")))
         pr = {"key": "prtimes", "name": "PR TIMES", "default_category": "product"}
         for title, cat in (("トレンドのチェック柄マフラーを新発売", "product"), ("人気のファッションブランドが新店をオープン", "product"),
                            ("2026年「今年の一皿」を発表", "trend"), ("この冬のトレンドカラーは紫", "trend")):

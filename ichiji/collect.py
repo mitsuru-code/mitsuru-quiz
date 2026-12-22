@@ -2,7 +2,7 @@
 一次情報コレクター。政府機関・企業発表・適時開示のRSSを定期的に集め、6つの分類に振り分けて保存する。
 
   分類: policy(政策・法令) / product(新商品・サービス) / corporate(企業情報・決算IR)
-        / stats(統計・経済指標) / safety(安全・リスク・行政処分)
+        / stats(統計・経済指標) / safety(安全・リスク・行政処分) / trend(ファッション・流行)
 
 GitHub Actions から毎時実行される（.github/workflows/ichiji-collect.yml）。
 分類ごとに更新間隔（config.json の every_hours）を持ち、期限が来た情報源だけ取りに行く。
@@ -112,7 +112,7 @@ def clean_text(s, limit=None):
 def clean_link(link):
     p = urllib.parse.urlsplit(link.strip())
     q = [(k, v) for k, v in urllib.parse.parse_qsl(p.query, keep_blank_values=True) if k not in DROP_PARAMS]
-    return urllib.parse.urlunsplit((p.scheme, p.netloc, p.path, urllib.parse.urlencode(q), ""))
+    return urllib.parse.urlunsplit((p.scheme, p.netloc, p.path.replace(" ", "%20"), urllib.parse.urlencode(q), ""))
 
 
 def parse_date(s):
@@ -881,7 +881,8 @@ def run(args, fetch=http_get, now=None):
     new_items = []
     for src, entries in batches:
         added = skipped = 0
-        if src.get("title_include"):  # 見出しが条件に合う記事だけを採る（告知の多い配信から、流行の調査だけを拾う等）
+        # 見出しが条件に合う記事だけを採る（告知の多い配信から、流行の調査だけを拾う等）。--import の記事は how を見て選んだものなので、そのまま採る
+        if src.get("title_include") and not getattr(args, "import_file", None):
             kept = [e for e in entries if re.search(src["title_include"], e["title"])]
             skipped = len(entries) - len(kept)
             entries = kept
