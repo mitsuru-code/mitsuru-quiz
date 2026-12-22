@@ -1,10 +1,73 @@
 {
-  "fetched_at": "2026-12-22T09:57:52+09:00",
+  "fetched_at": "2026-12-22T10:57:04+09:00",
   "sources": {
+    "kantei": {
+      "name": "首相官邸",
+      "ok": true,
+      "fetched": 25,
+      "new": 0,
+      "skipped": 0
+    },
+    "egov_pcm": {
+      "name": "e-Gov パブリックコメント",
+      "ok": true,
+      "fetched": 12,
+      "new": 3,
+      "skipped": 0
+    },
+    "digital": {
+      "name": "デジタル庁",
+      "ok": true,
+      "fetched": 26,
+      "new": 0,
+      "skipped": 3
+    },
+    "meti": {
+      "name": "経済産業省",
+      "ok": true,
+      "fetched": 20,
+      "new": 1,
+      "skipped": 0
+    },
+    "mlit": {
+      "name": "国土交通省",
+      "ok": true,
+      "fetched": 14,
+      "new": 0,
+      "skipped": 0
+    },
+    "soumu": {
+      "name": "総務省",
+      "ok": true,
+      "fetched": 20,
+      "new": 3,
+      "skipped": 1
+    },
+    "mhlw": {
+      "name": "厚生労働省",
+      "ok": true,
+      "fetched": 40,
+      "new": 1,
+      "skipped": 1
+    },
+    "maff": {
+      "name": "農林水産省",
+      "ok": true,
+      "fetched": 40,
+      "new": 0,
+      "skipped": 0
+    },
     "caa": {
       "name": "消費者庁",
       "ok": true,
       "fetched": 20,
+      "new": 0,
+      "skipped": 0
+    },
+    "fsa": {
+      "name": "金融庁",
+      "ok": true,
+      "fetched": 15,
       "new": 0,
       "skipped": 0
     },
@@ -14,6 +77,13 @@
       "fetched": 180,
       "new": 0,
       "skipped": 69
+    },
+    "prtimes": {
+      "name": "PR TIMES",
+      "ok": true,
+      "fetched": 60,
+      "new": 25,
+      "skipped": 35
     },
     "fsc": {
       "name": "食品安全委員会",
@@ -31,11 +101,585 @@
     }
   },
   "new_counts": {
-    "policy": 0,
-    "product": 0,
-    "corporate": 0,
+    "policy": 8,
+    "product": 12,
+    "corporate": 12,
     "stats": 0,
-    "safety": 0
+    "safety": 1
   },
-  "new_items": []
+  "new_items": [
+    {
+      "id": "prtimes-0305fb617f2f8d11",
+      "title": "その症例、アライナーで進めますか。患者さんの資料を読み、論文で答えるAIへ",
+      "link": "https://prtimes.jp/main/html/rd/p/000000008.000139222.html",
+      "published": "2026-12-22T10:41:06+09:00",
+      "summary": "[Dental Brain株式会社] Dental Brain株式会社（本社：東京都千代田区、代表取締役：綿引 淳一）は、このたび「Magic Evidence」の技術について、日本国特許庁より特許権の設定登録を受けました（特許第7960355号）。2026年7月に登録され...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-22T10:57:04+09:00"
+    },
+    {
+      "id": "prtimes-9a77f9eb7ac5cc71",
+      "title": "【日本初】全国第1号の「KINUJO ROOM」認証施設が誕生！全室オーシャンフロントのアーバンリゾート『GRAND MONday Resort 東京ベイ舞浜』でワンランク上の美容体験を叶える特別客室",
+      "link": "https://prtimes.jp/main/html/rd/p/000000054.000094687.html",
+      "published": "2026-12-22T10:41:06+09:00",
+      "summary": "[KINUJO] 美容家電ブランド「KINUJO（キヌージョ）」（株式会社KINUJO、本社：東京都千代田区、代表取締役：浜田 智章）は、株式会社JHATが運営する『GRAND MONday Resort 東京ベイ舞浜』を、全国初となる「KINUJO ROOM認...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-22T10:57:04+09:00"
+    },
+    {
+      "id": "prtimes-84169294ecb99b2f",
+      "title": "【新商品】樹脂に天然石の粉を混ぜて、陶器のような風合いに仕上げたマグカップ",
+      "link": "https://prtimes.jp/main/html/rd/p/000000471.000077335.html",
+      "published": "2026-12-22T10:41:06+09:00",
+      "summary": "[株式会社シービージャパン] 様々な暮らしに寄り添うライフスタイルプロダクトを提供する 株式会社シービージャパン（本社：東京都足立区、代表取締役社長：樋口圭介）は、 「COROT MUG（コロットマグ）」を、2026年12月に発売しました。 [画...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "発売",
+        "新商品"
+      ],
+      "important": true,
+      "important_reasons": [
+        "新商品"
+      ],
+      "decided_by": "rule",
+      "collected_at": "2026-12-22T10:57:04+09:00"
+    },
+    {
+      "id": "prtimes-37ab53335a2e9d25",
+      "title": "発売から1か月で増刷決定！『福村弘美のかわいい編みぐるみ ～かぎ針で編む動物たち』が売れ行き好調！",
+      "link": "https://prtimes.jp/main/html/rd/p/000001391.000018219.html",
+      "published": "2026-12-22T10:41:06+09:00",
+      "summary": "[株式会社ＮＨＫ出版] [画像1: https://prcdn.freetls.fastly.net/release_image/18219/1391/18219-1391-9328c74560aaae3463ab569786ee168b-1920x1005.png?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bound...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "発売"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-22T10:57:04+09:00"
+    },
+    {
+      "id": "prtimes-464c357340ab4567",
+      "title": "発病から障害年金申請受理までの記録、診断書や申立書を公開。『ナースのワタシがMDS！？～障害年金個人申請までの道のり～』制度の壁に向き合い、同じ悩みを抱える方へ希望を届ける一冊が発売！",
+      "link": "https://prtimes.jp/main/html/rd/p/000000662.000046294.html",
+      "published": "2026-12-22T10:41:06+09:00",
+      "summary": "[パレードブックス] [画像1: https://prcdn.freetls.fastly.net/release_image/46294/662/46294-662-5c7bf48693be7690bc3fffc86d19ec37-1362x2000.jpg?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "発売"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-22T10:57:04+09:00"
+    },
+    {
+      "id": "prtimes-f535c79b549fdee6",
+      "title": "小さな喫茶店で過ごすかわいい猫たちに癒される♪人気イラストレーター「砂糖ゆき」のステーショナリーシリーズを発売！",
+      "link": "https://prtimes.jp/main/html/rd/p/000000813.000023227.html",
+      "published": "2026-12-22T10:41:06+09:00",
+      "summary": "[日本出版販売株式会社] 日本出版販売株式会社（東京・神田／代表取締役社長：富樫建）のグループ会社、株式会社学研ステイフル（東京・千代田区／代表取締役社長：青木紀明）は、「砂糖ゆき」ステーショナリーシリーズを2027年1月20日（...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "発売"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-22T10:57:04+09:00"
+    },
+    {
+      "id": "prtimes-e1c9b03a708d7151",
+      "title": "ママ・主婦向けインフルエンサーPR「ママポスト」を提供開始、Instagram 5メディア合計150万フォロワーで一括配信",
+      "link": "https://prtimes.jp/main/html/rd/p/000000001.000190276.html",
+      "published": "2026-12-22T10:41:06+09:00",
+      "summary": "[株式会社Untee] [画像1: https://prcdn.freetls.fastly.net/release_image/190276/1/190276-1-73027957f3a17c92484ea5330bf005f0-1920x1080.png?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&am...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "提供開始"
+      ],
+      "important": true,
+      "important_reasons": [
+        "提供開始"
+      ],
+      "decided_by": "rule",
+      "collected_at": "2026-12-22T10:57:04+09:00"
+    },
+    {
+      "id": "prtimes-1fd016499a34c387",
+      "title": "WAKU、オイシックスのCVC「Future Food Fund」と新潟日報社から出資を受け、米どころ新潟での事業展開を加速",
+      "link": "https://prtimes.jp/main/html/rd/p/000000022.000163969.html",
+      "published": "2026-12-22T10:41:06+09:00",
+      "summary": "[株式会社WAKU] 株式会社WAKU（本社：福島県南相馬市、代表取締役CEO：姫野亮佑、以下「WAKU」）は、オイシックス株式会社の投資子会社であるFuture Food Fund株式会社（以下「FFF」）が運営するファンドおよび株式会社新潟日報...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "子会社",
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-22T10:57:04+09:00"
+    },
+    {
+      "id": "prtimes-ca8cb8cd40cee770",
+      "title": "株式会社ライブリンクス 福岡県初（第1号）のAIMS（ISO/IEC 42001）認定取得",
+      "link": "https://prtimes.jp/main/html/rd/p/000000033.000083214.html",
+      "published": "2026-12-22T10:41:06+09:00",
+      "summary": "[Live Lynx Inc.] システムインテグレーション事業・クラウドソリューション事業・プロダクトサービス事業を提供する株式会社ライブリンクス（本社：福岡県福岡市、代表取締役：浅香守夫、以下 ライブリンクス）は、システム開発業...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-22T10:57:04+09:00"
+    },
+    {
+      "id": "prtimes-17d495cb7d79fdac",
+      "title": "【マルベリー】新作スモール ベイズウォーター トップハンドルが登場",
+      "link": "https://prtimes.jp/main/html/rd/p/000000040.000157792.html",
+      "published": "2026-12-22T10:41:06+09:00",
+      "summary": "[マルベリージャパン株式会社] [画像1: https://prcdn.freetls.fastly.net/release_image/157792/40/157792-40-b823fd29e0a2bd3e5b821ef7570c2557-1080x1350.jpg?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "登場"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-22T10:57:04+09:00"
+    },
+    {
+      "id": "prtimes-740727a64a837d7e",
+      "title": "太陽化学が国内最大級の美の祭典「Tokyo Beauty Week 2026」に参加",
+      "link": "https://prtimes.jp/main/html/rd/p/000000031.000076067.html",
+      "published": "2026-12-22T10:41:06+09:00",
+      "summary": "[太陽化学株式会社] 太陽化学株式会社（本社：三重県四日市市、代表取締役社長：山崎 長宣、以下「太陽化学」）は、2026年11月18日（水）から11月24日（火）にかけて開催された国内最大級のビューティーイベント「Tokyo Beauty Wee...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-22T10:57:04+09:00"
+    },
+    {
+      "id": "prtimes-b593c6e4e6bb9c33",
+      "title": "ペン専門店「くろねこ工房」が公式サイトをリニューアル。芯径やペン先から探せて、海外へのお届けも開始",
+      "link": "https://prtimes.jp/main/html/rd/p/000000002.000186192.html",
+      "published": "2026-12-22T10:41:06+09:00",
+      "summary": "[くろねこ工房] ペン専門店「くろねこ工房」（東京都板橋区、代表：鈴木飛鳥）は、2026年11月28日に公式オンラインストアをリニューアルしました。シャープペンシルの芯径や万年筆のペン先など、ペンを選ぶときの条件で商品を絞...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "リニューアル"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-22T10:57:04+09:00"
+    },
+    {
+      "id": "prtimes-e488b14fada8a813",
+      "title": "【イオンモール橿原】海鮮炉端 牡蠣家4周年記念！税込800円の牡蠣盛を期間限定で倍盛りに",
+      "link": "https://prtimes.jp/main/html/rd/p/000000002.000193396.html",
+      "published": "2026-12-22T10:41:06+09:00",
+      "summary": "[株式会社RUNUP] 冬季限定！炭火で楽しむ海鮮炉端の魅力 海鮮炉端 牡蠣家は、今冬もイオンモール橿原に期間限定で出店します。 炭火で焼き上げる牡蠣やホタテなどの海鮮を中心に、冬ならではの味覚をお楽しみいただけます。 [画像...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "期間限定"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-22T10:57:04+09:00"
+    },
+    {
+      "id": "prtimes-84efdb671fb153e1",
+      "title": "日本の森の香りを日常に。100％日本産精油の新ブランド「hibino+」誕生、天然リセットミスト「こだち」「しずく」を先行発売",
+      "link": "https://prtimes.jp/main/html/rd/p/000000004.000189431.html",
+      "published": "2026-12-22T10:41:06+09:00",
+      "summary": "[HGソリューションズ株式会社] [画像1: https://prcdn.freetls.fastly.net/release_image/189431/4/189431-4-b63eb839dd885e6615cefcfc5fbb7724-2752x1536.jpg?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&am...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "発売"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-22T10:57:04+09:00"
+    },
+    {
+      "id": "prtimes-4fb740166de18fc1",
+      "title": "北海道の老舗旅館と街の書店がつくる、新しい旅の時間。定山渓 花もみじに約500冊の図書ギャラリーが誕生",
+      "link": "https://prtimes.jp/main/html/rd/p/000000090.000096644.html",
+      "published": "2026-12-22T10:41:06+09:00",
+      "summary": "[鹿の湯] 美しい日本の文化を今に伝える宿「定山渓 花もみじ」（所在地：北海道札幌市南区、代表取締役社長：金川 浩幸）は、1階ロビーの図書ギャラリーの改修工事を終え、2026年12月18日（金）にリニューアルオープンいた...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "リニューアル"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-22T10:57:04+09:00"
+    },
+    {
+      "id": "prtimes-ea3f673eac6bba06",
+      "title": "【炭火焼肉 七輪房岩槻城南店】ついに12月22日リニューアルオープン！木の温もりあふれる和モダンな空間で、上質な自然肉による炭火焼肉を堪能。心を込めたおもてなしで、くつろぎのひとときをお届けします。",
+      "link": "https://prtimes.jp/main/html/rd/p/000000355.000038986.html",
+      "published": "2026-12-22T10:41:06+09:00",
+      "summary": "[株式会社安楽亭] 株式会社安楽亭（本社：埼玉県さいたま市、代表取締役社長：柳 先）が運営する炭火焼肉七輪房（岩槻城南店）は12／22(火)にリニューアルオープンいたします。 2003年3月の新規開店からたくさんのお客様に支えら...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "リニューアル"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-22T10:57:04+09:00"
+    },
+    {
+      "id": "prtimes-17e6332467041c18",
+      "title": "木のオブジェ「kiibo」初の企画展を、銀座・GINZA HAKKO 木の香で1月13日から開催。サタケシュンスケさんと木を焦がして描く、絵付けワークショップも",
+      "link": "https://prtimes.jp/main/html/rd/p/000000002.000186002.html",
+      "published": "2026-12-22T10:41:06+09:00",
+      "summary": "[株式会社BEt] 株式会社BEt（ベット、本社：神奈川県川崎市、代表取締役：辻村 映彦）は、イラストレーター サタケシュンスケさんと共同で開発した木のオブジェ「kiibo（キーボ）」初の企画展「kiibo なんでもない日々の、ちい...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-22T10:57:04+09:00"
+    },
+    {
+      "id": "prtimes-8d29f0098d02b30a",
+      "title": "新しい一年のはじまりを、王様のお菓子で。那須パラダイスヴィレッジ「Bartizan Bread Factory」新年の伝統菓子「ガレット・デ・ロワ 2027」予約受付中",
+      "link": "https://prtimes.jp/main/html/rd/p/000000343.000014699.html",
+      "published": "2026-12-22T10:41:06+09:00",
+      "summary": "[グローバルダイニング] 国内・L.A.に46店舗のレストランを展開する株式会社グローバルダイニング（本社：東京都港区南青山、代表取締役社長：長谷川耕造）が運営する複合施設「那須パラダイスヴィレッジ」（所在地：栃木県那須塩原市）...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-22T10:57:04+09:00"
+    },
+    {
+      "id": "prtimes-942b46e788f83af0",
+      "title": "経営支援クラウド『bixid（ビサイド）』、「ITトレンド 年間ランキング2026」の「予算管理部門（中規模）」で2年連続1位を獲得！",
+      "link": "https://prtimes.jp/main/html/rd/p/000000277.000062252.html",
+      "published": "2026-12-22T10:41:06+09:00",
+      "summary": "[株式会社ＹＫプランニング] 株式会社YKプランニング（本社：山口県防府市、代表取締役社長：岡本 辰徳）が提供する、経営支援クラウド『bixid（ビサイド）』は、株式会社Innovation & Co.（本社：東京都渋谷区、代表取締役社長：幸 哲史...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "policy",
+      "matched_keywords": [
+        "予算"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-22T10:57:04+09:00"
+    },
+    {
+      "id": "prtimes-c97f45855701d92b",
+      "title": "レンタルサーバーで動く小規模サイトの画像を軽量化。サイトはそのままで画像をWebP・AVIFに自動変換する「image/next」をオープンソースで公開",
+      "link": "https://prtimes.jp/main/html/rd/p/000000017.000168082.html",
+      "published": "2026-12-22T10:41:06+09:00",
+      "summary": "[アイデアマンズ株式会社] アイデアマンズ株式会社（本社:東京都港区、代表取締役:宮永邦彦）は、2026年12月22日、中小企業や店舗、個人が運営する小規模サイトでも、次世代画像フォーマット（WebP・AVIF）で画像を配信できるようにするツ...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-22T10:57:04+09:00"
+    },
+    {
+      "id": "prtimes-0bf0bc2d3ecd8bff",
+      "title": "【北海道・洞爺湖】湖と中島を望む2階リビング×総木張りの畳コーナーで寛ぐ新築一棟宿「Chewi Home」、2026年12月15日開業・予約受付開始 ― 宿泊施設運営代行「＆ やど管理」が運営を受託",
+      "link": "https://prtimes.jp/main/html/rd/p/000000242.000069732.html",
+      "published": "2026-12-22T10:41:06+09:00",
+      "summary": "[ココザス株式会社] ココザス株式会社（本社：東京都港区、代表取締役：安藤 義人、以下「当社」）が展開する宿泊施設運営代行サービス「＆ やど管理」は、北海道虻田郡洞爺湖町に位置する一棟貸し宿「Chewi Home」の運営代行を受託...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-22T10:57:04+09:00"
+    },
+    {
+      "id": "prtimes-e0e81488799636c8",
+      "title": "【2026年12月版】住まい・インテリア23サイト表示速度ランキング トップ10は前回と同じ10サイト、1位はリビングダイレクトの73.8%",
+      "link": "https://prtimes.jp/main/html/rd/p/000000306.000057359.html",
+      "published": "2026-12-22T10:41:06+09:00",
+      "summary": "[株式会社ギャプライズ] デジタルビジネス支援を行う、海外SaaS商社の株式会社ギャプライズ（本社：東京都千代田区、代表取締役CEO：甲斐 亮之、以下「当社」）は、住まい・インテリア関連サイトを対象とした「表示速度ランキング 2026年...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-22T10:57:04+09:00"
+    },
+    {
+      "id": "prtimes-ad301c54b8c601fc",
+      "title": "クラフトビール醸造技術生まれの新感覚サワーに青森りんごが仲間入り！ 非加熱・無濾過の「しまなみ生サワー 青森りんご」を広島尾道のしまなみブルワリーが発売！",
+      "link": "https://prtimes.jp/main/html/rd/p/000000051.000118845.html",
+      "published": "2026-12-22T10:41:06+09:00",
+      "summary": "[株式会社しまなみブルワリー] 株式会社しまなみブルワリー（本社：広島県尾道市久保、代表取締役社長：松岡風人）は、クラフトビールの醸造技術によって生まれた新感覚アルコール飲料「しまなみ生サワー青森りんご」の販売を2026年12月22日（...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "発売"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-22T10:57:04+09:00"
+    },
+    {
+      "id": "prtimes-4cbf5d9f66d8d560",
+      "title": "英国の稼働済み陸上風力発電所への共同投資について",
+      "link": "https://prtimes.jp/main/html/rd/p/000000274.000076147.html",
+      "published": "2026-12-22T10:41:06+09:00",
+      "summary": "[東京センチュリー株式会社] 東京センチュリー株式会社（本社：東京都千代田区、代表取締役社長 CEO：藤原 弘治、以下「当社」）は、英国子会社のTokyo Century UK Ltd.（以下「TCUK」）を通じ、英国のエネルギー大手Octopus Energy Group（...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "子会社",
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-22T10:57:04+09:00"
+    },
+    {
+      "id": "prtimes-a26f2308a3e4699c",
+      "title": "Incertus株式会社、米国SmartUQ社と販売代理店契約を締結。サロゲートモデリングと不確かさの定量化の技術支援を開始",
+      "link": "https://prtimes.jp/main/html/rd/p/000000003.000196999.html",
+      "published": "2026-12-22T10:41:06+09:00",
+      "summary": "[Incertus株式会社] Incertus株式会社（インセルタス、東京都台東区、代表取締役 中野智宏）は、米国SmartUQ LLC（ウィスコンシン州）と販売代理店契約を締結しました。国内の正規販売代理店として、サロゲートモデリングと不確かさ...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-22T10:57:04+09:00"
+    },
+    {
+      "id": "mhlw-fa7dcfe870e8c008",
+      "title": "医薬品医療機器等法に基づく行政処分について",
+      "link": "https://www.mhlw.go.jp/stf/newpage_78212.html",
+      "published": "2026-12-22T10:40:00+09:00",
+      "summary": "",
+      "source": "厚生労働省",
+      "source_kind": "政府",
+      "category": "safety",
+      "matched_keywords": [
+        "行政処分"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-22T10:57:04+09:00"
+    },
+    {
+      "id": "soumu-7e34713a0a70c889",
+      "title": "没入型技術の利活用促進に向けたマルチステークホルダー連携会合（第5回）",
+      "link": "https://www.soumu.go.jp/main_sosiki/kenkyu/immersive_technology/05_siryou.html",
+      "published": "2026-12-22T05:00:00+09:00",
+      "summary": "没入型技術の利活用促進に向けたマルチステークホルダー連携会合（第5回）",
+      "source": "総務省",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-22T10:57:04+09:00"
+    },
+    {
+      "id": "soumu-cfd882e5aa26a518",
+      "title": "情報通信審議会 情報通信政策部会 放送政策委員会（第9回）",
+      "link": "https://www.soumu.go.jp/main_sosiki/joho_tsusin/policyreports/joho_tsusin/housou_seisaku/02ryutsu07_04000612.html",
+      "published": "2026-12-22T05:00:00+09:00",
+      "summary": "情報通信審議会 情報通信政策部会 放送政策委員会（第9回）",
+      "source": "総務省",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [
+        "審議会"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-22T10:57:04+09:00"
+    },
+    {
+      "id": "soumu-59ebc4708d45f972",
+      "title": "情報通信審議会 情報通信技術分科会 IPネットワーク設備委員会（第97回）配布資料",
+      "link": "https://www.soumu.go.jp/main_sosiki/joho_tsusin/policyreports/joho_tsusin/ipnet/02kiban05_04000808.html",
+      "published": "2026-12-22T05:00:00+09:00",
+      "summary": "情報通信審議会 情報通信技術分科会 IPネットワーク設備委員会（第97回）配布資料",
+      "source": "総務省",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [
+        "審議会"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-22T10:57:04+09:00"
+    },
+    {
+      "id": "egov_pcm-f1e7670494b42171",
+      "title": "「最終保障提供責務に係るユニバーサルサービス制度の運用に関するガイドライン」（案）に対する意見募集",
+      "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=145210810&Mode=0",
+      "published": "2026-12-22T00:00:00+09:00",
+      "summary": "案の公示日：2026/12/22 受付締切日時：2027/01/25 23:59 カテゴリー：電気通信 問合せ先（所管省庁・部局名等）：総務省総合通信基盤局電気通信事業部基盤整備促進課 電話：03-5253-5817",
+      "source": "e-Gov パブリックコメント",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [
+        "ガイドライン",
+        "意見募集",
+        "制度"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-22T10:57:04+09:00"
+    },
+    {
+      "id": "egov_pcm-b55d713679fb00e8",
+      "title": "携帯音声通信事業者による契約者等の本人確認等及び携帯音声通信役務の不正な利用の防止に関する法律施行規則及び電気通信事業法施行規則の一部を改正する省令案に対する意見募集",
+      "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=145210807&Mode=0",
+      "published": "2026-12-22T00:00:00+09:00",
+      "summary": "案の公示日：2026/12/22 受付締切日時：2027/01/25 23:59 カテゴリー：電気通信 問合せ先（所管省庁・部局名等）：総務省総合通信基盤局電気通信事業部 利用環境課 TEL:03-5253-5487（直通）",
+      "source": "e-Gov パブリックコメント",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [
+        "法律",
+        "改正",
+        "施行",
+        "省令",
+        "意見募集"
+      ],
+      "important": true,
+      "important_reasons": [
+        "不正",
+        "施行"
+      ],
+      "decided_by": "rule",
+      "collected_at": "2026-12-22T10:57:04+09:00"
+    },
+    {
+      "id": "meti-b222102ac04f8a0f",
+      "title": "情報処理技術者試験の新たな試験区分体系などを公表しました",
+      "link": "https://www.meti.go.jp/press/2026/12/20261222001.html",
+      "published": "2026-12-22T00:00:00+09:00",
+      "summary": "",
+      "source": "経済産業省",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-22T10:57:04+09:00"
+    },
+    {
+      "id": "egov_pcm-2dce4ec6e3d7c8b6",
+      "title": "「財務諸表等の用語、様式及び作成方法に関する規則等の一部を改正する内閣府令（案）」等の公表について",
+      "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=225026076&Mode=0",
+      "published": "2026-12-21T00:00:00+09:00",
+      "summary": "案の公示日：2026/12/21 受付締切日時：2027/01/22 17:00 カテゴリー：金融、保険 問合せ先（所管省庁・部局名等）：金融庁 03-3506-6000（代表） 企画市場局企業開示課（内線：3691、2999）",
+      "source": "e-Gov パブリックコメント",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [
+        "改正"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-22T10:57:04+09:00"
+    }
+  ]
 }

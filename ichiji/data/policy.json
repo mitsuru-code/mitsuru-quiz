@@ -1,8 +1,25 @@
 {
   "category": "policy",
   "label": "政策・法令",
-  "updated_at": "2026-12-22T07:59:01+09:00",
+  "updated_at": "2026-12-22T10:57:04+09:00",
   "items": [
+    {
+      "id": "prtimes-942b46e788f83af0",
+      "title": "経営支援クラウド『bixid（ビサイド）』、「ITトレンド 年間ランキング2026」の「予算管理部門（中規模）」で2年連続1位を獲得！",
+      "link": "https://prtimes.jp/main/html/rd/p/000000277.000062252.html",
+      "published": "2026-12-22T10:41:06+09:00",
+      "summary": "[株式会社ＹＫプランニング] 株式会社YKプランニング（本社：山口県防府市、代表取締役社長：岡本 辰徳）が提供する、経営支援クラウド『bixid（ビサイド）』は、株式会社Innovation & Co.（本社：東京都渋谷区、代表取締役社長：幸 哲史...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "policy",
+      "matched_keywords": [
+        "予算"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-22T10:57:04+09:00"
+    },
     {
       "id": "prtimes-a30137c01b3c8f97",
       "title": "「令和9年度税制改正大綱」速報版解説を公開開始",
@@ -23,6 +40,55 @@
       ],
       "decided_by": "rule",
       "collected_at": "2026-12-22T07:59:01+09:00"
+    },
+    {
+      "id": "soumu-7e34713a0a70c889",
+      "title": "没入型技術の利活用促進に向けたマルチステークホルダー連携会合（第5回）",
+      "link": "https://www.soumu.go.jp/main_sosiki/kenkyu/immersive_technology/05_siryou.html",
+      "published": "2026-12-22T05:00:00+09:00",
+      "summary": "没入型技術の利活用促進に向けたマルチステークホルダー連携会合（第5回）",
+      "source": "総務省",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-22T10:57:04+09:00"
+    },
+    {
+      "id": "soumu-cfd882e5aa26a518",
+      "title": "情報通信審議会 情報通信政策部会 放送政策委員会（第9回）",
+      "link": "https://www.soumu.go.jp/main_sosiki/joho_tsusin/policyreports/joho_tsusin/housou_seisaku/02ryutsu07_04000612.html",
+      "published": "2026-12-22T05:00:00+09:00",
+      "summary": "情報通信審議会 情報通信政策部会 放送政策委員会（第9回）",
+      "source": "総務省",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [
+        "審議会"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-22T10:57:04+09:00"
+    },
+    {
+      "id": "soumu-59ebc4708d45f972",
+      "title": "情報通信審議会 情報通信技術分科会 IPネットワーク設備委員会（第97回）配布資料",
+      "link": "https://www.soumu.go.jp/main_sosiki/joho_tsusin/policyreports/joho_tsusin/ipnet/02kiban05_04000808.html",
+      "published": "2026-12-22T05:00:00+09:00",
+      "summary": "情報通信審議会 情報通信技術分科会 IPネットワーク設備委員会（第97回）配布資料",
+      "source": "総務省",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [
+        "審議会"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-22T10:57:04+09:00"
     },
     {
       "id": "kantei-2b4c8226334bb518",
@@ -68,6 +134,64 @@
       "important_reasons": [],
       "decided_by": "fallback",
       "collected_at": "2026-12-22T01:08:12+09:00"
+    },
+    {
+      "id": "egov_pcm-f1e7670494b42171",
+      "title": "「最終保障提供責務に係るユニバーサルサービス制度の運用に関するガイドライン」（案）に対する意見募集",
+      "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=145210810&Mode=0",
+      "published": "2026-12-22T00:00:00+09:00",
+      "summary": "案の公示日：2026/12/22 受付締切日時：2027/01/25 23:59 カテゴリー：電気通信 問合せ先（所管省庁・部局名等）：総務省総合通信基盤局電気通信事業部基盤整備促進課 電話：03-5253-5817",
+      "source": "e-Gov パブリックコメント",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [
+        "ガイドライン",
+        "意見募集",
+        "制度"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-22T10:57:04+09:00"
+    },
+    {
+      "id": "egov_pcm-b55d713679fb00e8",
+      "title": "携帯音声通信事業者による契約者等の本人確認等及び携帯音声通信役務の不正な利用の防止に関する法律施行規則及び電気通信事業法施行規則の一部を改正する省令案に対する意見募集",
+      "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=145210807&Mode=0",
+      "published": "2026-12-22T00:00:00+09:00",
+      "summary": "案の公示日：2026/12/22 受付締切日時：2027/01/25 23:59 カテゴリー：電気通信 問合せ先（所管省庁・部局名等）：総務省総合通信基盤局電気通信事業部 利用環境課 TEL:03-5253-5487（直通）",
+      "source": "e-Gov パブリックコメント",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [
+        "法律",
+        "改正",
+        "施行",
+        "省令",
+        "意見募集"
+      ],
+      "important": true,
+      "important_reasons": [
+        "不正",
+        "施行"
+      ],
+      "decided_by": "rule",
+      "collected_at": "2026-12-22T10:57:04+09:00"
+    },
+    {
+      "id": "meti-b222102ac04f8a0f",
+      "title": "情報処理技術者試験の新たな試験区分体系などを公表しました",
+      "link": "https://www.meti.go.jp/press/2026/12/20261222001.html",
+      "published": "2026-12-22T00:00:00+09:00",
+      "summary": "",
+      "source": "経済産業省",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-22T10:57:04+09:00"
     },
     {
       "id": "kantei-14a120aa32369ca8",
@@ -872,6 +996,23 @@
       "important_reasons": [],
       "decided_by": "fallback",
       "collected_at": "2026-12-21T19:12:03+09:00"
+    },
+    {
+      "id": "egov_pcm-2dce4ec6e3d7c8b6",
+      "title": "「財務諸表等の用語、様式及び作成方法に関する規則等の一部を改正する内閣府令（案）」等の公表について",
+      "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=225026076&Mode=0",
+      "published": "2026-12-21T00:00:00+09:00",
+      "summary": "案の公示日：2026/12/21 受付締切日時：2027/01/22 17:00 カテゴリー：金融、保険 問合せ先（所管省庁・部局名等）：金融庁 03-3506-6000（代表） 企画市場局企業開示課（内線：3691、2999）",
+      "source": "e-Gov パブリックコメント",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [
+        "改正"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-22T10:57:04+09:00"
     },
     {
       "id": "prtimes-608b27e212bfa859",
@@ -8326,141 +8467,6 @@
       "summary": "株式報酬制度における株式取得に係る事項の決定に関するお知らせ",
       "source": "TDnet適時開示",
       "source_kind": "決算・開示",
-      "category": "policy",
-      "matched_keywords": [
-        "制度"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-07T19:30:17+09:00"
-    },
-    {
-      "id": "tdnet-1ba274093df01a8b",
-      "title": "コーセーＨＤ:株主優待制度の変更に関するお知らせ",
-      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261207592347.pdf=",
-      "published": "2026-12-07T15:30:00+09:00",
-      "summary": "株主優待制度の変更に関するお知らせ",
-      "source": "TDnet適時開示",
-      "source_kind": "決算・開示",
-      "category": "policy",
-      "matched_keywords": [
-        "制度"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-07T19:30:17+09:00"
-    },
-    {
-      "id": "tdnet-1ac453d9b1751036",
-      "title": "Ｇ－リベロ:株式会社リベロ（証券コード9245）に対する開買付けに準ずる行為として政令で定める買集め行為に関するお知らせ",
-      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261207592431.pdf=",
-      "published": "2026-12-07T15:30:00+09:00",
-      "summary": "株式会社リベロ（証券コード9245）に対する開買付けに準ずる行為として政令で定める買集め行為に関するお知らせ",
-      "source": "TDnet適時開示",
-      "source_kind": "決算・開示",
-      "category": "policy",
-      "matched_keywords": [
-        "政令"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-07T19:30:17+09:00"
-    },
-    {
-      "id": "caa-a4fbc9cf0e14c7d0",
-      "title": "機能性表示食品制度届出データベース届出情報の更新 (12月7日)",
-      "link": "https://www.caa.go.jp/notice/entry/048398/",
-      "published": "2026-12-07T15:00:00+09:00",
-      "summary": "機能性表示食品制度届出データベース届出情報の更新 (12月7日)",
-      "source": "消費者庁",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [
-        "制度"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-07T19:30:17+09:00"
-    },
-    {
-      "id": "digital-56fab14d88574170",
-      "title": "公金受取口座として登録可能な口座の金融機関（信用組合）の一覧を更新しました",
-      "link": "https://www.digital.go.jp/policies/account_registration/list-registerable-account/shinkumi",
-      "published": "2026-12-07T15:00:00+09:00",
-      "summary": "",
-      "source": "デジタル庁",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "agent",
-      "collected_at": "2026-12-07T19:30:17+09:00"
-    },
-    {
-      "id": "mhlw-d159094b95a8a179",
-      "title": "第224回社会保障審議会医療保険部会（ペーパーレス）の開催について",
-      "link": "https://www.mhlw.go.jp/stf/newpage_77824.html",
-      "published": "2026-12-07T14:00:00+09:00",
-      "summary": "",
-      "source": "厚生労働省",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [
-        "審議会"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-07T19:30:17+09:00"
-    },
-    {
-      "id": "mhlw-c90309e3f88be767",
-      "title": "第２回「令和８年度管理栄養士国家試験出題基準（ガイドライン）改定検討会」開催案内",
-      "link": "https://www.mhlw.go.jp/stf/newpage_77697.html",
-      "published": "2026-12-07T14:00:00+09:00",
-      "summary": "",
-      "source": "厚生労働省",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [
-        "ガイドライン"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-07T19:30:17+09:00"
-    },
-    {
-      "id": "mhlw-0c0c26f3fa7354da",
-      "title": "第80回厚生科学審議会予防接種・ワクチン分科会予防接種基本方針部会の開催について",
-      "link": "https://www.mhlw.go.jp/stf/newpage_77411.html",
-      "published": "2026-12-07T14:00:00+09:00",
-      "summary": "",
-      "source": "厚生労働省",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [
-        "基本方針",
-        "審議会"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-07T19:30:17+09:00"
-    },
-    {
-      "id": "mhlw-9e60fedfbcb42a2d",
-      "title": "第34回キャリアコンサルタント登録制度等に関する検討会を12月14日に開催します",
-      "link": "https://www.mhlw.go.jp/stf/newpage_77363.html",
-      "published": "2026-12-07T14:00:00+09:00",
-      "summary": "",
-      "source": "厚生労働省",
-      "source_kind": "政府",
       "category": "policy",
       "matched_keywords": [
         "制度"
