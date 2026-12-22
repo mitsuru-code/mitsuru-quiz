@@ -113,7 +113,8 @@ class CollectorTest(unittest.TestCase):
             src.pop("extra_urls", None)
         self.urls = {s["url"]: FEEDS.get(s["key"]) for s in cfg["sources"]}
         (self.tmp / "config.json").write_text(json.dumps(cfg, ensure_ascii=False), encoding="utf-8")
-        self.orig = {k: getattr(collect, k) for k in ("CONFIG_PATH", "DATA_DIR", "STATE_PATH", "LATEST_PATH", "DIGEST_PATH", "DEBUG_DIR", "INBOX_DIR")}
+        self.orig = {k: getattr(collect, k) for k in ("CONFIG_PATH", "DATA_DIR", "STATE_PATH", "LATEST_PATH", "DIGEST_PATH", "DEBUG_DIR", "INBOX_DIR",
+                                                    "REGULATION_DIR", "REGULATION_EXTRA")}
         collect.DEBUG_DIR = self.tmp / "debug"
         collect.CONFIG_PATH = self.tmp / "config.json"
         collect.DATA_DIR = self.tmp / "data"
@@ -121,6 +122,8 @@ class CollectorTest(unittest.TestCase):
         collect.LATEST_PATH = self.tmp / "latest.json"
         collect.DIGEST_PATH = self.tmp / "digest.md"
         collect.INBOX_DIR = self.tmp / "inbox"
+        collect.REGULATION_DIR = self.tmp / "regulation"
+        collect.REGULATION_EXTRA = self.tmp / "regulation_extra.json"
 
     def tearDown(self):
         for k, v in self.orig.items():
@@ -543,7 +546,7 @@ class CollectorTest(unittest.TestCase):
         old = dict(reg, id="caa-0", link="https://www.caa.go.jp/z", published="2026-10-01")
         plain = dict(reg, id="caa-2", link="https://www.caa.go.jp/b", important=False, important_reasons=[])
         store = {"safety": [reg, old, plain]}
-        rows = collect.write_regulation(store, NOW, 14)
+        rows = collect.write_regulation(store, cfg, NOW, 14)
         self.assertEqual([r["id"] for r in rows], ["caa-1"])  # 14日より古いもの・規制でないものは出さない
         self.assertEqual(rows[0]["keywords"], ["添加物"])
         self.assertTrue((self.tmp / "inbox" / "regulation.json").exists())
@@ -564,6 +567,45 @@ class CollectorTest(unittest.TestCase):
         store2["safety"] = [dict(reg)]
         collect.apply_review(decisions, store2, cfg2, NOW, dry_run=True)
         self.assertEqual([it["id"] for it in store2["safety"]], ["caa-1"])  # 規制の記事は除外しない
+
+    def test_regulation_survives_item_cap(self):
+        """件数の上限で間引くとき、規制ウォッチの記事は消さない（論点を抜き出す前に消えるのを防ぐ）。保存期間は守る。"""
+        cfg = json.loads(collect.CONFIG_PATH.read_text(encoding="utf-8"))
+        cfg["max_items_per_category"] = 3
+        cfg["categories"]["policy"].pop("max_items", None)
+
+        def it(n, published, reg=False):
+            return {"id": f"x-{n}", "published": published, "important_reasons": ["規制:添加物"] if reg else []}
+        items = [it(n, f"2026-12-0{n}") for n in range(1, 6)] + [it(6, "2026-11-01", True), it(7, "2026-01-01", True)]
+        kept = [i["id"] for i in collect.prune(items, cfg, "policy", NOW)]
+        self.assertEqual(kept, ["x-5", "x-4", "x-6"])  # 上限3件のうち1件は古い規制の記事。保存期間（90日）を過ぎた x-7 は消す
+
+    def test_regulation_list_is_pending_only_oldest_first(self):
+        """抜き出し待ちの一覧: 抜き出し済みは出さない、古い順、手で足した記事も入る（収集した記事と二重にならない）。"""
+        cfg = json.loads(collect.CONFIG_PATH.read_text(encoding="utf-8"))
+        name = next(s["name"] for s in cfg["sources"] if s["key"] == "caa")
+
+        def it(link, published):
+            return {"id": collect.item_id("caa", link), "title": "添加物の使用基準の改正", "link": link, "published": published,
+                    "source": name, "summary": "", "important_reasons": ["規制:添加物"]}
+        new, mid, done = it("https://www.caa.go.jp/n", "2026-12-04"), it("https://www.caa.go.jp/m", "2026-11-01"), it("https://www.caa.go.jp/d", "2026-12-01")
+        collect.REGULATION_DIR.mkdir()
+        (collect.REGULATION_DIR / f"{done['id']}.json").write_text("{}", encoding="utf-8")
+        collect.REGULATION_EXTRA.write_text(json.dumps({"items": [
+            {"source_key": "caa", "title": "手で足した記事", "link": "https://www.caa.go.jp/x", "published": "2026-10-01"},
+            {"source_key": "caa", "title": "二重", "link": "https://www.caa.go.jp/n", "published": "2026-12-04"},
+            {"source_key": "nai", "title": "知らない情報源", "link": "https://example.com/", "published": "2026-12-04"},
+        ]}, ensure_ascii=False), encoding="utf-8")
+        rows = collect.write_regulation({"safety": [new, done, mid]}, cfg, NOW)
+        self.assertEqual([r["link"][-1] for r in rows], ["x", "m", "n"])
+        self.assertEqual(rows[2]["title"], "添加物の使用基準の改正")  # 収集した記事のほうを使う
+
+    def test_shipped_regulation_extra_is_valid(self):
+        """リポジトリに入れてある「手で足す記事」が全件使えること（書き間違いがあると黙って対象から外れるため）。"""
+        collect.REGULATION_EXTRA = self.orig["REGULATION_EXTRA"]
+        cfg = json.loads(self.orig["CONFIG_PATH"].read_text(encoding="utf-8"))
+        raw = json.loads(collect.REGULATION_EXTRA.read_text(encoding="utf-8"))["items"]
+        self.assertEqual(len(collect.regulation_extra(cfg)), len(raw))
 
     def test_export_writes_drive_layout(self):
         collect.run(self.args(), fetch=self.fetch, now=NOW)

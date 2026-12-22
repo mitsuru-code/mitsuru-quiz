@@ -9,8 +9,8 @@ description: 規制ウォッチ（食品の表示・アレルゲン・添加物�
 
 ## 手順
 
-1. `git pull --rebase` → `python ichiji/collect.py --regulation`（直近14日の規制ウォッチの記事が `ichiji/inbox/regulation.json` に出る）
-2. 一覧のうち `ichiji/regulation/<id>.json` がまだ無いものを、古い順に**1回に最大5件**選ぶ
+1. `git pull --rebase` → `python ichiji/collect.py --regulation`（まだ抜き出していない規制ウォッチの記事が、古い順に `ichiji/inbox/regulation.json` に出る。抜き出し済みの記事は出ない）
+2. 一覧の**上から最大5件**を選ぶ。`summary` に「受付締切日時」がある記事（意見募集）は、締切の近いものを先にする
 3. 各記事の `link` を開いて原文を読む。ページに本文の PDF・告示・新旧対照表・別紙へのリンクがあれば、それも開く（意見募集は「案の概要」「新旧対照表」を優先）
 4. `ichiji/regulation/<id>.json` に次の形式で書く（UTF-8。ページに書かれていないことは書かず、分からない欄は「不明」）
 
@@ -47,7 +47,7 @@ description: 規制ウォッチ（食品の表示・アレルゲン・添加物�
    - 今回書いたファイルから1件を選び、`evidence` の URL を開き直して `quote` が原文にあることを確かめる。無ければそのファイルを書き直す
    - `python -m json.tool ichiji/regulation/<id>.json` で全ファイルが読めること
 6. `git add ichiji/regulation/ && git commit -m "ichiji: 規制改正の論点を抜き出し（Antigravity）" && git push`（push が失敗したら `ichiji/ANTIGRAVITY.md` §6 の手順。force push はしない）
-7. 報告: 抜き出した件数、`relevance` が「高」のものの見出し・what・effective、開けなかった原文
+7. 報告: 抜き出した件数と残りの件数（`--regulation` をもう一度実行して出る「抜き出し待ち N 件」）、`relevance` が「高」のものの見出し・what・effective、開けなかった原文
 
 ## やらないこと
 

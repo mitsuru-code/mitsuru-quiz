@@ -24,6 +24,8 @@ $cliLog = Join-Path $logDir "agy-cli-$stamp.log"  # agy 自身の詳細な記録
 
 function Write-Log([string]$text) { $text | Out-File -FilePath $log -Append -Encoding utf8 }
 function Run-Git([string]$gitArgs) { Write-Log "> git $gitArgs"; Write-Log ((& cmd.exe /c "git $gitArgs 2>&1") -join "`n") }
+# 記録をまとめてドライブの 記録/ に置く（PC を開かなくても、止まった原因を Claude が調べられるように。実行せずに終わるときも呼ぶ）
+function Share-Log { if ($env:ICHIJI_DRIVE_DIR) { Write-Log ((& cmd.exe /c "python ichiji/escalate.py --share-logs 2>&1") -join "`n") } }
 
 Write-Log "=== 開始 $(Get-Date -Format 'yyyy-MM-dd HH:mm:ss') モデル $model ==="
 
@@ -38,6 +40,7 @@ $gitMail = (& cmd.exe /c "git config user.email") -join ''
 if (-not $gitName -or -not $gitMail) {
     Write-Log "[停止] git の user.name / user.email が未設定のためコミットできない。リポジトリのフォルダで git config user.name と git config user.email を設定してから再実行すること（ANTIGRAVITY.md §5-B (3) の1）"
     Write-Log "=== 終了 $(Get-Date -Format 'yyyy-MM-dd HH:mm:ss') 実行せず ==="
+    Share-Log
     exit 1
 }
 
@@ -50,6 +53,7 @@ if ($dirty.Count -gt 0) {
         Write-Log "[停止] 収集結果以外の未コミットの変更があるため実行しない。手で確認すること:"
         Write-Log ($other -join "`n")
         Write-Log "=== 終了 $(Get-Date -Format 'yyyy-MM-dd HH:mm:ss') 実行せず ==="
+        Share-Log
         exit 1
     }
     Run-Git "stash push -m ""agy-daily 自動退避 $stamp"" -- ichiji/data ichiji/state.json ichiji/latest.json ichiji/digest.md"
@@ -89,12 +93,17 @@ if ($env:ICHIJI_DRIVE_DIR) {
     Write-Log ((& cmd.exe /c "python ichiji/collect.py --export ""$env:ICHIJI_DRIVE_DIR"" 2>&1") -join "`n")
     $exportCode = $LASTEXITCODE
 }
+# 見直し（規則で分類できなかった記事の判定）が何件残っているか。毎日増えていたら、agy が見直しまで進んでいない
+# （コミットが無いだけでは、見直すものが無い日と見分けられない。2026-12-21・22 は見直しのコミットが無く、44件たまった）
+$pending = $null
+if (((& cmd.exe /c "python ichiji/collect.py --review 2>&1 1>nul") -join "`n") -match '見直し対象 (\d+) 件') { $pending = [int]$Matches[1] }
 # 結果の判定（agy の終了コードが 0 でもコミットできていないことがあるため、git の状態で判定する）
 $headAfter = (& cmd.exe /c "git rev-parse HEAD") -join ''
 $unpushed = (& cmd.exe /c "git rev-list --count @{u}..HEAD 2>nul") -join ''
 $leftover = @(& cmd.exe /c "git status --porcelain -- ichiji .agents" | Where-Object { $_ })
 if ($headAfter -eq $headBefore) { $verdict = 'コミットなし' } elseif ($unpushed -and $unpushed -ne '0') { $verdict = "コミットあり・未push $unpushed 件" } else { $verdict = 'コミット・push 済み' }
 if ($leftover.Count -gt 0) { $verdict += "・未コミットの変更 $($leftover.Count) 件" }
+if ($null -eq $pending) { $verdict += '・見直し残り 不明' } elseif ($pending -gt 0) { $verdict += "・見直し残り $pending 件" }
 if ($testCode -ne 0) { $verdict += '・試験 不合格' }
 if ($null -eq $exportCode) { $verdict += '・ドライブ なし' } elseif ($exportCode -ne 0) { $verdict += '・ドライブ書き出し 失敗' } else { $verdict += '・ドライブ更新 済み' }
 Write-Log "判定: $verdict"
@@ -102,3 +111,4 @@ Write-Log "=== 終了 $(Get-Date -Format 'yyyy-MM-dd HH:mm:ss') 終了コード 
 
 # 30日より古い記録は消す（このフォルダの agy-*.log だけ）
 Get-ChildItem -Path $logDir -Filter 'agy-*.log' | Where-Object { $_.LastWriteTime -lt (Get-Date).AddDays(-30) } | Remove-Item
+Share-Log

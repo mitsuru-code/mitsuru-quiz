@@ -12,10 +12,12 @@ Antigravity のエージェントが ichiji の作業で行き詰まったら、
     結果/  <ID>-result.md              Antigravity → Claude（相談・指示をどう処理したか）
     ダイジェスト/ 一次情報ダイジェスト.md  Antigravity → Claude（collect.py が更新のたびに置く）
     設定/  集めたい情報.md             人・Claude → Antigravity（いつでも書き換え可。変わったら config.json に反映）
+    記録/  毎朝の実行.md               Antigravity → Claude（毎朝の実行の判定の一覧と、直近の記録。agy-daily.ps1 が置く）
 
   python ichiji/escalate.py --problem "統計局のページで新着欄が見つからない" \
       --tried "トップページを開いた / how の欄名で探した" --log ichiji/inbox/error.log --file ichiji/config.json
   python ichiji/escalate.py --check                      # 回答が届いた依頼・回答待ちの依頼を一覧
+  python ichiji/escalate.py --share-logs                 # 毎朝の実行の記録をまとめて 記録/ に置く
   python ichiji/escalate.py --result escalation-20261205-120000 --status 解決 --note "URLを差し替えて合格"
   python ichiji/escalate.py --problem "..." --send       # 急ぎ: Claude Opus 5.5 に API で直接送る
   python ichiji/escalate.py --problem "..." --send --model claude-fable-5-2   # 設計判断が要るときだけ
@@ -43,10 +45,12 @@ ALLOWED_MODELS = ("claude-opus-5-5", "claude-fable-5-2")
 MAX_FILE_CHARS = 40_000               # 添付1ファイルの上限（超えたら末尾を残して切る）
 MAX_LOG_LINES = 200
 DRIVE_ROOT_NAME = "一次情報コレクター（ichiji）"
-SUBDIRS = {"request": "依頼", "answer": "回答", "task": "指示", "result": "結果", "settings": "設定"}
+SUBDIRS = {"request": "依頼", "answer": "回答", "task": "指示", "result": "結果", "settings": "設定", "log": "記録"}
 ID_RE = r"(escalation|task|settings)-\d{8}-\d{6}"
 SETTINGS_NAME = "集めたい情報.md"
 APPLIED_NAME = ".反映済み"   # 最後に反映した「集めたい情報.md」のSHA-256
+RUNS_NAME = "毎朝の実行.md"
+RUNS_FULL = 5                # 全文を載せる回数（新しい順）。判定の一覧は残っている記録すべて
 
 SECRET_PATTERNS = [
     re.compile(r"sk-ant-[A-Za-z0-9_\-]{10,}"),
@@ -331,6 +335,35 @@ def write_result(stem, status, note, now):
     return 0
 
 
+def run_verdict(text):
+    """1回分の記録から、結果を表す行を1つ選ぶ。"""
+    for pattern in (r"^判定: (.+)$", r"^(\[停止\].+)$"):
+        found = re.findall(pattern, text, re.M)
+        if found:
+            return found[-1].strip()
+    return "途中で終わっている（判定の行が無い）"
+
+
+def share_logs():
+    """毎朝の実行（agy-daily.ps1）の記録を1つにまとめ、連携フォルダの 記録/ に置く。毎回書き直すのでファイルは増えない。
+    agy 自身の詳細な記録（agy-cli-*.log）は載せない。"""
+    logs = sorted((INBOX / "logs").glob("agy-[0-9]*.log"), reverse=True)
+    if not logs:
+        print("[error] 毎朝の実行の記録がありません（ichiji/inbox/logs/agy-日時.log）", file=sys.stderr)
+        return 1
+    texts = [(p.stem[4:], p.read_text(encoding="utf-8-sig", errors="replace").replace("\r\n", "\n").strip()) for p in logs]
+    lines = ["# 毎朝の実行の記録", "", "agy-daily.ps1 が実行のたびに書き直す。新しい順。", "", "## 判定の一覧", ""]
+    lines += [f"- {stamp}: {run_verdict(t)}" for stamp, t in texts]
+    for stamp, t in texts[:RUNS_FULL]:
+        lines += ["", f"## {stamp} の全文", "", "~~~", t, "~~~"]
+    path = INBOX / RUNS_NAME
+    path.write_text(mask("\n".join(lines)) + "\n", encoding="utf-8")
+    print(f"記録をまとめた: {rel(path)}（{len(texts)} 回分）")
+    if drive_dir() is None:
+        print("[warn] ICHIJI_DRIVE_DIR が未設定のため、ドライブには置いていない", file=sys.stderr)
+    return 0 if copy_to_drive(path, "log") else 1
+
+
 def main(argv=None):
     p = argparse.ArgumentParser(description="Antigravity と Claude の相談連携（Google ドライブ経由）")
     p.add_argument("--problem", help="何が起きているか（1〜3行）。依頼を作るときに必須")
@@ -346,6 +379,7 @@ def main(argv=None):
     p.add_argument("--status", choices=["解決", "未解決", "一部解決"], default="解決")
     p.add_argument("--note", help="--result と一緒に: 行ったことと確認結果")
     p.add_argument("--settings-applied", action="store_true", help="設定/集めたい情報.md を反映済みとして記録")
+    p.add_argument("--share-logs", action="store_true", help="毎朝の実行の記録をまとめ、連携フォルダの 記録/ に置く")
     args = p.parse_args(argv)
 
     now = datetime.now(JST)
@@ -353,6 +387,8 @@ def main(argv=None):
         return check()
     if args.settings_applied:
         return mark_settings_applied()
+    if args.share_logs:
+        return share_logs()
     if args.result:
         return write_result(args.result, args.status, args.note, now)
     if not args.problem:
