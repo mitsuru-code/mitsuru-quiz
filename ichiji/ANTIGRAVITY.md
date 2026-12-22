@@ -276,7 +276,7 @@ git add ichiji/ && git commit -m "ichiji: 一次情報を更新（Antigravity）
 - 自動で拾えなかった発表は `ichiji/regulation_extra.json` に足すと、同じ一覧に入る
 - 自社の規格書・原材料DBとの照合（③）は、PC の中だけで行う別の手順で、結果はリポジトリにもクラウドにも置かない。最初はコンビニ事業（原材料DB）だけを対象にする
 - 照合の設定は、PC で1回 `python ichiji/impact/match.py --init "原材料DB.csv の場所" --out "出力先"` を実行して作る
-- 照合は `python ichiji/impact/match.py`（PC で実行）。文字列の一致だけで行い、AI モデルには渡さない。要確認リストは `local.json` の出力先（W: など）にだけ書き、画面と記録には件数だけ出す。出力先がリポジトリの中だと止まる。詳しくは `ichiji/impact/README.md`
+- 照合は `python ichiji/impact/match.py`（PC で実行）。文字列の一致だけで行い、AI モデルには渡さない。要確認リストは `local.json` の出力先（W: など）にだけ書き、画面と記録には件数だけ出す。公布・施行済みの規制は、経過措置が終わる日まで毎回使う。出力先がリポジトリの中だと止まる。詳しくは `ichiji/impact/README.md`
 - 要確認リストの「確認結果」は担当者が原本（規格書）を見て記入する。照合は候補を出すだけで、影響の有無は決めない
 
 ### 分類の精度を上げる
