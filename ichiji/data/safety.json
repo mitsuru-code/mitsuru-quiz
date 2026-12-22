@@ -1,8 +1,40 @@
 {
   "category": "safety",
   "label": "安全・リスク・行政処分",
-  "updated_at": "2026-12-22T23:24:13+09:00",
+  "updated_at": "2026-12-23T00:23:30+09:00",
   "items": [
+    {
+      "id": "fsc-01729eb976187041",
+      "title": "遺伝子組換え食品等専門調査会（第283回）の開催について【開催】",
+      "link": "https://www.fsc.go.jp/senmon/idensi/annai/idensi_annai_283.html",
+      "published": "2026-12-25T00:00:00+09:00",
+      "summary": "",
+      "source": "食品安全委員会",
+      "source_kind": "政府",
+      "category": "safety",
+      "matched_keywords": [],
+      "important": true,
+      "important_reasons": [
+        "規制:遺伝子組換え"
+      ],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-23T00:23:30+09:00"
+    },
+    {
+      "id": "fsc-934d124471c0282b",
+      "title": "微生物・ウイルス専門調査会（第102回）の開催について【開催】",
+      "link": "https://www.fsc.go.jp/senmon/biseibutu_virus/annai/biseibutu-virus_annai_102.html",
+      "published": "2026-12-25T00:00:00+09:00",
+      "summary": "",
+      "source": "食品安全委員会",
+      "source_kind": "政府",
+      "category": "safety",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-23T00:23:30+09:00"
+    },
     {
       "id": "fsc-0535862599169917",
       "title": "プリオン専門調査会（第144回）の開催について【開催】",
@@ -51,6 +83,23 @@
       ],
       "decided_by": "rule",
       "collected_at": "2026-12-22T23:24:13+09:00"
+    },
+    {
+      "id": "tdnet-614aeb276e186e33",
+      "title": "Ｐ－ＲＡＶＩＰＡ:当社の一部業務に対する消費者庁からの行政処分に関するお知らせ",
+      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261222501080.pdf=",
+      "published": "2026-12-22T18:40:00+09:00",
+      "summary": "当社の一部業務に対する消費者庁からの行政処分に関するお知らせ",
+      "source": "TDnet適時開示",
+      "source_kind": "決算・開示",
+      "category": "safety",
+      "matched_keywords": [
+        "行政処分"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-23T00:23:30+09:00"
     },
     {
       "id": "caa-63bae23664a6c5b5",

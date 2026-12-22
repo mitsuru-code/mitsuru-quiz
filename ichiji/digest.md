@@ -1,11 +1,12 @@
 # 一次情報ダイジェスト
 
-最終更新: 2026-12-22 23:24 JST　／　今回の新着 45 件
+最終更新: 2026-12-23 00:23 JST　／　今回の新着 119 件
 
 政府機関・企業の発表元から直接集めた情報です。⭐は重要（法律の成立・施行、業績修正、M&A、リコール等）。
 
 ## 規制ウォッチ（食品の表示・添加物・基準値などの制度変更。直近14日）
 
+- ⭐ 2026-12-25 [遺伝子組換え食品等専門調査会（第283回）の開催について【開催】](https://www.fsc.go.jp/senmon/idensi/annai/idensi_annai_283.html)（食品安全委員会）
 - ⭐ 2026-12-21 [令和８年度輸入食品監視指導計画に基づく監視指導結果（中間報告）の公表](https://www.mhlw.go.jp/stf/newpage_78121.html)（厚生労働省）
 - ⭐ 2026-12-18 [「令和7年度特別用途食品(特定保健用食品を除く。)、特定保健用食品及び機能性表示食品に関する買上調査」を掲載しました](https://www.caa.go.jp/notice/entry/048569/)（消費者庁）
 - ⭐ 2026-12-18 [「食品、添加物等の規格基準の一部を改正する告示（案）」（農薬（スルホキサフロル等３品目）の残留基準の改正）に関する御意見の募集について](https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=235110038&Mode=0)（e-Gov パブリックコメント）
@@ -13,7 +14,7 @@
 - ⭐ 2026-12-15 [「農林水産大臣がその生産又は流通を所管する遺伝子組換え植物に係る第一種使用規程の承認の申請について」の一部改正案についての意見・情報の募集について](https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=550004451&Mode=0)（e-Gov パブリックコメント）
 - ⭐ 2026-12-11 [第9回食物アレルギー表示に関するアドバイザー会議の開催について](https://www.caa.go.jp/notice/entry/048373/)（消費者庁）
 
-## 政策・法令（新着 9 件／保存 500 件）
+## 政策・法令（新着 4 件／保存 500 件）
 
 **重要**
 
@@ -46,7 +47,7 @@
 - 2026-12-22 [高市総理は第１７回持続可能な開発目標（ＳＤＧｓ）推進本部を開催しました](https://www.kantei.go.jp/jp/105/actions/202612/22sdgs.html)（首相官邸）
 - 2026-12-22 [令和９年度介護報酬改定に関する審議報告](https://www.mhlw.go.jp/stf/newpage_78273.html)（厚生労働省）
 
-## 新商品・サービス（新着 15 件／保存 500 件）
+## 新商品・サービス（新着 0 件／保存 500 件）
 
 **重要**
 
@@ -79,20 +80,20 @@
 - 2026-12-22 [Web・店頭で、オリーブオイルの楽しみ方を提案日清オリーブオイルのキャラクター「おりーぶし」が登場！](https://prtimes.jp/main/html/rd/p/000000315.000076174.html)（PR TIMES）
 - 2026-12-22 [スナックサンドで熊本を応援！販売１個につき１円を寄付『スナックサンド 熊本トマト』を全国にて期間限定発売](https://prtimes.jp/main/html/rd/p/000000297.000117013.html)（PR TIMES）
 
-## 企業情報（決算・IR）（新着 20 件／保存 1500 件）
+## 企業情報（決算・IR）（新着 112 件／保存 1500 件）
 
 **重要**
 
-- ⭐ 2026-12-22 [Ｒ－福岡:福岡リート投資法人投資口に対する公開買付けの開始に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261222500764.pdf=)（TDnet適時開示）
-- ⭐ 2026-12-22 [Ｐ－ハウジング・Ｓ:TOKYO PRO Market及びFukuoka PRO Marketにおける当社株式の上場廃止申請及び定款一部変更に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261222500541.pdf=)（TDnet適時開示）
-- ⭐ 2026-12-22 [Ｒ－東急ＲＥ:東急リアル・エステート投資法人投資口に対する公開買付けの開始に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261222500724.pdf=)（TDnet適時開示）
-- ⭐ 2026-12-22 [Ｒ－コンフォリア:コンフォリア・レジデンシャル投資法人投資口に対する公開買付けの開始に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261222500668.pdf=)（TDnet適時開示）
-- ⭐ 2026-12-22 [ゼンショーＨＤ:当社連結子会社(株式会社ココスジャパン)における不正アクセスによる個人情報漏えいに関するお詫びとお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261218599592.pdf=)（TDnet適時開示）
-- ⭐ 2026-12-22 [「第三者委員会ドットコム」、foxcaleが運営に参画しリニューアル 企業の不正・不祥事に関する公表資料2,210点をデータベース化、誰でも横断検索可能に。他社事案の原因・再発防止策を学べる場へ](https://prtimes.jp/main/html/rd/p/000000012.000121127.html)（PR TIMES）
-- ⭐ 2026-12-22 [電力・ガス取引監視等委員会ウェブサイトへの不正アクセスによる個人情報の漏えいの可能性について](https://www.meti.go.jp/press/2026/12/20261222004.html)（経済産業省）
-- ⭐ 2026-12-21 [キリンＨＤ:当社子会社（株式会社ファンケル）における不正アクセスに関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261221500380.pdf=)（TDnet適時開示）
-- ⭐ 2026-12-21 [ＧＭＯインターネット:特別損失の計上並びに通期連結業績予想及び期末配当予想の修正に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261221500256.pdf=)（TDnet適時開示）
-- ⭐ 2026-12-21 [Ｇ－ベーシック:当社サービス「ferret One」への不正アクセスによる外部サービス連携用認証情報の不正取得および 個人情報の漏えいに関するお知らせ（第一報）](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261221500200.pdf=)（TDnet適時開示）
+- ⭐ 2026-12-22 [上組:株式会社サンリツ株券等（証券コード：9366）に対する公開買付けの開始に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261222500632.pdf=)（TDnet適時開示）
+- ⭐ 2026-12-22 [サンリツ:株式会社上組による当社株券等に対する公開買付けに関する賛同の意見表明及び応募推奨のお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261217598325.pdf=)（TDnet適時開示）
+- ⭐ 2026-12-22 [Ｇ－ＬＡＨＤ:業績予想の修正に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261222500590.pdf=)（TDnet適時開示）
+- ⭐ 2026-12-22 [Ｐ－インサイトラボ:2026年12月期通期業績予想の修正に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261221599820.pdf=)（TDnet適時開示）
+- ⭐ 2026-12-22 [イオン九州:「令和8年熊本地震」に伴う特別損失の計上に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261222500743.pdf=)（TDnet適時開示）
+- ⭐ 2026-12-22 [システムサポートＨＤ:当社連結子会社における不正アクセスの発生および情報漏えいの可能性に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261222501031.pdf=)（TDnet適時開示）
+- ⭐ 2026-12-22 [ヒトトヒトＨＤ:完全子会社間の吸収合併に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261222500480.pdf=)（TDnet適時開示）
+- ⭐ 2026-12-22 [シップＨＤ:株式会社チャーム・ケア・コーポレーションに対する公開買付けの結果及び子会社の異動並びに財務上の特約が付された金銭消費貸借契約の締結に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261222500875.pdf=)（TDnet適時開示）
+- ⭐ 2026-12-22 [シップＨＤ:通期連結業績予想の修正に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261222500955.pdf=)（TDnet適時開示）
+- ⭐ 2026-12-22 [フューチャー:当社株式の上場廃止に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261222500620.pdf=)（TDnet適時開示）
 
 **最新**
 
@@ -145,10 +146,11 @@
 - 2026-12-21 [国債市場特別参加者会合（第122回）議事要旨](https://www.mof.go.jp/about_mof/councils/meeting_of_jgbsp/proceedings/261214.html)（財務省）
 - 2026-12-21 [いい生活:2026年11月度 月次概況（速報）に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261221599800.pdf=)（TDnet適時開示）
 
-## 安全・リスク・行政処分（新着 1 件／保存 133 件）
+## 安全・リスク・行政処分（新着 3 件／保存 136 件）
 
 **重要**
 
+- ⭐ 2026-12-25 [遺伝子組換え食品等専門調査会（第283回）の開催について【開催】](https://www.fsc.go.jp/senmon/idensi/annai/idensi_annai_283.html)（食品安全委員会）
 - ⭐ 2026-12-22 [茨城県における豚熱の患畜の確認（国内111例目）及び「農林水産省豚熱・アフリカ豚熱防疫対策本部」の持ち回り開催について](https://www.maff.go.jp/j/press/syouan/douei/261222.html)（農林水産省）
 - ⭐ 2026-12-22 [消費生活用製品の重大製品事故:長期使用の扇風機についての注意喚起等(12月22日)](https://www.caa.go.jp/notice/entry/048615/)（消費者庁）
 - ⭐ 2026-12-18 [家庭用冷蔵庫の部品の自主回収のお知らせ](https://www.caa.go.jp/notice/entry/048297/)（消費者庁）
@@ -158,13 +160,15 @@
 - ⭐ 2026-12-18 [「令和7年度特別用途食品(特定保健用食品を除く。)、特定保健用食品及び機能性表示食品に関する買上調査」を掲載しました](https://www.caa.go.jp/notice/entry/048569/)（消費者庁）
 - ⭐ 2026-12-18 [マイナポイント第2弾事務局における情報漏えい事案](https://www.soumu.go.jp/menu_news/s-news/01gyosei07_02000190.html)（総務省）
 - ⭐ 2026-12-16 [三菱重工業株式会社に対する勧告について](https://www.jftc.go.jp/houdou/pressrelease/2026/dec/261216_mhi.html)（公正取引委員会）
-- ⭐ 2026-12-15 [消費生活用製品の重大製品事故:リチウム電池内蔵充電器で火災等(12月15日)](https://www.caa.go.jp/notice/entry/048506/)（消費者庁）
 
 **最新**
 
+- ⭐ 2026-12-25 [遺伝子組換え食品等専門調査会（第283回）の開催について【開催】](https://www.fsc.go.jp/senmon/idensi/annai/idensi_annai_283.html)（食品安全委員会）
+- 2026-12-25 [微生物・ウイルス専門調査会（第102回）の開催について【開催】](https://www.fsc.go.jp/senmon/biseibutu_virus/annai/biseibutu-virus_annai_102.html)（食品安全委員会）
 - 2026-12-24 [プリオン専門調査会（第144回）の開催について【開催】](https://www.fsc.go.jp/senmon/prion/annai/prion_annai_144.html)（食品安全委員会）
 - 2026-12-24 [農薬第五専門調査会（第53回）の開催について（非公開）【開催】](https://www.fsc.go.jp/senmon/nouyaku/annai/nouyaku_annai_dai5_senmon_53.html)（食品安全委員会）
 - ⭐ 2026-12-22 [茨城県における豚熱の患畜の確認（国内111例目）及び「農林水産省豚熱・アフリカ豚熱防疫対策本部」の持ち回り開催について](https://www.maff.go.jp/j/press/syouan/douei/261222.html)（農林水産省）
+- 2026-12-22 [Ｐ－ＲＡＶＩＰＡ:当社の一部業務に対する消費者庁からの行政処分に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261222501080.pdf=)（TDnet適時開示）
 - ⭐ 2026-12-22 [消費生活用製品の重大製品事故:長期使用の扇風機についての注意喚起等(12月22日)](https://www.caa.go.jp/notice/entry/048615/)（消費者庁）
 - 2026-12-22 [キッセイ薬:タブネオスの製造販売承認取消しを含む行政処分に関して](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261221500327.pdf=)（TDnet適時開示）
 - 2026-12-22 [医薬品医療機器等法に基づく行政処分について](https://www.mhlw.go.jp/stf/newpage_78212.html)（厚生労働省）
@@ -174,7 +178,4 @@
 - 2026-12-21 [株式会社クリエイトエス・ディーに対する警告について](https://www.jftc.go.jp/houdou/pressrelease/2026/dec/261221_yuuetsuTF.html)（公正取引委員会）
 - 2026-12-19 [的場浩司 特別防犯支援官が特殊詐欺対策を呼びかけ！被害が高止まりしている“ニセ警察詐欺”の手口を解説](https://prtimes.jp/main/html/rd/p/000000297.000046264.html)（PR TIMES）
 - ⭐ 2026-12-18 [家庭用冷蔵庫の部品の自主回収のお知らせ](https://www.caa.go.jp/notice/entry/048297/)（消費者庁）
-- ⭐ 2026-12-18 [アドバンスクリエイト:証券取引等監視委員会による課徴金納付命令の勧告についてのお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261218599640.pdf=)（TDnet適時開示）
-- ⭐ 2026-12-18 [家庭用冷蔵庫の部品の自主回収のお知らせ（第１報）](https://www.mhlw.go.jp/stf/newpage_77696.html)（厚生労働省）
-- ⭐ 2026-12-18 [消費生活用製品の重大製品事故:リコール製品で火災等(リチウム電池内蔵充電器、液晶テレビ、スピーカー(充電式))(12月18日)](https://www.caa.go.jp/notice/entry/048578/)（消費者庁）
 
