@@ -1,7 +1,7 @@
 {
   "category": "safety",
   "label": "安全・リスク・行政処分",
-  "updated_at": "2026-12-23T03:15:04+09:00",
+  "updated_at": "2026-12-23T07:15:51+09:00",
   "items": [
     {
       "id": "fsc-01729eb976187041",
@@ -19,51 +19,6 @@
       ],
       "decided_by": "fallback",
       "collected_at": "2026-12-23T00:23:30+09:00"
-    },
-    {
-      "id": "fsc-934d124471c0282b",
-      "title": "微生物・ウイルス専門調査会（第102回）の開催について【開催】",
-      "link": "https://www.fsc.go.jp/senmon/biseibutu_virus/annai/biseibutu-virus_annai_102.html",
-      "published": "2026-12-25T00:00:00+09:00",
-      "summary": "",
-      "source": "食品安全委員会",
-      "source_kind": "政府",
-      "category": "safety",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-23T00:23:30+09:00"
-    },
-    {
-      "id": "fsc-0535862599169917",
-      "title": "プリオン専門調査会（第144回）の開催について【開催】",
-      "link": "https://www.fsc.go.jp/senmon/prion/annai/prion_annai_144.html",
-      "published": "2026-12-24T00:00:00+09:00",
-      "summary": "",
-      "source": "食品安全委員会",
-      "source_kind": "政府",
-      "category": "safety",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-22T01:08:12+09:00"
-    },
-    {
-      "id": "fsc-bac090dea4fe7cdc",
-      "title": "農薬第五専門調査会（第53回）の開催について（非公開）【開催】",
-      "link": "https://www.fsc.go.jp/senmon/nouyaku/annai/nouyaku_annai_dai5_senmon_53.html",
-      "published": "2026-12-24T00:00:00+09:00",
-      "summary": "",
-      "source": "食品安全委員会",
-      "source_kind": "政府",
-      "category": "safety",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-22T01:08:12+09:00"
     },
     {
       "id": "prtimes-0b47e6c3bcba6f43",
@@ -141,6 +96,57 @@
       "collected_at": "2026-12-22T15:49:33+09:00"
     },
     {
+      "id": "mhlw-4d0ef88b001ba7d3",
+      "title": "労働者派遣事業及び有料の職業紹介事業の許可を取り消しました",
+      "link": "https://www.mhlw.go.jp/stf/newpage_78037.html",
+      "published": "2026-12-22T14:00:00+09:00",
+      "summary": "",
+      "source": "厚生労働省",
+      "source_kind": "政府",
+      "category": "safety",
+      "matched_keywords": [],
+      "important": true,
+      "important_reasons": [
+        "エージェント判定"
+      ],
+      "decided_by": "agent",
+      "collected_at": "2026-12-22T16:49:31+09:00"
+    },
+    {
+      "id": "maff-da0843279f89f5fb",
+      "title": "オリザ油化株式会社における食用こめ油の不適正表示に対する措置について",
+      "link": "https://www.maff.go.jp/j/press/syouan/kansa/261222_1.html",
+      "published": "2026-12-22T14:00:00+09:00",
+      "summary": "",
+      "source": "農林水産省",
+      "source_kind": "政府",
+      "category": "safety",
+      "matched_keywords": [],
+      "important": true,
+      "important_reasons": [
+        "エージェント判定"
+      ],
+      "decided_by": "agent",
+      "collected_at": "2026-12-22T16:49:31+09:00"
+    },
+    {
+      "id": "maff-5a505715b8852b15",
+      "title": "株式会社瀬戸水産における生鮮水産物（あわび）の不適正表示に対する措置について",
+      "link": "https://www.maff.go.jp/j/press/syouan/kansa/261222.html",
+      "published": "2026-12-22T14:00:00+09:00",
+      "summary": "",
+      "source": "農林水産省",
+      "source_kind": "政府",
+      "category": "safety",
+      "matched_keywords": [],
+      "important": true,
+      "important_reasons": [
+        "エージェント判定"
+      ],
+      "decided_by": "agent",
+      "collected_at": "2026-12-22T16:49:31+09:00"
+    },
+    {
       "id": "tdnet-70e9332137d7c9d6",
       "title": "キッセイ薬:タブネオスの製造販売承認取消しを含む行政処分に関して",
       "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261221500327.pdf=",
@@ -192,21 +198,6 @@
       "collected_at": "2026-12-20T00:36:13+09:00"
     },
     {
-      "id": "caa-a1c4be3717ce99ef",
-      "title": "「BEYOND SDGs エコプロ2026」に出展しました。(令和8年12月2日～4日)",
-      "link": "https://www.caa.go.jp/notice/entry/048598/",
-      "published": "2026-12-21T16:30:00+09:00",
-      "summary": "「BEYOND SDGs エコプロ2026」に出展しました。(令和8年12月2日～4日)",
-      "source": "消費者庁",
-      "source_kind": "政府",
-      "category": "safety",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-21T17:13:40+09:00"
-    },
-    {
       "id": "caa-a9196e1f89c5f571",
       "title": "食品中の放射性物質の調査結果(令和8年2～3月調査分)",
       "link": "https://www.caa.go.jp/notice/entry/048499/",
@@ -233,9 +224,11 @@
       "source_kind": "政府",
       "category": "safety",
       "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
+      "important": true,
+      "important_reasons": [
+        "エージェント判定"
+      ],
+      "decided_by": "agent",
       "collected_at": "2026-12-21T16:14:23+09:00"
     },
     {
