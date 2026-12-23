@@ -1,85 +1,91 @@
 {
-  "fetched_at": "2026-12-22T22:01:09+00:00",
-  "now_ms": 1797976869140,
+  "fetched_at": "2026-12-23T02:26:09+00:00",
+  "now_ms": 1797992769769,
   "counts": {
     "Yahoo!ニュース": 8,
     "時事ドットコム": 10,
-    "NHK": 7,
+    "NHK": 6,
     "ITmedia": 12,
     "ナゾロジー": 10
   },
   "candidates": [
     {
-      "doc_id": "yahoo-2572dee4de407585",
-      "title": "岩手の日テレ系フジ系 経営統合へ",
+      "doc_id": "yahoo-9f2abe04f0592c05",
+      "title": "イーストウッドさん死去 米報道",
       "source": "Yahoo!ニュース",
-      "link": "https://news.yahoo.co.jp/pickup/6607251"
+      "link": "https://news.yahoo.co.jp/pickup/6607286"
     },
     {
-      "doc_id": "yahoo-e359bb93b4890c02",
-      "title": "福岡県議会資料紛失は提出漏れか",
+      "doc_id": "yahoo-0a7f085d3cc25dfa",
+      "title": "衆院の定数削減法案 熟議に乏しく",
       "source": "Yahoo!ニュース",
-      "link": "https://news.yahoo.co.jp/pickup/6607257"
+      "link": "https://news.yahoo.co.jp/pickup/6607266"
     },
     {
-      "doc_id": "yahoo-e5e8f7c7e5bf1b82",
-      "title": "26日～27日 西日本で警報級大雪か",
+      "doc_id": "yahoo-7ee7b25035a8186c",
+      "title": "米大統領 イスラエル新首相と会談",
       "source": "Yahoo!ニュース",
-      "link": "https://news.yahoo.co.jp/pickup/6607234"
+      "link": "https://news.yahoo.co.jp/pickup/6607273"
     },
     {
-      "doc_id": "yahoo-70a081a3cd1ee070",
-      "title": "野村不動産が所得隠し 追徴課税",
+      "doc_id": "yahoo-a6f5115c224502a0",
+      "title": "京成押上線で脱線事故 けが人複数",
       "source": "Yahoo!ニュース",
-      "link": "https://news.yahoo.co.jp/pickup/6607255"
+      "link": "https://news.yahoo.co.jp/pickup/6607278"
     },
     {
-      "doc_id": "yahoo-c5c7d7c27af752f7",
-      "title": "S&P エヌビディアを1段階格下げ",
+      "doc_id": "yahoo-de8a80880eaa2202",
+      "title": "脱線 90人ほどが線路を徒歩移動",
       "source": "Yahoo!ニュース",
-      "link": "https://news.yahoo.co.jp/pickup/6607258"
+      "link": "https://news.yahoo.co.jp/pickup/6607283"
     },
     {
-      "doc_id": "yahoo-9c18b84bf3736fe3",
-      "title": "マラドーナ氏死亡 主治医らに有罪",
+      "doc_id": "yahoo-190692b064e5c2d8",
+      "title": "720kg鋼板落下 測量中の男性死亡",
       "source": "Yahoo!ニュース",
-      "link": "https://news.yahoo.co.jp/pickup/6607259"
+      "link": "https://news.yahoo.co.jp/pickup/6607281"
     },
     {
-      "doc_id": "yahoo-4cfe5db9a29943da",
-      "title": "市議ポンコツ発言問題 問責案可決",
+      "doc_id": "yahoo-016997738db17018",
+      "title": "NBA ラスベガスに新球団を設立へ",
       "source": "Yahoo!ニュース",
-      "link": "https://news.yahoo.co.jp/pickup/6607247"
+      "link": "https://news.yahoo.co.jp/pickup/6607280"
     },
     {
-      "doc_id": "yahoo-ca6d52963dbc841b",
-      "title": "都市部の「出社回帰」進む 調査",
+      "doc_id": "yahoo-18f7758a0a195def",
+      "title": "今年のM-1グランプリ 酷評の背景",
       "source": "Yahoo!ニュース",
-      "link": "https://news.yahoo.co.jp/pickup/6607254"
+      "link": "https://news.yahoo.co.jp/pickup/6607271"
     },
     {
-      "doc_id": "jiji-426868c6d0dfe492",
-      "title": "定数削減、２３日成立の公算 臨時国会閉会へ",
+      "doc_id": "jiji-2ce6385b39280f5b",
+      "title": "京成電鉄で車両脱線 ５人けが、曳舟―押上間―東京",
       "source": "時事ドットコム",
-      "link": "https://www.jiji.com/jc/article?k=2026122200888&g=pol"
+      "link": "https://www.jiji.com/jc/article?k=2026122300350&g=soc"
     },
     {
-      "doc_id": "jiji-67127f92230e96c8",
-      "title": "ＥＵ、米半導体規制に対抗示唆 オランダ首相も批判",
+      "doc_id": "jiji-c2d84bd9a598c78b",
+      "title": "東京消防庁によると、京成電鉄の脱線事故でけが人が４人出ており、さらに増える可能性がある",
       "source": "時事ドットコム",
-      "link": "https://www.jiji.com/jc/article?k=2026122201116&g=int"
+      "link": "https://www.jiji.com/jc/article?k=2026122300347&g=flash"
     },
     {
-      "doc_id": "jiji-aeb50eaec80d0466",
-      "title": "来年度予算案、１５０兆円超で調整 外為特会から３兆円台半ば活用",
+      "doc_id": "jiji-38d35c0a16cbdd82",
+      "title": "小泉氏、３尉死亡で釈明連発 「想像つかず」「多忙だった」",
       "source": "時事ドットコム",
-      "link": "https://www.jiji.com/jc/article?k=2026122201134&g=pol"
+      "link": "https://www.jiji.com/jc/article?k=2026122200913&g=pol"
     },
     {
-      "doc_id": "jiji-eec3222f2387833f",
-      "title": "Ｓ＆Ｐ、エヌビディア格下げ 輸出規制違反リスク",
+      "doc_id": "jiji-115fab0995433c21",
+      "title": "ロシアのドローン攻撃か セルビア爆発で情報機関―報道",
       "source": "時事ドットコム",
-      "link": "https://www.jiji.com/jc/article?k=2026122300175&g=int"
+      "link": "https://www.jiji.com/jc/article?k=2026122300332&g=int"
+    },
+    {
+      "doc_id": "jiji-52d021871f7cf10e",
+      "title": "戦後最大の削減、熟議乏しく 自維国主導の衆院定数見直し",
+      "source": "時事ドットコム",
+      "link": "https://www.jiji.com/jc/article?k=2026122201113&g=pol"
     },
     {
       "doc_id": "jiji-f8d803f6304787aa",
@@ -88,34 +94,40 @@
       "link": "https://www.jiji.com/jc/article?k=2026122200159&g=soc"
     },
     {
-      "doc_id": "jiji-ecbc852a6c7aa546",
-      "title": "首相出席、本会議・予算委限定 自民国会改革案「外交に注力」",
+      "doc_id": "jiji-6c666c294e446087",
+      "title": "ＩＭＦ、ウクライナ支援２６００億円 攻撃激化でマイナス成長",
       "source": "時事ドットコム",
-      "link": "https://www.jiji.com/jc/article?k=2026122201073&g=pol"
+      "link": "https://www.jiji.com/jc/article?k=2026122300294&g=int"
     },
     {
-      "doc_id": "jiji-67c9b98169b24cb8",
-      "title": "上皇さま、９３歳に 戦争犠牲者や被災者に心寄せ",
+      "doc_id": "jiji-3bfd9963382fc5e6",
+      "title": "対イラン「差し迫った計画ない」 トランプ氏、イスラエル首相と初会談",
       "source": "時事ドットコム",
-      "link": "https://www.jiji.com/jc/article?k=2026122300002&g=soc"
+      "link": "https://www.jiji.com/jc/article?k=2026122300183&g=int"
     },
     {
-      "doc_id": "jiji-e6c1dde0b3a97d83",
-      "title": "セルビア爆発の関与否定 「責任押し付け」と反発―ロシア",
+      "doc_id": "jiji-bf89ef73f5ced5d0",
+      "title": "人権問題の協議機関、日本提案 中国難色で断念―９５年の村山首相訪問・外交文書",
       "source": "時事ドットコム",
-      "link": "https://www.jiji.com/jc/article?k=2026122201148&g=int"
+      "link": "https://www.jiji.com/jc/article?k=2026122300419&g=pol"
     },
     {
-      "doc_id": "jiji-27aa78cd1a6a20e3",
-      "title": "公立高校改革を財政支援へ 理系・デジタル人材の育成強化―文科省",
+      "doc_id": "jiji-424b432a75a7efdb",
+      "title": "「日本全体が標的に」 北朝鮮外務省、安保３文書改定を非難",
       "source": "時事ドットコム",
-      "link": "https://www.jiji.com/jc/article?k=2026122201004&g=soc"
+      "link": "https://www.jiji.com/jc/article?k=2026122300249&g=int"
     },
     {
-      "doc_id": "jiji-88ffb9819afa7e90",
-      "title": "ＡＩが勝手に「結婚式」企画 意図せぬ行動、実験停止―米オープンＡＩ",
-      "source": "時事ドットコム",
-      "link": "https://www.jiji.com/jc/article?k=2026122200917&g=int"
+      "doc_id": "nhk-7ceb7daae96e5213",
+      "title": "俳優クリント・イーストウッドさん死去 96歳 米複数メディア",
+      "source": "NHK",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261223de96070"
+    },
+    {
+      "doc_id": "nhk-62d56c2393d8c524",
+      "title": "【ライブ配信中】京成電鉄押上線 普通列車 脱線 5人けがの情報",
+      "source": "NHK",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261223de96046"
     },
     {
       "doc_id": "nhk-05e7d1c6b1a8434e",
@@ -124,16 +136,10 @@
       "link": "https://news.web.nhk/newsweb/na/nd-20261223de96036"
     },
     {
-      "doc_id": "nhk-b36e8dd29d090b91",
-      "title": "平日の通勤コロナ禍前と同水準に「出社回帰が進む」",
+      "doc_id": "nhk-18c7f41093e2e6a1",
+      "title": "スペースXの大型宇宙船 ロケットと宇宙船の回収に初めて成功",
       "source": "NHK",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261222de96010"
-    },
-    {
-      "doc_id": "nhk-173c857f8e0a0752",
-      "title": "参院与野党 政治資金パーティー官僚出席自粛で申し合わせ調整",
-      "source": "NHK",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261223de96015"
+      "link": "https://news.web.nhk/newsweb/na/nd-20261223de96050"
     },
     {
       "doc_id": "nhk-d5ae9a3605115aea",
@@ -142,22 +148,46 @@
       "link": "https://news.web.nhk/newsweb/na/nd-20261223de96025"
     },
     {
-      "doc_id": "nhk-6918cd81fbf9bcfc",
-      "title": "けさも各地冷え込み 路面凍結による事故に注意を",
+      "doc_id": "nhk-98f279ce85227d3e",
+      "title": "トランプ大統領 息子の財団が政府のビル購入 安価契約に批判",
       "source": "NHK",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261223de96034"
+      "link": "https://news.web.nhk/newsweb/na/nd-20261223de96055"
     },
     {
-      "doc_id": "nhk-5764895eb806afe2",
-      "title": "来年度予算案の編成大詰め きょう閣僚折衝2日目",
-      "source": "NHK",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261223de96040"
+      "doc_id": "itmedia-eb8b8cac812e27ee",
+      "title": "「不正アクセス受けた」企業13.2％ 2年で4ポイントの急増 対策は「ソフト導入」",
+      "source": "ITmedia",
+      "link": "https://www.itmedia.co.jp/news/article/2612/23/2000004322/"
     },
     {
-      "doc_id": "nhk-329876ce12e52a89",
-      "title": "ウクライナ軍司令官「長距離攻撃はロシアに大きな影響」",
-      "source": "NHK",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261223de96029"
+      "doc_id": "itmedia-e571e92037a30e1d",
+      "title": "ユナイテッドアローズ、約542万人の個人情報漏えい クレカ情報の一部も EC管理・分析システムに不正アクセス",
+      "source": "ITmedia",
+      "link": "https://www.itmedia.co.jp/news/article/2612/23/2000004320/"
+    },
+    {
+      "doc_id": "itmedia-8365af8adeb9af06",
+      "title": "OpenAI、AIの推論を伴う全社内研究に安全性審査を義務化 運用実態を公開",
+      "source": "ITmedia",
+      "link": "https://www.itmedia.co.jp/news/article/2612/23/2000004319/"
+    },
+    {
+      "doc_id": "itmedia-b71d6b8cc2006bf1",
+      "title": "”こっそり持ち込みAI”のリスク 漫画「1週間後に生成AIで恥をかく新入社員」【残り5日】",
+      "source": "ITmedia",
+      "link": "https://www.itmedia.co.jp/news/article/2612/23/2000004309/"
+    },
+    {
+      "doc_id": "itmedia-7e485929abe38d07",
+      "title": "NHK ONEに不正アクセス、個人情報1871件流出 パスワードが不正に再設定される",
+      "source": "ITmedia",
+      "link": "https://www.itmedia.co.jp/news/article/2612/23/2000004318/"
+    },
+    {
+      "doc_id": "itmedia-fd69bb7abf6141d0",
+      "title": "Anthropic、AIの自己改善への“速度制限”を試行 新モデルを14日間、能力向上研究に使わず",
+      "source": "ITmedia",
+      "link": "https://www.itmedia.co.jp/news/article/2612/23/2000004317/"
     },
     {
       "doc_id": "itmedia-2900bc3f165f8c48",
@@ -196,40 +226,10 @@
       "link": "https://www.itmedia.co.jp/news/article/2612/22/2000004286/"
     },
     {
-      "doc_id": "itmedia-0ecefb00a85120c1",
-      "title": "“顔出しナシのライブ配信”「REALITY」に不正アクセス、ユーザーID最大700万件など閲覧・流出 クリスマス前にサービス停止",
-      "source": "ITmedia",
-      "link": "https://www.itmedia.co.jp/news/article/2612/22/2000004282/"
-    },
-    {
-      "doc_id": "itmedia-203cd7f536bedfc9",
-      "title": "Epic Games、ゲーム素材のAI学習禁止を巡り物議 「AIに全面注力」のCEOが理由を説明",
-      "source": "ITmedia",
-      "link": "https://www.itmedia.co.jp/news/article/2612/22/2000004279/"
-    },
-    {
-      "doc_id": "itmedia-eedd78ac0f7b64dc",
-      "title": "ソニー、タムロンの完全子会社化提案を撤回 タムロンが「検討終了」発表",
-      "source": "ITmedia",
-      "link": "https://www.itmedia.co.jp/news/article/2612/22/2000004277/"
-    },
-    {
-      "doc_id": "itmedia-7b15b7a9f3ee692b",
-      "title": "AI導入でシステム稼働1年前倒し、コスト約6割減──実録・米保険ブローカー大手Marshの開発プロセス刷新 チームの規模も半分に",
-      "source": "ITmedia",
-      "link": "https://www.itmedia.co.jp/news/article/2612/22/2000004000/"
-    },
-    {
-      "doc_id": "itmedia-6269f688f91af440",
-      "title": "「全エンジニアにDGX Spark配布」から1年……費用対効果は？ 数千万投資の不動産テック企業に聞いた",
-      "source": "ITmedia",
-      "link": "https://www.itmedia.co.jp/news/article/2612/22/2000004032/"
-    },
-    {
-      "doc_id": "itmedia-28d79e4ed6b720cd",
-      "title": "Amazon、AIアシスタント「Instinct」と買い物で提携 決済はAmazonで",
-      "source": "ITmedia",
-      "link": "https://www.itmedia.co.jp/news/article/2612/22/2000004275/"
+      "doc_id": "nazology-c40de2739c146ee3",
+      "title": "世界最古の炭の中にいたのは「どの生き物にも似ていない」謎の生命だった",
+      "source": "ナゾロジー",
+      "link": "https://nazology.kusuguru.co.jp/archives/218942"
     },
     {
       "doc_id": "nazology-92e4e4a16470db50",
@@ -284,12 +284,6 @@
       "title": "ザクロを食べるとできる成分が、動物の心臓の働きを最大80%改善",
       "source": "ナゾロジー",
       "link": "https://nazology.kusuguru.co.jp/archives/218227"
-    },
-    {
-      "doc_id": "nazology-2485c126a16cf007",
-      "title": "「一生忘れない」はずの自転車の乗り方をたった数分で忘れさせた",
-      "source": "ナゾロジー",
-      "link": "https://nazology.kusuguru.co.jp/archives/218293"
     }
   ]
 }
