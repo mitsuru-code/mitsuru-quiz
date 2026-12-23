@@ -1,7 +1,7 @@
 {
   "category": "safety",
   "label": "安全・リスク・行政処分",
-  "updated_at": "2026-12-23T16:35:01+09:00",
+  "updated_at": "2026-12-23T19:52:07+09:00",
   "items": [
     {
       "id": "fsc-01729eb976187041",
@@ -19,6 +19,23 @@
       ],
       "decided_by": "fallback",
       "collected_at": "2026-12-23T00:23:30+09:00"
+    },
+    {
+      "id": "mhlw-9fcd83bf9dd6bb1c",
+      "title": "第11回匿名感染症関連情報の第三者提供に関する小委員会（持ち回り）を開催しました",
+      "link": "https://www.mhlw.go.jp/stf/newpage_78311.html",
+      "published": "2026-12-23T16:00:00+09:00",
+      "summary": "",
+      "source": "厚生労働省",
+      "source_kind": "政府",
+      "category": "safety",
+      "matched_keywords": [
+        "感染症"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-23T19:52:07+09:00"
     },
     {
       "id": "caa-0c1869ca492cc580",
@@ -53,6 +70,23 @@
       "important_reasons": [],
       "decided_by": "rule",
       "collected_at": "2026-12-23T15:35:42+09:00"
+    },
+    {
+      "id": "fsa-5a81fb27d9a5eb96",
+      "title": "適格機関投資家等特例業務届出者（合同会社メロンアセットアドバイザーズ及び合同会社ライチアセットアドバイザーズ）に対する行政処分について公表しました。",
+      "link": "https://www.fsa.go.jp/news/r8/shouken/20261223/20261223.html",
+      "published": "2026-12-23T15:30:00+09:00",
+      "summary": "",
+      "source": "金融庁",
+      "source_kind": "政府",
+      "category": "safety",
+      "matched_keywords": [
+        "行政処分"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-23T19:52:07+09:00"
     },
     {
       "id": "tdnet-e6f879dbe0679228",
@@ -216,6 +250,21 @@
       "important_reasons": [],
       "decided_by": "fallback",
       "collected_at": "2026-12-23T15:35:42+09:00"
+    },
+    {
+      "id": "caa-6bfe891669319c30",
+      "title": "動画「昭和100年 私たちの消費生活の歩み」をYouTubeで公開しました。​​",
+      "link": "https://www.caa.go.jp/notice/entry/048581/",
+      "published": "2026-12-23T00:00:00+09:00",
+      "summary": "動画「昭和100年 私たちの消費生活の歩み」をYouTubeで公開しました。​​",
+      "source": "消費者庁",
+      "source_kind": "政府",
+      "category": "safety",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-23T19:52:07+09:00"
     },
     {
       "id": "maff-30242b5c94ef0cd6",

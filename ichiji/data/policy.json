@@ -1,8 +1,106 @@
 {
   "category": "policy",
   "label": "政策・法令",
-  "updated_at": "2026-12-23T16:35:01+09:00",
+  "updated_at": "2026-12-23T19:52:07+09:00",
   "items": [
+    {
+      "id": "kantei-6f82963b17881255",
+      "title": "高市総理は令和９年度予算案についての会見を行いました",
+      "link": "https://www.kantei.go.jp/jp/105/statement/2026/1223kaiken.html",
+      "published": "2026-12-23T22:00:00+09:00",
+      "summary": "",
+      "source": "首相官邸",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [
+        "予算"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-23T19:52:07+09:00"
+    },
+    {
+      "id": "prtimes-2fc8364541b46055",
+      "title": "プレス発表 情報処理技術者試験の新試験制度の内容について",
+      "link": "https://prtimes.jp/main/html/rd/p/000000057.000178657.html",
+      "published": "2026-12-23T19:10:02+09:00",
+      "summary": "[独立行政法人情報処理推進機構] 公開日：2026年12月22日 独立行政法人情報処理推進機構 独立行政法人情報処理推進機構（IPA、理事長: 齊藤裕）は、情報処理技術者試験・情報処理安全確保支援士試験において2027年度から開始する新試験制度の内...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "policy",
+      "matched_keywords": [
+        "制度"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-23T19:52:07+09:00"
+    },
+    {
+      "id": "digital-981532a3f31d4b9c",
+      "title": "古川大臣記者会見・臨時記者会見（令和8年12月23日）要旨を掲載しました",
+      "link": "https://www.digital.go.jp/speech/minister-261223-01",
+      "published": "2026-12-23T18:29:56+09:00",
+      "summary": "",
+      "source": "デジタル庁",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [
+        "記者会見"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-23T19:52:07+09:00"
+    },
+    {
+      "id": "digital-421ae73a64c27e4c",
+      "title": "古川大臣記者会見（令和8年12月22日）要旨を掲載しました",
+      "link": "https://www.digital.go.jp/speech/minister-261222-01",
+      "published": "2026-12-23T17:56:15+09:00",
+      "summary": "",
+      "source": "デジタル庁",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [
+        "記者会見"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-23T19:52:07+09:00"
+    },
+    {
+      "id": "fsa-dd432f058c779e74",
+      "title": "「監査基準の改訂に関する意見書」について公表しました。",
+      "link": "https://www.fsa.go.jp/news/r8/sonota/20261223-3/20261223-3.html",
+      "published": "2026-12-23T17:00:00+09:00",
+      "summary": "",
+      "source": "金融庁",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-23T19:52:07+09:00"
+    },
+    {
+      "id": "fsa-feb869232c8ff366",
+      "title": "「サステナビリティ情報の保証業務に関する基準、品質管理に関する基準及び倫理・独立性に関する基準の設定に係る意見書」について公表しました。",
+      "link": "https://www.fsa.go.jp/news/r8/sonota/20261223-4/20261223-4.html",
+      "published": "2026-12-23T17:00:00+09:00",
+      "summary": "",
+      "source": "金融庁",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-23T19:52:07+09:00"
+    },
     {
       "id": "tdnet-09298471b3ced3c9",
       "title": "ムラキ:設立70周年記念株主優待制度導入に関するお知らせ",
@@ -342,6 +440,23 @@
       "collected_at": "2026-12-23T12:27:56+09:00"
     },
     {
+      "id": "mhlw-530dee89a8bac7fc",
+      "title": "厚生科学審議会（匿名感染症関連情報の第三者提供に関する小委員会）",
+      "link": "https://www.mhlw.go.jp/stf/shingi/shingi-kousei_38060.html",
+      "published": "2026-12-23T10:00:00+09:00",
+      "summary": "",
+      "source": "厚生労働省",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [
+        "審議会"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-23T19:52:07+09:00"
+    },
+    {
       "id": "mhlw-176a1fbf8284dd2c",
       "title": "第３９回厚生科学審議会がん登録部会（資料）",
       "link": "https://www.mhlw.go.jp/stf/newpage_78278.html",
@@ -453,6 +568,39 @@
       "important_reasons": [],
       "decided_by": "fallback",
       "collected_at": "2026-12-23T15:35:42+09:00"
+    },
+    {
+      "id": "soumu-95c200e346c93317",
+      "title": "藤井総務大臣予算折衝・地方財政対策関係記者会見の概要",
+      "link": "https://www.soumu.go.jp/menu_news/kaiken/01koho01_02001604.html",
+      "published": "2026-12-23T05:00:00+09:00",
+      "summary": "藤井総務大臣予算折衝・地方財政対策関係記者会見の概要",
+      "source": "総務省",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [
+        "予算",
+        "記者会見"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-23T19:52:07+09:00"
+    },
+    {
+      "id": "soumu-f9c095e8561f0100",
+      "title": "不適正利用対策に関するワーキンググループ（第19回）",
+      "link": "https://www.soumu.go.jp/main_sosiki/kenkyu/ICT_services/02kiban18_02000541.html",
+      "published": "2026-12-23T05:00:00+09:00",
+      "summary": "不適正利用対策に関するワーキンググループ（第19回）",
+      "source": "総務省",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-23T19:52:07+09:00"
     },
     {
       "id": "kantei-b53129929bf4296b",
@@ -8348,154 +8496,6 @@
       "published": "2026-12-10T10:00:00+09:00",
       "summary": "",
       "source": "厚生労働省",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "agent",
-      "collected_at": "2026-12-10T20:32:40+09:00"
-    },
-    {
-      "id": "soumu-2a75ae5e6053b7ef",
-      "title": "情報通信審議会 情報通信技術分科会 陸上無線通信委員会 公共業務用無線システム作業班（第3回）",
-      "link": "https://www.soumu.go.jp/main_sosiki/joho_tsusin/policyreports/joho_tsusin/idou/kokyogyomuyomusen/02kiban13_04000108.html",
-      "published": "2026-12-10T05:00:00+09:00",
-      "summary": "情報通信審議会 情報通信技術分科会 陸上無線通信委員会 公共業務用無線システム作業班（第3回）",
-      "source": "総務省",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [
-        "審議会"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-10T20:32:40+09:00"
-    },
-    {
-      "id": "soumu-c574006896405399",
-      "title": "情報通信審議会 郵政政策部会 郵便局活性化委員会（第23回）開催案内",
-      "link": "https://www.soumu.go.jp/main_sosiki/joho_tsusin/policyreports/joho_tsusin/kaisai/02ryutsu18_04000001_00019.html",
-      "published": "2026-12-10T05:00:00+09:00",
-      "summary": "情報通信審議会 郵政政策部会 郵便局活性化委員会（第23回）開催案内",
-      "source": "総務省",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [
-        "審議会"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-10T20:32:40+09:00"
-    },
-    {
-      "id": "soumu-7975c18acdd43ef3",
-      "title": "情報通信審議会 情報通信政策部会 放送政策委員会 第8回 開催案内",
-      "link": "https://www.soumu.go.jp/main_sosiki/joho_tsusin/policyreports/joho_tsusin/kaisai/02ryutsu07_04000607.html",
-      "published": "2026-12-10T05:00:00+09:00",
-      "summary": "情報通信審議会 情報通信政策部会 放送政策委員会 第8回 開催案内",
-      "source": "総務省",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [
-        "審議会"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-10T20:32:40+09:00"
-    },
-    {
-      "id": "soumu-60e4e47c81c062b0",
-      "title": "情報通信審議会 情報通信技術分科会 電波有効利用委員会無線従事者制度の在り方検討作業班（第5回） 開催案内",
-      "link": "https://www.soumu.go.jp/main_sosiki/joho_tsusin/policyreports/joho_tsusin/kaisai/02kiban09_04000753.html",
-      "published": "2026-12-10T05:00:00+09:00",
-      "summary": "情報通信審議会 情報通信技術分科会 電波有効利用委員会無線従事者制度の在り方検討作業班（第5回） 開催案内",
-      "source": "総務省",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [
-        "制度",
-        "審議会"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-10T20:32:40+09:00"
-    },
-    {
-      "id": "soumu-3c40bf36f9c1c15a",
-      "title": "電波監理審議会 有効利用評価部会(第67回)会議資料",
-      "link": "https://www.soumu.go.jp/main_sosiki/joho_tsusin/policyreports/denpa_kanri/kaisai/02kiban01_04000336.html",
-      "published": "2026-12-10T05:00:00+09:00",
-      "summary": "電波監理審議会 有効利用評価部会(第67回)会議資料",
-      "source": "総務省",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [
-        "審議会"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-10T20:32:40+09:00"
-    },
-    {
-      "id": "soumu-dd1053767b765d6e",
-      "title": "令和8年度地方財政審議会（10月20日）議事要旨",
-      "link": "https://www.soumu.go.jp/main_sosiki/singi/chizai/02zaisei02_04001397_00989.html",
-      "published": "2026-12-10T05:00:00+09:00",
-      "summary": "令和8年度地方財政審議会（10月20日）議事要旨",
-      "source": "総務省",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [
-        "審議会"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-10T20:32:40+09:00"
-    },
-    {
-      "id": "soumu-f85a4b1874cabaec",
-      "title": "地域における外国人との秩序ある共生社会の実現のための研究会（第5回）",
-      "link": "https://www.soumu.go.jp/main_sosiki/kenkyu/chiikiniokerugaikokujintonochitsujoaru/02gyosei05_04000121.html",
-      "published": "2026-12-10T05:00:00+09:00",
-      "summary": "地域における外国人との秩序ある共生社会の実現のための研究会（第5回）",
-      "source": "総務省",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "agent",
-      "collected_at": "2026-12-10T20:32:40+09:00"
-    },
-    {
-      "id": "soumu-26e09b9a253c546c",
-      "title": "フロンティアAI時代の通信事業におけるデータの保護・セキュリティの在り方に関する検討会（第5回）",
-      "link": "https://www.soumu.go.jp/main_sosiki/kenkyu/data_protection/02kiban18_02000532.html",
-      "published": "2026-12-10T05:00:00+09:00",
-      "summary": "フロンティアAI時代の通信事業におけるデータの保護・セキュリティの在り方に関する検討会（第5回）",
-      "source": "総務省",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "agent",
-      "collected_at": "2026-12-10T20:32:40+09:00"
-    },
-    {
-      "id": "soumu-87e832fd5ff56bc4",
-      "title": "第7回緊急消防援助隊全国合同訓練〔北海道〕実動訓練（進出・宿営等）",
-      "link": "https://www.soumu.go.jp/menu_news/s-news/01shoubo01_02001322.html",
-      "published": "2026-12-10T05:00:00+09:00",
-      "summary": "第7回緊急消防援助隊全国合同訓練〔北海道〕実動訓練（進出・宿営等）",
-      "source": "総務省",
       "source_kind": "政府",
       "category": "policy",
       "matched_keywords": [],
