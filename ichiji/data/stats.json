@@ -1,7 +1,7 @@
 {
   "category": "stats",
   "label": "統計・経済指標",
-  "updated_at": "2026-12-23T16:35:01+09:00",
+  "updated_at": "2026-12-23T21:50:40+09:00",
   "items": [
     {
       "id": "tdnet-cbbe8cf999478bf8",
@@ -370,6 +370,53 @@
       "important_reasons": [],
       "decided_by": "rule",
       "collected_at": "2026-12-23T15:35:42+09:00"
+    },
+    {
+      "id": "estat-99e631c6cb2f4fae",
+      "title": "航空輸送統計調査",
+      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00600360",
+      "published": "2026-12-23T00:00:00+09:00",
+      "summary": "",
+      "source": "e-Stat 新着統計",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "統計"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-23T21:50:40+09:00"
+    },
+    {
+      "id": "estat-6014e60a10f4d364",
+      "title": "子供の学習費調査",
+      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00400201",
+      "published": "2026-12-23T00:00:00+09:00",
+      "summary": "",
+      "source": "e-Stat 新着統計",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-23T21:50:40+09:00"
+    },
+    {
+      "id": "estat-e055427ae2b4b923",
+      "title": "SDGｓに関する全国アンケート調査",
+      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00100502",
+      "published": "2026-12-23T00:00:00+09:00",
+      "summary": "",
+      "source": "e-Stat 新着統計",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-23T21:50:40+09:00"
     },
     {
       "id": "prtimes-3c901b138fb4f201",

@@ -1,7 +1,7 @@
 {
   "category": "corporate",
   "label": "企業情報（決算・IR）",
-  "updated_at": "2026-12-23T19:52:07+09:00",
+  "updated_at": "2026-12-23T21:50:40+09:00",
   "items": [
     {
       "id": "prtimes-8d98a4c40a6ff95d",
@@ -258,6 +258,23 @@
       "important_reasons": [],
       "decided_by": "rule",
       "collected_at": "2026-12-23T19:52:07+09:00"
+    },
+    {
+      "id": "mof-2b14900b2380e217",
+      "title": "「本邦上場会社の外為法における対内直接投資等事前届出該当性リスト」の更新について",
+      "link": "https://www.mof.go.jp/policy/international_policy/gaitame_kawase/press_release/20261210111417.html",
+      "published": "2026-12-23T18:00:00+09:00",
+      "summary": "",
+      "source": "財務省",
+      "source_kind": "政府",
+      "category": "corporate",
+      "matched_keywords": [
+        "上場"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-23T21:50:40+09:00"
     },
     {
       "id": "tdnet-bb3975ac2fb048d6",
@@ -26447,25 +26464,6 @@
       "category": "corporate",
       "matched_keywords": [
         "決算",
-        "四半期"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-16T12:15:10+09:00"
-    },
-    {
-      "id": "tdnet-63340560613fdcf0",
-      "title": "Ｇ－学びエイド:2027年４月期 第２四半期（中間期）決算短信〔日本基準〕(非連結)",
-      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261215596752.pdf=",
-      "published": "2026-12-15T15:30:00+09:00",
-      "summary": "2027年４月期 第２四半期（中間期）決算短信〔日本基準〕(非連結)",
-      "source": "TDnet適時開示",
-      "source_kind": "決算・開示",
-      "category": "corporate",
-      "matched_keywords": [
-        "決算",
-        "決算短信",
         "四半期"
       ],
       "important": false,
