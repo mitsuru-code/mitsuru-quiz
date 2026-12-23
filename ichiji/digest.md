@@ -1,6 +1,6 @@
 # 一次情報ダイジェスト
 
-最終更新: 2026-12-24 05:50 JST　／　今回の新着 29 件
+最終更新: 2026-12-24 08:50 JST　／　今回の新着 28 件
 
 政府機関・企業の発表元から直接集めた情報です。⭐は重要（法律の成立・施行、業績修正、M&A、リコール等）。
 
@@ -15,7 +15,7 @@
 - ⭐ 2026-12-15 [「農林水産大臣がその生産又は流通を所管する遺伝子組換え植物に係る第一種使用規程の承認の申請について」の一部改正案についての意見・情報の募集について](https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=550004451&Mode=0)（e-Gov パブリックコメント）
 - ⭐ 2026-12-11 [第9回食物アレルギー表示に関するアドバイザー会議の開催について](https://www.caa.go.jp/notice/entry/048373/)（消費者庁）
 
-## 政策・法令（新着 1 件／保存 500 件）
+## 政策・法令（新着 0 件／保存 500 件）
 
 **重要**
 
@@ -48,7 +48,7 @@
 - 2026-12-23 [「サステナビリティ情報の保証業務に関する基準、品質管理に関する基準及び倫理・独立性に関する基準の設定に係る意見書」について公表しました。](https://www.fsa.go.jp/news/r8/sonota/20261223-4/20261223-4.html)（金融庁）
 - 2026-12-23 [ムラキ:設立70周年記念株主優待制度導入に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261223501522.pdf=)（TDnet適時開示）
 
-## 新商品・サービス（新着 8 件／保存 500 件）
+## 新商品・サービス（新着 0 件／保存 500 件）
 
 **重要**
 
@@ -81,20 +81,20 @@
 - 2026-12-23 [【TAC】期間限定10%OFF！資格の学校TAC、AI・DX時代の必須資格「G検定」試験対策講座の割引キャンペーンを2026年12月23日(水)より実施！](https://prtimes.jp/main/html/rd/p/000003361.000021078.html)（PR TIMES）
 - 2026-12-23 [登場からおよそ140年。ホームズの色あせない魅力を読み解く『別冊NHK100分de名著 集中講義 シャーロック・ホームズ 「世界一の名探偵」はこうして生まれた』が12月23日に発売](https://prtimes.jp/main/html/rd/p/000001400.000018219.html)（PR TIMES）
 
-## 企業情報（決算・IR）（新着 19 件／保存 1500 件）
+## 企業情報（決算・IR）（新着 28 件／保存 1500 件）
 
 **重要**
 
+- ⭐ 2026-12-23 [フォスター電:（開示事項の経過）完全子会社FFEK Co., Ltd.による連結子会社ESTec Corporation に対する公開買付けの開始に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261223501376.pdf=)（TDnet適時開示）
+- ⭐ 2026-12-23 [Ｇ－ＣＣＴ:不正アクセスの発生および情報漏えいに関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261223501825.pdf=)（TDnet適時開示）
+- ⭐ 2026-12-23 [北電工業:（訂正）公開買付届出書の訂正届出書の提出に伴う「北陸電気工業株式会社の普通株式に対する公開買付けの開始に関するお知らせ」の訂正に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261223501431.pdf=)（TDnet適時開示）
+- ⭐ 2026-12-23 [Ｇ－シンカ:（開示事項の経過）弊社社内業務システムへの不正アクセスに関するお知らせ（最終報）](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261223501678.pdf=)（TDnet適時開示）
+- ⭐ 2026-12-23 [Ｇ－Ｚｅｎｍｕ:2026年12月期通期業績予想の修正及び役員報酬の減額に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261216597778.pdf=)（TDnet適時開示）
+- ⭐ 2026-12-23 [Ｇ－ナレルグループ:（訂正）株式会社 AP97 による公開買付届出書の訂正届出書の提出に伴う 公開買付開始公告の訂正に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261223501759.pdf=)（TDnet適時開示）
 - ⭐ 2026-12-23 [Ｇ－ハートシード:2026年12月期通期業績予想の修正に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261223501192.pdf=)（TDnet適時開示）
 - ⭐ 2026-12-23 [Ｇ－みらいワークス:連結子会社の吸収合併（簡易合併・略式合併）及び債権放棄に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261223501734.pdf=)（TDnet適時開示）
 - ⭐ 2026-12-23 [ＮａＩＴＯ:業績予想の修正に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261223501716.pdf=)（TDnet適時開示）
 - ⭐ 2026-12-23 [ぐるなび:特別損失（固定資産除却損）の計上に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261223501382.pdf=)（TDnet適時開示）
-- ⭐ 2026-12-23 [京極運輸:（開示事項の経過）臨時株主総会における決議事項および代表取締役の異動に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261223501673.pdf=)（TDnet適時開示）
-- ⭐ 2026-12-23 [クルーズ:特別利益の計上及び通期業績予想の修正に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261223501263.pdf=)（TDnet適時開示）
-- ⭐ 2026-12-23 [トランスジェニックＧ:特別利益（固定資産売却益）の計上、連結業績予想の修正及び個別業績における前期実績値との差異見込みに関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261221500087.pdf=)（TDnet適時開示）
-- ⭐ 2026-12-23 [三菱紙:グループ組織再編（完全子会社の簡易吸収合併）に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261222500500.pdf=)（TDnet適時開示）
-- ⭐ 2026-12-23 [マネーフォワード:当社連結子会社の吸収合併に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261223501497.pdf=)（TDnet適時開示）
-- ⭐ 2026-12-23 [ＣＥＨＤ:譲渡制限付株式報酬制度の廃止及び自己株式の無償取得に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261222501141.pdf=)（TDnet適時開示）
 
 **最新**
 
@@ -114,7 +114,7 @@
 - 2026-12-24 [代表・中園が、経済同友会「地域未来創造委員会」にて講演を行いました](https://prtimes.jp/main/html/rd/p/000000112.000062054.html)（PR TIMES）
 - 2026-12-24 [「ヤングライオンズコンペティション2027」日本国内予選 メディア部門でイニシャル社員がGOLDを受賞](https://prtimes.jp/main/html/rd/p/000000044.000150726.html)（PR TIMES）
 
-## 統計・経済指標（新着 1 件／保存 419 件）
+## 統計・経済指標（新着 0 件／保存 419 件）
 
 **重要**
 
