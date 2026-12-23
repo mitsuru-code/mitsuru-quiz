@@ -5,6 +5,7 @@
 - 作成日: 2026-12-05
 - 対象: Google Antigravity 2.0（App または IDE）と Antigravity CLI（`agy`）、Google AI Pro 加入アカウント
 - 2026-12-19 改定: 毎朝の定期実行を、アプリの定期タスクから **CLI（`agy`）＋Windows のタスクスケジューラ**に切り替えた（Gemini CLI は 2026-06-18 で AI Pro 向けの提供を終え、Antigravity CLI に移行済み）。アプリは初回セットアップ・手動の作業・ブラウザ収集の手動実行に使う
+- 2026-12-24 改定: 毎朝の定期実行で `agy` に頼むのを**記事の判定だけ**にし、反映・試験・コミット・push は `ichiji/daily.py` が行うようにした（§5-B (3)）
 - 正本: このファイル。ルールとスキルの実体は `.agents/` にあります（§3）
 
 ---
@@ -53,9 +54,9 @@ ichiji/ANTIGRAVITY.md を読んで、§5「エージェントが行うセット�
 └────────────────────────────────────────────────┘
 【PC が起きているときに動く】
 ┌─ Antigravity CLI（毎朝7:13・タスクスケジューラ・Google AI Pro の枠内）─┐
-│ ① 連携チェック（Claude の回答・ユーザーの指示・設定変更を処理）          │
-│ ② クラウドで拾えなかったサイトだけブラウザで補う                       │
-│ ③ 規則で分類できなかった記事を判定 → ④ コミット・push → ⑤ 報告       │
+│ ① 規則で分類できなかった記事を判定（反映・試験・push はスクリプト）      │
+│ ② 連携の未処理があれば処理（Claude の回答・ユーザーの指示・設定変更）    │
+│ ③ クラウドで拾えなかったサイトがあればブラウザで補う → ④ 記録をドライブへ │
 └────────────────────────────────────────────────┘
 【どこからでも】一次情報センター（操作画面・アプリ。§14）で検索・質問・指示・相談の回答・状態確認
 ```
@@ -103,7 +104,8 @@ HTML 型（`"type": "html"`）は、一覧ページの中で「日付（令和8�
 | `ichiji/CLAUDE_SIDE.md` | Claude（サブ）側の手順書 | 連携方法の変更時 |
 | `ichiji/CLOUD_WORKER.md` | クラウド連携係（PC が寝ていても動く部分）の手順と、PC を自動で起こす設定 | 手順の変更時 |
 | `ichiji/search/index.html` | 一次情報センター（操作画面・アプリ）の原本。claude.ai のアーティファクトとして公開済み（§14） | 画面の変更時 |
-| `ichiji/test_collect.py` / `ichiji/test_escalate.py` | オフライン試験（件数は §7 #1 の合格条件を参照） | 仕様変更時のみ |
+| `ichiji/agy-daily.ps1` / `ichiji/daily.py` | 毎朝の定期実行（§5-B (3)）。前者は準備・最後の確認・記録、後者は判定の依頼・反映・試験・コミット・push | 仕様変更時のみ |
+| `ichiji/test_*.py` | オフライン試験（件数は §7 #1 の合格条件を参照） | 仕様変更時のみ |
 | `ichiji/data/<分類>.json` | 分類ごとの蓄積 | 手で編集しない |
 | `ichiji/digest.md` | スマホで読む要約（分類ごとの⭐重要と最新15件） | 自動生成 |
 | `ichiji/latest.json` | 直近の実行結果（情報源ごとの成否） | 自動生成 |
@@ -171,7 +173,7 @@ HTML 型（`"type": "html"`）は、一覧ページの中で「日付（令和8�
 1. 前提を確認する: `python3 --version`（3.10以上）、`git status`（ルートが `mitsuru-quiz`）、`git remote -v`（GitHubにpushできる認証があること。`git push --dry-run` で確認）
 2. `.agents/rules/ichiji.md` と `.agents/skills/` の2つのスキルが読み込まれていることを確認する（Customizations の一覧に出る）
 3. 作業フォルダを用意する: `mkdir -p ichiji/inbox`（`.gitignore` 済み）
-4. 試験を実行する: `python -m unittest discover -s ichiji -p "test_*.py"` → 全件合格（2026-12-23 時点で53件）
+4. 試験を実行する: `python -m unittest discover -s ichiji -p "test_*.py"` → 全件合格（2026-12-24 時点で64件）
 5. 書き込みなしで実際に取得してみる: `python ichiji/collect.py --force --dry-run` → 失敗した情報源があれば名前を控える
 6. §5-B をユーザーに案内し、完了を待つ
 7. §7 の受け入れ試験を実行する
@@ -199,10 +201,25 @@ newsroom.pinterest.com
 
 **(3) 毎朝の定期実行の登録（標準: CLI ＋タスクスケジューラ。アプリを開いていなくても動く）** — 下の (3') とは**両方登録しない**（二重に動く）
 
-Antigravity CLI（`agy`）を入れてあれば、Windows のタスクスケジューラから毎朝 `ichiji/agy-daily.ps1` を呼びます。中身は `git pull --rebase` → (3') と同じ内容に「無人なので途中で止まらず最後まで実行する」注意を足したプロンプトを `agy -p` で実行（モデル `claude-sonnet-5-5-medium` 固定・`--mode auto`・最長60分）→ 記録を `ichiji/inbox/logs/agy-日時.log`（報告と実行後の git の状態）と `agy-cli-日時.log`（agy 自身の詳細）に残す、です。文字化けを防ぐためコンソールと Python を UTF-8 にして動かします。環境変数 `ICHIJI_DRIVE_DIR` が空のときは、既定の場所 `G:\マイドライブ\一次情報コレクター（ichiji）\連携` が実在すればそれを使い、記録に「ドライブ: <パス>」（無ければ「ドライブ: なし」）と書きます。別の場所に置いている場合はユーザー環境変数 `ICHIJI_DRIVE_DIR` に登録します。エージェントのサンドボックスからは G:\ に書けないため、連携フォルダの確認（`escalate.py --check`）、試験、ドライブへの写し（`collect.py --export`）はスクリプト自身が agy の前後に行い、記録に残します。試験はドライブの設定を外して動くので、本物のドライブに書き込みません。前回が途中で止まって収集結果のファイルが未コミットで残っていたら `git stash` に退避してから最新にし、それ以外の未コミットの変更があれば実行せずに記録に書いて止まります。Claude 系モデルは Antigravity の利用枠のうち Gemini とは別枠なので、アプリで使う Gemini の枠を減らしません。
+Antigravity CLI（`agy`）を入れてあれば、Windows のタスクスケジューラから毎朝 `ichiji/agy-daily.ps1` を呼びます。**`agy` に頼むのは記事の判定だけ**で、残りはスクリプトが行います。
+
+| 順 | 行うこと | 担当 |
+|---|---|---|
+| 1 | 文字コードを UTF-8 にし、ドライブと git の設定を確かめ、`git pull --rebase` で最新にする | `agy-daily.ps1` |
+| 2 | 規則で分類できなかった記事と判定の基準を依頼文に載せ、`agy -p`（モデル `claude-sonnet-5-5-medium` 固定）に分類を答えさせる。記事が無い日は頼まない。途中で止まったら、届かなかった分だけを合計3回まで頼み直す | `daily.py` → `agy` |
+| 3 | 届いた判定を反映し、試験に通ったらコミット・push する。GitHub Actions と push がぶつかったら、最新の上でやり直す | `daily.py` |
+| 4 | 連携の未処理か、クラウドで拾えなかったページがある日だけ、その作業を `agy` に頼む（無い日がほとんど） | `daily.py` → `agy` |
+| 5 | 試験、ドライブへの写し（`collect.py --export`）、「判定:」の行の書き込み | `agy-daily.ps1` |
+
+- **判定だけを頼む理由**: `agy` の無人実行では、git・通信・`G:` がサンドボックスの中から使えず、許可の無い操作を1つでも求めるとその場で打ち切られる。全部を任せていた 2026-12-20〜24 は、見直しのあった4日のうち3日、それぞれ別の所で止まった
+- **記録**: `ichiji/inbox/logs/` の `agy-日時.log`（全体）と `agy-cli-日時-回数.log`（`agy` 自身の詳細）。30日で消える。全体の記録は毎回、ドライブの `連携/記録/毎朝の実行.md` にもまとめて置く（判定の一覧と直近5回分の全文）
+- **ドライブの場所**: 環境変数 `ICHIJI_DRIVE_DIR` が空のときは、既定の場所 `G:\マイドライブ\一次情報コレクター（ichiji）\連携` が実在すればそれを使い、記録に「ドライブ: <パス>」（無ければ「ドライブ: なし」）と書く。別の場所に置いている場合はユーザー環境変数 `ICHIJI_DRIVE_DIR` に登録する。試験はドライブの設定を外して動くので、本物のドライブには書き込まない
+- **前回の残り**: 収集結果のファイルが未コミットで残っていたら `git stash` に退避してから最新にする。それ以外の未コミットの変更があれば、実行せずに記録に書いて止まる
+- **利用枠**: Claude 系モデルは Gemini とは別枠なので、アプリで使う Gemini の枠を減らさない
+- **直したとき**: `daily.py` と `config.json` は `git pull` した日から効く。`agy-daily.ps1` は動き始めに読み込まれるので、効くのは次の回から
 
 1. インストールと確認（初回のみ）: PowerShell で `irm https://antigravity.google/cli/install.ps1 | iex` → 開き直して `agy login` → `agy --version`。`agy` が見つからないときは `%LOCALAPPDATA%\agy\bin` を PATH に足す。リポジトリのフォルダで `git config user.name` と `git config user.email` が表示されることも確かめる（空ならコミットできないので、`git config user.name "名前"`・`git config user.email "メール"` で設定する。アプリは自分で名前を付けてコミットするが、CLI はこの設定を使う。未設定のときスクリプトは実行せずに記録に書いて止まる）
-2. 試運転: リポジトリのルートで `agy -p "ichiji/ANTIGRAVITY.md の §7 の表の #1 だけを実行し、結果を1行で報告して" --model claude-sonnet-5-5-medium --mode auto --print-timeout 10m` →「53件合格」が返る（終了コードが 1 でも、PowerShell の `InitializeDefaultDrives` 警告だけなら問題なし）
+2. 試運転: リポジトリのルートで `agy -p "ichiji/ANTIGRAVITY.md の §7 の表の #1 だけを実行し、結果を1行で報告して" --model claude-sonnet-5-5-medium --mode auto --print-timeout 10m` →「64件合格」が返る（終了コードが 1 でも、PowerShell の `InitializeDefaultDrives` 警告だけなら問題なし）
 3. タスクスケジューラに登録（PowerShell。パスは自分のリポジトリの場所に合わせる）:
    ```powershell
    $a = New-ScheduledTaskAction -Execute 'powershell.exe' -Argument '-NoProfile -ExecutionPolicy Bypass -File "C:\AG作業\mitsuru-quiz\ichiji\agy-daily.ps1"'
@@ -211,7 +228,7 @@ Antigravity CLI（`agy`）を入れてあれば、Windows のタスクスケジ�
    Register-ScheduledTask -TaskName 'ichiji-agy-daily' -Action $a -Trigger $t -Settings $s -Description 'ichiji 一次情報の毎朝収集（Antigravity CLI）'
    ```
    - サインインしている間だけ動く（画面ロック中は動く）。スリープ中は起こして動かす（`-WakeToRun`。電源オプションで「スリープ解除タイマーの許可」が有効であること）。電源が切れていた日は、次に起動したときに1回動く（`-StartWhenAvailable`）
-4. その場で1回動かして確かめる: `Start-ScheduledTask -TaskName 'ichiji-agy-daily'` → 数分〜数十分後に `ichiji/inbox/logs/` の最新の記録に報告と「判定:」「終了」の行が出る。記録は UTF-8 なので、PowerShell 5.1 で見るときは `Get-ChildItem ichiji\inbox\logs\agy-2*.log | Sort-Object LastWriteTime | Select-Object -Last 1 | Get-Content -Encoding UTF8 -Tail 40`（`-Encoding UTF8` が無いと文字化けする）。「判定: コミット・push 済み・ドライブ更新 済み」なら合格（「試験 不合格」「ドライブ書き出し 失敗」が付いたら不合格。「見直し残り N 件」が付いたら、規則で分類できなかった記事の見直しが N 件残っている）。記録は毎回、ドライブの `連携/記録/毎朝の実行.md` にもまとめて置かれる（判定の一覧と直近5回分の全文）。GitHub に「ichiji: 一次情報を更新（Antigravity）」のコミットが出れば合格
+4. その場で1回動かして確かめる: `Start-ScheduledTask -TaskName 'ichiji-agy-daily'` → 数分〜数十分後に `ichiji/inbox/logs/` の最新の記録に報告と「判定:」「終了」の行が出る。記録は UTF-8 なので、PowerShell 5.1 で見るときは `Get-ChildItem ichiji\inbox\logs\agy-2*.log | Sort-Object LastWriteTime | Select-Object -Last 1 | Get-Content -Encoding UTF8 -Tail 40`（`-Encoding UTF8` が無いと文字化けする）。「判定: コミット・push 済み・ドライブ更新 済み」なら合格（「試験 不合格」「ドライブ書き出し 失敗」「見直し残り N 件」が付いたら不合格）。GitHub に「ichiji: 一次情報を更新（Antigravity）」のコミットが出れば合格
 5. やめるとき: `Unregister-ScheduledTask -TaskName 'ichiji-agy-daily' -Confirm:$false`
 
 **(3') アプリの定期タスクで動かす（CLI が使えない場合の代替）** — Antigravity App の Scheduled Tasks パネル（またはエージェントとの会話で `/schedule`）。上の (3) を登録済みなら**登録しない**（二重に動く）
@@ -234,6 +251,8 @@ mitsuru-quiz リポジトリで一次情報の定期収集を行う。ichiji/ANT
 ## 6. 運用
 
 ### 毎日の流れ（毎朝の定期実行）
+
+標準の方式（CLI ＋タスクスケジューラ）は §5-B (3) の表のとおり、スクリプトが順に進めます。アプリの定期タスクや手動で頼むときは、エージェントが次の順に行います。
 
 1. `git pull --rebase` → 連携チェック（スキル `ichiji-escalate` の A。Claude からの回答・指示を処理）
 2. スキル `ichiji-browser`: ブラウザ型の情報源を巡回 → `ichiji/inbox/browser.json` → `--import`
@@ -289,6 +308,7 @@ git add ichiji/ && git commit -m "ichiji: 一次情報を更新（Antigravity）
 ### 分類の精度を上げる
 
 - 同じ誤りが2回出たら `config.json` のキーワードに反映する（`keywords` は分類用、`important_keywords` は⭐判定用、`exclude_keywords` は除外）
+- 見直し（エージェントの判定）の誤りは、同じく `config.json` の `review_rules`（判定の基準）に反映する。毎朝の依頼文とスキル `ichiji-collect` は、どちらもここを読む
 - 変更後は必ず `python -m unittest discover -s ichiji -p "test_*.py"` を通す。`test_collect.py` の見出しは分類の試験セットを兼ねています
 
 ---
@@ -299,7 +319,7 @@ git add ichiji/ && git commit -m "ichiji: 一次情報を更新（Antigravity）
 
 | # | 確認内容 | 合格条件 |
 |---|---|---|
-| 1 | `python -m unittest discover -s ichiji -p "test_*.py"` | 全件合格（2026-12-23 時点で53件） |
+| 1 | `python -m unittest discover -s ichiji -p "test_*.py"` | 全件合格（2026-12-24 時点で64件） |
 | 2 | `python ichiji/collect.py --force --dry-run` | 情報源の成功が52件中46件以上。失敗した情報源の名前を報告 |
 | 2b | `python ichiji/collect.py --validate` | 「問題なし（RSS 36 / HTML 16 / ブラウザ 0 / …）」 |
 | 2c | HTML 型の取得 | #2 の結果で 経済産業省・e-Stat 新着統計・食品安全委員会・公正取引委員会 がそれぞれ min_items 件以上、日本流行色協会・オンワードホールディングス・Pinterest と、科学の9ページ（理研・海洋研究開発機構・極地研・森林総研2・水産研究・教育機構・東大・名大・文化庁）が失敗していない。0件の情報源は名前を報告（科学以外はブラウザ補完の対象になる） |
@@ -311,9 +331,9 @@ git add ichiji/ && git commit -m "ichiji: 一次情報を更新（Antigravity）
 | 8b | 検索用データベース | `ICHIJI_DRIVE_DIR` を設定した状態で収集（#5）した後、ドライブの `連携/データベース/` に `一次情報DB-policy.txt` など7ファイルがあり、各行数が `ichiji/data/<分類>.json` の件数と一致。一次情報センター（§14）で記事が表示される |
 | 8c | クラウド連携係・操作画面 | 一次情報センターの「状態」で「今すぐ更新」→ 数分後にドライブの `連携/クラウド/データベース/` に7ファイルと `連携/クラウド/状態.md` ができる。「指示を出す」で置いた指示書を、次の連携チェックで処理し `連携/結果/` に書く |
 | 8 | 連携（ドライブ） | `python ichiji/escalate.py --problem "受け入れ試験" --no-tests` で依頼がドライブの `連携/依頼/` に出る → Claude に「ichiji の連携フォルダの未回答の依頼に答えて」と頼み、`連携/回答/` に回答が出る → `--check` で「回答あり・未処理 1 件」→ `--result … --status 解決 --note "受け入れ試験"` で 0 件に戻る |
-| 9 | 毎朝の定期実行（§5-B (3)） | 翌朝7:13の実行後、`ichiji/inbox/logs/agy-日時.log` に「判定: コミット・push 済み・ドライブ更新 済み」の行があり、GitHub に「ichiji: 一次情報を更新（Antigravity）」のコミットが出ている（変更が無くコミットしない日は「判定: コミットなし」で、報告にその理由がある。「見直し残り N 件」が付いていたら、見直しをせずに終わっているので不合格。終了コード 0 だけでは合格にしない）。アプリの (3') を使う場合は、実行結果が会話一覧に残り #4〜#7 と同じ結果になっている |
+| 9 | 毎朝の定期実行（§5-B (3)） | 翌朝7:13の実行後、`ichiji/inbox/logs/agy-日時.log` に「判定: コミット・push 済み・ドライブ更新 済み」の行があり、GitHub に「ichiji: 一次情報を更新（Antigravity）」のコミットが出ている（見直すものが無い日は「判定: コミットなし・ドライブ更新 済み」。「見直し残り N 件」が付いていたら不合格。終了コード 0 だけでは合格にしない）。アプリの (3') を使う場合は、実行結果が会話一覧に残り #4〜#7 と同じ結果になっている |
 
-#9 は翌日にしか確認できません（`Start-ScheduledTask -TaskName 'ichiji-agy-daily'` でその場でも確かめられる）。定期実行の中でブラウザが動かない場合は、プロンプトの指示どおり RSS の見直しだけが行われます。その場合は、ブラウザ収集を朝に手動で「スキル ichiji-browser を実行して」と頼む運用に切り替えます。
+#9 は翌日にしか確認できません（`Start-ScheduledTask -TaskName 'ichiji-agy-daily'` でその場でも確かめられる）。ブラウザで補う作業は見直しのあとに頼むので、定期実行の中でブラウザが動かなくても見直しは終わります。その場合は、ブラウザ収集を朝に手動で「スキル ichiji-browser を実行して」と頼む運用に切り替えます。
 
 ---
 
@@ -449,7 +469,7 @@ Claude 側の手順は `ichiji/CLAUDE_SIDE.md`（ドライブでは「Claude用�
 - **クラウド連携係の Google Drive コネクタ**: 定期タスクを Claude Code から登録した場合、コネクタが付かないことがあります。claude.ai のスケジュール（定期タスク）の画面で「ichiji クラウド連携係」に Google Drive コネクタを付けてください。付いていないと、連携係は「Google Drive コネクタが使えません」と報告して終わります
 - 一次情報センターは、ドライブのコネクタが本文を返すときの記号の扱いに合わせて読み込んでいます。読めなかった行があれば件数を画面上部に表示します。件数が多いときは Claude に相談してください（§11）
 - **未検証の点**: 次は Antigravity 上でまだ確かめていません。§7 の受け入れ試験で確かめてください
-  - CLI（`agy -p`）の無人実行の中でブラウザが使えるか（使えない日は RSS の見直しだけ行い、報告にその旨が出る）
+  - CLI（`agy -p`）の無人実行の中でブラウザが使えるか（見直しは先に終わるので、使えない日も影響しない）
   - スキルが説明文から自動で選ばれるか
   - 定期実行が別の作業フォルダ（worktree）で動いたときに push できるか
   - 定期実行の中で環境変数 `ICHIJI_DRIVE_DIR` が読めるか（読めない場合は、定期タスクのプロンプトにパスを書き足す）
