@@ -1,7 +1,7 @@
 {
   "category": "safety",
   "label": "安全・リスク・行政処分",
-  "updated_at": "2026-12-23T15:35:42+09:00",
+  "updated_at": "2026-12-23T16:35:01+09:00",
   "items": [
     {
       "id": "fsc-01729eb976187041",
@@ -53,6 +53,23 @@
       "important_reasons": [],
       "decided_by": "rule",
       "collected_at": "2026-12-23T15:35:42+09:00"
+    },
+    {
+      "id": "tdnet-e6f879dbe0679228",
+      "title": "中部鋼鈑:製造所における事故に関するお知らせ（第２報）",
+      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261223501505.pdf=",
+      "published": "2026-12-23T15:00:00+09:00",
+      "summary": "製造所における事故に関するお知らせ（第２報）",
+      "source": "TDnet適時開示",
+      "source_kind": "決算・開示",
+      "category": "safety",
+      "matched_keywords": [
+        "事故"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-23T16:35:01+09:00"
     },
     {
       "id": "caa-aa885d5c397f7846",

@@ -1,8 +1,25 @@
 {
   "category": "stats",
   "label": "統計・経済指標",
-  "updated_at": "2026-12-23T15:35:42+09:00",
+  "updated_at": "2026-12-23T16:35:01+09:00",
   "items": [
+    {
+      "id": "tdnet-cbbe8cf999478bf8",
+      "title": "マーケットエンター:月次リユース売上高（速報）",
+      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261223501197.pdf=",
+      "published": "2026-12-23T15:30:00+09:00",
+      "summary": "月次リユース売上高（速報）",
+      "source": "TDnet適時開示",
+      "source_kind": "決算・開示",
+      "category": "stats",
+      "matched_keywords": [
+        "速報"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-23T16:35:01+09:00"
+    },
     {
       "id": "prtimes-e9c711ccad138871",
       "title": "美プロ調べ「2026年11月 最低賃金から見る美容業界の給料調査」～神奈川版～",
@@ -56,6 +73,23 @@
       "important_reasons": [],
       "decided_by": "rule",
       "collected_at": "2026-12-23T15:35:42+09:00"
+    },
+    {
+      "id": "tdnet-f1fb1cc54294d1ac",
+      "title": "Ｅ－ＳＳＧＡ－ＳＩＮ:アジア国債・公債ＥＴＦ（正式名称：ＡＢＦ汎アジア債券インデックス・ファンド）に関する日々の開示事項",
+      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261223501426.pdf=",
+      "published": "2026-12-23T12:25:00+09:00",
+      "summary": "アジア国債・公債ＥＴＦ（正式名称：ＡＢＦ汎アジア債券インデックス・ファンド）に関する日々の開示事項",
+      "source": "TDnet適時開示",
+      "source_kind": "決算・開示",
+      "category": "stats",
+      "matched_keywords": [
+        "国債"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-23T16:35:01+09:00"
     },
     {
       "id": "mof-f2fe73c7dcebc902",
