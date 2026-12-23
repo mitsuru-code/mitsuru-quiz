@@ -1,7 +1,7 @@
 {
   "category": "safety",
   "label": "安全・リスク・行政処分",
-  "updated_at": "2026-12-23T12:27:56+09:00",
+  "updated_at": "2026-12-23T15:35:42+09:00",
   "items": [
     {
       "id": "fsc-01729eb976187041",
@@ -19,6 +19,60 @@
       ],
       "decided_by": "fallback",
       "collected_at": "2026-12-23T00:23:30+09:00"
+    },
+    {
+      "id": "caa-0c1869ca492cc580",
+      "title": "通信販売業者【 株式会社RAVIPA 】に対する行政処分について",
+      "link": "https://www.caa.go.jp/notice/entry/048541/",
+      "published": "2026-12-23T15:30:00+09:00",
+      "summary": "通信販売業者【 株式会社RAVIPA 】に対する行政処分について",
+      "source": "消費者庁",
+      "source_kind": "政府",
+      "category": "safety",
+      "matched_keywords": [
+        "行政処分"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-23T15:35:42+09:00"
+    },
+    {
+      "id": "caa-b2ac6af1e176f2c1",
+      "title": "訪問販売業者【 株式会社天照、株式会社茜ホームアシスト及び株式会社マリブ 】に対する行政処分について",
+      "link": "https://www.caa.go.jp/notice/entry/048481/",
+      "published": "2026-12-23T15:30:00+09:00",
+      "summary": "訪問販売業者【 株式会社天照、株式会社茜ホームアシスト及び株式会社マリブ 】に対する行政処分について",
+      "source": "消費者庁",
+      "source_kind": "政府",
+      "category": "safety",
+      "matched_keywords": [
+        "行政処分"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-23T15:35:42+09:00"
+    },
+    {
+      "id": "caa-aa885d5c397f7846",
+      "title": "CSF(豚熱)に関する情報(2026年12月23日更新)",
+      "link": "https://www.caa.go.jp/notice/entry/048642/",
+      "published": "2026-12-23T14:30:00+09:00",
+      "summary": "CSF(豚熱)に関する情報(2026年12月23日更新)",
+      "source": "消費者庁",
+      "source_kind": "政府",
+      "category": "safety",
+      "matched_keywords": [
+        "豚熱",
+        "CSF"
+      ],
+      "important": true,
+      "important_reasons": [
+        "豚熱"
+      ],
+      "decided_by": "rule",
+      "collected_at": "2026-12-23T15:35:42+09:00"
     },
     {
       "id": "caa-eab3b1534fbfbdff",
@@ -70,6 +124,81 @@
       "important_reasons": [],
       "decided_by": "rule",
       "collected_at": "2026-12-23T03:15:04+09:00"
+    },
+    {
+      "id": "jftc-6957d8707864ea33",
+      "title": "ネッツトヨタ札幌株式会社に対する勧告について",
+      "link": "https://www.jftc.go.jp/houdou/pressrelease/2026/dec/261223_netz-sapporo.html",
+      "published": "2026-12-23T00:00:00+09:00",
+      "summary": "",
+      "source": "公正取引委員会",
+      "source_kind": "政府",
+      "category": "safety",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-23T15:35:42+09:00"
+    },
+    {
+      "id": "jftc-380f54df35c9d5b6",
+      "title": "トヨタカローラ南茨城株式会社に対する勧告について",
+      "link": "https://www.jftc.go.jp/houdou/pressrelease/2026/dec/261223_toyotacorollaminamiibaraki.html",
+      "published": "2026-12-23T00:00:00+09:00",
+      "summary": "",
+      "source": "公正取引委員会",
+      "source_kind": "政府",
+      "category": "safety",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-23T15:35:42+09:00"
+    },
+    {
+      "id": "jftc-4814c99d2e510237",
+      "title": "トヨタカローラ栃木株式会社に対する勧告について",
+      "link": "https://www.jftc.go.jp/houdou/pressrelease/2026/dec/261223_toyotacorollatotigi.html",
+      "published": "2026-12-23T00:00:00+09:00",
+      "summary": "",
+      "source": "公正取引委員会",
+      "source_kind": "政府",
+      "category": "safety",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-23T15:35:42+09:00"
+    },
+    {
+      "id": "jftc-85b2aa3e25256aeb",
+      "title": "ネッツトヨタ山口株式会社に対する勧告について",
+      "link": "https://www.jftc.go.jp/houdou/pressrelease/2026/dec/261223_chugoku_toriteki.html",
+      "published": "2026-12-23T00:00:00+09:00",
+      "summary": "",
+      "source": "公正取引委員会",
+      "source_kind": "政府",
+      "category": "safety",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-23T15:35:42+09:00"
+    },
+    {
+      "id": "jftc-aab24bf95286f73a",
+      "title": "株式会社西四国マツダに対する勧告について",
+      "link": "https://www.jftc.go.jp/houdou/pressrelease/2026/dec/261223_shikoku_nisisikokumatuda.html",
+      "published": "2026-12-23T00:00:00+09:00",
+      "summary": "",
+      "source": "公正取引委員会",
+      "source_kind": "政府",
+      "category": "safety",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-23T15:35:42+09:00"
     },
     {
       "id": "maff-30242b5c94ef0cd6",
