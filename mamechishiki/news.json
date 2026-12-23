@@ -1,157 +1,187 @@
 {
-  "fetched_at": "2026-12-23T02:26:09+00:00",
-  "now_ms": 1797992769769,
+  "fetched_at": "2026-12-23T10:11:28+00:00",
+  "now_ms": 1798020688070,
   "counts": {
     "Yahoo!ニュース": 8,
     "時事ドットコム": 10,
-    "NHK": 6,
+    "NHK": 7,
     "ITmedia": 12,
     "ナゾロジー": 10
   },
   "candidates": [
     {
-      "doc_id": "yahoo-9f2abe04f0592c05",
-      "title": "イーストウッドさん死去 米報道",
+      "doc_id": "yahoo-91eae819fbf48fa2",
+      "title": "イオン爆発 調査委が中間報告書",
       "source": "Yahoo!ニュース",
-      "link": "https://news.yahoo.co.jp/pickup/6607286"
+      "link": "https://news.yahoo.co.jp/pickup/6607336"
     },
     {
-      "doc_id": "yahoo-0a7f085d3cc25dfa",
-      "title": "衆院の定数削減法案 熟議に乏しく",
+      "doc_id": "yahoo-554caf339e883cc4",
+      "title": "立憲 羽田氏ら5議員を除籍処分",
       "source": "Yahoo!ニュース",
-      "link": "https://news.yahoo.co.jp/pickup/6607266"
+      "link": "https://news.yahoo.co.jp/pickup/6607343"
     },
     {
-      "doc_id": "yahoo-7ee7b25035a8186c",
-      "title": "米大統領 イスラエル新首相と会談",
+      "doc_id": "yahoo-b293a5dfd36fc2c0",
+      "title": "脱線 運転士「スピード上がらず」",
       "source": "Yahoo!ニュース",
-      "link": "https://news.yahoo.co.jp/pickup/6607273"
+      "link": "https://news.yahoo.co.jp/pickup/6607327"
     },
     {
-      "doc_id": "yahoo-a6f5115c224502a0",
-      "title": "京成押上線で脱線事故 けが人複数",
+      "doc_id": "yahoo-105e9e45c5ad4cae",
+      "title": "中国の日本人学校 一部で存続危機",
       "source": "Yahoo!ニュース",
-      "link": "https://news.yahoo.co.jp/pickup/6607278"
+      "link": "https://news.yahoo.co.jp/pickup/6607346"
     },
     {
-      "doc_id": "yahoo-de8a80880eaa2202",
-      "title": "脱線 90人ほどが線路を徒歩移動",
+      "doc_id": "yahoo-b000309f4692af00",
+      "title": "年末年始 一人暮らしの帰省事情",
       "source": "Yahoo!ニュース",
-      "link": "https://news.yahoo.co.jp/pickup/6607283"
+      "link": "https://news.yahoo.co.jp/pickup/6607350"
     },
     {
-      "doc_id": "yahoo-190692b064e5c2d8",
-      "title": "720kg鋼板落下 測量中の男性死亡",
+      "doc_id": "yahoo-b618727bfdd21d09",
+      "title": "元関脇・琴ヶ梅さん死去 63歳",
       "source": "Yahoo!ニュース",
-      "link": "https://news.yahoo.co.jp/pickup/6607281"
+      "link": "https://news.yahoo.co.jp/pickup/6607349"
     },
     {
-      "doc_id": "yahoo-016997738db17018",
-      "title": "NBA ラスベガスに新球団を設立へ",
+      "doc_id": "yahoo-6c64971b33dd23ad",
+      "title": "SB栗原 破格の3.1億円増で更改",
       "source": "Yahoo!ニュース",
-      "link": "https://news.yahoo.co.jp/pickup/6607280"
+      "link": "https://news.yahoo.co.jp/pickup/6607338"
     },
     {
-      "doc_id": "yahoo-18f7758a0a195def",
-      "title": "今年のM-1グランプリ 酷評の背景",
+      "doc_id": "yahoo-832ae10855712a5d",
+      "title": "永山瑛太 椎骨動脈解離で舞台降板",
       "source": "Yahoo!ニュース",
-      "link": "https://news.yahoo.co.jp/pickup/6607271"
+      "link": "https://news.yahoo.co.jp/pickup/6607342"
+    },
+    {
+      "doc_id": "jiji-31cf57c557913385",
+      "title": "民改、分裂濃厚に 年内再結集断念、立民復党容認",
+      "source": "時事ドットコム",
+      "link": "https://www.jiji.com/jc/article?k=2026122300928&g=pol"
+    },
+    {
+      "doc_id": "jiji-37c685fa4c63800e",
+      "title": "中国、日系２社に罰金１２５億円 ガリウム無許可輸出―商務省",
+      "source": "時事ドットコム",
+      "link": "https://www.jiji.com/jc/article?k=2026122300761&g=int"
+    },
+    {
+      "doc_id": "jiji-44d0fa2cb851b146",
+      "title": "衆院定数３１減法案が成立へ 来年夏以降適用見通し―国民除く野党反対",
+      "source": "時事ドットコム",
+      "link": "https://www.jiji.com/jc/article?k=2026122300155&g=pol"
     },
     {
       "doc_id": "jiji-2ce6385b39280f5b",
-      "title": "京成電鉄で車両脱線 ５人けが、曳舟―押上間―東京",
+      "title": "京成押上線で車両脱線 乗客５人重軽傷―東京",
       "source": "時事ドットコム",
       "link": "https://www.jiji.com/jc/article?k=2026122300350&g=soc"
     },
     {
-      "doc_id": "jiji-c2d84bd9a598c78b",
-      "title": "東京消防庁によると、京成電鉄の脱線事故でけが人が４人出ており、さらに増える可能性がある",
+      "doc_id": "jiji-ec592ad236dca9be",
+      "title": "２７年度予算総額、過去最大１５１兆円 国債発行３９兆円、税収「１００兆円に迫る」―高市首相表明",
       "source": "時事ドットコム",
-      "link": "https://www.jiji.com/jc/article?k=2026122300347&g=flash"
+      "link": "https://www.jiji.com/jc/article?k=2026122300677&g=pol"
     },
     {
-      "doc_id": "jiji-38d35c0a16cbdd82",
-      "title": "小泉氏、３尉死亡で釈明連発 「想像つかず」「多忙だった」",
+      "doc_id": "jiji-1ee7a7695e6b7309",
+      "title": "生成ＡＩ活用のリスク明記 小中高での活用、指針改定案―文科省",
       "source": "時事ドットコム",
-      "link": "https://www.jiji.com/jc/article?k=2026122200913&g=pol"
+      "link": "https://www.jiji.com/jc/article?k=2026122300996&g=soc"
     },
     {
-      "doc_id": "jiji-115fab0995433c21",
-      "title": "ロシアのドローン攻撃か セルビア爆発で情報機関―報道",
+      "doc_id": "jiji-965b93df19a457a3",
+      "title": "「高校まで私立」２２４９万円 過去最高、子供の学習費調査―文科省",
       "source": "時事ドットコム",
-      "link": "https://www.jiji.com/jc/article?k=2026122300332&g=int"
+      "link": "https://www.jiji.com/jc/article?k=2026122300771&g=soc"
     },
     {
-      "doc_id": "jiji-52d021871f7cf10e",
-      "title": "戦後最大の削減、熟議乏しく 自維国主導の衆院定数見直し",
+      "doc_id": "jiji-4e551c82c4cfa932",
+      "title": "株主提案、議決権「１％以上」に ３００個要件廃止、乱用防ぐ―会社法改正、法制審部会が要綱案",
       "source": "時事ドットコム",
-      "link": "https://www.jiji.com/jc/article?k=2026122201113&g=pol"
+      "link": "https://www.jiji.com/jc/article?k=2026122300884&g=soc"
     },
     {
-      "doc_id": "jiji-f8d803f6304787aa",
-      "title": "【独自】３尉、松本駐屯地で意識ない状態 死亡当日朝に「休暇」届け",
+      "doc_id": "jiji-63512aecbb025cbc",
+      "title": "クリント・イーストウッドさん死去、９６歳 「ダーティハリー」「硫黄島からの手紙」―俳優・監督で成功",
       "source": "時事ドットコム",
-      "link": "https://www.jiji.com/jc/article?k=2026122200159&g=soc"
+      "link": "https://www.jiji.com/jc/article?k=2026122300524&g=int"
     },
     {
-      "doc_id": "jiji-6c666c294e446087",
-      "title": "ＩＭＦ、ウクライナ支援２６００億円 攻撃激化でマイナス成長",
+      "doc_id": "jiji-580bdf6c6b3285e9",
+      "title": "来年度、実質１．４％成長 官民投資・消費減税下支え―政府見通し",
       "source": "時事ドットコム",
-      "link": "https://www.jiji.com/jc/article?k=2026122300294&g=int"
+      "link": "https://www.jiji.com/jc/article?k=2026122300929&g=pol"
     },
     {
-      "doc_id": "jiji-3bfd9963382fc5e6",
-      "title": "対イラン「差し迫った計画ない」 トランプ氏、イスラエル首相と初会談",
-      "source": "時事ドットコム",
-      "link": "https://www.jiji.com/jc/article?k=2026122300183&g=int"
-    },
-    {
-      "doc_id": "jiji-bf89ef73f5ced5d0",
-      "title": "人権問題の協議機関、日本提案 中国難色で断念―９５年の村山首相訪問・外交文書",
-      "source": "時事ドットコム",
-      "link": "https://www.jiji.com/jc/article?k=2026122300419&g=pol"
-    },
-    {
-      "doc_id": "jiji-424b432a75a7efdb",
-      "title": "「日本全体が標的に」 北朝鮮外務省、安保３文書改定を非難",
-      "source": "時事ドットコム",
-      "link": "https://www.jiji.com/jc/article?k=2026122300249&g=int"
-    },
-    {
-      "doc_id": "nhk-7ceb7daae96e5213",
-      "title": "俳優クリント・イーストウッドさん死去 96歳 米複数メディア",
+      "doc_id": "nhk-692e331b26a42496",
+      "title": "名古屋 東区の路上で「催涙スプレーかけられた」と通報",
       "source": "NHK",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261223de96070"
+      "link": "https://news.web.nhk/newsweb/na/nd-20261223de96461"
     },
     {
       "doc_id": "nhk-62d56c2393d8c524",
-      "title": "【ライブ配信中】京成電鉄押上線 普通列車 脱線 5人けがの情報",
+      "title": "京成電鉄 押上線脱線 手前のトンネルで脱線していた可能性",
       "source": "NHK",
       "link": "https://news.web.nhk/newsweb/na/nd-20261223de96046"
     },
     {
-      "doc_id": "nhk-05e7d1c6b1a8434e",
-      "title": "国会きょう会期末 定数削減法案採決なら可決・成立の公算大",
+      "doc_id": "nhk-46ce7a66323f5f55",
+      "title": "衆院定数31削減法案 参院特別委で可決 自民・維新・国民が賛成",
       "source": "NHK",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261223de96036"
+      "link": "https://news.web.nhk/newsweb/na/nd-20261223de96066"
     },
     {
-      "doc_id": "nhk-18c7f41093e2e6a1",
-      "title": "スペースXの大型宇宙船 ロケットと宇宙船の回収に初めて成功",
+      "doc_id": "nhk-1d2b23cc19301b1d",
+      "title": "イオンモール熊本の爆発 2階南側ロッカースペース付近で発生か",
       "source": "NHK",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261223de96050"
+      "link": "https://news.web.nhk/newsweb/na/nd-20261223de96294"
     },
     {
-      "doc_id": "nhk-d5ae9a3605115aea",
-      "title": "マラドーナ氏死亡時の医師ら 未必の故意の殺人罪で実刑判決",
+      "doc_id": "nhk-3fd54aeba213d5b9",
+      "title": "“委託先に無償で車運ばせた” ディーラー5社に勧告 公取委",
       "source": "NHK",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261223de96025"
+      "link": "https://news.web.nhk/newsweb/na/nd-20261223de96300"
     },
     {
-      "doc_id": "nhk-98f279ce85227d3e",
-      "title": "トランプ大統領 息子の財団が政府のビル購入 安価契約に批判",
+      "doc_id": "nhk-51bb9411271e35bc",
+      "title": "浜岡原発データ不正 規制委追加検査決定 改善確認まで審査せず",
       "source": "NHK",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261223de96055"
+      "link": "https://news.web.nhk/newsweb/na/nd-20261223de96117"
+    },
+    {
+      "doc_id": "nhk-9fac4d56141861b2",
+      "title": "滋賀 鳥人間コンテスト 作業員転落事故で業者を書類送検",
+      "source": "NHK",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261223de96338"
+    },
+    {
+      "doc_id": "itmedia-fc825a3434c848d6",
+      "title": "「ウマ娘」サービス再開 予告通り2週間でAWSに移行",
+      "source": "ITmedia",
+      "link": "https://www.itmedia.co.jp/news/article/2612/23/2000004332/"
+    },
+    {
+      "doc_id": "itmedia-3434111366e82812",
+      "title": "医師の個人情報が漏えい 日本専門医機構の委託先にサイバー攻撃 氏名や住所、パスワードなど流出の可能性",
+      "source": "ITmedia",
+      "link": "https://www.itmedia.co.jp/news/article/2612/23/2000004333/"
+    },
+    {
+      "doc_id": "itmedia-d214c9ec754de9a0",
+      "title": "みずほも「iOS 18未満」の対応終了へ 不正送金対策、3メガそろって「iOS更新」求める",
+      "source": "ITmedia",
+      "link": "https://www.itmedia.co.jp/news/article/2612/23/2000004331/"
+    },
+    {
+      "doc_id": "itmedia-8e732ab062f2eb2c",
+      "title": "METR、AnthropicのAI監視体制を独立評価 AIが開発を妨害する恐れ",
+      "source": "ITmedia",
+      "link": "https://www.itmedia.co.jp/news/article/2612/23/2000004323/"
     },
     {
       "doc_id": "itmedia-eb8b8cac812e27ee",
@@ -202,28 +232,40 @@
       "link": "https://www.itmedia.co.jp/news/article/2612/22/2000004303/"
     },
     {
-      "doc_id": "itmedia-b8aa00475b2a6de8",
-      "title": "NTT、次世代暗号への移行を支援 高性能AIでセキュリティーに懸念広がる",
-      "source": "ITmedia",
-      "link": "https://www.itmedia.co.jp/news/article/2612/22/2000004299/"
+      "doc_id": "nazology-6b2f626cb443d900",
+      "title": "「動け」が体に届く!新治療で重い脊髄損傷の47人に動きが戻る",
+      "source": "ナゾロジー",
+      "link": "https://nazology.kusuguru.co.jp/archives/218943"
     },
     {
-      "doc_id": "itmedia-91287c32728d3029",
-      "title": "「e-Tax」26日に一時停止 セコムトラストのサーバ証明書更新 失効ギリギリで",
-      "source": "ITmedia",
-      "link": "https://www.itmedia.co.jp/news/article/2612/22/2000004294/"
+      "doc_id": "nazology-f3e9294523bcb678",
+      "title": "40年前に予言された「すれ違うと押しのける力」を初めて直接測定",
+      "source": "ナゾロジー",
+      "link": "https://nazology.kusuguru.co.jp/archives/218282"
     },
     {
-      "doc_id": "itmedia-b548235208af6eec",
-      "title": "PayPay、推奨iOSを「16以上」から「18以上の最新版」に引き上げ 安全対策で",
-      "source": "ITmedia",
-      "link": "https://www.itmedia.co.jp/news/article/2612/22/2000004288/"
+      "doc_id": "nazology-4a7dc1b5181bf309",
+      "title": "何十年も前の一日を思い出せる男性と同じ遺伝子の変化で、マウスが忘れにくくなった",
+      "source": "ナゾロジー",
+      "link": "https://nazology.kusuguru.co.jp/archives/218284"
     },
     {
-      "doc_id": "itmedia-1d47a6f0d8425468",
-      "title": "マイナポータルに不正アクセス 自治体への電子申請など一部停止 デジタル相が明らかに",
-      "source": "ITmedia",
-      "link": "https://www.itmedia.co.jp/news/article/2612/22/2000004286/"
+      "doc_id": "nazology-d3daa990a16d30a2",
+      "title": "死体しか知られていなかった「幻のサメ」の生きた姿をYouTube動画で発見",
+      "source": "ナゾロジー",
+      "link": "https://nazology.kusuguru.co.jp/archives/218381"
+    },
+    {
+      "doc_id": "nazology-41cdc66878e339d0",
+      "title": "睡眠に効く運動はヨガが1位で、歩くことが僅差の2位だった",
+      "source": "ナゾロジー",
+      "link": "https://nazology.kusuguru.co.jp/archives/218270"
+    },
+    {
+      "doc_id": "nazology-09e8f3b2aecca425",
+      "title": "兵馬俑のそばで「中国最古の鉄のよろい」を発見",
+      "source": "ナゾロジー",
+      "link": "https://nazology.kusuguru.co.jp/archives/218281"
     },
     {
       "doc_id": "nazology-c40de2739c146ee3",
@@ -248,42 +290,6 @@
       "title": "竪穴住居はいつからある？ 床のくぼんだ2万3000年前の小屋と、26度の土間",
       "source": "ナゾロジー",
       "link": "https://nazology.kusuguru.co.jp/archives/217727"
-    },
-    {
-      "doc_id": "nazology-49b6c35e0f3d8121",
-      "title": "学校で孤独を感じる10代は、豊かな国の女子で最も急増していた",
-      "source": "ナゾロジー",
-      "link": "https://nazology.kusuguru.co.jp/archives/218230"
-    },
-    {
-      "doc_id": "nazology-bc8d1074f5b0ebe1",
-      "title": "エジプトで「アレクサンドロス大王の墓」が見つかった可能性",
-      "source": "ナゾロジー",
-      "link": "https://nazology.kusuguru.co.jp/archives/218283"
-    },
-    {
-      "doc_id": "nazology-9b746316f2f9f5f3",
-      "title": "イカの大きな脳は、脳の外で生まれた神経細胞で育っていた",
-      "source": "ナゾロジー",
-      "link": "https://nazology.kusuguru.co.jp/archives/218280"
-    },
-    {
-      "doc_id": "nazology-b08027d4c0dac9ab",
-      "title": "小惑星ベンヌの砂から「生命のエネルギー源の材料」を初検出",
-      "source": "ナゾロジー",
-      "link": "https://nazology.kusuguru.co.jp/archives/218275"
-    },
-    {
-      "doc_id": "nazology-87acd3026592abd6",
-      "title": "脳卒中のあとに薬を飲むと、後遺症がほとんど残らない人が増えた",
-      "source": "ナゾロジー",
-      "link": "https://nazology.kusuguru.co.jp/archives/218277"
-    },
-    {
-      "doc_id": "nazology-684ead44f716df44",
-      "title": "ザクロを食べるとできる成分が、動物の心臓の働きを最大80%改善",
-      "source": "ナゾロジー",
-      "link": "https://nazology.kusuguru.co.jp/archives/218227"
     }
   ]
 }
