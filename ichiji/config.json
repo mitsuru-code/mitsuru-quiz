@@ -48,6 +48,15 @@
       "max_items": 800,
       "keywords": ["流行色", "年の色を発表", "トレンドカラー", "カラートレンド", "トレンド予測", "トレンドランキング", "トレンドワード", "今年の新語", "今年の漢字", "今年の一皿", "ヒット番付", "検索大賞"],
       "important_keywords": ["年の色発表", "年の色を発表", "年の色ー", "トレンドカラー", "トレンド予測", "トレンド大賞", "トレンドランキング", "流行語大賞", "ヒット番付", "検索大賞", "今年の一皿"]
+    },
+    "science": {
+      "label": "科学・自然・文化",
+      "description": "研究機関・大学・文化庁などが自分で発表した、研究の成果、生き物・宇宙・海・森の発見、文化財や世界遺産の話。募集・行事・人事・会議の案内は採らない。サイエンスポータルと国立国会図書館は、ほかの機関の発表を紹介する記事",
+      "every_hours": 6,
+      "max_items": 1200,
+      "isolated": true,
+      "keywords": ["新種を発見", "新種の化石", "新しい天体を発見", "無形文化遺産に登録", "世界遺産に登録"],
+      "important_keywords": []
     }
   },
   "regulation_watch": {
@@ -94,6 +103,23 @@
     {"key": "intage", "name": "インテージ 知るギャラリー", "kind": "調査", "url": "https://gallery.intage.co.jp/feed/", "title_include": "売れた|トレンド|流行|ブーム|人気|クリスマス|初詣|正月|バレンタイン|花見|ハロウィ", "default_category": "trend", "note": "売れたものランキングと、季節の行事の調査。調査手法の解説は採らない"},
     {"key": "cookpad", "name": "クックパッド", "kind": "企業発表", "url": "https://prtimes.jp/companyrdf.php?company_id=27849", "title_include": "トレンド|流行|ブーム", "default_category": "trend", "note": "食トレンド大賞と翌年の予測"},
     {"key": "gnavi", "name": "ぐるなび", "kind": "企業発表", "url": "https://prtimes.jp/companyrdf.php?company_id=1511", "title_include": "今年の一皿|トレンド|流行", "default_category": "trend", "note": "今年の一皿・トレンド鍋。店や催事の告知は採らない"},
+    {"key": "jaxa", "name": "JAXA", "kind": "研究機関", "url": "https://www.jaxa.jp/rss/press_j.rdf", "title_strip": "^\\[[^\\]]*\\]\\s*", "title_include": "^(?!.*(説明会|人事|役員|協定|覚書|締結|募集|公募|シンポジウム|休業|不正アクセス|共創活動|共同記者会見)).", "default_category": "science"},
+    {"key": "nao", "name": "国立天文台", "kind": "研究機関", "url": "https://www.nao.ac.jp/atom.xml", "title_strip": "\\s+-\\s+ニュース$", "title_include": "^(?!.*(休業|覚書|協定|委員会|褒章|受賞|開催|企画展|特別展|募集|カード|ウォーク|ニュース20\\d\\d年)).", "default_category": "science"},
+    {"key": "naro", "name": "農研機構", "kind": "研究機関", "url": "https://www.naro.go.jp/publicity_report/press/top_new_feed.xml", "title_strip": "^(?:[(（\\[［][^)）\\]］]{1,14}[)）\\]］]\\s*)+", "title_include": "^(?!.*(こぼれ話|検査合格機|募集|セミナー|シンポジウム|受賞|人事|協定|開催|説明会)).", "default_category": "science"},
+    {"key": "riken", "name": "理化学研究所", "kind": "研究機関", "type": "html", "url": "https://www.riken.jp/press/{year}/index.html", "alt_urls": ["https://www.riken.jp/press/{prev_year}/index.html"], "link_include": "riken\\.jp/press/20\\d\\d/", "title_include": "^(?!.*(募集|人事|協定|開催|受賞)).", "default_category": "science", "how": "プレスリリース（研究成果など）の一覧。年ごとのページ"},
+    {"key": "jamstec", "name": "海洋研究開発機構", "kind": "研究機関", "type": "html", "url": "https://www.jamstec.go.jp/j/about/press_release/", "link_include": "jamstec\\.go\\.jp/j/about/press_release/20\\d\\d", "title_strip": "^Press Release\\s*プレスリリース\\s*|【[^】]*サイトに掲載】$", "title_include": "^(?!.*(引渡|人事|協定|覚書|開催|募集|公募|お知らせ|乗船|一般公開|受賞|変更について|シンポジウム)).", "default_category": "science", "how": "プレスリリースの一覧"},
+    {"key": "nipr", "name": "国立極地研究所", "kind": "研究機関", "type": "html", "url": "https://www.nipr.ac.jp/info{year}/", "alt_urls": ["https://www.nipr.ac.jp/info{prev_year}/"], "title_include": "^(?!.*(カフェ|募集|公募|開催|視察|訪問|事業|企画展|特別展|応募|コンテスト|受賞|人事|案内|セミナー|シンポジウム|講演)).", "default_category": "science", "how": "お知らせの一覧（行事や公募が多い）。年ごとのページ"},
+    {"key": "ffpri", "name": "森林総合研究所", "kind": "研究機関", "type": "html", "url": "https://www.ffpri.go.jp/research/saizensen/{year}/index.html", "alt_urls": ["https://www.ffpri.go.jp/research/saizensen/{prev_year}/index.html"], "title_include": "^(?!.*(募集|シンポジウム|講演会|開催)).", "default_category": "science", "how": "研究最前線の一覧。年ごとのページ"},
+    {"key": "ffpri_press", "name": "森林総合研究所", "kind": "研究機関", "type": "html", "url": "https://www.ffpri.go.jp/press/{year}/index.html", "alt_urls": ["https://www.ffpri.go.jp/press/{prev_year}/index.html"], "title_include": "^(?!.*(募集|シンポジウム|講演会|開催)).", "default_category": "science", "how": "プレスリリースの一覧。年ごとのページ"},
+    {"key": "fra", "name": "水産研究・教育機構", "kind": "研究機関", "type": "html", "url": "https://www.fra.go.jp/home/kenkyushokai/press/index.html", "alt_urls": ["https://www.fra.go.jp/"], "title_include": "^(?!.*(お詫び|開催|募集|人事|協定|受賞|(?<!漁)海況予報|出現状況|発表会|説明会)).", "default_category": "science", "how": "プレスリリースの一覧（日付は「2026(R08). 12. 8」の形）"},
+    {"key": "kyoto_u", "name": "京都大学", "kind": "大学", "url": "https://www.kyoto-u.ac.jp/ja/rss.xml", "link_include": "kyoto-u\\.ac\\.jp/ja/research-news/", "title_include": "^(?!.*(募集|開催|受賞|説明会)).", "max_items": 50, "default_category": "science", "note": "配信には行事や広報も混じるので、研究成果（research-news）だけ"},
+    {"key": "u_tokyo", "name": "東京大学", "kind": "大学", "type": "html", "url": "https://www.u-tokyo.ac.jp/focus/ja/press/", "title_strip": "\\s*研究成果$", "title_include": "^(?!.*(協定|連携|開催|募集|受賞|総長|シンポジウム|人事|会見|記者発表$)).", "default_category": "science", "how": "記者発表の一覧。長い見出しは「...」で切れている"},
+    {"key": "nagoya_u", "name": "名古屋大学", "kind": "大学", "type": "html", "url": "https://www.nagoya-u.ac.jp/researchinfo/result/index.html", "title_include": "^(?!.*(募集|開催|受賞|協定|人事)).", "default_category": "science", "how": "研究成果の一覧"},
+    {"key": "bunka", "name": "文化庁", "kind": "政府", "type": "html", "url": "https://www.bunka.go.jp/koho_hodo_oshirase/hodohappyo/index.html", "title_include": "^(?!.*(開催|部会|(?<!世界遺産)(?<!政府間)委員会|分科会|意見募集|公募|説明会|ワーキング|議事|補助|募集|採択|人事|著作権|調査会)).*(遺産|文化財|記念物|史跡|名勝|国宝|国語|世論調査|食文化|100年フード|伝統|工芸|人間国宝|日本語|文化的景観|選定保存技術|世界の記憶)", "default_category": "science", "how": "報道発表の一覧。文化財の指定・登録、世界遺産・無形文化遺産・日本遺産、国語に関する世論調査"},
+    {"key": "mext", "name": "文部科学省", "kind": "政府", "url": "https://www.mext.go.jp/b_menu/news/index.rdf", "title_include": "^(?!.*(会議|審議会|部会|分科会|会見|委員会|採択|公募|募集|フォーラム|シンポジウム|議事|配付|配布|通知|説明会|指針|雇用状況)).*(調査の?結果|結果の概要|発見|遺産|南極|宇宙|はやぶさ|化石|天然記念物|白書|体力|運動能力)", "default_category": "science", "note": "会議・審議会の案内が大半なので、調査の結果と、自然・宇宙の話だけ"},
+    {"key": "jst", "name": "科学技術振興機構", "kind": "研究機関", "url": "https://www.jst.go.jp/rss/press.xml", "title_include": "^(?!.*(一覧へ|募集|公募|採択|開催|受賞|シンポジウム|説明会|決定)).", "default_category": "science"},
+    {"key": "scienceportal", "name": "サイエンスポータル", "kind": "紹介", "url": "https://scienceportal.jst.go.jp/feed/rss.xml", "title_include": "^(?!.*(募集|開催|卓越研究大学|科学の甲子園)).", "default_category": "science", "note": "科学技術振興機構の科学ニュース。ほかの機関の発表を紹介する記事なので、使うときは元の発表を開く"},
+    {"key": "ndl_ca", "name": "国立国会図書館", "kind": "紹介", "url": "https://current.ndl.go.jp/rss.xml", "title_include": "^(?!.*(イベント|開催|募集|研修|講座|声明|助成|企画展|協議会|会議|お知らせ|セミナー|フォーラム|シンポジウム|(?<![A-Za-z])AI(?![A-Za-z])|オープンアクセス|リポジトリ)).", "default_category": "science", "note": "カレントアウェアネス・ポータル。図書館・本・資料の話。ほかの機関の発表を紹介する記事なので、使うときは元の発表を開く"},
     {"key": "example_company", "name": "（例）注目企業のニュースルーム", "kind": "企業HP", "url": "https://prtimes.jp/companyrdf.php?company_id=0000", "default_category": "product", "enabled": false, "note": "競合・取引先などのRSSを追加する場合はこの行を複製してURLを差し替え、enabled を外す。PR TIMESなら company_id を差し替える"}
   ]
 }

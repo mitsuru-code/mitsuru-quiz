@@ -24,7 +24,7 @@ ichiji/ANTIGRAVITY.md を読んで、§5「エージェントが行うセット�
 
 ## 1. 目的と範囲
 
-政府機関・企業の発表元・適時開示から**一次情報**を集め、6つの分類に振り分けて蓄積します。
+政府機関・企業の発表元・適時開示から**一次情報**を集め、7つの分類に振り分けて蓄積します。
 
 | キー | 分類 | 主な中身 |
 |---|---|---|
@@ -34,8 +34,9 @@ ichiji/ANTIGRAVITY.md を読んで、§5「エージェントが行うセット�
 | `stats` | 統計・経済指標 | 物価、雇用、GDP、金融政策、各種調査結果、白書 |
 | `safety` | 安全・リスク・行政処分 | リコール・自主回収、食中毒、鳥インフル・豚熱、重大製品事故、措置命令 |
 | `trend` | ファッション・流行 | 流行色、着こなし、トレンドの予測・大賞、流行語、ヒット番付、今年の一皿 |
+| `science` | 科学・自然・文化 | 研究の成果、生き物・宇宙・海・森の発見、文化財・世界遺産（研究機関・大学・文化庁などの発表） |
 
-**対象外**: ニュースサイト・まとめ記事・SNS（二次情報）、PDF本文の数値の読み取り、Tavily などの外部検索API。
+**対象外**: ニュースサイト・まとめ記事・SNS（二次情報。例外は §2 の `science` の2つ）、PDF本文の数値の読み取り、Tavily などの外部検索API。
 
 ---
 
@@ -44,8 +45,8 @@ ichiji/ANTIGRAVITY.md を読んで、§5「エージェントが行うセット�
 ```
 【PC が寝ていても動く】
 ┌─ GitHub Actions（毎時・無料）──────────────────────────────┐
-│ RSS 28件＋RSSの無い7サイト（一覧ページから日付付きリンクを抽出）       │
-│ → キーワード規則で6分類 → ichiji/data/ にコミット                   │
+│ RSS 36件＋RSSの無い16ページ（一覧ページから日付付きリンクを抽出）       │
+│ → キーワード規則で7分類 → ichiji/data/ にコミット                   │
 └────────────────────────────────────────────────┘
 ┌─ クラウド連携係（Claude のクラウド定期タスク・1日2回）──────────────┐
 │ GitHub の最新データをドライブ「連携/クラウド/」へ写す・相談に回答・状態を書く │
@@ -78,10 +79,14 @@ ichiji/ANTIGRAVITY.md を読んで、§5「エージェントが行うセット�
 | HTML（Actions。拾えないときブラウザで補う） | 公正取引委員会 `https://www.jftc.go.jp/houdou/pressrelease/index.html`（予備: 今年の報道発表・報道発表トップ・トップページ） | safety |
 | RSS（Actions。見出しの条件 `title_include` に合うものだけ） | SHIBUYA109 lab.、ワールド、ジーユー（GU）、しまむら、きものやまと、LINEヤフー、メルカリ、楽天グループ、マイナビティーンズラボ、AMF（JC・JK流行語大賞）、LINEリサーチ、インテージ 知るギャラリー、クックパッド、ぐるなび | trend |
 | HTML（Actions。見出しの条件 `title_include` に合うものだけ） | 日本流行色協会（JAFCA）、オンワードホールディングス、Pinterest | trend |
+| RSS（Actions。見出しの条件 `title_include` に合うものだけ） | JAXA、国立天文台、農研機構、京都大学（研究成果のページだけ）、文部科学省、科学技術振興機構、サイエンスポータル、国立国会図書館（カレントアウェアネス） | science |
+| HTML（Actions。見出しの条件 `title_include` に合うものだけ） | 理化学研究所、海洋研究開発機構、国立極地研究所、森林総合研究所（研究最前線・プレスリリースの2ページ）、水産研究・教育機構、東京大学、名古屋大学、文化庁 | science |
 
-HTML 型（`"type": "html"`）は、一覧ページの中で「日付（令和8年12月5日・2026年12月5日・2026.12.05・R8.12.5・12月5日）と同じ行、または直前の日付欄にあるリンク」を記事とみなします。メニューやフッターのリンクは日付が無いので拾いません。1件も拾えなかった回は `latest.json` に `ok: false` で残り、Antigravity がブラウザで補います（スキル ichiji-browser）。必要なら `"link_include"`（リンクURLの正規表現）で対象を絞れます。
+HTML 型（`"type": "html"`）は、一覧ページの中で「日付（令和8年12月5日・2026年12月5日・2026.12.05・R8.12.5・12月5日）と同じ行、または直前の日付欄にあるリンク」を記事とみなします。メニューやフッターのリンクは日付が無いので拾いません。1件も拾えなかった回は `latest.json` に `ok: false` で残り、Antigravity がブラウザで補います（スキル ichiji-browser）。必要なら `"link_include"`（リンクURLの正規表現。RSS の情報源でも使えます）で対象を絞れます。
 
-`title_include`（正規表現）を書いた情報源は、見出しが合う記事だけを採り、分類は既定の分類に固定します（`decided_by: rule`。見直しの対象にもなりません）。流行の情報源は告知や宣伝の多い配信なので、調査・予測・季節の新作だけを拾うために使います。
+`title_include`（正規表現）を書いた情報源は、見出しが合う記事だけを採り、分類は既定の分類に固定します（`decided_by: rule`。見直しの対象にもなりません）。流行の情報源は告知や宣伝の多い配信なので、調査・予測・季節の新作だけを拾うために、科学の情報源は募集・行事・人事・会議の案内を除くために使います。`title_strip`（正規表現）を書くと、毎回付く飾り（「[プレスリリース]」「(研究成果)」など）を、見出しの条件を見る前に外します。
+
+`science` の サイエンスポータル と 国立国会図書館 は、ほかの機関の発表を紹介する記事です。内容を使うときは、記事の中のリンクから元の発表を開いて確かめてください。
 
 既定の分類は「どのキーワードにも当たらなかったとき」の行き先です。実際の分類は見出しの中身で決まります（例: TDnetの「新商品発売のお知らせ」は product）。
 
@@ -128,8 +133,8 @@ HTML 型（`"type": "html"`）は、一覧ページの中で「日付（令和8�
 | `id` | `情報源キー-URLのSHA1先頭16桁`。重複排除のキー |
 | `title` / `link` / `summary` | 見出し / 個別ページのURL（utm等は除去）/ 要約（RSSにあれば。200字まで） |
 | `published` | 発表日時（JST、ISO 8601）。不明なら null |
-| `source` / `source_kind` | 情報源名 / 政府・決算開示・企業発表・企業HP・団体・調査 |
-| `category` | 6分類のキー |
+| `source` / `source_kind` | 情報源名 / 政府・決算開示・企業発表・企業HP・団体・調査・研究機関・大学・紹介 |
+| `category` | 7分類のキー |
 | `matched_keywords` | 分類に効いたキーワード |
 | `important` / `important_reasons` | ⭐重要かどうか / 理由（当たった語、「エージェント判定」「LLM判定」） |
 | `decided_by` | `rule`（キーワード）/ `fallback`（既定分類。見直し対象）/ `agent`（エージェントが見直し済み）/ `llm:gemini`・`llm:claude`（API判定） |
@@ -148,13 +153,13 @@ HTML 型（`"type": "html"`）は、一覧ページの中で「日付（令和8�
 - `--review` は、直近14日に取り込んだ `decided_by: fallback` の記事を JSON で標準出力に出す
 - `--apply-review` に渡す形式:
 ```json
-[{"id": "記事のid", "category": "policy|product|corporate|stats|safety|trend|other", "important": false}]
+[{"id": "記事のid", "category": "policy|product|corporate|stats|safety|trend|science|other", "important": false}]
 ```
 - `other` は保存から外す。反映した記事は `decided_by: agent` になり、次回の見直し対象から外れる
 
 ### 4-4. 保存と間引き
 
-- 保存期間 90日（企業情報は30日、流行は365日）、分類ごとの上限 500件（企業情報は1500件、流行は800件）。規制ウォッチの記事は件数の上限では消さず、保存期間いっぱい残す（政策・法令は500件が約2週間分しかなく、論点を抜き出す前に消えるため）
+- 保存期間 90日（企業情報は30日、流行は365日）、分類ごとの上限 500件（企業情報は1500件、流行は800件、科学は1200件）。規制ウォッチの記事は件数の上限では消さず、保存期間いっぱい残す（政策・法令は500件が約2週間分しかなく、論点を抜き出す前に消えるため）
 - 既読IDは別に8000件保持し、間引いた記事を新着と誤認しない
 
 ---
@@ -166,7 +171,7 @@ HTML 型（`"type": "html"`）は、一覧ページの中で「日付（令和8�
 1. 前提を確認する: `python3 --version`（3.10以上）、`git status`（ルートが `mitsuru-quiz`）、`git remote -v`（GitHubにpushできる認証があること。`git push --dry-run` で確認）
 2. `.agents/rules/ichiji.md` と `.agents/skills/` の2つのスキルが読み込まれていることを確認する（Customizations の一覧に出る）
 3. 作業フォルダを用意する: `mkdir -p ichiji/inbox`（`.gitignore` 済み）
-4. 試験を実行する: `python -m unittest discover -s ichiji -p "test_*.py"` → 全件合格（2026-12-23 時点で49件）
+4. 試験を実行する: `python -m unittest discover -s ichiji -p "test_*.py"` → 全件合格（2026-12-23 時点で53件）
 5. 書き込みなしで実際に取得してみる: `python ichiji/collect.py --force --dry-run` → 失敗した情報源があれば名前を控える
 6. §5-B をユーザーに案内し、完了を待つ
 7. §7 の受け入れ試験を実行する
@@ -190,12 +195,14 @@ www.onward-hd.co.jp
 newsroom.pinterest.com
 ```
 
+科学・自然・文化（`science`）のページは、拾えない日があってもブラウザで補わない（次の回にクラウドがもう一度読む）ので、ここに足す必要はありません。
+
 **(3) 毎朝の定期実行の登録（標準: CLI ＋タスクスケジューラ。アプリを開いていなくても動く）** — 下の (3') とは**両方登録しない**（二重に動く）
 
 Antigravity CLI（`agy`）を入れてあれば、Windows のタスクスケジューラから毎朝 `ichiji/agy-daily.ps1` を呼びます。中身は `git pull --rebase` → (3') と同じ内容に「無人なので途中で止まらず最後まで実行する」注意を足したプロンプトを `agy -p` で実行（モデル `claude-sonnet-5-5-medium` 固定・`--mode auto`・最長60分）→ 記録を `ichiji/inbox/logs/agy-日時.log`（報告と実行後の git の状態）と `agy-cli-日時.log`（agy 自身の詳細）に残す、です。文字化けを防ぐためコンソールと Python を UTF-8 にして動かします。環境変数 `ICHIJI_DRIVE_DIR` が空のときは、既定の場所 `G:\マイドライブ\一次情報コレクター（ichiji）\連携` が実在すればそれを使い、記録に「ドライブ: <パス>」（無ければ「ドライブ: なし」）と書きます。別の場所に置いている場合はユーザー環境変数 `ICHIJI_DRIVE_DIR` に登録します。エージェントのサンドボックスからは G:\ に書けないため、連携フォルダの確認（`escalate.py --check`）、試験、ドライブへの写し（`collect.py --export`）はスクリプト自身が agy の前後に行い、記録に残します。試験はドライブの設定を外して動くので、本物のドライブに書き込みません。前回が途中で止まって収集結果のファイルが未コミットで残っていたら `git stash` に退避してから最新にし、それ以外の未コミットの変更があれば実行せずに記録に書いて止まります。Claude 系モデルは Antigravity の利用枠のうち Gemini とは別枠なので、アプリで使う Gemini の枠を減らしません。
 
 1. インストールと確認（初回のみ）: PowerShell で `irm https://antigravity.google/cli/install.ps1 | iex` → 開き直して `agy login` → `agy --version`。`agy` が見つからないときは `%LOCALAPPDATA%\agy\bin` を PATH に足す。リポジトリのフォルダで `git config user.name` と `git config user.email` が表示されることも確かめる（空ならコミットできないので、`git config user.name "名前"`・`git config user.email "メール"` で設定する。アプリは自分で名前を付けてコミットするが、CLI はこの設定を使う。未設定のときスクリプトは実行せずに記録に書いて止まる）
-2. 試運転: リポジトリのルートで `agy -p "ichiji/ANTIGRAVITY.md の §7 の表の #1 だけを実行し、結果を1行で報告して" --model claude-sonnet-5-5-medium --mode auto --print-timeout 10m` →「49件合格」が返る（終了コードが 1 でも、PowerShell の `InitializeDefaultDrives` 警告だけなら問題なし）
+2. 試運転: リポジトリのルートで `agy -p "ichiji/ANTIGRAVITY.md の §7 の表の #1 だけを実行し、結果を1行で報告して" --model claude-sonnet-5-5-medium --mode auto --print-timeout 10m` →「53件合格」が返る（終了コードが 1 でも、PowerShell の `InitializeDefaultDrives` 警告だけなら問題なし）
 3. タスクスケジューラに登録（PowerShell。パスは自分のリポジトリの場所に合わせる）:
    ```powershell
    $a = New-ScheduledTaskAction -Execute 'powershell.exe' -Argument '-NoProfile -ExecutionPolicy Bypass -File "C:\AG作業\mitsuru-quiz\ichiji\agy-daily.ps1"'
@@ -292,17 +299,17 @@ git add ichiji/ && git commit -m "ichiji: 一次情報を更新（Antigravity）
 
 | # | 確認内容 | 合格条件 |
 |---|---|---|
-| 1 | `python -m unittest discover -s ichiji -p "test_*.py"` | 全件合格（2026-12-23 時点で49件） |
-| 2 | `python ichiji/collect.py --force --dry-run` | 情報源の成功が35件中31件以上。失敗した情報源の名前を報告 |
-| 2b | `python ichiji/collect.py --validate` | 「問題なし（RSS 28 / HTML 7 / ブラウザ 0 / …）」 |
-| 2c | HTML 型の取得 | #2 の結果で 経済産業省・e-Stat 新着統計・食品安全委員会・公正取引委員会 がそれぞれ min_items 件以上、日本流行色協会・オンワードホールディングス・Pinterest が失敗していない。0件の情報源は名前を報告（ブラウザ補完の対象になる） |
+| 1 | `python -m unittest discover -s ichiji -p "test_*.py"` | 全件合格（2026-12-23 時点で53件） |
+| 2 | `python ichiji/collect.py --force --dry-run` | 情報源の成功が52件中46件以上。失敗した情報源の名前を報告 |
+| 2b | `python ichiji/collect.py --validate` | 「問題なし（RSS 36 / HTML 16 / ブラウザ 0 / …）」 |
+| 2c | HTML 型の取得 | #2 の結果で 経済産業省・e-Stat 新着統計・食品安全委員会・公正取引委員会 がそれぞれ min_items 件以上、日本流行色協会・オンワードホールディングス・Pinterest と、科学の9ページ（理研・海洋研究開発機構・極地研・森林総研2・水産研究・教育機構・東大・名大・文化庁）が失敗していない。0件の情報源は名前を報告（科学以外はブラウザ補完の対象になる） |
 | 3 | ルールとスキルの読み込み | Customizations にルール `ichiji` とスキル4つ（ichiji-collect / ichiji-browser / ichiji-escalate / ichiji-regulation）が表示される |
 | 4 | ブラウザ収集（スキル ichiji-browser を1回、手動で実行） | 3つのサイトから各1件以上を `browser.json` に書けた。無作為の3件で見出し・日付がページと一致 |
 | 5 | 取り込み | `--import` で警告なし。新着が `ichiji/digest.md` に出る |
 | 6 | 見直し | `review.json` の件数が `review-src.json` と一致し、`--apply-review` が完了 |
 | 7 | コミット・push | GitHub上に「ichiji: 一次情報を更新（Antigravity）」のコミットが出る。`ichiji/` 以外の変更を含まない |
-| 8b | 検索用データベース | `ICHIJI_DRIVE_DIR` を設定した状態で収集（#5）した後、ドライブの `連携/データベース/` に `一次情報DB-policy.txt` など6ファイルがあり、各行数が `ichiji/data/<分類>.json` の件数と一致。一次情報センター（§14）で記事が表示される |
-| 8c | クラウド連携係・操作画面 | 一次情報センターの「状態」で「今すぐ更新」→ 数分後にドライブの `連携/クラウド/データベース/` に6ファイルと `連携/クラウド/状態.md` ができる。「指示を出す」で置いた指示書を、次の連携チェックで処理し `連携/結果/` に書く |
+| 8b | 検索用データベース | `ICHIJI_DRIVE_DIR` を設定した状態で収集（#5）した後、ドライブの `連携/データベース/` に `一次情報DB-policy.txt` など7ファイルがあり、各行数が `ichiji/data/<分類>.json` の件数と一致。一次情報センター（§14）で記事が表示される |
+| 8c | クラウド連携係・操作画面 | 一次情報センターの「状態」で「今すぐ更新」→ 数分後にドライブの `連携/クラウド/データベース/` に7ファイルと `連携/クラウド/状態.md` ができる。「指示を出す」で置いた指示書を、次の連携チェックで処理し `連携/結果/` に書く |
 | 8 | 連携（ドライブ） | `python ichiji/escalate.py --problem "受け入れ試験" --no-tests` で依頼がドライブの `連携/依頼/` に出る → Claude に「ichiji の連携フォルダの未回答の依頼に答えて」と頼み、`連携/回答/` に回答が出る → `--check` で「回答あり・未処理 1 件」→ `--result … --status 解決 --note "受け入れ試験"` で 0 件に戻る |
 | 9 | 毎朝の定期実行（§5-B (3)） | 翌朝7:13の実行後、`ichiji/inbox/logs/agy-日時.log` に「判定: コミット・push 済み・ドライブ更新 済み」の行があり、GitHub に「ichiji: 一次情報を更新（Antigravity）」のコミットが出ている（変更が無くコミットしない日は「判定: コミットなし」で、報告にその理由がある。「見直し残り N 件」が付いていたら、見直しをせずに終わっているので不合格。終了コード 0 だけでは合格にしない）。アプリの (3') を使う場合は、実行結果が会話一覧に残り #4〜#7 と同じ結果になっている |
 

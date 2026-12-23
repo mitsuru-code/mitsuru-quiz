@@ -224,7 +224,7 @@ class CollectorTest(unittest.TestCase):
         copied = (drive / "ダイジェスト" / "一次情報ダイジェスト.md").read_text(encoding="utf-8")
         self.assertEqual(copied, (self.tmp / "digest.md").read_text(encoding="utf-8"))
         # 検索UI用のデータベース（1行1記事のJSON）が分類ごとにでき、件数が data/*.json と一致する
-        for k in ("policy", "product", "corporate", "stats", "safety", "trend"):
+        for k in collect.CATEGORIES:
             lines = (drive / "データベース" / f"一次情報DB-{k}.txt").read_text(encoding="utf-8").splitlines()
             rows = [json.loads(x) for x in lines]
             self.assertEqual(len(rows), len(self.load(k)))
@@ -250,9 +250,11 @@ class CollectorTest(unittest.TestCase):
                                "default_category": "sports", "type": "browser"})  # url・分類・how
         bad["sources"].append({"key": "y", "name": "y", "kind": "企業発表", "url": "https://example.com/y.xml",
                                "default_category": "trend", "title_include": "("})  # 正規表現の誤り
+        bad["sources"].append({"key": "z", "name": "z", "kind": "大学", "url": "https://example.com/z.xml",
+                               "default_category": "science", "title_strip": "["})
         bad["watch_keywords"] = [""]
         errs = "\n".join(collect.validate(bad))
-        for word in ("重複", "http(s)", "sports", "how", "watch_keywords", "title_include"):
+        for word in ("重複", "http(s)", "sports", "how", "watch_keywords", "title_include", "title_strip"):
             self.assertIn(word, errs)
 
     def test_dry_run_writes_nothing(self):
@@ -450,6 +452,50 @@ class CollectorTest(unittest.TestCase):
         collect.run(self.args(), fetch=self.fetch, now=NOW)
         self.assertEqual(self.load("trend")["2026年のトレンドを発表"]["decided_by"], "rule")  # 見直し対象にもしない
         self.assertNotIn("2026年のトレンドを発表", {**self.load("corporate"), **self.load("product")})
+
+    def test_title_strip_and_feed_link_include(self):
+        """見出しの飾りを外してから条件を見る。配信（RSS）でも link_include で記事の場所を絞れる。分類は既定（科学）のまま。"""
+        cfg = self.fix_words(json.loads(collect.CONFIG_PATH.read_text(encoding="utf-8")))
+        cfg["sources"].append({"key": "lab", "name": "研究所", "kind": "研究機関", "url": "https://example.com/lab.xml", "default_category": "science",
+                               "link_include": "/research/", "title_strip": r"^(?:[(\[][^)\]]{1,14}[)\]]\s*)+", "title_include": "^(?!.*(募集|開催))."})
+        collect.CONFIG_PATH.write_text(json.dumps(cfg, ensure_ascii=False), encoding="utf-8")
+        rows = [("[機構](研究成果)新発売のイチゴの香りを解明", "research/1"), ("(研究成果)", "research/2"), ("[お知らせ]講演会を開催", "research/3"), ("学長のあいさつ", "news/4"), ("[開催報告]土の中の菌の新しい働きを発見", "research/5")]
+        self.urls["https://example.com/lab.xml"] = ('<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel>' + "".join(
+            f"<item><title>{t}</title><link>https://example.com/{u}</link><pubDate>Fri, 04 Dec 2026 10:00:00 +0900</pubDate></item>" for t, u in rows)
+            + "</channel></rss>").encode("utf-8")
+        collect.run(self.args(), fetch=self.fetch, now=NOW)
+        got = {t: x for t, x in self.load("science").items() if x["source"] == "研究所"}
+        self.assertEqual(set(got), {"新発売のイチゴの香りを解明", "(研究成果)", "土の中の菌の新しい働きを発見"})  # 飾りの中の「開催」では落とさない
+        self.assertEqual(got["新発売のイチゴの香りを解明"]["decided_by"], "rule")
+        st = json.loads(collect.LATEST_PATH.read_text(encoding="utf-8"))["sources"]["lab"]
+        self.assertEqual((st["fetched"], st["new"], st["skipped"]), (3, 3, 1))
+
+    def test_date_with_era_in_parentheses(self):
+        """「2026(R08). 12. 8　見出し」の形（水産研究・教育機構の一覧）。前の年の「12. 8」と取り違えない。"""
+        page = "<ul><li><a href='/press/a.html'>2026(R08). 12. 4　温暖化しても豪雪は強まる</a></li><li><a href='/press/b.html'>2024(R06). 7. 8　大型クラゲの出現状況について</a></li><li><a href='/press/c.html'>2026(R08). 12. 2　2011年3月11日の津波の跡を解析</a></li></ul>"
+        got = collect.parse_html_list(page, "https://example.com/", NOW)
+        self.assertEqual([(x["title"], x["published"][:10]) for x in got], [("温暖化しても豪雪は強まる", "2026-12-04"), ("大型クラゲの出現状況について", "2024-07-08"), ("2011年3月11日の津波の跡を解析", "2026-12-02")])
+
+    def test_isolated_category_does_not_mix(self):
+        """科学の言葉でほかの情報源の記事を動かさず、科学の記事にほかの分類の⭐を付けない。注目キーワードは科学でも効く。"""
+        cfg = json.loads(self.orig["CONFIG_PATH"].read_text(encoding="utf-8"))
+        by = {s["key"]: s for s in cfg["sources"]}
+        for key, title in (("maff", "「和食」に続き「伝統的酒造り」がユネスコ無形文化遺産に登録されました"), ("tdnet", "新種を発見した研究チームへの寄付のお知らせ")):
+            self.assertNotEqual(collect.classify({"title": title, "summary": ""}, by[key], cfg)[0], "science", title)
+        for key, title in (("nao", "銀河の合併が星の誕生を促すことを解明"), ("riken", "不正確さを許す量子計算の新手法")):
+            self.assertEqual(collect.classify({"title": title, "summary": ""}, by[key], cfg)[::2], ("science", []), title)
+        cfg["watch_keywords"] = ["銀河"]
+        self.assertEqual(collect.classify({"title": "銀河の合併", "summary": ""}, by["nao"], cfg)[2], ["注目:銀河"])
+
+    def test_feed_link_include_without_match_is_failure(self):
+        """場所の名前が変わって1件も合わなくなったら、成功のふりをせず、失敗として残す。"""
+        cfg = json.loads(collect.CONFIG_PATH.read_text(encoding="utf-8"))
+        cfg["sources"].append({"key": "lab", "name": "研究所", "kind": "研究機関", "url": "https://example.com/lab.xml", "default_category": "science", "link_include": "/research/"})
+        collect.CONFIG_PATH.write_text(json.dumps(cfg, ensure_ascii=False), encoding="utf-8")
+        self.urls["https://example.com/lab.xml"] = '<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><item><title>研究の成果</title><link>https://example.com/news/1</link></item></channel></rss>'.encode("utf-8")
+        collect.run(self.args(), fetch=self.fetch, now=NOW)
+        st = json.loads(collect.LATEST_PATH.read_text(encoding="utf-8"))["sources"]["lab"]
+        self.assertFalse(st["ok"])
 
     def test_import_ignores_title_include(self):
         """ブラウザで補った記事は how を見て選んだものなので、見出しの条件に合わなくても取り込む。リンクの空白は開ける形に直す。"""
@@ -669,7 +715,7 @@ class CollectorTest(unittest.TestCase):
         self.assertEqual(collect.main(["--export", str(out)]), 0)
         self.assertTrue((out / "ダイジェスト" / "一次情報ダイジェスト.md").exists())
         self.assertEqual(sorted(p.name for p in (out / "データベース").iterdir()),
-                         sorted(f"一次情報DB-{k}.txt" for k in ("policy", "product", "corporate", "stats", "safety", "trend")))
+                         sorted(f"一次情報DB-{k}.txt" for k in collect.CATEGORIES))
 
 
     def test_export_fails_when_drive_is_not_writable(self):

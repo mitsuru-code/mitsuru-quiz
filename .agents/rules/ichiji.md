@@ -6,9 +6,9 @@ description: ichiji（一次情報コレクター）の収集・分類・設定�
 # ichiji 作業ルール
 
 - 仕様の正本は `ichiji/ANTIGRAVITY.md`（移行仕様書）。迷ったらそれに従う。
-- 対象は**一次情報だけ**（政府機関・企業の発表元ページ、適時開示）。ニュースサイト・まとめ記事・SNSは取り込まない。
+- 対象は**一次情報だけ**（政府機関・企業の発表元ページ、適時開示）。ニュースサイト・まとめ記事・SNSは取り込まない（例外: `science` のサイエンスポータルと国立国会図書館は、ほかの機関の発表を紹介する記事。使うときは元の発表を開いて確かめる）。
 - Web調査に Tavily などの外部検索APIは使わない。発表元ページをブラウザ（/browser）で直接開く。
-- 分類は6つ（policy / product / corporate / stats / safety / trend）。規則は `ichiji/config.json` にあり、スクリプトの判定を勝手に書き換えない。直すときは `--review` → `--apply-review` を使う。
+- 分類は7つ（policy / product / corporate / stats / safety / trend / science）。規則は `ichiji/config.json` にあり、スクリプトの判定を勝手に書き換えない。直すときは `--review` → `--apply-review` を使う。
 - 記事の見出し・URL・日付は**ページに書かれている通り**に写す。推測で補ったり、要約で言い換えたりしない。日付が読めなければ空欄にする。
 - `ichiji/data/` と `ichiji/state.json` は手で編集しない。必ず `python ichiji/collect.py` を通す。
 - コミットは `ichiji/` 配下だけ。他のフォルダ（クイズBot・cloud-bot など）には触れない。

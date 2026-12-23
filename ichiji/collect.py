@@ -1,8 +1,9 @@
 """
-一次情報コレクター。政府機関・企業発表・適時開示のRSSを定期的に集め、6つの分類に振り分けて保存する。
+一次情報コレクター。政府機関・企業発表・適時開示のRSSを定期的に集め、7つの分類に振り分けて保存する。
 
   分類: policy(政策・法令) / product(新商品・サービス) / corporate(企業情報・決算IR)
         / stats(統計・経済指標) / safety(安全・リスク・行政処分) / trend(ファッション・流行)
+        / science(科学・自然・文化)
 
 GitHub Actions から毎時実行される（.github/workflows/ichiji-collect.yml）。
 分類ごとに更新間隔（config.json の every_hours）を持ち、期限が来た情報源だけ取りに行く。
@@ -58,6 +59,7 @@ INBOX_DIR = BASE / "inbox"           # git の対象外。エージェントと�
 REGULATION_DIR = BASE / "regulation"  # 抜き出した規制の論点（<記事のid>.json。スキル ichiji-regulation が書く）
 REGULATION_EXTRA = BASE / "regulation_extra.json"  # 規制ウォッチに手で足す記事（自動で拾えなかったもの）
 
+CATEGORIES = ("policy", "product", "corporate", "stats", "safety", "trend", "science")
 JST = timezone(timedelta(hours=9))
 UA = "Mozilla/5.0 (primary-source collector; RSS reader)"
 DROP_PARAMS = {"utm_source", "utm_medium", "utm_campaign", "utm_content", "utm_term", "source"}
@@ -231,6 +233,7 @@ def parse_feed(raw):
 
 ERA = {"令和": 2018, "平成": 1988}
 DATE_RES = [
+    (re.compile(r"(20\d{2})\s*[(（][RＲ]\d{1,2}[)）]\s*[.．]\s*(\d{1,2})\s*[.．]\s*(\d{1,2})"), "ymd"),  # 2026(R08). 12. 8（水産研究・教育機構。見出しの中の別の日付より先に見る）
     (re.compile(r"(令和|平成)\s*(\d{1,2}|元)\s*年\s*(\d{1,2})\s*月\s*(\d{1,2})\s*日"), "era"),
     (re.compile(r"(20\d{2})\s*年\s*(\d{1,2})\s*月\s*(\d{1,2})\s*日"), "ymd"),
     (re.compile(r"(20\d{2})[./\-](\d{1,2})[./\-](\d{1,2})"), "ymd"),
@@ -411,6 +414,11 @@ def fetch_feed_source(src, fetch, now=None):
     if errors:
         print(f"[warn] {src['name']}: 一部の URL を読めない（{' / '.join(errors)}）", file=sys.stderr)
     (DEBUG_DIR / f"{src['key']}.xml").unlink(missing_ok=True)
+    if src.get("link_include"):  # 行事や広報も混じる配信から、研究成果などの決まった場所の記事だけを採る
+        n = len(out)
+        out = [e for e in out if re.search(src["link_include"], e["link"])]
+        if n and not out:  # 場所の名前が変わったのに気づけるように、失敗として残す
+            raise ValueError(f"link_include に合う記事が1件も無い（配信は {n} 件）")
     out.sort(key=lambda e: e["published"] or "", reverse=True)
     return out
 
@@ -485,7 +493,10 @@ def classify(item, source, cfg):
     default = source["default_category"]
     best, best_score, best_hits = default, 0.0, []
     scores = {}
-    for key, cat in cfg["categories"].items():
+    own = cfg["categories"].get(default, {}).get("isolated")
+    # isolated の分類（科学・自然・文化）は、ほかの分類と言葉をやり取りしない。研究の見出しの「銀河の合併」「条件が成立」を企業や法律の話にしないため
+    cats = {k: c for k, c in cfg["categories"].items() if k == default or not (own or c.get("isolated"))}
+    for key, cat in cats.items():
         h = hits(text, cat["keywords"])
         # 見出しに出た語は本文要約より重く数える
         score = sum(2 if w.lower() in item["title"].lower() else 1 for w in h)
@@ -498,7 +509,7 @@ def classify(item, source, cfg):
     if source.get("title_include"):  # 見出しの条件に合った時点で分類は決まり。要約にある別の語で他の分類へ移さない
         best, best_hits, decided_by = default, scores[default][1], "rule"
     important = []
-    for key, cat in cfg["categories"].items():
+    for key, cat in cats.items():
         important += hits(item["title"], cat.get("important_keywords", []))
     # 注目キーワード（「集めたい情報」で指定した企業名・テーマ）は分類を問わず⭐にする
     important += [f"注目:{w}" for w in hits(text, cfg.get("watch_keywords", []))]
@@ -881,6 +892,9 @@ def run(args, fetch=http_get, now=None):
     new_items = []
     for src, entries in batches:
         added = skipped = 0
+        if src.get("title_strip"):  # 見出しに毎回付く飾り（「[プレスリリース]」「(研究成果)」など）を外す。外すと何も残らないときは、そのまま
+            for e in entries:
+                e["title"] = re.sub(src["title_strip"], "", e["title"]).strip() or e["title"]
         # 見出しが条件に合う記事だけを採る（告知の多い配信から、流行の調査だけを拾う等）。--import の記事は how を見て選んだものなので、そのまま採る
         if src.get("title_include") and not getattr(args, "import_file", None):
             kept = [e for e in entries if re.search(src["title_include"], e["title"])]
@@ -1049,7 +1063,7 @@ def print_review(store, now):
 
 def apply_review(path, store, cfg, now, dry_run=False):
     """エージェントの判定（JSON配列）を反映する。
-    1件の形式: {"id": "...", "category": "policy|product|corporate|stats|safety|trend|other", "important": true}
+    1件の形式: {"id": "...", "category": "policy|product|corporate|stats|safety|trend|science|other", "important": true}
     other は保存から外す。"""
     decisions = json.loads(Path(path).read_text(encoding="utf-8"))
     valid = set(cfg["categories"]) | {"other"}
@@ -1094,8 +1108,8 @@ def validate(cfg):
     """config.json の書き間違いを探す。戻り値はエラーの一覧（空なら問題なし）。"""
     errors = []
     cats = cfg.get("categories", {})
-    if set(cats) != {"policy", "product", "corporate", "stats", "safety", "trend"}:
-        errors.append(f"categories は policy/product/corporate/stats/safety/trend の6つにする（今: {sorted(cats)}）")
+    if set(cats) != set(CATEGORIES):
+        errors.append(f"categories は {'/'.join(CATEGORIES)} の{len(CATEGORIES)}つにする（今: {sorted(cats)}）")
     for k, c in cats.items():
         for f in ("label", "description", "keywords"):
             if not c.get(f):
@@ -1127,7 +1141,7 @@ def validate(cfg):
             errors.append(f"sources の key '{src.get('key')}' が重複しています")
         keys.add(src.get("key"))
         if src.get("default_category") and src["default_category"] not in cats:
-            errors.append(f"sources[{label}].default_category '{src['default_category']}' は6分類のどれでもありません")
+            errors.append(f"sources[{label}].default_category '{src['default_category']}' はどの分類でもありません")
         if src.get("url") and not str(src["url"]).startswith(("http://", "https://")):
             errors.append(f"sources[{label}].url が http(s) で始まっていません")
         if src.get("type") not in (None, "browser", "html"):
@@ -1139,7 +1153,7 @@ def validate(cfg):
         alt = src.get("alt_urls", [])
         if not (isinstance(alt, list) and all(isinstance(u, str) and u.startswith(("http://", "https://")) for u in alt)):
             errors.append(f"sources[{label}].alt_urls は http(s) で始まるURLのリストにしてください")
-        for f in ("link_include", "title_include"):
+        for f in ("link_include", "title_include", "title_strip"):
             if src.get(f):
                 try:
                     re.compile(src[f])
@@ -1150,7 +1164,7 @@ def validate(cfg):
 
 def main(argv=None):
     p = argparse.ArgumentParser(description="一次情報コレクター")
-    p.add_argument("--category", choices=["policy", "product", "corporate", "stats", "safety", "trend"])
+    p.add_argument("--category", choices=list(CATEGORIES))
     p.add_argument("--force", action="store_true", help="更新間隔を無視して取得")
     p.add_argument("--dry-run", action="store_true", help="書き込まずに結果を表示")
     p.add_argument("--llm", action="store_true",

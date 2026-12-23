@@ -1,8 +1,8 @@
 name: ichiji-collect
 
-# 一次情報コレクター（ichiji/）。政府機関・企業発表・適時開示のRSSを集め、6分類に振り分けて保存する。
+# 一次情報コレクター（ichiji/）。政府機関・企業発表・適時開示のRSSを集め、7分類に振り分けて保存する。
 # 毎時2回起動し、分類ごとの更新間隔（ichiji/config.json の every_hours）が来た情報源だけ取りに行く。
-#   企業情報・安全リスク=毎時 / 政策・新商品=3時間 / 統計・流行=6時間
+#   企業情報・安全リスク=毎時 / 政策・新商品=3時間 / 統計・流行・科学=6時間
 # GitHub は定時起動を1日1〜2回まで間引くことがあるので、定時起動の回は中で1時間おきに5回まで取得を繰り返す。
 # TDnet は当日・前日の全件一覧を読むため、取得回数が少ない日も取りこぼさない。
 # 規則で分類できない見出しをAPIで判定させたい場合は、リポジトリの
@@ -22,7 +22,7 @@ on:
         required: false
         default: ''
         type: choice
-        options: ['', policy, product, corporate, stats, safety, trend]
+        options: ['', policy, product, corporate, stats, safety, trend, science]
       force:
         description: '更新間隔を無視して取得'
         required: false

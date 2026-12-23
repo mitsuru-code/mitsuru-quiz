@@ -239,7 +239,7 @@ details summary{cursor:pointer;font-size:14px;min-height:32px}
 
 <script>
 {
-const CATS={policy:'政策・法令',product:'新商品・サービス',corporate:'企業情報',stats:'統計・経済指標',safety:'安全・リスク',trend:'ファッション・流行'};
+const CATS={policy:'政策・法令',product:'新商品・サービス',corporate:'企業情報',stats:'統計・経済指標',safety:'安全・リスク',trend:'ファッション・流行',science:'科学・自然・文化'};
 const ROOT_TITLE='一次情報コレクター（ichiji）',DRIVE='Google Drive',CCR='Claude Code Remote',PAGE=60;
 const FOLDER='application/vnd.google-apps.folder';
 const $=id=>document.getElementById(id);
@@ -354,7 +354,7 @@ function renderDocs(){$('srcs').innerHTML=DOCS.length?DOCS.map((d,i)=>`<label><i
 let REFS={},sseq=0;
 const TOOLS=[
  {name:'search_items',description:'収集した一次情報の記事データベースを検索する。見出し・発表元・キーワードに語を含む記事を新しい順に最大25件返す。各記事の ref（D番号）を出典として引用する。',
-  inputSchema:{type:'object',properties:{words:{type:'array',items:{type:'string'},description:'どれかを含む記事を探す語。空なら最新'},category:{type:'string',enum:['','policy','product','corporate','stats','safety','trend']},days:{type:'integer',description:'何日以内か。0は全期間'},important_only:{type:'boolean'}}},
+  inputSchema:{type:'object',properties:{words:{type:'array',items:{type:'string'},description:'どれかを含む記事を探す語。空なら最新'},category:{type:'string',enum:['','policy','product','corporate','stats','safety','trend','science']},days:{type:'integer',description:'何日以内か。0は全期間'},important_only:{type:'boolean'}}},
   execute:({words=[],category='',days=0,important_only=false}={})=>{
     const ws=(words||[]).map(w=>String(w).toLowerCase()).filter(Boolean),since=days?ymd(days):'';
     return DB.filter(x=>(!category||x.c===category)&&(!important_only||x.i)&&(!since||!x.d||x.d>=since)).map(x=>({x,h:ws.length?ws.filter(w=>(x.t+' '+x.s+' '+x.k).toLowerCase().includes(w)).length:1})).filter(r=>r.h>0).sort((a,b)=>b.h-a.h||b.x.d.localeCompare(a.x.d)).slice(0,25)
