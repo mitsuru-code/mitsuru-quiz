@@ -1,24 +1,10 @@
 {
-  "fetched_at": "2026-12-24T03:51:58+09:00",
+  "fetched_at": "2026-12-24T04:51:40+09:00",
   "sources": {
     "caa": {
       "name": "消費者庁",
       "ok": true,
       "fetched": 20,
-      "new": 0,
-      "skipped": 0
-    },
-    "mof": {
-      "name": "財務省",
-      "ok": true,
-      "fetched": 40,
-      "new": 0,
-      "skipped": 11
-    },
-    "boj": {
-      "name": "日本銀行",
-      "ok": true,
-      "fetched": 40,
       "new": 0,
       "skipped": 0
     },
@@ -29,24 +15,10 @@
       "new": 0,
       "skipped": 0
     },
-    "stat": {
-      "name": "総務省統計局",
-      "ok": true,
-      "fetched": 14,
-      "new": 0,
-      "skipped": 0
-    },
     "fsc": {
       "name": "食品安全委員会",
       "ok": true,
       "fetched": 22,
-      "new": 0,
-      "skipped": 0
-    },
-    "estat": {
-      "name": "e-Stat 新着統計",
-      "ok": true,
-      "fetched": 20,
       "new": 0,
       "skipped": 0
     },
@@ -56,125 +28,6 @@
       "fetched": 38,
       "new": 0,
       "skipped": 2
-    },
-    "jaxa": {
-      "name": "JAXA",
-      "ok": true,
-      "fetched": 10,
-      "new": 0,
-      "skipped": 10
-    },
-    "nao": {
-      "name": "国立天文台",
-      "ok": true,
-      "fetched": 9,
-      "new": 0,
-      "skipped": 16
-    },
-    "naro": {
-      "name": "農研機構",
-      "ok": true,
-      "fetched": 13,
-      "new": 0,
-      "skipped": 2
-    },
-    "riken": {
-      "name": "理化学研究所",
-      "ok": true,
-      "fetched": 40,
-      "new": 0,
-      "skipped": 0
-    },
-    "jamstec": {
-      "name": "海洋研究開発機構",
-      "ok": true,
-      "fetched": 40,
-      "new": 0,
-      "skipped": 15
-    },
-    "nipr": {
-      "name": "国立極地研究所",
-      "ok": true,
-      "fetched": 3,
-      "new": 0,
-      "skipped": 27
-    },
-    "ffpri": {
-      "name": "森林総合研究所",
-      "ok": true,
-      "fetched": 38,
-      "new": 0,
-      "skipped": 25
-    },
-    "ffpri_press": {
-      "name": "森林総合研究所",
-      "ok": true,
-      "fetched": 40,
-      "new": 0,
-      "skipped": 31
-    },
-    "fra": {
-      "name": "水産研究・教育機構",
-      "ok": true,
-      "fetched": 40,
-      "new": 0,
-      "skipped": 106
-    },
-    "kyoto_u": {
-      "name": "京都大学",
-      "ok": true,
-      "fetched": 23,
-      "new": 0,
-      "skipped": 0
-    },
-    "u_tokyo": {
-      "name": "東京大学",
-      "ok": true,
-      "fetched": 17,
-      "new": 0,
-      "skipped": 3
-    },
-    "nagoya_u": {
-      "name": "名古屋大学",
-      "ok": true,
-      "fetched": 11,
-      "new": 0,
-      "skipped": 0
-    },
-    "bunka": {
-      "name": "文化庁",
-      "ok": true,
-      "fetched": 36,
-      "new": 0,
-      "skipped": 162
-    },
-    "mext": {
-      "name": "文部科学省",
-      "ok": true,
-      "fetched": 1,
-      "new": 0,
-      "skipped": 20
-    },
-    "jst": {
-      "name": "科学技術振興機構",
-      "ok": true,
-      "fetched": 8,
-      "new": 0,
-      "skipped": 1
-    },
-    "scienceportal": {
-      "name": "サイエンスポータル",
-      "ok": true,
-      "fetched": 8,
-      "new": 0,
-      "skipped": 2
-    },
-    "ndl_ca": {
-      "name": "国立国会図書館",
-      "ok": true,
-      "fetched": 10,
-      "new": 0,
-      "skipped": 20
     }
   },
   "new_counts": {
