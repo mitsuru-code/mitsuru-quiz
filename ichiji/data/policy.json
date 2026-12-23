@@ -1,8 +1,58 @@
 {
   "category": "policy",
   "label": "政策・法令",
-  "updated_at": "2026-12-23T19:52:07+09:00",
+  "updated_at": "2026-12-23T22:50:16+09:00",
   "items": [
+    {
+      "id": "kantei-d8ae626c9b1dc684",
+      "title": "高市総理は第２２２回臨時国会閉会等についての会見を行いました",
+      "link": "https://www.kantei.go.jp/jp/105/statement/2026/1223kaiken2.html",
+      "published": "2026-12-24T05:00:00+09:00",
+      "summary": "",
+      "source": "首相官邸",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [
+        "国会"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-23T22:50:16+09:00"
+    },
+    {
+      "id": "kantei-2c33f4380c808661",
+      "title": "高市総理は令和８年度バリアフリー・ユニバーサルデザイン推進功労者表彰 表彰式に出席しました",
+      "link": "https://www.kantei.go.jp/jp/105/actions/202612/23bf_hyoushou.html",
+      "published": "2026-12-23T23:00:00+09:00",
+      "summary": "",
+      "source": "首相官邸",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-23T22:50:16+09:00"
+    },
+    {
+      "id": "prtimes-b6d7605111e3bbdc",
+      "title": "【Sharely登壇】ARX法律事務所主催セミナー「再検討：バーチャルオンリー株主総会―会社法改正の議論と実務の蓄積から考える、導入の是非と運営のあり方―」に登壇",
+      "link": "https://prtimes.jp/main/html/rd/p/000001198.000001346.html",
+      "published": "2026-12-23T22:10:02+09:00",
+      "summary": "[エキサイトホールディングス] Sharely株式会社（本社：東京都港区、代表取締役：石井 雅也）は、ARX法律事務所が2027年1月21日(木)18時30分より開催するセミナー「再検討：バーチャルオンリー株主総会―会社法改正の議論と実務の蓄積から考える...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "policy",
+      "matched_keywords": [
+        "法律",
+        "改正"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-23T22:50:16+09:00"
+    },
     {
       "id": "kantei-6f82963b17881255",
       "title": "高市総理は令和９年度予算案についての会見を行いました",
@@ -19,6 +69,24 @@
       "important_reasons": [],
       "decided_by": "rule",
       "collected_at": "2026-12-23T19:52:07+09:00"
+    },
+    {
+      "id": "mhlw-28e709aee78ab5e5",
+      "title": "労働政策審議会建議「中小企業退職金共済制度の見直しについて」について",
+      "link": "https://www.mhlw.go.jp/stf/newpage_78148.html",
+      "published": "2026-12-23T21:00:00+09:00",
+      "summary": "",
+      "source": "厚生労働省",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [
+        "制度",
+        "審議会"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-23T22:50:16+09:00"
     },
     {
       "id": "prtimes-2fc8364541b46055",
@@ -8434,66 +8502,6 @@
       "title": "第３回 日本人のための食事ガイド（仮称）ワーキンググループの開催について",
       "link": "https://www.mhlw.go.jp/stf/newpage_77505.html",
       "published": "2026-12-10T13:50:00+09:00",
-      "summary": "",
-      "source": "厚生労働省",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "agent",
-      "collected_at": "2026-12-10T20:32:40+09:00"
-    },
-    {
-      "id": "mhlw-b32300860349434a",
-      "title": "第27回匿名医療・介護情報等の提供に関する委員会の開催について",
-      "link": "https://www.mhlw.go.jp/stf/newpage_77978.html",
-      "published": "2026-12-10T11:48:00+09:00",
-      "summary": "",
-      "source": "厚生労働省",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "agent",
-      "collected_at": "2026-12-14T18:09:16+09:00"
-    },
-    {
-      "id": "mhlw-ce5173f683a78315",
-      "title": "食肉検査等情報還元調査",
-      "link": "https://www.mhlw.go.jp/toukei/list/113-1-seigo.html",
-      "published": "2026-12-10T10:00:00+09:00",
-      "summary": "",
-      "source": "厚生労働省",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "agent",
-      "collected_at": "2026-12-10T20:32:40+09:00"
-    },
-    {
-      "id": "mhlw-f6b70e3cff7bf81e",
-      "title": "WEBマガジン「厚生労働」（特集[薬の適正使用]ほか更新）",
-      "link": "https://www.mhlw.go.jp/web_magazine/",
-      "published": "2026-12-10T10:00:00+09:00",
-      "summary": "",
-      "source": "厚生労働省",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "agent",
-      "collected_at": "2026-12-10T20:32:40+09:00"
-    },
-    {
-      "id": "mhlw-7b2837d550487552",
-      "title": "「生涯現役地域づくり環境整備事業（令和８年度開始分・第２次募集）」の実施団体候補を決定",
-      "link": "https://www.mhlw.go.jp/stf/newpage_77428.html",
-      "published": "2026-12-10T10:00:00+09:00",
       "summary": "",
       "source": "厚生労働省",
       "source_kind": "政府",
