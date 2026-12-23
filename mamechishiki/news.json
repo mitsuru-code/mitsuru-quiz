@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-23T10:11:28+00:00",
-  "now_ms": 1798020688070,
+  "fetched_at": "2026-12-23T17:22:37+00:00",
+  "now_ms": 1798046557849,
   "counts": {
     "Yahoo!ニュース": 8,
     "時事ドットコム": 10,
@@ -10,70 +10,88 @@
   },
   "candidates": [
     {
-      "doc_id": "yahoo-91eae819fbf48fa2",
-      "title": "イオン爆発 調査委が中間報告書",
+      "doc_id": "yahoo-60acf787e2b3ac01",
+      "title": "臨時国会 政府提出法案が全て成立",
       "source": "Yahoo!ニュース",
-      "link": "https://news.yahoo.co.jp/pickup/6607336"
+      "link": "https://news.yahoo.co.jp/pickup/6607378"
     },
     {
-      "doc_id": "yahoo-554caf339e883cc4",
-      "title": "立憲 羽田氏ら5議員を除籍処分",
+      "doc_id": "yahoo-7f887bdc5b2eda62",
+      "title": "京成事故 脱線はトンネルで発生か",
       "source": "Yahoo!ニュース",
-      "link": "https://news.yahoo.co.jp/pickup/6607343"
+      "link": "https://news.yahoo.co.jp/pickup/6607380"
     },
     {
-      "doc_id": "yahoo-b293a5dfd36fc2c0",
-      "title": "脱線 運転士「スピード上がらず」",
+      "doc_id": "yahoo-ffd2cd93328b75dd",
+      "title": "「訓練」目撃隊員 いじめと思った",
       "source": "Yahoo!ニュース",
-      "link": "https://news.yahoo.co.jp/pickup/6607327"
+      "link": "https://news.yahoo.co.jp/pickup/6607381"
     },
     {
-      "doc_id": "yahoo-105e9e45c5ad4cae",
-      "title": "中国の日本人学校 一部で存続危機",
+      "doc_id": "yahoo-f37892980d2c77b3",
+      "title": "ジープ約2万台リコール 発火恐れ",
       "source": "Yahoo!ニュース",
-      "link": "https://news.yahoo.co.jp/pickup/6607346"
+      "link": "https://news.yahoo.co.jp/pickup/6607335"
     },
     {
-      "doc_id": "yahoo-b000309f4692af00",
-      "title": "年末年始 一人暮らしの帰省事情",
+      "doc_id": "yahoo-c6a68f0d82ecf32d",
+      "title": "福島廃炉 カギはAIロボットの開発",
       "source": "Yahoo!ニュース",
-      "link": "https://news.yahoo.co.jp/pickup/6607350"
+      "link": "https://news.yahoo.co.jp/pickup/6607353"
     },
     {
-      "doc_id": "yahoo-b618727bfdd21d09",
-      "title": "元関脇・琴ヶ梅さん死去 63歳",
+      "doc_id": "yahoo-924cc3599cfb93da",
+      "title": "Apple天気予報は無許可か 気象庁",
       "source": "Yahoo!ニュース",
-      "link": "https://news.yahoo.co.jp/pickup/6607349"
+      "link": "https://news.yahoo.co.jp/pickup/6607379"
     },
     {
-      "doc_id": "yahoo-6c64971b33dd23ad",
-      "title": "SB栗原 破格の3.1億円増で更改",
+      "doc_id": "yahoo-161a3fe67a258703",
+      "title": "KFC 最大1745万人分の情報流出か",
       "source": "Yahoo!ニュース",
-      "link": "https://news.yahoo.co.jp/pickup/6607338"
+      "link": "https://news.yahoo.co.jp/pickup/6607376"
     },
     {
-      "doc_id": "yahoo-832ae10855712a5d",
-      "title": "永山瑛太 椎骨動脈解離で舞台降板",
+      "doc_id": "yahoo-47df90cf5bdaa92d",
+      "title": "フィギュア・ザギトワが競技引退",
       "source": "Yahoo!ニュース",
-      "link": "https://news.yahoo.co.jp/pickup/6607342"
+      "link": "https://news.yahoo.co.jp/pickup/6607373"
+    },
+    {
+      "doc_id": "jiji-78ab904b21e7eaba",
+      "title": "政府法案２１本、全て成立 消費減税、改正重要土地法―臨時国会",
+      "source": "時事ドットコム",
+      "link": "https://www.jiji.com/jc/article?k=2026122301150&g=pol"
+    },
+    {
+      "doc_id": "jiji-97293a0cf8831473",
+      "title": "支援金、２７年度は最大２．７万円で調整 ２０００円増額―政府",
+      "source": "時事ドットコム",
+      "link": "https://www.jiji.com/jc/article?k=2026122301324&g=pol"
+    },
+    {
+      "doc_id": "jiji-bb6de197700c2787",
+      "title": "中国、レアアース輸出規制強化検討 米半導体規制に対抗―報道",
+      "source": "時事ドットコム",
+      "link": "https://www.jiji.com/jc/article?k=2026122301242&g=int"
+    },
+    {
+      "doc_id": "jiji-9f44dd2a1fa00d42",
+      "title": "高市首相は３等陸尉死亡事件に関し「私にもう少し早い報告があればよかった」と述べた",
+      "source": "時事ドットコム",
+      "link": "https://www.jiji.com/jc/article?k=2026122301197&g=flash"
+    },
+    {
+      "doc_id": "jiji-912425c9ee007b72",
+      "title": "横浜Ｃ、たくましく逆転 天皇杯サッカー",
+      "source": "時事ドットコム",
+      "link": "https://www.jiji.com/jc/article?k=2026122301282&g=spo"
     },
     {
       "doc_id": "jiji-31cf57c557913385",
-      "title": "民改、分裂濃厚に 年内再結集断念、立民復党容認",
+      "title": "民主改革分裂へ 年内の立民再結集断念",
       "source": "時事ドットコム",
       "link": "https://www.jiji.com/jc/article?k=2026122300928&g=pol"
-    },
-    {
-      "doc_id": "jiji-37c685fa4c63800e",
-      "title": "中国、日系２社に罰金１２５億円 ガリウム無許可輸出―商務省",
-      "source": "時事ドットコム",
-      "link": "https://www.jiji.com/jc/article?k=2026122300761&g=int"
-    },
-    {
-      "doc_id": "jiji-44d0fa2cb851b146",
-      "title": "衆院定数３１減法案が成立へ 来年夏以降適用見通し―国民除く野党反対",
-      "source": "時事ドットコム",
-      "link": "https://www.jiji.com/jc/article?k=2026122300155&g=pol"
     },
     {
       "doc_id": "jiji-2ce6385b39280f5b",
@@ -82,82 +100,64 @@
       "link": "https://www.jiji.com/jc/article?k=2026122300350&g=soc"
     },
     {
-      "doc_id": "jiji-ec592ad236dca9be",
-      "title": "２７年度予算総額、過去最大１５１兆円 国債発行３９兆円、税収「１００兆円に迫る」―高市首相表明",
+      "doc_id": "jiji-44d0fa2cb851b146",
+      "title": "衆院定数３１減法が成立 来年夏以降適用へ―国民除く野党反対",
       "source": "時事ドットコム",
-      "link": "https://www.jiji.com/jc/article?k=2026122300677&g=pol"
+      "link": "https://www.jiji.com/jc/article?k=2026122300155&g=pol"
     },
     {
-      "doc_id": "jiji-1ee7a7695e6b7309",
-      "title": "生成ＡＩ活用のリスク明記 小中高での活用、指針改定案―文科省",
+      "doc_id": "jiji-c772b7a73f129c72",
+      "title": "１１月の米物価、前年比３．８％上昇 インフレ依然根強く",
       "source": "時事ドットコム",
-      "link": "https://www.jiji.com/jc/article?k=2026122300996&g=soc"
+      "link": "https://www.jiji.com/jc/article?k=2026122301290&g=int"
     },
     {
-      "doc_id": "jiji-965b93df19a457a3",
-      "title": "「高校まで私立」２２４９万円 過去最高、子供の学習費調査―文科省",
+      "doc_id": "jiji-c7a6cfe9f3e595fd",
+      "title": "米ＧＤＰ、確定値４．３％増 改定値と変わらず―７～９月期",
       "source": "時事ドットコム",
-      "link": "https://www.jiji.com/jc/article?k=2026122300771&g=soc"
+      "link": "https://www.jiji.com/jc/article?k=2026122301346&g=int"
     },
     {
-      "doc_id": "jiji-4e551c82c4cfa932",
-      "title": "株主提案、議決権「１％以上」に ３００個要件廃止、乱用防ぐ―会社法改正、法制審部会が要綱案",
-      "source": "時事ドットコム",
-      "link": "https://www.jiji.com/jc/article?k=2026122300884&g=soc"
-    },
-    {
-      "doc_id": "jiji-63512aecbb025cbc",
-      "title": "クリント・イーストウッドさん死去、９６歳 「ダーティハリー」「硫黄島からの手紙」―俳優・監督で成功",
-      "source": "時事ドットコム",
-      "link": "https://www.jiji.com/jc/article?k=2026122300524&g=int"
-    },
-    {
-      "doc_id": "jiji-580bdf6c6b3285e9",
-      "title": "来年度、実質１．４％成長 官民投資・消費減税下支え―政府見通し",
-      "source": "時事ドットコム",
-      "link": "https://www.jiji.com/jc/article?k=2026122300929&g=pol"
+      "doc_id": "nhk-7d3637b8fa54871e",
+      "title": "65歳以上の介護保険料 合計所得140万円以上の一部で引き上げへ",
+      "source": "NHK",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261223de96524"
     },
     {
       "doc_id": "nhk-692e331b26a42496",
-      "title": "名古屋 東区の路上で「催涙スプレーかけられた」と通報",
+      "title": "名古屋 路上で約1億2000万円奪われる 22日の事件の関連捜査",
       "source": "NHK",
       "link": "https://news.web.nhk/newsweb/na/nd-20261223de96461"
     },
     {
       "doc_id": "nhk-62d56c2393d8c524",
-      "title": "京成電鉄 押上線脱線 手前のトンネルで脱線していた可能性",
+      "title": "京成電鉄 押上線で脱線 手前のトンネルで脱線していた可能性",
       "source": "NHK",
       "link": "https://news.web.nhk/newsweb/na/nd-20261223de96046"
     },
     {
+      "doc_id": "nhk-da61aaac1069f1e3",
+      "title": "栃木強盗殺人“主導役”警察に電話 音声を公開 800万円懸賞金",
+      "source": "NHK",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261223de96554"
+    },
+    {
+      "doc_id": "nhk-ca08734cb9bacef5",
+      "title": "臨時国会閉会 消費税減税法・定数削減法など成立 閣僚追及も",
+      "source": "NHK",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261223de96498"
+    },
+    {
       "doc_id": "nhk-46ce7a66323f5f55",
-      "title": "衆院定数31削減法案 参院特別委で可決 自民・維新・国民が賛成",
+      "title": "衆院定数削減法 参院本会議で成立 自民・維新・国民など賛成",
       "source": "NHK",
       "link": "https://news.web.nhk/newsweb/na/nd-20261223de96066"
     },
     {
-      "doc_id": "nhk-1d2b23cc19301b1d",
-      "title": "イオンモール熊本の爆発 2階南側ロッカースペース付近で発生か",
+      "doc_id": "nhk-4b51dd76c299df23",
+      "title": "トヨタ 日産に提携打診 今後の提携交渉通じ関係強化するか焦点",
       "source": "NHK",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261223de96294"
-    },
-    {
-      "doc_id": "nhk-3fd54aeba213d5b9",
-      "title": "“委託先に無償で車運ばせた” ディーラー5社に勧告 公取委",
-      "source": "NHK",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261223de96300"
-    },
-    {
-      "doc_id": "nhk-51bb9411271e35bc",
-      "title": "浜岡原発データ不正 規制委追加検査決定 改善確認まで審査せず",
-      "source": "NHK",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261223de96117"
-    },
-    {
-      "doc_id": "nhk-9fac4d56141861b2",
-      "title": "滋賀 鳥人間コンテスト 作業員転落事故で業者を書類送検",
-      "source": "NHK",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261223de96338"
+      "link": "https://news.web.nhk/newsweb/na/nd-20261223de96477"
     },
     {
       "doc_id": "itmedia-fc825a3434c848d6",
@@ -232,6 +232,24 @@
       "link": "https://www.itmedia.co.jp/news/article/2612/22/2000004303/"
     },
     {
+      "doc_id": "nazology-1d38a4812ab7bbcd",
+      "title": "釣り針の最古は2万3000年前の沖縄？ 貝の針と、魚が自分で掛かる形",
+      "source": "ナゾロジー",
+      "link": "https://nazology.kusuguru.co.jp/archives/217760"
+    },
+    {
+      "doc_id": "nazology-047798969b0f05a9",
+      "title": "細石器とは？ 小さな石の刃を並べる「替え刃」のしくみと、7万年前の手がかり",
+      "source": "ナゾロジー",
+      "link": "https://nazology.kusuguru.co.jp/archives/217749"
+    },
+    {
+      "doc_id": "nazology-9037aecf28a0efe1",
+      "title": "声が実年齢より老けている人ほど体と脳の老化が進んでいた",
+      "source": "ナゾロジー",
+      "link": "https://nazology.kusuguru.co.jp/archives/218374"
+    },
+    {
       "doc_id": "nazology-6b2f626cb443d900",
       "title": "「動け」が体に届く!新治療で重い脊髄損傷の47人に動きが戻る",
       "source": "ナゾロジー",
@@ -272,24 +290,6 @@
       "title": "世界最古の炭の中にいたのは「どの生き物にも似ていない」謎の生命だった",
       "source": "ナゾロジー",
       "link": "https://nazology.kusuguru.co.jp/archives/218942"
-    },
-    {
-      "doc_id": "nazology-92e4e4a16470db50",
-      "title": "アメリカで88年ぶりとなる「陸の哺乳類の新種」を発見",
-      "source": "ナゾロジー",
-      "link": "https://nazology.kusuguru.co.jp/archives/218388"
-    },
-    {
-      "doc_id": "nazology-9d26408a5c3ea8e2",
-      "title": "ランプの歴史は洞窟の石の皿から？ 脂が「芯」で燃えて光るしくみ",
-      "source": "ナゾロジー",
-      "link": "https://nazology.kusuguru.co.jp/archives/217736"
-    },
-    {
-      "doc_id": "nazology-fe0fd964eb3604d8",
-      "title": "竪穴住居はいつからある？ 床のくぼんだ2万3000年前の小屋と、26度の土間",
-      "source": "ナゾロジー",
-      "link": "https://nazology.kusuguru.co.jp/archives/217727"
     }
   ]
 }
