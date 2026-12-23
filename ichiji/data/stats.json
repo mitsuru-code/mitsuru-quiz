@@ -1,8 +1,62 @@
 {
   "category": "stats",
   "label": "統計・経済指標",
-  "updated_at": "2026-12-23T07:15:51+09:00",
+  "updated_at": "2026-12-23T09:30:12+09:00",
   "items": [
+    {
+      "id": "boj-9be12947218acdc6",
+      "title": "金融政策決定会合議事要旨（10月29、30日開催分）",
+      "link": "http://www.boj.or.jp/mopo/mpmsche_minu/minu_2026/g261030.pdf",
+      "published": "2026-12-23T08:50:00+09:00",
+      "summary": "",
+      "source": "日本銀行",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "金融政策"
+      ],
+      "important": true,
+      "important_reasons": [
+        "金融政策決定会合"
+      ],
+      "decided_by": "rule",
+      "collected_at": "2026-12-23T09:30:12+09:00"
+    },
+    {
+      "id": "boj-41a6011abfcc5733",
+      "title": "BIS国際資金取引統計および国際与信統計の日本分集計結果",
+      "link": "http://www.boj.or.jp/statistics/bis/ibs/index.htm",
+      "published": "2026-12-23T08:50:00+09:00",
+      "summary": "",
+      "source": "日本銀行",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "統計"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-23T09:30:12+09:00"
+    },
+    {
+      "id": "mhlw-9f83290d2fbbc745",
+      "title": "毎月勤労統計調査ー2026（令和８）年10月分結果確報",
+      "link": "https://www.mhlw.go.jp/toukei/itiran/roudou/monthly/r08/2610r/2610r.html",
+      "published": "2026-12-23T08:30:00+09:00",
+      "summary": "",
+      "source": "厚生労働省",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "統計",
+        "確報"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-23T09:30:12+09:00"
+    },
     {
       "id": "prtimes-f7fee19610564a64",
       "title": "欧州・米国への輸出実績と品質認証でグローバル評価を確立。MegaGenインプラント、欧州輸出13年連続1位・米国累計5年1位、ドイツClean Implant認証10年連続受賞を達成",

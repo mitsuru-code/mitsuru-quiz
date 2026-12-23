@@ -1,6 +1,6 @@
 # 一次情報ダイジェスト
 
-最終更新: 2026-12-23 08:30 JST　／　今回の新着 122 件
+最終更新: 2026-12-23 09:30 JST　／　今回の新着 19 件
 
 政府機関・企業の発表元から直接集めた情報です。⭐は重要（法律の成立・施行、業績修正、M&A、リコール等）。
 
@@ -14,38 +14,38 @@
 - ⭐ 2026-12-15 [「農林水産大臣がその生産又は流通を所管する遺伝子組換え植物に係る第一種使用規程の承認の申請について」の一部改正案についての意見・情報の募集について](https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=550004451&Mode=0)（e-Gov パブリックコメント）
 - ⭐ 2026-12-11 [第9回食物アレルギー表示に関するアドバイザー会議の開催について](https://www.caa.go.jp/notice/entry/048373/)（消費者庁）
 
-## 政策・法令（新着 0 件／保存 484 件）
+## 政策・法令（新着 11 件／保存 495 件）
 
 **重要**
 
+- ⭐ 2026-12-23 [健康増進法施行規則の一部を改正する省令案に関する御意見の募集について](https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260314&Mode=0)（e-Gov パブリックコメント）
 - ⭐ 2026-12-22 [令和９年度介護報酬改定に関する審議報告](https://www.mhlw.go.jp/stf/newpage_78273.html)（厚生労働省）
 - ⭐ 2026-12-22 [ＦＰＧ:（開示事項の経過）今後の税制改正を踏まえた当社事業への影響について](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261222500429.pdf=)（TDnet適時開示）
 - ⭐ 2026-12-22 [「令和9年度税制改正大綱」速報版解説を公開開始](https://prtimes.jp/main/html/rd/p/000000063.000045801.html)（PR TIMES）
 - ⭐ 2026-12-22 [行政書士法施行規則の一部を改正する省令（案）に対する意見募集の結果](https://www.soumu.go.jp/menu_news/s-news/01gyosei01_02000381.html)（総務省）
 - ⭐ 2026-12-22 [携帯音声通信事業者による契約者等の本人確認等及び携帯音声通信役務の不正な利用の防止に関する法律施行規則及び電気通信事業法施行規則の一部を改正する省令案に対する意見募集](https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=145210807&Mode=0)（e-Gov パブリックコメント）
 - ⭐ 2026-12-22 [電気工事士法施行令の一部を改正する政令が閣議決定されました](https://www.meti.go.jp/press/2026/12/20261222003.html)（経済産業省）
+- ⭐ 2026-12-22 [特定タンカーに係る特定賠償義務履行担保契約等に関する特別措置法の一部を改正する法律の施行に伴う国土交通省関係省令の整備に関する省令案について](https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=155261040&Mode=0)（e-Gov パブリックコメント）
+- ⭐ 2026-12-22 [障害者の日常生活及び社会生活を総合的に支援するための法律施行規則等の一部を改正する命令案に関する御意見の募集について](https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260315&Mode=0)（e-Gov パブリックコメント）
 - ⭐ 2026-12-21 [令和８年度輸入食品監視指導計画に基づく監視指導結果（中間報告）の公表](https://www.mhlw.go.jp/stf/newpage_78121.html)（厚生労働省）
-- ⭐ 2026-12-21 [携帯音声通信事業者による契約者等の本人確認等及び携帯音声通信役務の不正な利用の防止に関する法律施行規則及び電気通信事業法施行規則の一部を改正する省令案に対する意見募集](https://www.soumu.go.jp/menu_news/s-news/01kiban18_01000312.html)（総務省）
-- ⭐ 2026-12-21 [科学技術・イノベーション創出の活性化に関する法律の一部を改正する法律の施行に伴う関係政令の整備に関する政令](https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=095260990&Mode=0)（e-Gov パブリックコメント）
-- ⭐ 2026-12-21 [「ポリ塩化ビフェニル廃棄物の適正な処理の推進に関する特別措置法及び中間貯蔵・環境安全事業株式会社法の一部を改正する法律の一部の施行に伴う関係政令の整備等に関する政令案」に対する御意見の募集（パブリック・コメント）について](https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=195260091&Mode=0)（e-Gov パブリックコメント）
 
 **最新**
 
+- 2026-12-23 [ウェルディッシュの会計問題をめぐる証券訴訟、ベリーベスト法律事務所が原告募集を開始](https://prtimes.jp/main/html/rd/p/000000110.000046362.html)（PR TIMES）
 - 2026-12-23 [【速報】臨時国会最終盤、内閣支持率はどう変動した？防衛費、自衛官死亡事件対応に関する世論は？2026年12月電話×ネット意識調査](https://prtimes.jp/main/html/rd/p/000000389.000019431.html)（PR TIMES）
 - 2026-12-23 [高市総理は自由民主党・責任ある積極財政を推進する議員連盟による申入れを受けました](https://www.kantei.go.jp/jp/105/actions/202612/22moushiire.html)（首相官邸）
 - 2026-12-23 [KPMGコンサルティング、欧州サプライチェーン規制への横断的な対応支援サービスを開始](https://prtimes.jp/main/html/rd/p/000000429.000088324.html)（PR TIMES）
 - 2026-12-23 [【425人調査】2027年のお正月のおせちに関する意識調査](https://prtimes.jp/main/html/rd/p/000000091.000044001.html)（PR TIMES）
 - 2026-12-23 [高市総理は第１０回地域未来戦略に関する関係副大臣等会議・地域未来戦略に関する総理報告に出席しました](https://www.kantei.go.jp/jp/105/actions/202612/22chiikimirai.html)（首相官邸）
+- 2026-12-23 [伊勢鉄道株式会社の鉄道事業に係る旅客運賃上限変更認可申請に関する意見募集について](https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=155260823&Mode=0)（e-Gov パブリックコメント）
+- 2026-12-23 [「今後の自動車排出ガス総合対策の在り方について（答申）」案に関する意見募集（パブリック・コメント）について](https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=195260089&Mode=0)（e-Gov パブリックコメント）
+- 2026-12-23 [特殊な許容応力度及び特殊な材料強度を定める件の一部を改正する告示案に関する意見募集について](https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=155260735&Mode=0)（e-Gov パブリックコメント）
+- ⭐ 2026-12-23 [健康増進法施行規則の一部を改正する省令案に関する御意見の募集について](https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260314&Mode=0)（e-Gov パブリックコメント）
+- 2026-12-23 [「旅客運送船舶運航事業者に対する行政処分等の基準について」の改正案に係る意見募集](https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=155261011&Mode=0)（e-Gov パブリックコメント）
+- 2026-12-23 [地方公共団体情報システムの標準化に関する法律第二条第一項に規定する標準化対象事務を定める政令に規定するデジタル庁令・総務省令で定める事務を定める命令第二条各号に規定する事務の処理に係るシステムに必要とされる機能等に関する標準化基準を定める内閣府令の一部を改正する内閣府令案に関する御意見の募集について](https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=141000253&Mode=0)（e-Gov パブリックコメント）
+- 2026-12-23 [運行管理業務の一元化に係る通達改正案について](https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=155260943&Mode=0)（e-Gov パブリックコメント）
 - 2026-12-22 [木原内閣官房長官は第５９回経協インフラ戦略会議を開催しました](https://www.kantei.go.jp/jp/pages/20261222choukan_keikyou.html)（首相官邸）
 - 2026-12-22 [多様な働き方と次世代の店舗運営を実現する「短時間正社員制度」を導入](https://prtimes.jp/main/html/rd/p/000000871.000017486.html)（PR TIMES）
-- 2026-12-22 [中小企業に勤める人のうち73.0%が「デザインのガイドラインがない・形骸化」](https://prtimes.jp/main/html/rd/p/000000583.000010550.html)（PR TIMES）
-- 2026-12-22 [【予測 2027年人材調査】2027年4月開始の「育成就労制度」、準備を進めるホテル・旅館は5.4%](https://prtimes.jp/main/html/rd/p/000000338.000034289.html)（PR TIMES）
-- 2026-12-22 [第230回労働政策審議会職業安定分科会を開催します](https://www.mhlw.go.jp/stf/newpage_021225156_00117.html)（厚生労働省）
-- 2026-12-22 [労働政策審議会勤労者生活分科会とりまとめ文書](https://www.mhlw.go.jp/stf/newpage_78235.html)（厚生労働省）
-- 2026-12-22 [【2026年11月受付開始】中小企業診断士が無料診断。補助金の不採択計画書を受かる計画書に！先着20社限定（1制度1回）、次回公募に向けた改善ポイントをフィードバック](https://prtimes.jp/main/html/rd/p/000000091.000122927.html)（PR TIMES）
-- 2026-12-22 [第７回 医療関係職種の安定的な養成・確保に関する検討会：資料](https://www.mhlw.go.jp/stf/newpage_78276.html)（厚生労働省）
-- 2026-12-22 [第135回労働政策審議会労働条件分科会労災保険部会資料](https://www.mhlw.go.jp/stf/newpage_78274.html)（厚生労働省）
-- 2026-12-22 [閣議の概要について](https://www.kantei.go.jp/jp/tyoukanpress/202612/22_a.html)（首相官邸）
 
 ## 新商品・サービス（新着 0 件／保存 500 件）
 
@@ -80,7 +80,7 @@
 - 2026-12-23 [【新刊書籍のご案内】日本広告制作協会監修『Creator2027』発売](https://prtimes.jp/main/html/rd/p/000000890.000002888.html)（PR TIMES）
 - 2026-12-23 [【Business Plus1月号】タレントのSHELLYさんがスペシャルインタビューに登場！仕事も育児も全力で！自分らしく働き続けるために大切なこと](https://prtimes.jp/main/html/rd/p/000000107.000013314.html)（PR TIMES）
 
-## 企業情報（決算・IR）（新着 0 件／保存 1500 件）
+## 企業情報（決算・IR）（新着 5 件／保存 1500 件）
 
 **重要**
 
@@ -97,6 +97,11 @@
 
 **最新**
 
+- 2026-12-23 [年末年始は誰と過ごすことが多い？50%が「家族」、「一人」は27%【男女240人調査】](https://prtimes.jp/main/html/rd/p/000000088.000044869.html)（PR TIMES）
+- 2026-12-23 [「（仮称）神南一丁目地区第一種市街地再開発事業」都市計画決定のお知らせ](https://prtimes.jp/main/html/rd/p/000000807.000006953.html)（PR TIMES）
+- 2026-12-23 [Muture執行役員の米永、Cocoda主催「デザインファームの最前線」（12月23日）に登壇](https://prtimes.jp/main/html/rd/p/000000030.000156524.html)（PR TIMES）
+- 2026-12-23 [シーメンスの産業セキュリティ技術とベリサーブの品質保証の知見を結集、製造業のサイバーセキュリティ強化を支援](https://prtimes.jp/main/html/rd/p/000000125.000048768.html)（PR TIMES）
+- 2026-12-23 [knewit、愛知製鋼 刈谷工場の出荷明細作成を内製化・自動化 決定タイミングを「前日午後」から「2日前午前」へ1.5日前倒し、担当4名→2名に](https://prtimes.jp/main/html/rd/p/000000030.000112491.html)（PR TIMES）
 - 2026-12-23 [abc株式会社、韓国の産業用AI企業ONE AI社と協業を開始](https://prtimes.jp/main/html/rd/p/000000161.000153230.html)（PR TIMES）
 - 2026-12-23 [「どこどこJP」に、不審なアクセスへの対策を支援する新機能「どこどこJP盾」を追加決定](https://prtimes.jp/main/html/rd/p/000000099.000023824.html)（PR TIMES）
 - 2026-12-23 [船橋市とＳＯＭＰＯ、中小企業の介護離職防止と労災防止へ共同取組みを開始](https://prtimes.jp/main/html/rd/p/000000023.000175480.html)（PR TIMES）
@@ -107,16 +112,12 @@
 - 2026-12-23 [ナビタイムジャパン、年末年始の高速道路の渋滞予測を発表](https://prtimes.jp/main/html/rd/p/000000642.000026884.html)（PR TIMES）
 - 2026-12-23 [Mercedes-Benzの新型BEVプラットフォームに防振ゴムが採用](https://prtimes.jp/main/html/rd/p/000000007.000180998.html)（PR TIMES）
 - 2026-12-23 [現場帳票システム「i-Reporter」、生成AIが現場の記録を分析し、改善を提案する「現場分析スキル」の提供を開始](https://prtimes.jp/main/html/rd/p/000000283.000074154.html)（PR TIMES）
-- 2026-12-23 [「旺文社 大学受験パスナビ」で新機能「入試カレンダー」をリリース！ 複雑な大学受験スケジュールを手軽に管理！](https://prtimes.jp/main/html/rd/p/000000431.000055026.html)（PR TIMES）
-- 2026-12-23 [グリッド、電力特化型マルチAIエージェント「ReNom Synchro」の開発を開始、サービス紹介サイトを公開](https://prtimes.jp/main/html/rd/p/000000047.000053978.html)（PR TIMES）
-- 2026-12-23 [医師の約9割が「国際的な医師」の需要増加を予想、現役の医師約150名に調査を実施](https://prtimes.jp/main/html/rd/p/000000040.000147941.html)（PR TIMES）
-- 2026-12-23 [無料の人事評価システム３か月で導入企業100社を突破](https://prtimes.jp/main/html/rd/p/000000023.000030753.html)（PR TIMES）
-- 2026-12-23 [ANAPホールディングス、ビットコイン資本による本格的なディープテック投資へビットコインの次はバイオ・ライフサイエンス領域――投資を担う子会社は「株式会社SNAP Technologies」に商号変更](https://prtimes.jp/main/html/rd/p/000000066.000168132.html)（PR TIMES）
 
-## 統計・経済指標（新着 0 件／保存 366 件）
+## 統計・経済指標（新着 3 件／保存 369 件）
 
 **重要**
 
+- ⭐ 2026-12-23 [金融政策決定会合議事要旨（10月29、30日開催分）](http://www.boj.or.jp/mopo/mpmsche_minu/minu_2026/g261030.pdf)（日本銀行）
 - ⭐ 2026-12-18 [金融市場調節方針の変更について](http://www.boj.or.jp/mopo/mpmdeci/mpr_2026/k261218a.pdf)（日本銀行）
 - ⭐ 2026-12-18 [（参考）金融市場調節方針の変更（2026年12月金融政策決定会合）](http://www.boj.or.jp/mopo/mpmdeci/mpr_2026/k261218b.pdf)（日本銀行）
 - ⭐ 2026-12-18 [【調査リリース】つなげーと、「大人の友達づくり白書2026」を公開【全国889人調査】](https://prtimes.jp/main/html/rd/p/000000026.000005553.html)（PR TIMES）
@@ -126,10 +127,12 @@
 - ⭐ 2026-12-18 [統計法施行状況報告](https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00200606)（e-Stat 新着統計）
 - ⭐ 2026-12-17 [『AI×ファイナンス／AI金融白書2027』 発刊のお知らせ](https://prtimes.jp/main/html/rd/p/000000133.000115680.html)（PR TIMES）
 - ⭐ 2026-12-17 [『AI税理／AI税務白書2027』 発刊のお知らせ](https://prtimes.jp/main/html/rd/p/000000127.000115680.html)（PR TIMES）
-- ⭐ 2026-12-17 [『研究AI／科学研究支援AI白書2027』 発刊のお知らせ](https://prtimes.jp/main/html/rd/p/000000128.000115680.html)（PR TIMES）
 
 **最新**
 
+- ⭐ 2026-12-23 [金融政策決定会合議事要旨（10月29、30日開催分）](http://www.boj.or.jp/mopo/mpmsche_minu/minu_2026/g261030.pdf)（日本銀行）
+- 2026-12-23 [BIS国際資金取引統計および国際与信統計の日本分集計結果](http://www.boj.or.jp/statistics/bis/ibs/index.htm)（日本銀行）
+- 2026-12-23 [毎月勤労統計調査ー2026（令和８）年10月分結果確報](https://www.mhlw.go.jp/toukei/itiran/roudou/monthly/r08/2610r/2610r.html)（厚生労働省）
 - 2026-12-23 [欧州・米国への輸出実績と品質認証でグローバル評価を確立。MegaGenインプラント、欧州輸出13年連続1位・米国累計5年1位、ドイツClean Implant認証10年連続受賞を達成](https://prtimes.jp/main/html/rd/p/000000004.000114355.html)（PR TIMES）
 - 2026-12-22 [雇用契約をもっとスムーズに！電子契約サービス「eformsign」が2027年新春キャンペーンを開催](https://prtimes.jp/main/html/rd/p/000000054.000103316.html)（PR TIMES）
 - 2026-12-22 [日本銀行が保有する国債の銘柄別残高](http://www.boj.or.jp/statistics/boj/other/mei/release/2026/mei261218.xlsx)（日本銀行）
@@ -142,9 +145,6 @@
 - 2026-12-22 [第236回統計委員会](https://www.soumu.go.jp/main_sosiki/singi/toukei/kaigi/02shingi05_02000854.html)（総務省）
 - 2026-12-22 [牛乳乳製品統計調査](https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00500225)（e-Stat 新着統計）
 - 2026-12-22 [労働経済動向調査](https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00450072)（e-Stat 新着統計）
-- 2026-12-22 [地方公務員共済組合等事業年報](https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00200221)（e-Stat 新着統計）
-- 2026-12-21 [国債市場特別参加者会合（第122回）議事要旨](https://www.mof.go.jp/about_mof/councils/meeting_of_jgbsp/proceedings/261214.html)（財務省）
-- 2026-12-21 [いい生活:2026年11月度 月次概況（速報）に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261221599800.pdf=)（TDnet適時開示）
 
 ## 安全・リスク・行政処分（新着 0 件／保存 136 件）
 
@@ -179,7 +179,7 @@
 - 2026-12-19 [的場浩司 特別防犯支援官が特殊詐欺対策を呼びかけ！被害が高止まりしている“ニセ警察詐欺”の手口を解説](https://prtimes.jp/main/html/rd/p/000000297.000046264.html)（PR TIMES）
 - ⭐ 2026-12-18 [家庭用冷蔵庫の部品の自主回収のお知らせ](https://www.caa.go.jp/notice/entry/048297/)（消費者庁）
 
-## ファッション・流行（新着 122 件／保存 122 件）
+## ファッション・流行（新着 0 件／保存 122 件）
 
 **重要**
 

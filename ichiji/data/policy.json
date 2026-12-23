@@ -1,8 +1,25 @@
 {
   "category": "policy",
   "label": "政策・法令",
-  "updated_at": "2026-12-23T07:15:51+09:00",
+  "updated_at": "2026-12-23T09:30:12+09:00",
   "items": [
+    {
+      "id": "prtimes-3edf96dfcc151f9a",
+      "title": "ウェルディッシュの会計問題をめぐる証券訴訟、ベリーベスト法律事務所が原告募集を開始",
+      "link": "https://prtimes.jp/main/html/rd/p/000000110.000046362.html",
+      "published": "2026-12-23T09:10:03+09:00",
+      "summary": "[ベリーベスト弁護士法人] ベリーベスト法律事務所（本店：東京都港区、代表：酒井 将弁護士、浅野 健太郎弁護士、萩原 達也弁護士、HP：https://www.vbest.jp/）は、2026年12月18日、株式会社ウェルディッシュ（東証スタンダード市場、証...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "policy",
+      "matched_keywords": [
+        "法律"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-23T09:30:12+09:00"
+    },
     {
       "id": "prtimes-1f18d104d929abe1",
       "title": "【速報】臨時国会最終盤、内閣支持率はどう変動した？防衛費、自衛官死亡事件対応に関する世論は？2026年12月電話×ネット意識調査",
@@ -83,6 +100,138 @@
       "important_reasons": [],
       "decided_by": "agent",
       "collected_at": "2026-12-22T23:24:13+09:00"
+    },
+    {
+      "id": "egov_pcm-975aeefdaf821dfe",
+      "title": "伊勢鉄道株式会社の鉄道事業に係る旅客運賃上限変更認可申請に関する意見募集について",
+      "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=155260823&Mode=0",
+      "published": "2026-12-23T00:00:00+09:00",
+      "summary": "案の公示日：2026/12/23 受付締切日時：2027/01/06 23:59 カテゴリー：陸運 問合せ先（所管省庁・部局名等）：国土交通省中部運輸局鉄道部監理課 電話：052-952-8030",
+      "source": "e-Gov パブリックコメント",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [
+        "意見募集"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-23T09:30:12+09:00"
+    },
+    {
+      "id": "egov_pcm-42287ba78052ca0a",
+      "title": "「今後の自動車排出ガス総合対策の在り方について（答申）」案に関する意見募集（パブリック・コメント）について",
+      "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=195260089&Mode=0",
+      "published": "2026-12-23T00:00:00+09:00",
+      "summary": "案の公示日：2026/12/23 受付締切日時：2027/01/22 00:00 カテゴリー：環境保全 問合せ先（所管省庁・部局名等）：環境省水・大気環境局モビリティ環境対策課",
+      "source": "e-Gov パブリックコメント",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [
+        "意見募集",
+        "答申"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-23T09:30:12+09:00"
+    },
+    {
+      "id": "egov_pcm-43996dcb2392648d",
+      "title": "特殊な許容応力度及び特殊な材料強度を定める件の一部を改正する告示案に関する意見募集について",
+      "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=155260735&Mode=0",
+      "published": "2026-12-23T00:00:00+09:00",
+      "summary": "案の公示日：2026/12/23 受付締切日時：2027/01/22 00:00 カテゴリー：建築、住宅 問合せ先（所管省庁・部局名等）：国土交通省住宅局建築指導課",
+      "source": "e-Gov パブリックコメント",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [
+        "改正",
+        "告示",
+        "意見募集"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-23T09:30:12+09:00"
+    },
+    {
+      "id": "egov_pcm-d63ebbf5ce1d7724",
+      "title": "健康増進法施行規則の一部を改正する省令案に関する御意見の募集について",
+      "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260314&Mode=0",
+      "published": "2026-12-23T00:00:00+09:00",
+      "summary": "案の公示日：2026/12/23 受付締切日時：2027/01/22 00:00 カテゴリー：厚生 問合せ先（所管省庁・部局名等）：厚生労働省健康・生活衛生局健康課 代表番号：03-5253-1111（内線2349）",
+      "source": "e-Gov パブリックコメント",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [
+        "改正",
+        "施行",
+        "省令"
+      ],
+      "important": true,
+      "important_reasons": [
+        "施行"
+      ],
+      "decided_by": "rule",
+      "collected_at": "2026-12-23T09:30:12+09:00"
+    },
+    {
+      "id": "egov_pcm-2646797d4243e9f0",
+      "title": "「旅客運送船舶運航事業者に対する行政処分等の基準について」の改正案に係る意見募集",
+      "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=155261011&Mode=0",
+      "published": "2026-12-23T00:00:00+09:00",
+      "summary": "案の公示日：2026/12/23 受付締切日時：2027/01/22 00:00 カテゴリー：海運 問合せ先（所管省庁・部局名等）：海事局安全政策課",
+      "source": "e-Gov パブリックコメント",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [
+        "改正",
+        "意見募集"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-23T09:30:12+09:00"
+    },
+    {
+      "id": "egov_pcm-c75a4f16b4858ac5",
+      "title": "地方公共団体情報システムの標準化に関する法律第二条第一項に規定する標準化対象事務を定める政令に規定するデジタル庁令・総務省令で定める事務を定める命令第二条各号に規定する事務の処理に係るシステムに必要とされる機能等に関する標準化基準を定める内閣府令の一部を改正する内閣府令案に関する御意見の募集について",
+      "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=141000253&Mode=0",
+      "published": "2026-12-23T00:00:00+09:00",
+      "summary": "案の公示日：2026/12/23 受付締切日時：2027/01/06 00:00 カテゴリー：社会福祉 問合せ先（所管省庁・部局名等）：こども家庭庁成育局保育政策課企画法令係",
+      "source": "e-Gov パブリックコメント",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [
+        "法律",
+        "改正",
+        "政令",
+        "省令"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-23T09:30:12+09:00"
+    },
+    {
+      "id": "egov_pcm-379351e58faffee7",
+      "title": "運行管理業務の一元化に係る通達改正案について",
+      "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=155260943&Mode=0",
+      "published": "2026-12-23T00:00:00+09:00",
+      "summary": "案の公示日：2026/12/23 受付締切日時：2027/01/21 23:59 カテゴリー：陸運 問合せ先（所管省庁・部局名等）：国土交通省物流・自動車局安全政策課意見募集担当 電話番号０３－５２５３－８１１１（内線４１－６１３）",
+      "source": "e-Gov パブリックコメント",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [
+        "改正",
+        "通達",
+        "意見募集"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-23T09:30:12+09:00"
     },
     {
       "id": "kantei-f771ea9fde523ae8",
@@ -968,6 +1117,67 @@
       "important_reasons": [],
       "decided_by": "agent",
       "collected_at": "2026-12-22T10:57:04+09:00"
+    },
+    {
+      "id": "egov_pcm-cd4ca08e635f9756",
+      "title": "「青少年インターネット環境整備法の在り方等に関する報告書」等に対する意見募集について",
+      "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=141000252&Mode=0",
+      "published": "2026-12-22T00:00:00+09:00",
+      "summary": "案の公示日：2026/12/22 受付締切日時：2027/01/21 18:00 カテゴリー：国民生活の安全・安心の確保 問合せ先（所管省庁・部局名等）：こども家庭庁成育局安全対策課",
+      "source": "e-Gov パブリックコメント",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [
+        "意見募集"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-23T09:30:12+09:00"
+    },
+    {
+      "id": "egov_pcm-237208977c252046",
+      "title": "特定タンカーに係る特定賠償義務履行担保契約等に関する特別措置法の一部を改正する法律の施行に伴う国土交通省関係省令の整備に関する省令案について",
+      "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=155261040&Mode=0",
+      "published": "2026-12-22T00:00:00+09:00",
+      "summary": "案の公示日：2026/12/22 受付締切日時：2027/01/21 18:15 カテゴリー：海運 問合せ先（所管省庁・部局名等）：国土交通省海事局安全政策課意見募集担当 電話番号０３－５２５３－８１１１（内線４３－５６７）",
+      "source": "e-Gov パブリックコメント",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [
+        "法律",
+        "改正",
+        "施行",
+        "省令",
+        "意見募集"
+      ],
+      "important": true,
+      "important_reasons": [
+        "施行"
+      ],
+      "decided_by": "rule",
+      "collected_at": "2026-12-23T09:30:12+09:00"
+    },
+    {
+      "id": "egov_pcm-ca2996acd3472388",
+      "title": "障害者の日常生活及び社会生活を総合的に支援するための法律施行規則等の一部を改正する命令案に関する御意見の募集について",
+      "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260315&Mode=0",
+      "published": "2026-12-22T00:00:00+09:00",
+      "summary": "案の公示日：2026/12/22 受付締切日時：2027/01/20 19:00 カテゴリー：社会福祉 問合せ先（所管省庁・部局名等）：厚生労働省社会・援護局障害保健福祉部障害福祉課 電話：03-5253-1111（内線3148）",
+      "source": "e-Gov パブリックコメント",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [
+        "法律",
+        "改正",
+        "施行"
+      ],
+      "important": true,
+      "important_reasons": [
+        "施行"
+      ],
+      "decided_by": "rule",
+      "collected_at": "2026-12-23T09:30:12+09:00"
     },
     {
       "id": "kantei-14a120aa32369ca8",
