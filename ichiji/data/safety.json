@@ -1,7 +1,7 @@
 {
   "category": "safety",
   "label": "安全・リスク・行政処分",
-  "updated_at": "2026-12-23T07:15:51+09:00",
+  "updated_at": "2026-12-23T12:27:56+09:00",
   "items": [
     {
       "id": "fsc-01729eb976187041",
@@ -19,6 +19,40 @@
       ],
       "decided_by": "fallback",
       "collected_at": "2026-12-23T00:23:30+09:00"
+    },
+    {
+      "id": "caa-eab3b1534fbfbdff",
+      "title": "法執行専門職員(非常勤職員)募集について",
+      "link": "https://www.caa.go.jp/notice/entry/048628/",
+      "published": "2026-12-23T12:00:00+09:00",
+      "summary": "法執行専門職員(非常勤職員)募集について",
+      "source": "消費者庁",
+      "source_kind": "政府",
+      "category": "safety",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-23T12:27:56+09:00"
+    },
+    {
+      "id": "maff-7f48a38357206b03",
+      "title": "愛知県豊橋市で発生した高病原性鳥インフルエンザ（国内3例目、4例目）に係る移動制限の解除について",
+      "link": "https://www.maff.go.jp/j/press/syouan/douei/261223.html",
+      "published": "2026-12-23T10:00:00+09:00",
+      "summary": "",
+      "source": "農林水産省",
+      "source_kind": "政府",
+      "category": "safety",
+      "matched_keywords": [
+        "鳥インフルエンザ"
+      ],
+      "important": true,
+      "important_reasons": [
+        "鳥インフルエンザ"
+      ],
+      "decided_by": "rule",
+      "collected_at": "2026-12-23T12:27:56+09:00"
     },
     {
       "id": "prtimes-0b47e6c3bcba6f43",
@@ -196,6 +230,23 @@
       "important_reasons": [],
       "decided_by": "rule",
       "collected_at": "2026-12-20T00:36:13+09:00"
+    },
+    {
+      "id": "fsa-4d25b0b5e638033a",
+      "title": "SNS等で著名人になりすました広告による詐欺にご注意ください！",
+      "link": "https://www.fsa.go.jp/receipt/toushisagi_koukoku/chuui.html",
+      "published": "2026-12-21T17:00:00+09:00",
+      "summary": "",
+      "source": "金融庁",
+      "source_kind": "政府",
+      "category": "safety",
+      "matched_keywords": [
+        "詐欺"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-23T12:27:56+09:00"
     },
     {
       "id": "caa-a9196e1f89c5f571",

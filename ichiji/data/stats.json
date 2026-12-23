@@ -1,7 +1,7 @@
 {
   "category": "stats",
   "label": "統計・経済指標",
-  "updated_at": "2026-12-23T09:30:12+09:00",
+  "updated_at": "2026-12-23T12:27:56+09:00",
   "items": [
     {
       "id": "boj-9be12947218acdc6",
@@ -56,6 +56,23 @@
       "important_reasons": [],
       "decided_by": "rule",
       "collected_at": "2026-12-23T09:30:12+09:00"
+    },
+    {
+      "id": "soumu-ef3af2e95e371201",
+      "title": "統計委員会 第153回産業統計部会",
+      "link": "https://www.soumu.go.jp/main_sosiki/singi/toukei/sangyou/kaigi/02shingi05_02000855.html",
+      "published": "2026-12-23T05:00:00+09:00",
+      "summary": "統計委員会 第153回産業統計部会",
+      "source": "総務省",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "統計"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-23T12:27:56+09:00"
     },
     {
       "id": "prtimes-f7fee19610564a64",
