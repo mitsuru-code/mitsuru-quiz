@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-23T17:22:37+00:00",
-  "now_ms": 1798046557849,
+  "fetched_at": "2026-12-23T23:01:16+00:00",
+  "now_ms": 1798066876495,
   "counts": {
     "Yahoo!ニュース": 8,
     "時事ドットコム": 10,
@@ -10,34 +10,34 @@
   },
   "candidates": [
     {
-      "doc_id": "yahoo-60acf787e2b3ac01",
-      "title": "臨時国会 政府提出法案が全て成立",
+      "doc_id": "yahoo-342f24a0805e01dd",
+      "title": "米中 貿易休戦6カ月延長で合意",
       "source": "Yahoo!ニュース",
-      "link": "https://news.yahoo.co.jp/pickup/6607378"
+      "link": "https://news.yahoo.co.jp/pickup/6607385"
     },
     {
-      "doc_id": "yahoo-7f887bdc5b2eda62",
-      "title": "京成事故 脱線はトンネルで発生か",
+      "doc_id": "yahoo-ac660439264128e0",
+      "title": "国連総会 暫定事務総長を任命",
       "source": "Yahoo!ニュース",
-      "link": "https://news.yahoo.co.jp/pickup/6607380"
+      "link": "https://news.yahoo.co.jp/pickup/6607389"
     },
     {
-      "doc_id": "yahoo-ffd2cd93328b75dd",
-      "title": "「訓練」目撃隊員 いじめと思った",
+      "doc_id": "yahoo-7dc4cb490534395a",
+      "title": "陸尉死亡 報告遅れに首相が苦言",
       "source": "Yahoo!ニュース",
-      "link": "https://news.yahoo.co.jp/pickup/6607381"
+      "link": "https://news.yahoo.co.jp/pickup/6607386"
     },
     {
-      "doc_id": "yahoo-f37892980d2c77b3",
-      "title": "ジープ約2万台リコール 発火恐れ",
+      "doc_id": "yahoo-e5b68bd114b8582f",
+      "title": "逮捕の元自衛官「むち50回以上」",
       "source": "Yahoo!ニュース",
-      "link": "https://news.yahoo.co.jp/pickup/6607335"
+      "link": "https://news.yahoo.co.jp/pickup/6607384"
     },
     {
-      "doc_id": "yahoo-c6a68f0d82ecf32d",
-      "title": "福島廃炉 カギはAIロボットの開発",
+      "doc_id": "yahoo-73aadde181353894",
+      "title": "教師への暴力が問題の中学 説明会",
       "source": "Yahoo!ニュース",
-      "link": "https://news.yahoo.co.jp/pickup/6607353"
+      "link": "https://news.yahoo.co.jp/pickup/6607388"
     },
     {
       "doc_id": "yahoo-924cc3599cfb93da",
@@ -46,22 +46,58 @@
       "link": "https://news.yahoo.co.jp/pickup/6607379"
     },
     {
-      "doc_id": "yahoo-161a3fe67a258703",
-      "title": "KFC 最大1745万人分の情報流出か",
+      "doc_id": "yahoo-07c13fe7c5e10d20",
+      "title": "G阿部前監督 編成部門で復帰へ",
       "source": "Yahoo!ニュース",
-      "link": "https://news.yahoo.co.jp/pickup/6607376"
+      "link": "https://news.yahoo.co.jp/pickup/6607382"
     },
     {
-      "doc_id": "yahoo-47df90cf5bdaa92d",
-      "title": "フィギュア・ザギトワが競技引退",
+      "doc_id": "yahoo-8e3ab312bd9e620c",
+      "title": "King Gnu 4年ぶり紅白出場へ",
       "source": "Yahoo!ニュース",
-      "link": "https://news.yahoo.co.jp/pickup/6607373"
+      "link": "https://news.yahoo.co.jp/pickup/6607383"
+    },
+    {
+      "doc_id": "jiji-96d3e0557edccded",
+      "title": "クリスマス停戦発効 トランプ氏仲介、維持不透明―ウクライナ",
+      "source": "時事ドットコム",
+      "link": "https://www.jiji.com/jc/article?k=2026122400177&g=int"
+    },
+    {
+      "doc_id": "jiji-0911cc9336d62cfb",
+      "title": "ＪＴと米社が「最終」買収案 ６．２兆円、英インペリアルに",
+      "source": "時事ドットコム",
+      "link": "https://www.jiji.com/jc/article?k=2026122400161&g=int"
+    },
+    {
+      "doc_id": "jiji-74a30030a59f7b65",
+      "title": "国連、暫定総長にポラード氏任命 初の女性トップ、来月誕生",
+      "source": "時事ドットコム",
+      "link": "https://www.jiji.com/jc/article?k=2026122400159&g=int"
     },
     {
       "doc_id": "jiji-78ab904b21e7eaba",
       "title": "政府法案２１本、全て成立 消費減税、改正重要土地法―臨時国会",
       "source": "時事ドットコム",
       "link": "https://www.jiji.com/jc/article?k=2026122301150&g=pol"
+    },
+    {
+      "doc_id": "jiji-1a851c9fed5462d3",
+      "title": "首相動静（１２月２３日）",
+      "source": "時事ドットコム",
+      "link": "https://www.jiji.com/jc/article?k=2026122300276&g=pol"
+    },
+    {
+      "doc_id": "jiji-4141d3d4e2396ff2",
+      "title": "高市首相、防衛省報告遅れ批判 ３等陸尉死亡巡り",
+      "source": "時事ドットコム",
+      "link": "https://www.jiji.com/jc/article?k=2026122301205&g=pol"
+    },
+    {
+      "doc_id": "jiji-44d0fa2cb851b146",
+      "title": "衆院定数３１減法が成立 来年夏以降適用へ―国民除く野党反対",
+      "source": "時事ドットコム",
+      "link": "https://www.jiji.com/jc/article?k=2026122300155&g=pol"
     },
     {
       "doc_id": "jiji-97293a0cf8831473",
@@ -76,88 +112,70 @@
       "link": "https://www.jiji.com/jc/article?k=2026122301242&g=int"
     },
     {
-      "doc_id": "jiji-9f44dd2a1fa00d42",
-      "title": "高市首相は３等陸尉死亡事件に関し「私にもう少し早い報告があればよかった」と述べた",
+      "doc_id": "jiji-214b73a388065f9e",
+      "title": "来春投票、１週間前倒し メーデーの混乱懸念―仏大統領選",
       "source": "時事ドットコム",
-      "link": "https://www.jiji.com/jc/article?k=2026122301197&g=flash"
+      "link": "https://www.jiji.com/jc/article?k=2026122400167&g=int"
     },
     {
-      "doc_id": "jiji-912425c9ee007b72",
-      "title": "横浜Ｃ、たくましく逆転 天皇杯サッカー",
-      "source": "時事ドットコム",
-      "link": "https://www.jiji.com/jc/article?k=2026122301282&g=spo"
-    },
-    {
-      "doc_id": "jiji-31cf57c557913385",
-      "title": "民主改革分裂へ 年内の立民再結集断念",
-      "source": "時事ドットコム",
-      "link": "https://www.jiji.com/jc/article?k=2026122300928&g=pol"
-    },
-    {
-      "doc_id": "jiji-2ce6385b39280f5b",
-      "title": "京成押上線で車両脱線 乗客５人重軽傷―東京",
-      "source": "時事ドットコム",
-      "link": "https://www.jiji.com/jc/article?k=2026122300350&g=soc"
-    },
-    {
-      "doc_id": "jiji-44d0fa2cb851b146",
-      "title": "衆院定数３１減法が成立 来年夏以降適用へ―国民除く野党反対",
-      "source": "時事ドットコム",
-      "link": "https://www.jiji.com/jc/article?k=2026122300155&g=pol"
-    },
-    {
-      "doc_id": "jiji-c772b7a73f129c72",
-      "title": "１１月の米物価、前年比３．８％上昇 インフレ依然根強く",
-      "source": "時事ドットコム",
-      "link": "https://www.jiji.com/jc/article?k=2026122301290&g=int"
-    },
-    {
-      "doc_id": "jiji-c7a6cfe9f3e595fd",
-      "title": "米ＧＤＰ、確定値４．３％増 改定値と変わらず―７～９月期",
-      "source": "時事ドットコム",
-      "link": "https://www.jiji.com/jc/article?k=2026122301346&g=int"
-    },
-    {
-      "doc_id": "nhk-7d3637b8fa54871e",
-      "title": "65歳以上の介護保険料 合計所得140万円以上の一部で引き上げへ",
+      "doc_id": "nhk-f4ed4d21aacbfa6f",
+      "title": "京成電鉄脱線事故 押上駅出発してすぐのトンネル内で脱線か",
       "source": "NHK",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261223de96524"
+      "link": "https://news.web.nhk/newsweb/na/nd-20261224de96565"
     },
     {
-      "doc_id": "nhk-692e331b26a42496",
-      "title": "名古屋 路上で約1億2000万円奪われる 22日の事件の関連捜査",
+      "doc_id": "nhk-c89edcc0372b8e79",
+      "title": "名古屋 路上で約1億2000万円奪われる 22日の事件との関連捜査",
       "source": "NHK",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261223de96461"
-    },
-    {
-      "doc_id": "nhk-62d56c2393d8c524",
-      "title": "京成電鉄 押上線で脱線 手前のトンネルで脱線していた可能性",
-      "source": "NHK",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261223de96046"
-    },
-    {
-      "doc_id": "nhk-da61aaac1069f1e3",
-      "title": "栃木強盗殺人“主導役”警察に電話 音声を公開 800万円懸賞金",
-      "source": "NHK",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261223de96554"
-    },
-    {
-      "doc_id": "nhk-ca08734cb9bacef5",
-      "title": "臨時国会閉会 消費税減税法・定数削減法など成立 閣僚追及も",
-      "source": "NHK",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261223de96498"
-    },
-    {
-      "doc_id": "nhk-46ce7a66323f5f55",
-      "title": "衆院定数削減法 参院本会議で成立 自民・維新・国民など賛成",
-      "source": "NHK",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261223de96066"
+      "link": "https://news.web.nhk/newsweb/na/nd-20261224de96579"
     },
     {
       "doc_id": "nhk-4b51dd76c299df23",
       "title": "トヨタ 日産に提携打診 今後の提携交渉通じ関係強化するか焦点",
       "source": "NHK",
       "link": "https://news.web.nhk/newsweb/na/nd-20261223de96477"
+    },
+    {
+      "doc_id": "nhk-2dcf4804dd93986f",
+      "title": "国会閉会 予算案決定へ 関文科相で“予算審議など懸念の声”",
+      "source": "NHK",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261224de96576"
+    },
+    {
+      "doc_id": "nhk-9dcfe50995cf5d42",
+      "title": "米中貿易摩擦“休戦”6か月間延長で合意 米財務長官ら明らかに",
+      "source": "NHK",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261224de96602"
+    },
+    {
+      "doc_id": "nhk-77f6463fa5ec8425",
+      "title": "NYダウ平均株価5万ドル台に 中東への懸念後退や米中休戦延長で",
+      "source": "NHK",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261224de96601"
+    },
+    {
+      "doc_id": "nhk-5175c49a4a7d7c37",
+      "title": "ロシアとウクライナ「クリスマス停戦」合意が発効",
+      "source": "NHK",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261224de96584"
+    },
+    {
+      "doc_id": "itmedia-53f131908daa5ef2",
+      "title": "ケンタッキー、最大1745万人分の会員情報流出か 外部データ分析サービスに不正アクセス",
+      "source": "ITmedia",
+      "link": "https://www.itmedia.co.jp/news/article/2612/24/2000004360/"
+    },
+    {
+      "doc_id": "itmedia-bb25a2877874a8f1",
+      "title": "「ミリシタ」開発環境に不正アクセス、最大約50万アカウントの情報漏えい 課金履歴など",
+      "source": "ITmedia",
+      "link": "https://www.itmedia.co.jp/news/article/2612/24/2000004359/"
+    },
+    {
+      "doc_id": "itmedia-7b1c55113da6091e",
+      "title": "SpaceX、ウクライナでのStarlink利用制限を認める 契約外の軍事利用が理由",
+      "source": "ITmedia",
+      "link": "https://www.itmedia.co.jp/news/article/2612/24/2000004358/"
     },
     {
       "doc_id": "itmedia-fc825a3434c848d6",
@@ -214,22 +232,16 @@
       "link": "https://www.itmedia.co.jp/news/article/2612/23/2000004318/"
     },
     {
-      "doc_id": "itmedia-fd69bb7abf6141d0",
-      "title": "Anthropic、AIの自己改善への“速度制限”を試行 新モデルを14日間、能力向上研究に使わず",
-      "source": "ITmedia",
-      "link": "https://www.itmedia.co.jp/news/article/2612/23/2000004317/"
+      "doc_id": "nazology-1cdb51b598b966de",
+      "title": "戦場で傷ついた仲間を「応急手当て」するアリを発見",
+      "source": "ナゾロジー",
+      "link": "https://nazology.kusuguru.co.jp/archives/218312"
     },
     {
-      "doc_id": "itmedia-2900bc3f165f8c48",
-      "title": "メルカリの出品を「Muse」へお願いできるように 価格変更も20％以内ならお任せ可能",
-      "source": "ITmedia",
-      "link": "https://www.itmedia.co.jp/news/article/2612/22/2000004308/"
-    },
-    {
-      "doc_id": "itmedia-6ae13b2b9cf9e282",
-      "title": "AIに買い物を頼む人、何を買っている？ 最多は「日用品」──“AI専用カード”の提供2週間で見えた課題も",
-      "source": "ITmedia",
-      "link": "https://www.itmedia.co.jp/news/article/2612/22/2000004303/"
+      "doc_id": "nazology-c3f2f0408812959e",
+      "title": "AIがついに「フェルマーの最終定理」の上位版を解いてしまった",
+      "source": "ナゾロジー",
+      "link": "https://nazology.kusuguru.co.jp/archives/219184"
     },
     {
       "doc_id": "nazology-1d38a4812ab7bbcd",
@@ -278,18 +290,6 @@
       "title": "睡眠に効く運動はヨガが1位で、歩くことが僅差の2位だった",
       "source": "ナゾロジー",
       "link": "https://nazology.kusuguru.co.jp/archives/218270"
-    },
-    {
-      "doc_id": "nazology-09e8f3b2aecca425",
-      "title": "兵馬俑のそばで「中国最古の鉄のよろい」を発見",
-      "source": "ナゾロジー",
-      "link": "https://nazology.kusuguru.co.jp/archives/218281"
-    },
-    {
-      "doc_id": "nazology-c40de2739c146ee3",
-      "title": "世界最古の炭の中にいたのは「どの生き物にも似ていない」謎の生命だった",
-      "source": "ナゾロジー",
-      "link": "https://nazology.kusuguru.co.jp/archives/218942"
     }
   ]
 }
