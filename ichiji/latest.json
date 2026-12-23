@@ -1,6 +1,62 @@
 {
-  "fetched_at": "2026-12-23T23:49:30+09:00",
+  "fetched_at": "2026-12-24T02:52:24+09:00",
   "sources": {
+    "kantei": {
+      "name": "首相官邸",
+      "ok": true,
+      "fetched": 25,
+      "new": 0,
+      "skipped": 0
+    },
+    "egov_pcm": {
+      "name": "e-Gov パブリックコメント",
+      "ok": true,
+      "fetched": 17,
+      "new": 0,
+      "skipped": 0
+    },
+    "digital": {
+      "name": "デジタル庁",
+      "ok": true,
+      "fetched": 32,
+      "new": 0,
+      "skipped": 3
+    },
+    "meti": {
+      "name": "経済産業省",
+      "ok": true,
+      "fetched": 20,
+      "new": 0,
+      "skipped": 0
+    },
+    "mlit": {
+      "name": "国土交通省",
+      "ok": true,
+      "fetched": 15,
+      "new": 0,
+      "skipped": 0
+    },
+    "soumu": {
+      "name": "総務省",
+      "ok": true,
+      "fetched": 20,
+      "new": 0,
+      "skipped": 13
+    },
+    "mhlw": {
+      "name": "厚生労働省",
+      "ok": true,
+      "fetched": 40,
+      "new": 0,
+      "skipped": 3
+    },
+    "maff": {
+      "name": "農林水産省",
+      "ok": true,
+      "fetched": 40,
+      "new": 0,
+      "skipped": 0
+    },
     "caa": {
       "name": "消費者庁",
       "ok": true,
@@ -8,12 +64,26 @@
       "new": 0,
       "skipped": 0
     },
+    "fsa": {
+      "name": "金融庁",
+      "ok": true,
+      "fetched": 15,
+      "new": 0,
+      "skipped": 0
+    },
     "tdnet": {
       "name": "TDnet適時開示",
       "ok": true,
-      "fetched": 241,
+      "fetched": 0,
       "new": 0,
-      "skipped": 81
+      "skipped": 0
+    },
+    "prtimes": {
+      "name": "PR TIMES",
+      "ok": true,
+      "fetched": 60,
+      "new": 25,
+      "skipped": 34
     },
     "fsc": {
       "name": "食品安全委員会",
@@ -28,16 +98,565 @@
       "fetched": 38,
       "new": 0,
       "skipped": 2
+    },
+    "jafca": {
+      "name": "日本流行色協会（JAFCA）",
+      "ok": true,
+      "fetched": 2,
+      "new": 0,
+      "skipped": 8
+    },
+    "shibuya109lab": {
+      "name": "SHIBUYA109 lab.",
+      "ok": true,
+      "fetched": 40,
+      "new": 0,
+      "skipped": 189
+    },
+    "world": {
+      "name": "ワールド",
+      "ok": true,
+      "fetched": 24,
+      "new": 0,
+      "skipped": 176
+    },
+    "gu": {
+      "name": "ジーユー（GU）",
+      "ok": true,
+      "fetched": 6,
+      "new": 0,
+      "skipped": 199
+    },
+    "shimamura": {
+      "name": "しまむら",
+      "ok": true,
+      "fetched": 2,
+      "new": 0,
+      "skipped": 198
+    },
+    "yamato": {
+      "name": "きものやまと",
+      "ok": true,
+      "fetched": 40,
+      "new": 0,
+      "skipped": 155
+    },
+    "onward": {
+      "name": "オンワードホールディングス",
+      "ok": true,
+      "fetched": 21,
+      "new": 0,
+      "skipped": 151
+    },
+    "pinterest": {
+      "name": "Pinterest",
+      "ok": true,
+      "fetched": 1,
+      "new": 0,
+      "skipped": 2
+    },
+    "lycorp": {
+      "name": "LINEヤフー",
+      "ok": true,
+      "fetched": 6,
+      "new": 0,
+      "skipped": 194
+    },
+    "mercari": {
+      "name": "メルカリ",
+      "ok": true,
+      "fetched": 24,
+      "new": 0,
+      "skipped": 187
+    },
+    "rakuten": {
+      "name": "楽天グループ",
+      "ok": true,
+      "fetched": 7,
+      "new": 0,
+      "skipped": 194
+    },
+    "mynavi_teens": {
+      "name": "マイナビティーンズラボ",
+      "ok": true,
+      "fetched": 2,
+      "new": 0,
+      "skipped": 198
+    },
+    "amf": {
+      "name": "AMF（JC・JK流行語大賞）",
+      "ok": true,
+      "fetched": 25,
+      "new": 0,
+      "skipped": 29
+    },
+    "lineresearch": {
+      "name": "LINEリサーチ",
+      "ok": true,
+      "fetched": 6,
+      "new": 0,
+      "skipped": 4
+    },
+    "intage": {
+      "name": "インテージ 知るギャラリー",
+      "ok": true,
+      "fetched": 3,
+      "new": 0,
+      "skipped": 7
+    },
+    "cookpad": {
+      "name": "クックパッド",
+      "ok": true,
+      "fetched": 14,
+      "new": 0,
+      "skipped": 197
+    },
+    "gnavi": {
+      "name": "ぐるなび",
+      "ok": true,
+      "fetched": 8,
+      "new": 0,
+      "skipped": 195
     }
   },
   "new_counts": {
-    "policy": 0,
-    "product": 0,
-    "corporate": 0,
-    "stats": 0,
+    "policy": 3,
+    "product": 4,
+    "corporate": 17,
+    "stats": 1,
     "safety": 0,
     "trend": 0,
     "science": 0
   },
-  "new_items": []
+  "new_items": [
+    {
+      "id": "prtimes-2ef83349d2135114",
+      "title": "WordPressサイトをセキュリティ対策環境に移せる「CMS移管」プランを、LeadGridが提供開始",
+      "link": "https://prtimes.jp/main/html/rd/p/000000443.000042378.html",
+      "published": "2026-12-24T02:40:02+09:00",
+      "summary": "[株式会社GIG] [画像: https://prcdn.freetls.fastly.net/release_image/42378/443/42378-443-572bc3218135bbe0d3de1088f02377bd-2400x1600.png?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&a...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "提供開始"
+      ],
+      "important": true,
+      "important_reasons": [
+        "提供開始"
+      ],
+      "decided_by": "rule",
+      "collected_at": "2026-12-24T02:52:24+09:00"
+    },
+    {
+      "id": "prtimes-57ef0db74f3f0844",
+      "title": "ベルリン国際映画祭併設マーケット「Visitors Programme Berlinale Co-Production Market」ビジターズプログラムに参加する映画プロデューサー3名が決定！",
+      "link": "https://prtimes.jp/main/html/rd/p/000000378.000103029.html",
+      "published": "2026-12-24T02:40:02+09:00",
+      "summary": "[映像産業振興機構（VIPO）] 特定非営利活動法人映像産業振興機構（略称：VIPO［ヴィーポ］、理事長：松谷孝征、東京都中央区）では、文化庁の補助金により日本芸術文化振興会に設置された文化芸術活動基盤強化基金（Japan Creator Support F...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "policy",
+      "matched_keywords": [
+        "補助金"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-24T02:52:24+09:00"
+    },
+    {
+      "id": "prtimes-96c08bf8e8e68f47",
+      "title": "Blue Industries株式会社、「Startup JAPAN EXPO 2026【冬】」に出展",
+      "link": "https://prtimes.jp/main/html/rd/p/000000032.000075205.html",
+      "published": "2026-12-24T02:10:02+09:00",
+      "summary": "[Blue Industries株式会社] 尿中のmiRNA（マイクロRNA）からがんリスクを評価する検査サービス「bluedrop（ブルードロップ）」を提供するBlue Industries株式会社（本社：東京都墨田区、代表取締役：久慈 隆介、以下「当社」）は、2026年12...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-24T02:52:24+09:00"
+    },
+    {
+      "id": "prtimes-2cf6006e746affec",
+      "title": "朝日新聞社が「あいち女性輝きカンパニー」優秀賞を受賞 メディア企業で初",
+      "link": "https://prtimes.jp/main/html/rd/p/000002368.000009214.html",
+      "published": "2026-12-24T02:10:02+09:00",
+      "summary": "[株式会社朝日新聞社] 株式会社朝日新聞社（代表取締役社長：角田克）は、愛知県の「あいち女性輝きカンパニー」優良企業表彰で優秀賞（301人以上の部）を受賞しました。12月22日に名古屋市で表彰式が行われ、安場孝名古屋本社代表が...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-24T02:52:24+09:00"
+    },
+    {
+      "id": "prtimes-fe05db575081bcde",
+      "title": "2026年度 年末年始の旅客推計について",
+      "link": "https://prtimes.jp/main/html/rd/p/000001131.000004762.html",
+      "published": "2026-12-24T02:10:02+09:00",
+      "summary": "[成田国際空港株式会社] [画像1: https://prcdn.freetls.fastly.net/release_image/4762/1131/4762-1131-265942c7d3478e682b60a60e2810e543-575x284.png?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&am...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "stats",
+      "matched_keywords": [
+        "推計"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-24T02:52:24+09:00"
+    },
+    {
+      "id": "prtimes-67440c29d09d5566",
+      "title": "国立国会図書館の「ジャパンサーチ」と「秀英体・活版印刷デジタルライブラリー」が連携",
+      "link": "https://prtimes.jp/main/html/rd/p/000001076.000069194.html",
+      "published": "2026-12-24T02:10:02+09:00",
+      "summary": "[大日本印刷（DNP）] 大日本印刷株式会社（DNP）は、印刷文化に関する歴史的資料を公開する「秀英体・活版印刷デジタルライブラリー」と、国内のデジタルアーカイブを横断的に検索できるプラットフォーム「ジャパンサーチ」＊1との連...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "policy",
+      "matched_keywords": [
+        "国会"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-24T02:52:24+09:00"
+    },
+    {
+      "id": "prtimes-8fec1033934761b1",
+      "title": "西武ホールディングス、西武不動産、野村不動産が空飛ぶクルマの離着陸場開発および運用に関する共同検討の覚書を締結",
+      "link": "https://prtimes.jp/main/html/rd/p/000001055.000025694.html",
+      "published": "2026-12-24T02:10:02+09:00",
+      "summary": "[野村不動産ホールディングス株式会社] 株式会社西武ホールディングス（本社：東京都豊島区、代表取締役社長兼 CEO 兼 COO：西山 隆一郎）、株式会社西武不動産（本社：東京都豊島区、代表取締役社長：齊藤 朝秀、以下両社を総称して「西武グループ」...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-24T02:52:24+09:00"
+    },
+    {
+      "id": "prtimes-d15896935341f672",
+      "title": "「習志野台三街区住宅団地マンション建替事業」において住宅金融支援機構より表彰",
+      "link": "https://prtimes.jp/main/html/rd/p/000000662.000001379.html",
+      "published": "2026-12-24T02:10:02+09:00",
+      "summary": "[日鉄興和不動産株式会社] 日鉄興和不動産株式会社（本社：東京都港区、代表取締役社長：三輪 正浩）は、習志野台三街区住宅団地マンション再生組合（理事長：新森 博）が推進する「習志野台三街区住宅団地マンション建替事業」（以下「...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-24T02:52:24+09:00"
+    },
+    {
+      "id": "prtimes-dd779d8a82507d46",
+      "title": "会場へ足を運べない方必見、移動時間ゼロ！自動点呼×アルコール検知器 ライブ実演WEB体験会 1月27日に開催",
+      "link": "https://prtimes.jp/main/html/rd/p/000000493.000070819.html",
+      "published": "2026-12-24T02:10:02+09:00",
+      "summary": "[東海電子] アルコール検知システム、点呼システム、運行管理システム、安全運転管理システムを開発・販売する東海電子株式会社（本社：静岡県富士市、代表取締役：杉本哲也）は、自動点呼×アルコール検知器 ライブ実演WE...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-24T02:52:24+09:00"
+    },
+    {
+      "id": "prtimes-d5ec6a01a11614d5",
+      "title": "スペースデータ、JICAの共創×革新プログラム「QUEST」で、スリランカ政府の防災関係機関に洪水対策の意思決定支援システムを提供",
+      "link": "https://prtimes.jp/main/html/rd/p/000000323.000080352.html",
+      "published": "2026-12-24T02:10:02+09:00",
+      "summary": "[株式会社スペースデータ] 株式会社スペースデータ（本社：東京都港区、代表取締役社長：佐藤航陽、以下「スペースデータ」）は、独立行政法人国際協力機構（以下「JICA」）の共創×革新プログラム「QUEST」に採択された概念実証（PoC）とし...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-24T02:52:24+09:00"
+    },
+    {
+      "id": "prtimes-dc75519414d0e094",
+      "title": "社会課題解決のための持続的な地域サービスをつくる「共創事業型民間連携制度」を開始",
+      "link": "https://prtimes.jp/main/html/rd/p/000000121.000013642.html",
+      "published": "2026-12-24T02:10:02+09:00",
+      "summary": "[ＵＲ都市機構] 独立行政法人都市再生機構（以下、ＵＲ都市機構）は、これまでの民間事業者等との連携をさらに発展させ、社会課題や地域課題の解決に向け、地域に必要なサービス等を持続可能な事業として共同で創出・運営するた...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "policy",
+      "matched_keywords": [
+        "制度"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-24T02:52:24+09:00"
+    },
+    {
+      "id": "prtimes-4e99679922aaee56",
+      "title": "はとバス 国土交通省による「年末年始輸送安全総点検」の現地確認 健康管理をはじめとする安全の取り組みが評価",
+      "link": "https://prtimes.jp/main/html/rd/p/000000047.000001195.html",
+      "published": "2026-12-24T02:10:02+09:00",
+      "summary": "[株式会社はとバス] 株式会社はとバス（本社：東京都大田区、代表取締役社長：武市 玲子）は、2026年12月10日、国土交通省が実施する「令和8年度 年末年始の輸送等に関する安全総点検」（期間：12月10日～翌年1月10日）の開始にあた...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-24T02:52:24+09:00"
+    },
+    {
+      "id": "prtimes-cfc0132020b747c8",
+      "title": "即時償却と蓄電所（系統用蓄電池）の税金 会社のある県と市、置く市町村で率が変わる 47の市を計算し、139の市町村の率を確認 連載10本",
+      "link": "https://prtimes.jp/main/html/rd/p/000000046.000195288.html",
+      "published": "2026-12-24T02:10:02+09:00",
+      "summary": "[サイエンスエックス株式会社] サイエンスエックス株式会社（東京都中央区、代表取締役 中島晋也）は、2026年12月19日に、蓄電所（系統用蓄電池）にかかる税金の連載「即時償却と、蓄電所にかかる税金を全部解説 ― 買う年、持つ20年、売る年」...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-24T02:52:24+09:00"
+    },
+    {
+      "id": "prtimes-3f72c764384bb0f6",
+      "title": "「NTTアーバンソリューションズグループ サステナビリティレポート2026」の公開について",
+      "link": "https://prtimes.jp/main/html/rd/p/000000204.000134094.html",
+      "published": "2026-12-24T02:10:02+09:00",
+      "summary": "[NTTアーバンソリューションズ] NTTアーバンソリューションズグループ NTTアーバンソリューションズグループ（代表企業： NTTアーバンソリューションズ株式会社、本社： 東京都千代田区、代表取締役社長 池田 康）は、「NTTアーバンソリューシ...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-24T02:52:24+09:00"
+    },
+    {
+      "id": "prtimes-ff48b971451e4414",
+      "title": "科学の面白さを、毎週。朝日新聞ポッドキャスト「カガクをヒラク」が独立番組に",
+      "link": "https://prtimes.jp/main/html/rd/p/000002367.000009214.html",
+      "published": "2026-12-24T01:10:02+09:00",
+      "summary": "[株式会社朝日新聞社] 株式会社朝日新聞社（代表取締役社長：角田克）が運営する朝日新聞ポッドキャスト（朝ポキ）のシリーズ「カガクをヒラク」が、2026年12月、独立した番組として新たなスタートを切りました。これまで番組「ニュ...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-24T02:52:24+09:00"
+    },
+    {
+      "id": "prtimes-1f345226102edc2a",
+      "title": "2027年の運勢｜アポロン山崎が算命学で占う2027年あなたの総合運と開運。公式占いサイトにて一般公開中",
+      "link": "https://prtimes.jp/main/html/rd/p/000001408.000074768.html",
+      "published": "2026-12-24T01:10:02+09:00",
+      "summary": "[株式会社レンサ] 株式会社レンサ（本社：東京都渋谷区、代表取締役：武井哲也）は、2026年12月23日（水）より、月額公式占いサイト「アポロン山崎の算命学」にて、「2027年あなたの運勢」の特集ページを一般向けに提供開始いたし...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "提供開始"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-24T02:52:24+09:00"
+    },
+    {
+      "id": "prtimes-b131157b26fc0d17",
+      "title": "国内初！「D1-Law.com 判例体系」の判例収録数が37万件を突破！",
+      "link": "https://prtimes.jp/main/html/rd/p/000000887.000059164.html",
+      "published": "2026-12-24T01:10:02+09:00",
+      "summary": "[第一法規株式会社] 第一法規株式会社（本社：東京都港区、代表取締役社長：田中英弥）は、判例検索データベース「D1-Law.com 判例体系」において、国内で初めて、2026年12月23日付で判例収録数が37万件を突破したことをお知らせいた...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-24T02:52:24+09:00"
+    },
+    {
+      "id": "prtimes-ff41569af5ef8b39",
+      "title": "社員の生成AI活用の不安を解消。「リスクに気づく力」と「適切に判断する力」を可視化する『生成AI活用アウェアネス診断プログラム』を提供開始",
+      "link": "https://prtimes.jp/main/html/rd/p/000000341.000038674.html",
+      "published": "2026-12-24T01:10:02+09:00",
+      "summary": "[株式会社SIGNATE] AI活用の戦略策定から実行、人材育成までを一気通貫で支援する株式会社SIGNATE（本社：東京都中央区、代表取締役社長：齊藤 秀、以下「SIGNATE」）は、業務で生成AIを利用する際に必要な気づき（Awareness）や判...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "提供開始"
+      ],
+      "important": true,
+      "important_reasons": [
+        "提供開始"
+      ],
+      "decided_by": "rule",
+      "collected_at": "2026-12-24T02:52:24+09:00"
+    },
+    {
+      "id": "prtimes-a38632b2a1e5f5cd",
+      "title": "【王林さんが結婚相談所・ZWEIに潜入！】現役スタッフに婚活の疑問を直撃 ZWEIが“婚活の王道”である理由に迫る新WEBCM 12月25日（金）より公開",
+      "link": "https://prtimes.jp/main/html/rd/p/000000247.000066446.html",
+      "published": "2026-12-24T01:10:02+09:00",
+      "summary": "[ZWEI] 全国54店舗のネットワークを持つ大手結婚相談所の株式会社ZWEI（ツヴァイ）（本社：東京都中央区、代表取締役：橋爪みずほ、以下「ZWEI」）は、タレントの王林さんを起用した新WEB CMを、2026年12月25日（金）よ...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-24T02:52:24+09:00"
+    },
+    {
+      "id": "prtimes-96284f30a9ab2ba7",
+      "title": "米軍の信頼を勝ち取ったSIG SAUERから保護カバーにまで ”削り出しチタン” を採用！堅牢性を追求した実物ダットサイト『ROMEO8T-AMR SHROUD』が2026年12月下旬に登場！",
+      "link": "https://prtimes.jp/main/html/rd/p/000000227.000070919.html",
+      "published": "2026-12-24T01:10:02+09:00",
+      "summary": "[有限会社ライラクス] [画像1: https://prcdn.freetls.fastly.net/release_image/70919/227/70919-227-71e337a25414d0a1e10faa09cf681d7a-1448x1086.png?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "登場"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-24T02:52:24+09:00"
+    },
+    {
+      "id": "prtimes-d1eabc37e06ef705",
+      "title": "新時代の営業を提案するEmooove、人事責任者向けフォーラム『INNOVATION LEADERS FORUM For HR 2027 winter』にBREXA SOLVIAの漆島 卓弥 氏が登壇",
+      "link": "https://prtimes.jp/main/html/rd/p/000000219.000149623.html",
+      "published": "2026-12-24T01:10:02+09:00",
+      "summary": "[株式会社Emooove] [画像1: https://prcdn.freetls.fastly.net/release_image/149623/219/149623-219-1fc1db89e028fa30d290041f9f7f6699-1920x1080.png?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bound...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "人事"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-24T02:52:24+09:00"
+    },
+    {
+      "id": "prtimes-89419b95ec3035a0",
+      "title": "蓄電所（系統用蓄電池）の売り案件、2028年3月までに動き出す見込みは160件 2027年度の予定は中部と東京が24件ずつ、九州は7件",
+      "link": "https://prtimes.jp/main/html/rd/p/000000054.000195288.html",
+      "published": "2026-12-24T01:10:02+09:00",
+      "summary": "[サイエンスエックス株式会社] サイエンスエックス株式会社（東京都中央区、代表取締役 中島晋也）は、2028年3月までに運転開始の見込みの系統用蓄電池（蓄電所）の売り案件を、管区ごとに比べました。管区は、電力会社ごとの地域です。当社が...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-24T02:52:24+09:00"
+    },
+    {
+      "id": "prtimes-193213d45feb727e",
+      "title": "インフルエンサーにDMで直接依頼できるサービス9個を調査。「インフルエンサースカウト」が調査レポートを公開",
+      "link": "https://prtimes.jp/main/html/rd/p/000000021.000107672.html",
+      "published": "2026-12-24T01:10:02+09:00",
+      "summary": "[DigVal株式会社] DigVal株式会社（所在地：東京都新宿区、代表取締役CEO：丸山 竜平）は、SNSのDMでの依頼・スカウトを代行するサービス「インフルエンサースカウト」（influencer-scout.com）で、インフルエンサーにDMで直接依頼...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-24T02:52:24+09:00"
+    },
+    {
+      "id": "prtimes-4710bfe8ab57e605",
+      "title": "「KANTO Sustainable Business Network」今年度プログラム始動！",
+      "link": "https://prtimes.jp/main/html/rd/p/000000013.000186118.html",
+      "published": "2026-12-24T01:10:02+09:00",
+      "summary": "[アーティクル株式会社] アーティクル株式会社（本社：東京都港区、代表取締役：加藤佑・有福英幸・筧大日朗、以下アーティクル）は、環境省関東環境局（所在地：埼玉県さいたま市、局長：庄子真憲）、クラブツーリズム株式会社（本社：...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-24T02:52:24+09:00"
+    },
+    {
+      "id": "prtimes-a11123f8b38c1e4e",
+      "title": "肥後銀行と「ポジティブ・インパクト・ファイナンス」による融資契約を締結しました",
+      "link": "https://prtimes.jp/main/html/rd/p/000000009.000175059.html",
+      "published": "2026-12-24T01:10:02+09:00",
+      "summary": "[株式会社鑑定ソリュート熊本] 株式会社鑑定ソリュート熊本（本社：熊本市中央区、代表取締役：江口泰史）は、株式会社肥後銀行（以下「肥後銀行」）と「ポジティブ・インパクト・ファイナンス（以下「PIF」）」による融資契約（総額4.92億円）...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-24T02:52:24+09:00"
+    }
+  ]
 }
