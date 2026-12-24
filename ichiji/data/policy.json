@@ -1,7 +1,7 @@
 {
   "category": "policy",
   "label": "政策・法令",
-  "updated_at": "2026-12-24T22:51:26+09:00",
+  "updated_at": "2026-12-25T02:41:20+09:00",
   "items": [
     {
       "id": "kantei-1c28fd43f4bc8c3f",
@@ -47,6 +47,23 @@
       "important_reasons": [],
       "decided_by": "fallback",
       "collected_at": "2026-12-24T22:51:26+09:00"
+    },
+    {
+      "id": "prtimes-f4045fea7e5c0419",
+      "title": "株式会社ECC、広島県神石高原町より「企業版ふるさと納税」に関する感謝状を受領",
+      "link": "https://prtimes.jp/main/html/rd/p/000000233.000016929.html",
+      "published": "2026-12-25T01:10:02+09:00",
+      "summary": "[株式会社ECC] 総合教育・生涯学習機関の株式会社ECC（本社：大阪市北区、代表取締役社長：花房雅博、以下ECC）は、広島県神石高原町に対する企業版ふるさと納税（地方創生応援税制）を活用した寄附を実施いたしました。これ...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "policy",
+      "matched_keywords": [
+        "税制"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-25T02:41:20+09:00"
     },
     {
       "id": "kantei-d051bbb0cc766d4d",
@@ -8498,21 +8515,6 @@
       "id": "digital-52b2a6ebc4c6b41e",
       "title": "医療DXに関するダッシュボードを更新しました",
       "link": "https://www.digital.go.jp/resources/govdashboard/healthcare-dx",
-      "published": "2026-12-11T15:00:00+09:00",
-      "summary": "",
-      "source": "デジタル庁",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "agent",
-      "collected_at": "2026-12-12T07:22:34+09:00"
-    },
-    {
-      "id": "digital-9902a9841a9349fe",
-      "title": "企画競争：防災分野のデータ流通促進に関する調査研究を掲載しました",
-      "link": "https://www.digital.go.jp/procurement",
       "published": "2026-12-11T15:00:00+09:00",
       "summary": "",
       "source": "デジタル庁",
