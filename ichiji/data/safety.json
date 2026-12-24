@@ -1,7 +1,7 @@
 {
   "category": "safety",
   "label": "安全・リスク・行政処分",
-  "updated_at": "2026-12-24T16:08:11+09:00",
+  "updated_at": "2026-12-24T19:53:35+09:00",
   "items": [
     {
       "id": "fsc-01729eb976187041",
@@ -87,6 +87,23 @@
       "collected_at": "2026-12-24T10:49:20+09:00"
     },
     {
+      "id": "soumu-212c1e5d81b78fe3",
+      "title": "株式会社NTTドコモに対する電気通信事故に関する適切な対応についての指導",
+      "link": "https://www.soumu.go.jp/menu_news/s-news/01kiban05_02000411.html",
+      "published": "2026-12-24T05:00:00+09:00",
+      "summary": "株式会社NTTドコモに対する電気通信事故に関する適切な対応についての指導",
+      "source": "総務省",
+      "source_kind": "政府",
+      "category": "safety",
+      "matched_keywords": [
+        "事故"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-24T19:53:35+09:00"
+    },
+    {
       "id": "jftc-04e4f63dd87bb932",
       "title": "株式会社ＣＲＯＳＳ ＦＭに対する勧告について",
       "link": "https://www.jftc.go.jp/houdou/pressrelease/2026/dec/261224_cross%20fm.html",
@@ -100,6 +117,23 @@
       "important_reasons": [],
       "decided_by": "fallback",
       "collected_at": "2026-12-24T16:08:11+09:00"
+    },
+    {
+      "id": "fsc-016687a7687f0fcf",
+      "title": "食品安全関係情報に令和8年10月9日までに収集した情報を収載しました",
+      "link": "https://www.fsc.go.jp/fsciis/foodSafetyMaterial/search?syu=on&query=&search=%E6%A4%9C%E7%B4%A2&_Exact=on&_Fuzzy=on&Logic=AND&year=&from=struct&fromYear=2026&fromMonth=9&fromDay=5&to=struct&toYear=2026&toMonth=10&toDay=9&areaId=00&countryId=000&informationSourceId=&classification1=--%E6%9C%AA%E9%81%B8%E6%8A%9E--&classification2=--%E6%9C%AA%E9%81%B8%E6%8A%9E--&pagesize=100&sort=date.desc",
+      "published": "2026-12-24T00:00:00+09:00",
+      "summary": "",
+      "source": "食品安全委員会",
+      "source_kind": "政府",
+      "category": "safety",
+      "matched_keywords": [
+        "食品安全"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-24T19:53:35+09:00"
     },
     {
       "id": "mhlw-9fcd83bf9dd6bb1c",

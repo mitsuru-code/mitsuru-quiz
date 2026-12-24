@@ -1,8 +1,104 @@
 {
   "category": "policy",
   "label": "政策・法令",
-  "updated_at": "2026-12-24T16:08:11+09:00",
+  "updated_at": "2026-12-24T19:53:35+09:00",
   "items": [
+    {
+      "id": "kantei-1c28fd43f4bc8c3f",
+      "title": "経団連審議員会 高市総理ビデオメッセージ",
+      "link": "https://www.kantei.go.jp/jp/105/discourse/20261224message.html",
+      "published": "2026-12-25T03:00:00+09:00",
+      "summary": "",
+      "source": "首相官邸",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-24T19:53:35+09:00"
+    },
+    {
+      "id": "kantei-3271b756a6b825d1",
+      "title": "高市総理は沖縄政策協議会に出席しました",
+      "link": "https://www.kantei.go.jp/jp/105/actions/202612/24kyougikai.html",
+      "published": "2026-12-25T00:25:00+09:00",
+      "summary": "",
+      "source": "首相官邸",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-24T19:53:35+09:00"
+    },
+    {
+      "id": "kantei-553d894849f23c72",
+      "title": "高市総理は政府与党政策懇談会に出席しました",
+      "link": "https://www.kantei.go.jp/jp/105/actions/202612/24yotou_kondankai.html",
+      "published": "2026-12-24T23:20:00+09:00",
+      "summary": "",
+      "source": "首相官邸",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-24T19:53:35+09:00"
+    },
+    {
+      "id": "kantei-868d82aa32faf578",
+      "title": "高市総理は海上保安能力強化に関する関係閣僚会議を開催しました",
+      "link": "https://www.kantei.go.jp/jp/105/actions/202612/24kaijouhoan.html",
+      "published": "2026-12-24T19:40:00+09:00",
+      "summary": "",
+      "source": "首相官邸",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-24T19:53:35+09:00"
+    },
+    {
+      "id": "prtimes-723597ed59cd65c8",
+      "title": "「こども性暴力防止法」の施行に先立ち都が独自に行う取組について（情報提供）",
+      "link": "https://prtimes.jp/main/html/rd/p/000007200.000052467.html",
+      "published": "2026-12-24T18:40:54+09:00",
+      "summary": "[東京都] [画像1: https://prcdn.freetls.fastly.net/release_image/52467/7200/52467-7200-e65e92040abae0a5167f5ad515f5097f-359x95.png?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bound...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "policy",
+      "matched_keywords": [
+        "施行"
+      ],
+      "important": true,
+      "important_reasons": [
+        "施行"
+      ],
+      "decided_by": "rule",
+      "collected_at": "2026-12-24T19:53:35+09:00"
+    },
+    {
+      "id": "mhlw-5391b5aab8ec63fb",
+      "title": "第１４回社会保障審議会年金記録訂正分科会資料",
+      "link": "https://www.mhlw.go.jp/stf/shingi2/newpage_00324.html",
+      "published": "2026-12-24T17:00:00+09:00",
+      "summary": "",
+      "source": "厚生労働省",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [
+        "審議会"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-24T19:53:35+09:00"
+    },
     {
       "id": "digital-c6b7b5619c594ca9",
       "title": "OSS利活用を通じた政府システムの自律性や経済性の向上を目的としたOSPO (Open Source Program Office)​の概要を掲載しました",
@@ -248,6 +344,24 @@
       "important_reasons": [],
       "decided_by": "rule",
       "collected_at": "2026-12-24T16:08:11+09:00"
+    },
+    {
+      "id": "mhlw-acf21332b6bd78a3",
+      "title": "上野厚生労働大臣 閣議後記者会見のお知らせ",
+      "link": "https://www.mhlw.go.jp/stf/newpage_78351.html",
+      "published": "2026-12-24T13:32:00+09:00",
+      "summary": "",
+      "source": "厚生労働省",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [
+        "閣議",
+        "記者会見"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-24T19:53:35+09:00"
     },
     {
       "id": "mhlw-fd336a72fbb74dd9",
@@ -8404,121 +8518,6 @@
       "important_reasons": [],
       "decided_by": "agent",
       "collected_at": "2026-12-12T07:22:34+09:00"
-    },
-    {
-      "id": "maff-2324a5affe0b6d26",
-      "title": "「アス→ノウ プラットフォーム」の会員募集を開始します",
-      "link": "https://www.maff.go.jp/j/press/keiei/zinzai/261211.html",
-      "published": "2026-12-11T14:00:00+09:00",
-      "summary": "",
-      "source": "農林水産省",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "agent",
-      "collected_at": "2026-12-12T07:22:34+09:00"
-    },
-    {
-      "id": "maff-2f6791514cbed4d1",
-      "title": "令和8年度我が国周辺水域の水産資源に関する評価結果が公表されました（スルメイカ）",
-      "link": "https://www.jfa.maff.go.jp/j/press/sigen/261211.html",
-      "published": "2026-12-11T14:00:00+09:00",
-      "summary": "",
-      "source": "農林水産省",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "agent",
-      "collected_at": "2026-12-12T07:22:34+09:00"
-    },
-    {
-      "id": "tdnet-a5c12e0897b2b6b7",
-      "title": "石原産:早期退職優遇制度の実施結果に関するお知らせ",
-      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261211594950.pdf=",
-      "published": "2026-12-11T13:00:00+09:00",
-      "summary": "早期退職優遇制度の実施結果に関するお知らせ",
-      "source": "TDnet適時開示",
-      "source_kind": "決算・開示",
-      "category": "policy",
-      "matched_keywords": [
-        "制度"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-11T13:43:37+09:00"
-    },
-    {
-      "id": "tdnet-cb1ea731bea1aced",
-      "title": "ベステラ:株主優待制度の追加・拡充に関するお知らせ",
-      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261211595151.pdf=",
-      "published": "2026-12-11T12:00:00+09:00",
-      "summary": "株主優待制度の追加・拡充に関するお知らせ",
-      "source": "TDnet適時開示",
-      "source_kind": "決算・開示",
-      "category": "policy",
-      "matched_keywords": [
-        "制度"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-11T13:43:37+09:00"
-    },
-    {
-      "id": "prtimes-f4801fd105c700c2",
-      "title": "山梨県「豊かさ共創スリーアップ実践企業認証制度」で、株式会社CIVIC PRIDEが「プレミアム認証」を取得",
-      "link": "https://prtimes.jp/main/html/rd/p/000000003.000177279.html",
-      "published": "2026-12-11T11:40:52+09:00",
-      "summary": "[株式会社CIVIC PRIDE] 山梨県富士吉田市に本社を置く株式会社CIVIC PRIDE（代表取締役社長：鎌倉 有佑）は、山梨県の「豊かさ共創スリーアップ実践企業認証制度」において、「スリーアップ実践企業（プレミアム認証）」の認証を受けま...",
-      "source": "PR TIMES",
-      "source_kind": "企業発表",
-      "category": "policy",
-      "matched_keywords": [
-        "制度"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-11T13:43:37+09:00"
-    },
-    {
-      "id": "tdnet-7edd3a4a387ee09c",
-      "title": "ハイレックス:株式報酬制度導入に関するお知らせ",
-      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261210594862.pdf=",
-      "published": "2026-12-11T11:30:00+09:00",
-      "summary": "株式報酬制度導入に関するお知らせ",
-      "source": "TDnet適時開示",
-      "source_kind": "決算・開示",
-      "category": "policy",
-      "matched_keywords": [
-        "制度"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-11T13:43:37+09:00"
-    },
-    {
-      "id": "prtimes-4cf77e0ef2aa833c",
-      "title": "ショート動画オーダープラットフォーム「VIDEO TIMES」47都道府県のローカルクリエイターと連携",
-      "link": "https://prtimes.jp/main/html/rd/p/000000426.000000204.html",
-      "published": "2026-12-11T11:30:00+09:00",
-      "summary": "[株式会社ベクトル] 株式会社ベクトル（本社：東京都港区、代表取締役会長兼社長：橋本 浩、東証プライム：6058、以下ベクトル）は、企業が目的や予算に応じてショート動画施策を選んで依頼できるショート動画オーダープラットフォ...",
-      "source": "PR TIMES",
-      "source_kind": "企業発表",
-      "category": "policy",
-      "matched_keywords": [
-        "予算"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-11T13:43:37+09:00"
     }
   ]
 }

@@ -1,30 +1,74 @@
 {
-  "fetched_at": "2026-12-24T16:08:11+09:00",
+  "fetched_at": "2026-12-24T19:53:35+09:00",
   "sources": {
-    "kyoto_u": {
-      "name": "京都大学",
-      "ok": false,
-      "error": "https://www.kyoto-u.ac.jp/ja/rss.xml → <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unabl"
+    "kantei": {
+      "name": "首相官邸",
+      "ok": true,
+      "fetched": 25,
+      "new": 4,
+      "skipped": 0
+    },
+    "egov_pcm": {
+      "name": "e-Gov パブリックコメント",
+      "ok": true,
+      "fetched": 18,
+      "new": 0,
+      "skipped": 0
+    },
+    "digital": {
+      "name": "デジタル庁",
+      "ok": true,
+      "fetched": 30,
+      "new": 0,
+      "skipped": 3
+    },
+    "meti": {
+      "name": "経済産業省",
+      "ok": true,
+      "fetched": 20,
+      "new": 0,
+      "skipped": 0
+    },
+    "mlit": {
+      "name": "国土交通省",
+      "ok": true,
+      "fetched": 14,
+      "new": 0,
+      "skipped": 0
+    },
+    "soumu": {
+      "name": "総務省",
+      "ok": true,
+      "fetched": 20,
+      "new": 1,
+      "skipped": 8
+    },
+    "mhlw": {
+      "name": "厚生労働省",
+      "ok": true,
+      "fetched": 40,
+      "new": 2,
+      "skipped": 4
+    },
+    "maff": {
+      "name": "農林水産省",
+      "ok": true,
+      "fetched": 40,
+      "new": 0,
+      "skipped": 0
     },
     "caa": {
       "name": "消費者庁",
       "ok": true,
       "fetched": 20,
-      "new": 2,
+      "new": 0,
       "skipped": 0
     },
-    "mof": {
-      "name": "財務省",
+    "fsa": {
+      "name": "金融庁",
       "ok": true,
-      "fetched": 40,
-      "new": 2,
-      "skipped": 10
-    },
-    "boj": {
-      "name": "日本銀行",
-      "ok": true,
-      "fetched": 40,
-      "new": 7,
+      "fetched": 15,
+      "new": 0,
       "skipped": 0
     },
     "tdnet": {
@@ -34,363 +78,676 @@
       "new": 0,
       "skipped": 103
     },
-    "stat": {
-      "name": "総務省統計局",
+    "prtimes": {
+      "name": "PR TIMES",
       "ok": true,
-      "fetched": 15,
-      "new": 1,
-      "skipped": 0
+      "fetched": 60,
+      "new": 25,
+      "skipped": 35
     },
     "fsc": {
       "name": "食品安全委員会",
       "ok": true,
-      "fetched": 24,
-      "new": 0,
+      "fetched": 22,
+      "new": 1,
       "skipped": 1
-    },
-    "estat": {
-      "name": "e-Stat 新着統計",
-      "ok": true,
-      "fetched": 20,
-      "new": 12,
-      "skipped": 0
     },
     "jftc": {
       "name": "公正取引委員会",
       "ok": true,
       "fetched": 37,
-      "new": 1,
-      "skipped": 2
-    },
-    "jaxa": {
-      "name": "JAXA",
-      "ok": true,
-      "fetched": 10,
-      "new": 0,
-      "skipped": 10
-    },
-    "nao": {
-      "name": "国立天文台",
-      "ok": true,
-      "fetched": 9,
-      "new": 0,
-      "skipped": 16
-    },
-    "naro": {
-      "name": "農研機構",
-      "ok": true,
-      "fetched": 13,
       "new": 0,
       "skipped": 2
     },
-    "riken": {
-      "name": "理化学研究所",
+    "kyoto_u": {
+      "name": "京都大学",
       "ok": true,
-      "fetched": 40,
-      "new": 0,
+      "fetched": 25,
+      "new": 7,
       "skipped": 0
-    },
-    "jamstec": {
-      "name": "海洋研究開発機構",
-      "ok": true,
-      "fetched": 40,
-      "new": 1,
-      "skipped": 14
-    },
-    "nipr": {
-      "name": "国立極地研究所",
-      "ok": true,
-      "fetched": 3,
-      "new": 0,
-      "skipped": 28
-    },
-    "ffpri": {
-      "name": "森林総合研究所",
-      "ok": true,
-      "fetched": 38,
-      "new": 0,
-      "skipped": 25
-    },
-    "ffpri_press": {
-      "name": "森林総合研究所",
-      "ok": true,
-      "fetched": 40,
-      "new": 1,
-      "skipped": 30
-    },
-    "fra": {
-      "name": "水産研究・教育機構",
-      "ok": true,
-      "fetched": 40,
-      "new": 0,
-      "skipped": 106
-    },
-    "u_tokyo": {
-      "name": "東京大学",
-      "ok": true,
-      "fetched": 17,
-      "new": 3,
-      "skipped": 3
-    },
-    "nagoya_u": {
-      "name": "名古屋大学",
-      "ok": true,
-      "fetched": 10,
-      "new": 0,
-      "skipped": 0
-    },
-    "bunka": {
-      "name": "文化庁",
-      "ok": true,
-      "fetched": 36,
-      "new": 0,
-      "skipped": 162
-    },
-    "mext": {
-      "name": "文部科学省",
-      "ok": true,
-      "fetched": 1,
-      "new": 0,
-      "skipped": 20
-    },
-    "jst": {
-      "name": "科学技術振興機構",
-      "ok": true,
-      "fetched": 8,
-      "new": 1,
-      "skipped": 1
-    },
-    "scienceportal": {
-      "name": "サイエンスポータル",
-      "ok": true,
-      "fetched": 8,
-      "new": 1,
-      "skipped": 2
-    },
-    "ndl_ca": {
-      "name": "国立国会図書館",
-      "ok": true,
-      "fetched": 12,
-      "new": 6,
-      "skipped": 18
     }
   },
   "new_counts": {
-    "policy": 2,
-    "product": 0,
-    "corporate": 0,
-    "stats": 20,
-    "safety": 3,
+    "policy": 7,
+    "product": 15,
+    "corporate": 8,
+    "stats": 1,
+    "safety": 2,
     "trend": 0,
-    "science": 13
+    "science": 7
   },
   "new_items": [
     {
-      "id": "boj-5fc80bfd3e49d0f5",
-      "title": "「債券市場参加者会合」第25回議事要旨等（2026年12月7、8日）",
-      "link": "http://www.boj.or.jp/paym/bond/mbond_list/mbond261224.pdf",
-      "published": "2026-12-24T16:00:00+09:00",
+      "id": "kantei-1c28fd43f4bc8c3f",
+      "title": "経団連審議員会 高市総理ビデオメッセージ",
+      "link": "https://www.kantei.go.jp/jp/105/discourse/20261224message.html",
+      "published": "2026-12-25T03:00:00+09:00",
       "summary": "",
-      "source": "日本銀行",
+      "source": "首相官邸",
       "source_kind": "政府",
-      "category": "stats",
+      "category": "policy",
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
       "decided_by": "fallback",
-      "collected_at": "2026-12-24T16:08:11+09:00"
+      "collected_at": "2026-12-24T19:53:35+09:00"
     },
     {
-      "id": "ndl_ca-971201f2b937f9aa",
-      "title": "日本図書館協会（JLA）目録委員会、『日本目録規則1987年版』及びその周辺資料をオープン化",
-      "link": "https://current.ndl.go.jp/car/289419",
-      "published": "2026-12-24T15:34:33+09:00",
-      "summary": "2026年12月10日、日本図書館協会（JLA）目録委員会が、『日本目録規則1987年版』及びその周辺資料をオープン化したと発表しました。 『日本目録規則1987年版改訂3版』（2006）のPDF版がCC-BY（表示）ライセンスで公開されました。また、JLAによるインターネット公開許諾が行われたことにより、1987年版（1987）への案（1985-1986）から改訂版第9章電子資料改訂版（2000…",
-      "source": "国立国会図書館",
-      "source_kind": "紹介",
+      "id": "kantei-3271b756a6b825d1",
+      "title": "高市総理は沖縄政策協議会に出席しました",
+      "link": "https://www.kantei.go.jp/jp/105/actions/202612/24kyougikai.html",
+      "published": "2026-12-25T00:25:00+09:00",
+      "summary": "",
+      "source": "首相官邸",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-24T19:53:35+09:00"
+    },
+    {
+      "id": "kantei-553d894849f23c72",
+      "title": "高市総理は政府与党政策懇談会に出席しました",
+      "link": "https://www.kantei.go.jp/jp/105/actions/202612/24yotou_kondankai.html",
+      "published": "2026-12-24T23:20:00+09:00",
+      "summary": "",
+      "source": "首相官邸",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-24T19:53:35+09:00"
+    },
+    {
+      "id": "kyoto_u-e1ba327770768b21",
+      "title": "ペロブスカイト太陽電池の高効率・高耐久化を同時に実現―新たな正孔回収材料iso-PATAT-Xの開発―",
+      "link": "https://www.kyoto-u.ac.jp/ja/research-news/2026-12-24-6",
+      "published": "2026-12-24T21:00:00+09:00",
+      "summary": "",
+      "source": "京都大学",
+      "source_kind": "大学",
       "category": "science",
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
       "decided_by": "rule",
-      "collected_at": "2026-12-24T16:08:11+09:00"
+      "collected_at": "2026-12-24T19:53:35+09:00"
     },
     {
-      "id": "caa-6f5586255c2bbb62",
-      "title": "消費者安全法の重大事故等に係る公表について(12月24日)",
-      "link": "https://www.caa.go.jp/notice/entry/048664/",
-      "published": "2026-12-24T15:30:00+09:00",
-      "summary": "消費者安全法の重大事故等に係る公表について(12月24日)",
-      "source": "消費者庁",
-      "source_kind": "政府",
-      "category": "safety",
+      "id": "kyoto_u-b3fa2a88e7ca10f1",
+      "title": "濃厚接触者の特定、記憶と客観記録のズレ―高精度測位技術で学校の接触履歴を評価―",
+      "link": "https://www.kyoto-u.ac.jp/ja/research-news/2026-12-24-3",
+      "published": "2026-12-24T21:00:00+09:00",
+      "summary": "京都大学大学院総合生存学館の進藤颯仁 博士課程学生、水本憲治 同准教授（両名は共同筆頭著者）らの研究グループは、感染症対策で行われる接触者調査において、アンケートによる「記憶」と超広帯域（UWB）測位による「客観的記録」のズレを実証しました。中学校の教室で5日間の調査を行った結果、新型コロナウイルス感染症の流行時に日本で用いられた距離・時間の基準（1メートル以内で1日累計15分以上）では、5日間の…",
+      "source": "京都大学",
+      "source_kind": "大学",
+      "category": "science",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-24T19:53:35+09:00"
+    },
+    {
+      "id": "kyoto_u-e6339c5a7e1b033f",
+      "title": "ナノ空間を持つ分子を3Dプリントする～分子が自ら集まる力で多孔性材料を自由に形づくる～",
+      "link": "https://www.kyoto-u.ac.jp/ja/research-news/2026-12-24-2",
+      "published": "2026-12-24T21:00:00+09:00",
+      "summary": "",
+      "source": "京都大学",
+      "source_kind": "大学",
+      "category": "science",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-24T19:53:35+09:00"
+    },
+    {
+      "id": "kyoto_u-073b183e4c0f4b03",
+      "title": "TFE3遺伝子を原因とする2つの希少がんの「血管を作る仕組み」を比較―TFE3再構成腎細胞癌の血管新生に不可欠な細胞と制御因子を特定―",
+      "link": "https://www.kyoto-u.ac.jp/ja/research-news/2026-12-24-1",
+      "published": "2026-12-24T21:00:00+09:00",
+      "summary": "",
+      "source": "京都大学",
+      "source_kind": "大学",
+      "category": "science",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-24T19:53:35+09:00"
+    },
+    {
+      "id": "kyoto_u-4dcf8ea8f58c9440",
+      "title": "加熱を半減した原子の高速状態読み出しに成功―中性原子方式量子コンピュータの高速化・大規模化に貢献―",
+      "link": "https://www.kyoto-u.ac.jp/ja/research-news/2026-12-24-5",
+      "published": "2026-12-24T21:00:00+09:00",
+      "summary": "量子コンピュータは従来のコンピュータでは膨大な時間を要する特定の問題を、高速に解く技術として期待されています。いくつかの方式がありますが、中でも冷却した電気的中性の原子をレーザー光でトラップして量子ビットとする中性原子方式は、大きな冷却システムが不要であることや量子ビット数を比較的増やしやすいなどの特徴を持ち、近年盛んに研究が行われています。この方式では、量子ビットの状態を読みだすため中性原子に別…",
+      "source": "京都大学",
+      "source_kind": "大学",
+      "category": "science",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-24T19:53:35+09:00"
+    },
+    {
+      "id": "kyoto_u-e0de63582a7e8ca1",
+      "title": "宇宙の電子は、多数の波で「じわじわ」、強い波で「一気に」加速される―探査衛星「あらせ」が捉えた強い電磁波による急速な電子加速の手がかり―",
+      "link": "https://www.kyoto-u.ac.jp/ja/research-news/2026-12-24-4",
+      "published": "2026-12-24T21:00:00+09:00",
+      "summary": "金沢大学大学院自然科学研究科電子情報通信学専攻博士前期課程の徳田晴哉氏（研究当時）、学術メディア創成センター／理工研究域先端宇宙理工学研究センターの笠原禎也教授、理工研究域電子情報通信学系／先端宇宙理工学研究センターの松田昇也准教授は、京都大学生存圏研究所の栗田怜准教授と小嶋浩嗣教授、同大学院理学研究科の松岡彩子教授、東京大学大学院理学系研究科、大阪大学大学院理学研究科、名古屋大学宇宙地球環境研究…",
+      "source": "京都大学",
+      "source_kind": "大学",
+      "category": "science",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-24T19:53:35+09:00"
+    },
+    {
+      "id": "kyoto_u-cc125b9b976373fd",
+      "title": "血液凝固の制御因子の活性化機構を解明―血栓症の新たな治療薬の開発につながる成果―",
+      "link": "https://www.kyoto-u.ac.jp/ja/research-news/2026-12-24-0",
+      "published": "2026-12-24T21:00:00+09:00",
+      "summary": "京都大学大学院医学研究科 足立誠 助教、林到炫 同特定准教授（研究当時、現：京都産業大学生命科学部准教授）、岩田想 同教授（兼：京都大学大学院生命科学研究科教授）、浅田秀基 同特定准教授らの研究グループは、千葉大学量子生命構造創薬センター 安田賢司 特任准教授、同大大学院理学研究院 村田武士 教授、京都工芸繊維大学 岸川淳一 准教授、京都大学医生物学研究所 杉田征彦 准教授、大阪大学蛋白質研究所…",
+      "source": "京都大学",
+      "source_kind": "大学",
+      "category": "science",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-24T19:53:35+09:00"
+    },
+    {
+      "id": "prtimes-f784420c5f58f1dd",
+      "title": "岡山の地域ゼネコン・佐藤建設、2027年から住宅事業へBIM活用を拡大 ― 住宅設計業務の標準化を推進",
+      "link": "https://prtimes.jp/main/html/rd/p/000000016.000134876.html",
+      "published": "2026-12-24T19:40:02+09:00",
+      "summary": "[佐藤建設株式会社] 岡山県を拠点に建築・土木・住宅事業などを展開する佐藤建設株式会社（本社：岡山県勝田郡勝央町、代表取締役社長：佐藤公泰、以下「佐藤建設」）は、2027年から住宅事業部門「ベル・ホーム」へBIM（Building Inf...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
       "matched_keywords": [
-        "事故"
+        "代表取締役"
       ],
       "important": false,
       "important_reasons": [],
       "decided_by": "rule",
-      "collected_at": "2026-12-24T16:08:11+09:00"
+      "collected_at": "2026-12-24T19:53:35+09:00"
     },
     {
-      "id": "caa-81dfd066716f6ac5",
-      "title": "SNSをきっかけに、アフィリエイトに係る会員契約を締結させ、新たな会員の勧誘を行わせる事業者に関する注意喚起",
-      "link": "https://www.caa.go.jp/notice/entry/048620/",
-      "published": "2026-12-24T15:30:00+09:00",
-      "summary": "SNSをきっかけに、アフィリエイトに係る会員契約を締結させ、新たな会員の勧誘を行わせる事業者に関する注意喚起",
-      "source": "消費者庁",
-      "source_kind": "政府",
-      "category": "safety",
+      "id": "prtimes-2f20e2ae1c117f59",
+      "title": "ノートン VPN、新機能「Content Anywhere」を提供開始",
+      "link": "https://prtimes.jp/main/html/rd/p/000000095.000069936.html",
+      "published": "2026-12-24T19:40:02+09:00",
+      "summary": "[株式会社ノートンライフロック] Genのサイバーセーフティブランドであるノートンは、特許出願中のVPN新機能「Content Anywhere」の提供を開始しました。本機能は、特定の国向けのコンテンツにアクセスする際にサーバーの接続先を切り替えなけれ...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
       "matched_keywords": [
-        "注意喚起"
+        "提供開始"
+      ],
+      "important": true,
+      "important_reasons": [
+        "提供開始"
+      ],
+      "decided_by": "rule",
+      "collected_at": "2026-12-24T19:53:35+09:00"
+    },
+    {
+      "id": "prtimes-3f96574e91130224",
+      "title": "冬コミで「読む側」から、来年は「つくる側」へ。漫画制作サービス「GreenHorn」の新機能を紹介",
+      "link": "https://prtimes.jp/main/html/rd/p/000000014.000166905.html",
+      "published": "2026-12-24T19:40:02+09:00",
+      "summary": "[株式会社同人] 株式会社同人（本社：大阪府東大阪市、代表取締役：大前秀人）は、冬のコミックマーケットをきっかけに「自分も作品をつくってみたい」と感じた方に向けて、漫画・イラストコミッションサービス「GreenHorn（グリ...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
       ],
       "important": false,
       "important_reasons": [],
       "decided_by": "rule",
-      "collected_at": "2026-12-24T16:08:11+09:00"
+      "collected_at": "2026-12-24T19:53:35+09:00"
     },
     {
-      "id": "ndl_ca-7acd875aa520300d",
-      "title": "研究評価に関するサンフランシスコ宣言（DORA）、責任ある研究評価の実践のためのスターターキットを公開",
-      "link": "https://current.ndl.go.jp/car/289417",
-      "published": "2026-12-24T15:09:23+09:00",
-      "summary": "2026年12月17日、研究評価に関するサンフランシスコ宣言（DORA）が、より公正な研究・研究者評価を行うためのスターターキットを公開しました。DORAの発表によると、キットでは、研究者、研究機関、資金提供者、政策立案者、ジャーナル・出版者に向け、役割ごとに特化した手軽な出発点を提供するとしています。 キットには、実践的なツールや実践例が含まれています。例えば、研究者に向けたキットでは、採用・昇…",
-      "source": "国立国会図書館",
-      "source_kind": "紹介",
-      "category": "science",
-      "matched_keywords": [],
+      "id": "prtimes-dfa03bcbdd6fc728",
+      "title": "2027年は未年！「冬土用未の日」にちなんだ火鍋が登場 神戸ポークや淡路・明石の魚介など、兵庫県産食材をふんだんに使用",
+      "link": "https://prtimes.jp/main/html/rd/p/000000367.000027446.html",
+      "published": "2026-12-24T19:40:02+09:00",
+      "summary": "[ケンミン食品株式会社] ビーフンシェアNo.1※1のケンミン食品株式会社が運営する、西日本唯一※2の全品グルテンフリー中国料理店「健民ダイニング」（神戸市中央区）では、2027年1月5日（火）より、兵庫県産食材をふんだんに使用した「兵...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "登場"
+      ],
       "important": false,
       "important_reasons": [],
       "decided_by": "rule",
-      "collected_at": "2026-12-24T16:08:11+09:00"
+      "collected_at": "2026-12-24T19:53:35+09:00"
     },
     {
-      "id": "ndl_ca-06fb7f99271dc284",
-      "title": "『カレントアウェアネス-E』537号を発行",
-      "link": "https://current.ndl.go.jp/story/289415",
-      "published": "2026-12-24T15:02:03+09:00",
-      "summary": "『カレントアウェアネス-E』537号を発行しました。 ■E2936■ 調べもの体験プログラム：10年の歩みとこれから 国立国会図書館国際子ども図書館児童サービス課 ■E2937■ 「4Cツールボックス」：公共空間・サービスに関するユーザー参加型イノベーションのためのガイド 利用者サービス部サービス運営課・福井千衣（ふくいちえ） ■E2938■ 第76回長野県図書館大会第1分科会・令和8年度第1回こ…",
-      "source": "国立国会図書館",
-      "source_kind": "紹介",
-      "category": "science",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-24T16:08:11+09:00"
-    },
-    {
-      "id": "ndl_ca-cb1e24cdf8ecfbd3",
-      "title": "E2937 - 「4Cツールボックス」：公共空間・サービスに関するユーザー参加型イノベーションのためのガイド",
-      "link": "https://current.ndl.go.jp/e2937",
-      "published": "2026-12-24T15:00:16+09:00",
-      "summary": "カレントアウェアネス-E No.537 2026.12.24 E2937 「4Cツールボックス」：公共空間・サービスに関するユーザー参加型イノベーションのためのガイド 国立国会図書館利用者サービス部サービス運営課・福井千衣（ふくいちえ） 2025年9月、公共の空間及びサービスのイノベーションをユーザー参加により促すガイド「4Cツールボックス」が公表された。これは、ハンブルク州立・大学図書館（ドイツ…",
-      "source": "国立国会図書館",
-      "source_kind": "紹介",
-      "category": "science",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-24T16:08:11+09:00"
-    },
-    {
-      "id": "ndl_ca-4596a2b0e7896cc5",
-      "title": "E2936 - 調べもの体験プログラム：10年の歩みとこれから",
-      "link": "https://current.ndl.go.jp/e2936",
-      "published": "2026-12-24T15:00:11+09:00",
-      "summary": "カレントアウェアネス-E No.537 2026.12.24 E2936 調べもの体験プログラム：10年の歩みとこれから 国立国会図書館国際子ども図書館児童サービス課 2016年4月に国立国会図書館国際子ども図書館（以下「子ども図書館」）が調べもの体験プログラム（以下「体験プログラム」； CA1956 参照）を開始してから10年余りが経過した。本稿では、体験プログラム、そして同プログラムを活用した…",
-      "source": "国立国会図書館",
-      "source_kind": "紹介",
-      "category": "science",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-24T16:08:11+09:00"
-    },
-    {
-      "id": "ndl_ca-bd32436548a13c73",
-      "title": "No.537 （E2936-E2938） 2026.12.24",
-      "link": "https://current.ndl.go.jp/book/289067",
-      "published": "2026-12-24T15:00:06+09:00",
-      "summary": "続きを読む",
-      "source": "国立国会図書館",
-      "source_kind": "紹介",
-      "category": "science",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-24T16:08:11+09:00"
-    },
-    {
-      "id": "boj-4af1ea103b554de1",
-      "title": "DLT連携サンドボックスの取組み状況～中銀マネーのオンチェーン対応に向けた論点整理と検討状況～",
-      "link": "http://www.boj.or.jp/paym/digital/dig261224a1.pdf",
-      "published": "2026-12-24T15:00:00+09:00",
+      "id": "kantei-868d82aa32faf578",
+      "title": "高市総理は海上保安能力強化に関する関係閣僚会議を開催しました",
+      "link": "https://www.kantei.go.jp/jp/105/actions/202612/24kaijouhoan.html",
+      "published": "2026-12-24T19:40:00+09:00",
       "summary": "",
-      "source": "日本銀行",
+      "source": "首相官邸",
       "source_kind": "政府",
-      "category": "stats",
+      "category": "policy",
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
       "decided_by": "fallback",
-      "collected_at": "2026-12-24T16:08:11+09:00"
+      "collected_at": "2026-12-24T19:53:35+09:00"
     },
     {
-      "id": "boj-b1c616b57623bf4d",
-      "title": "事務局説明資料（2）（第12回中央銀行デジタル通貨に関する連絡協議会）",
-      "link": "http://www.boj.or.jp/paym/digital/dig261224a.pdf",
-      "published": "2026-12-24T15:00:00+09:00",
-      "summary": "",
-      "source": "日本銀行",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [],
+      "id": "prtimes-1f1daec18dbda749",
+      "title": "発売から約2か月で累計2.8万部突破！ 長倉顕太の『どっちでもいい』が好評につき5刷に！",
+      "link": "https://prtimes.jp/main/html/rd/p/000000493.000052297.html",
+      "published": "2026-12-24T19:15:18+09:00",
+      "summary": "[株式会社飛鳥新社] 株式会社飛鳥新社（本社：東京都千代田区）が10月に刊行した、ベストセラー作家・長倉顕太の新刊『どっちでもいい―「我慢」を手放す40の言葉』が、好評につき5刷、累計発行部数2.8万部となりました。従来の自己分...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "発売"
+      ],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-24T16:08:11+09:00"
+      "decided_by": "rule",
+      "collected_at": "2026-12-24T19:53:35+09:00"
     },
     {
-      "id": "boj-16ab87c18bea7ebc",
-      "title": "事務局説明資料（1）（第12回中央銀行デジタル通貨に関する連絡協議会）",
-      "link": "http://www.boj.or.jp/paym/digital/dig261224b.pdf",
-      "published": "2026-12-24T15:00:00+09:00",
-      "summary": "",
-      "source": "日本銀行",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [],
+      "id": "prtimes-f16fb266111468be",
+      "title": "〈Ｇｕｒｕａｔｓｕ〉〈ＫＯＫＯＫＯ〉など人気店が登場！ ２０２７年のグルメ初めに！ご褒美スイーツ＆海鮮グルメ 松坂屋上野店 最旬グルメ",
+      "link": "https://prtimes.jp/main/html/rd/p/000002549.000005342.html",
+      "published": "2026-12-24T19:15:18+09:00",
+      "summary": "[株式会社大丸松坂屋百貨店] 松坂屋上野店の食品フロア「ほっぺタウン」では、週替わりで話題の人気ショップが登場する期間限定イベントを開催中。新しい年の始まりは、おいしいグルメでスタート！１月は、新年のグルメ初めにぴったりなごち...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "登場",
+        "期間限定"
+      ],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-24T16:08:11+09:00"
+      "decided_by": "rule",
+      "collected_at": "2026-12-24T19:53:35+09:00"
     },
     {
-      "id": "boj-a355f714ce317c19",
-      "title": "（日銀レビュー）進化する決済システムと中央銀行の役割",
-      "link": "http://www.boj.or.jp/research/wps_rev/rev_2026/rev26j15.htm",
-      "published": "2026-12-24T15:00:00+09:00",
-      "summary": "",
-      "source": "日本銀行",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [],
+      "id": "prtimes-8c3b2c06faf69aef",
+      "title": "西洋の空気感と日本の感性が息づく新コンセプトショップ〈PARIGOT岡山〉インテリアデザインコンセプトを一挙公開",
+      "link": "https://prtimes.jp/main/html/rd/p/000000161.000046006.html",
+      "published": "2026-12-24T19:15:18+09:00",
+      "summary": "[株式会社アクセ] 株式会社アクセ(代表取締役社長 高垣孝久：広島県尾道市)が岡山一番街に移転増床した新コンセプトショップ、〈PARIGOT OKAYAMA（パリゴ岡山）〉。 待望のメンズフロアを導入し、10月31日にグランドオープンいたし...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-24T16:08:11+09:00"
+      "decided_by": "rule",
+      "collected_at": "2026-12-24T19:53:35+09:00"
     },
     {
-      "id": "mof-6cb3db1840c499fa",
-      "title": "片山財務大臣兼内閣府特命担当大臣閣議後記者会見の概要(令和8年12月22日(火曜日))",
-      "link": "https://www.mof.go.jp/public_relations/conference/my20261222.html",
-      "published": "2026-12-24T13:40:00+09:00",
+      "id": "prtimes-2b2f0559568e8110",
+      "title": "おてつたび、JR東日本「大人の休日倶楽部」との協業で地域への新たな人の流れを創出",
+      "link": "https://prtimes.jp/main/html/rd/p/000000232.000036175.html",
+      "published": "2026-12-24T18:40:54+09:00",
+      "summary": "[株式会社おてつたび] お手伝いと旅を掛け合わせ、地域の人手不足の解消と関係人口の創出に取り組むマッチングサービス「おてつたび」を運営する株式会社おてつたび（本社：東京都品川区、代表取締役CEO：永岡里菜、以下「おてつたび」...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-24T19:53:35+09:00"
+    },
+    {
+      "id": "prtimes-4c9326631e2399b4",
+      "title": "店舗内装・住宅リフォームの設計・施工を手がける株式会社CozyDesign、奈良県三郷町に本社を移転",
+      "link": "https://prtimes.jp/main/html/rd/p/000000001.000197063.html",
+      "published": "2026-12-24T18:40:54+09:00",
+      "summary": "[株式会社CozyDesign] 株式会社CozyDesign（代表取締役 林 勇気）は、2026年12月、奈良県生駒郡三郷町の「奈良三郷オフィス」に本社を移転しました。三郷に出社する社員が増えたことから、設計と工事の拠点、お客様との打ち合わせ場所...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-24T19:53:35+09:00"
+    },
+    {
+      "id": "prtimes-723597ed59cd65c8",
+      "title": "「こども性暴力防止法」の施行に先立ち都が独自に行う取組について（情報提供）",
+      "link": "https://prtimes.jp/main/html/rd/p/000007200.000052467.html",
+      "published": "2026-12-24T18:40:54+09:00",
+      "summary": "[東京都] [画像1: https://prcdn.freetls.fastly.net/release_image/52467/7200/52467-7200-e65e92040abae0a5167f5ad515f5097f-359x95.png?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bound...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "policy",
+      "matched_keywords": [
+        "施行"
+      ],
+      "important": true,
+      "important_reasons": [
+        "施行"
+      ],
+      "decided_by": "rule",
+      "collected_at": "2026-12-24T19:53:35+09:00"
+    },
+    {
+      "id": "prtimes-9faaf3a3d895fd99",
+      "title": "確定申告アプリ「トラストプラス」2027年分の青色申告特別控除「最大75万円」に対応する「帳簿の保存機能」をアップデートして提供開始",
+      "link": "https://prtimes.jp/main/html/rd/p/000000007.000150718.html",
+      "published": "2026-12-24T18:40:54+09:00",
+      "summary": "[株式会社トラストプラス] 株式会社トラストプラス（神奈川県横浜市鶴見区、代表取締役 佐藤遼太郎）は、個人事業主・フリーランス向けの確定申告アプリ「トラストプラス」をアップデートし、「優良な電子帳簿」の保存に対応します。 202...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "提供開始"
+      ],
+      "important": true,
+      "important_reasons": [
+        "提供開始"
+      ],
+      "decided_by": "rule",
+      "collected_at": "2026-12-24T19:53:35+09:00"
+    },
+    {
+      "id": "prtimes-15a0fbf34bbfe2a8",
+      "title": "【横須賀市ふるさと納税】 世界一受賞の「横須賀ビール」と、 醸造副産物をアップサイクルした「ガリゴリクッキー」！ 数量限定で返礼品として登場",
+      "link": "https://prtimes.jp/main/html/rd/p/000000720.000128894.html",
+      "published": "2026-12-24T18:40:54+09:00",
+      "summary": "[横須賀市] 神奈川県横須賀市は、有限会社たのし屋本舗（神奈川県横須賀市追浜町、代表者：下澤 敏也）の「横須賀ビール定 番3種・ガリゴリクッキー5種」の限定セットを、ポータルサイト「ふるさとチョイス」などにて出品い...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "登場",
+        "数量限定"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-24T19:53:35+09:00"
+    },
+    {
+      "id": "prtimes-e8dd12bf509c7811",
+      "title": "「東京の子供のこころと学び・生活に関する３か年アンケート」令和８年度調査結果",
+      "link": "https://prtimes.jp/main/html/rd/p/000007202.000052467.html",
+      "published": "2026-12-24T18:40:54+09:00",
+      "summary": "[東京都] [画像1: https://prcdn.freetls.fastly.net/release_image/52467/7202/52467-7202-76735fdf55f3271dd22500837b24d3dc-359x95.png?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&a...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "stats",
+      "matched_keywords": [
+        "調査結果"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-24T19:53:35+09:00"
+    },
+    {
+      "id": "prtimes-f0ced37e3240810b",
+      "title": "ろう者と聴者の実話から生まれた絵本 『きこえない おともだちが やってきた』Amazon 12/24予約開始",
+      "link": "https://prtimes.jp/main/html/rd/p/000000018.000149524.html",
+      "published": "2026-12-24T18:40:54+09:00",
+      "summary": "[一般社団法人 日本手話文化協会] [画像1: https://prcdn.freetls.fastly.net/release_image/149524/18/149524-18-66cc21412cc5930ecbce2520981c94a0-1085x1212.jpg?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "予約開始"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-24T19:53:35+09:00"
+    },
+    {
+      "id": "prtimes-31fcd248b6f4b5e3",
+      "title": "【1月3日販売開始】福岡の「おいしい」を持ち帰ろう。大丸福岡天神店にて、デパ地下のお買い物に寄り添うオリジナルエコバッグ「だいまる おいしいばっぐ。」が初登場！",
+      "link": "https://prtimes.jp/main/html/rd/p/000004142.000025003.html",
+      "published": "2026-12-24T18:15:20+09:00",
+      "summary": "[株式会社 大丸松坂屋百貨店] ※12/23時点。販売場所は今後変更になる可能性がございます。 [画像1: https://prcdn.freetls.fastly.net/release_image/25003/4142/25003-4142-205e11f8a76e2a456781e2c5e1bde815-3900x3217.jpg?width=536&qu...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "販売開始",
+        "登場"
+      ],
+      "important": true,
+      "important_reasons": [
+        "販売開始"
+      ],
+      "decided_by": "rule",
+      "collected_at": "2026-12-24T19:53:35+09:00"
+    },
+    {
+      "id": "prtimes-c5f3630d32de64f8",
+      "title": "『呪術廻戦』×『よあけのうた』jo0ji のコラボMVがジャンプチャンネルにて12月24日（木）20時より公開決定！",
+      "link": "https://prtimes.jp/main/html/rd/p/000002115.000002610.html",
+      "published": "2026-12-24T18:15:20+09:00",
+      "summary": "[株式会社小学館集英社プロダクション(ShoPro)] [画像1: https://prcdn.freetls.fastly.net/release_image/2610/2115/2610-2115-f3616c59082cf90db7d7128842c54638-1920x1080.jpg?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=…",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "コラボ"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-24T19:53:35+09:00"
+    },
+    {
+      "id": "prtimes-406ac815aa765a08",
+      "title": "“ロックンロール教団”によるコンピレーションアルバム『ロックンロールを始めよう』発売記念POP-UPショップ開催！",
+      "link": "https://prtimes.jp/main/html/rd/p/000000441.000033531.html",
+      "published": "2026-12-24T18:15:20+09:00",
+      "summary": "[株式会社ディスクユニオン] [画像1: https://prcdn.freetls.fastly.net/release_image/33531/441/33531-441-6170a03d59c3237b81d5f5001001d2b4-1080x1350.jpg?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "発売"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-24T19:53:35+09:00"
+    },
+    {
+      "id": "prtimes-adb9aee658da5de4",
+      "title": "ギャルパフォーマンスグループ・GALEDGE.（ギャレッジ）と大人気キーボードアプリ「Simeji」がコラボ！デビューを記念した診断イベント「あなたのギャルマインド度診断」を12月24日(木)から開催",
+      "link": "https://prtimes.jp/main/html/rd/p/000001035.000025517.html",
+      "published": "2026-12-24T18:15:20+09:00",
+      "summary": "[株式会社TWIN PLANET] この度、2026年10月にデビューしたギャルパフォーマンスグループ・GALEDGE.（ギャレッジ）と、バイドゥ株式会社が提供する、ダウンロード数8,000万（※）を誇るきせかえ顔文字キーボードアプリ「Simeji」（iOS/And...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "コラボ"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-24T19:53:35+09:00"
+    },
+    {
+      "id": "prtimes-c0ebcbe12df1fa33",
+      "title": "Biz Freak、製造業向けAX支援サービス「製造業AX」を提供開始",
+      "link": "https://prtimes.jp/main/html/rd/p/000000032.000139584.html",
+      "published": "2026-12-24T17:41:05+09:00",
+      "summary": "[株式会社Biz Freak] 設計・生産・営業・技能継承の4領域で、投資対効果の高い業務からAIを組み込み、構想策定から開発・現場定着までを一気通貫で支援。生成AIを「導入したが成果が見えない」製造業の課題に応えます。 [画像1: https...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "提供開始"
+      ],
+      "important": true,
+      "important_reasons": [
+        "提供開始"
+      ],
+      "decided_by": "rule",
+      "collected_at": "2026-12-24T19:53:35+09:00"
+    },
+    {
+      "id": "prtimes-7a22aeb6637ce4c9",
+      "title": "空間アドレスプラットフォーム「MIRGRID」を正式リリース",
+      "link": "https://prtimes.jp/main/html/rd/p/000000002.000170605.html",
+      "published": "2026-12-24T17:41:05+09:00",
+      "summary": "[株式会社ミラリスタ] 株式会社ミラリスタ（本社：東京都品川区、代表取締役CEO：金野幸治、以下 ミラリスタ）は、2026年12月24日、現実空間のあらゆる位置に固有のアドレスを付与し、さまざまなデータを位置でつなぐ空間アドレスプラ...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-24T19:53:35+09:00"
+    },
+    {
+      "id": "prtimes-1ac43795323e14c7",
+      "title": "DJI Osmoシリーズで撮影から編集まで体験できる「Vlog撮影体験会」を1月16日・30日に開催",
+      "link": "https://prtimes.jp/main/html/rd/p/000001390.000016343.html",
+      "published": "2026-12-24T17:15:22+09:00",
+      "summary": "[株式会社セキド] DJI（ディージェイアイ）正規販売代理店の株式会社セキド（本社: 東京都港区、代表取締役: 大下貴之）は、2027年1月16日（土）・30日（土）に、DJI | Hasselblad Authorized Concept Store 東京表参道で「Vlog撮...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-24T19:53:35+09:00"
+    },
+    {
+      "id": "prtimes-7b8107a560b112b4",
+      "title": "povoモデルを活用したデジタルモバイルブランド「dayup」をベトナムで提供開始",
+      "link": "https://prtimes.jp/main/html/rd/p/000000282.000128076.html",
+      "published": "2026-12-24T17:15:22+09:00",
+      "summary": "[KDDI Digital Life株式会社] KDDI、KDDI Digital Lifeは2026年12月24日、ベトナム郵便電気通信グループ(本社：ベトナム ハノイ市、CEO：Huỳnh Quang Liem、以下 VNPT)と共同で、ベトナム市場向けの新たなデジタルモバイルブランド「dayup(...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "提供開始"
+      ],
+      "important": true,
+      "important_reasons": [
+        "提供開始"
+      ],
+      "decided_by": "rule",
+      "collected_at": "2026-12-24T19:53:35+09:00"
+    },
+    {
+      "id": "prtimes-c619ed234508fd6d",
+      "title": "国内唯一の取扱企業として、中国・清華大学発の量子技術企業Huayi Quantum社製イオントラップ量子コンピュータおよび関連製品を販売開始",
+      "link": "https://prtimes.jp/main/html/rd/p/000000324.000049537.html",
+      "published": "2026-12-24T17:15:22+09:00",
+      "summary": "[株式会社光響] 株式会社光響はこのたび、華翊博奥（北京）量子科技有限公司（HYQ Co., Ltd.／Huayi Quantum、以下「HYQ社」）製のイオントラップ量子コンピュータおよび関連製品の販売を開始いたしました。2026年12月現在、日本...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "販売開始"
+      ],
+      "important": true,
+      "important_reasons": [
+        "販売開始"
+      ],
+      "decided_by": "rule",
+      "collected_at": "2026-12-24T19:53:35+09:00"
+    },
+    {
+      "id": "prtimes-ff11458e93d54428",
+      "title": "折りたたむと厚さ10mm、重さ61g。MagSafe対応のカマキリ型スマホスタンド「Fotorgear」を【2027年１月２７日】発売",
+      "link": "https://prtimes.jp/main/html/rd/p/000000190.000043758.html",
+      "published": "2026-12-24T17:15:22+09:00",
+      "summary": "[UI] [画像1: https://prcdn.freetls.fastly.net/release_image/43758/190/43758-190-5726d88280a7a760e8bf9921a16294e3-826x826.png?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&am...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "発売"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-24T19:53:35+09:00"
+    },
+    {
+      "id": "prtimes-35d830313e2c1b3a",
+      "title": "女子小中高生に人気のYouTubeチャンネル「めるぷち」の選抜生全国ツアーinイオンモール第2弾が決定 2027年1月16日（土）から和歌山・福島・愛知・京都の4会場で開催",
+      "link": "https://prtimes.jp/main/html/rd/p/000000469.000015757.html",
+      "published": "2026-12-24T17:15:22+09:00",
+      "summary": "[株式会社VAZ] 株式会社VAZ（本社：東京都中央区、代表取締役社長：谷鉄也、以下VAZ）は、自社で運営する女子小中高生チャンネル「めるぷち」の選抜生が全国のイオンモールを巡る「めるぷち選抜生全国ツアーinイオンモール」の...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-24T19:53:35+09:00"
+    },
+    {
+      "id": "mhlw-5391b5aab8ec63fb",
+      "title": "第１４回社会保障審議会年金記録訂正分科会資料",
+      "link": "https://www.mhlw.go.jp/stf/shingi2/newpage_00324.html",
+      "published": "2026-12-24T17:00:00+09:00",
       "summary": "",
-      "source": "財務省",
+      "source": "厚生労働省",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [
+        "審議会"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-24T19:53:35+09:00"
+    },
+    {
+      "id": "mhlw-acf21332b6bd78a3",
+      "title": "上野厚生労働大臣 閣議後記者会見のお知らせ",
+      "link": "https://www.mhlw.go.jp/stf/newpage_78351.html",
+      "published": "2026-12-24T13:32:00+09:00",
+      "summary": "",
+      "source": "厚生労働省",
       "source_kind": "政府",
       "category": "policy",
       "matched_keywords": [
@@ -400,383 +757,41 @@
       "important": false,
       "important_reasons": [],
       "decided_by": "rule",
-      "collected_at": "2026-12-24T16:08:11+09:00"
+      "collected_at": "2026-12-24T19:53:35+09:00"
     },
     {
-      "id": "boj-e9fea101b7ef6425",
-      "title": "【講演】植田総裁「AIと日本経済」（日本経済団体連合会審議員会）",
-      "link": "http://www.boj.or.jp/about/press/koen_2026/ko261224a.htm",
-      "published": "2026-12-24T12:47:00+09:00",
-      "summary": "",
-      "source": "日本銀行",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-24T16:08:11+09:00"
-    },
-    {
-      "id": "mof-d5ad1cbc35f4e9cf",
-      "title": "AIが雇用・社会に与える影響（「ファイナンス寄稿」）",
-      "link": "https://www.mof.go.jp/insideLink/20261223154513.html",
-      "published": "2026-12-24T11:00:00+09:00",
-      "summary": "",
-      "source": "財務省",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [
-        "雇用"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-24T16:08:11+09:00"
-    },
-    {
-      "id": "scienceportal-9526f85c5292cafe",
-      "title": "コロナ禍で若者の精神科受診が増加、20代前半で顕著に 早大など調査",
-      "link": "https://scienceportal.jst.go.jp/newsflash/20261224_n01/",
-      "published": "2026-12-24T10:06:19+09:00",
-      "summary": "新型コロナウイルスによる緊急事態宣言の後、15～39歳の若年者の精神科受診が増えていたことが、早稲田大学などの研究グループの調べで分かった。特に20～24歳では顕著に増加しており、人との交流が途絶えて孤立感が高まったと […]",
-      "source": "サイエンスポータル",
-      "source_kind": "紹介",
-      "category": "science",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-24T16:08:11+09:00"
-    },
-    {
-      "id": "boj-68da5708db60d310",
-      "title": "【挨拶】神山理事「踊り場から階段へ」（第12回中央銀行デジタル通貨に関する連絡協議会）",
-      "link": "http://www.boj.or.jp/about/press/koen_2026/ko261224b.htm",
-      "published": "2026-12-24T10:00:00+09:00",
-      "summary": "",
-      "source": "日本銀行",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-24T16:08:11+09:00"
-    },
-    {
-      "id": "stat-c3c55e8df707c121",
-      "title": "統計Today No.213 実質消費のパラドックス ～ 統計数値から読み解く消費の実態 ～（PDF：655KB）",
-      "link": "https://www.stat.go.jp/info/today/pdf/213.pdf",
-      "published": "2026-12-24T00:00:00+09:00",
-      "summary": "",
-      "source": "総務省統計局",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [
-        "統計"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-24T16:08:11+09:00"
-    },
-    {
-      "id": "estat-00676865ddf1c227",
-      "title": "厚生年金基金等の未請求者の状況",
-      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00450743",
-      "published": "2026-12-24T00:00:00+09:00",
-      "summary": "",
-      "source": "e-Stat 新着統計",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-24T16:08:11+09:00"
-    },
-    {
-      "id": "estat-22539bf3d5f80723",
-      "title": "国民年金基金等の未請求者の状況",
-      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00450744",
-      "published": "2026-12-24T00:00:00+09:00",
-      "summary": "",
-      "source": "e-Stat 新着統計",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-24T16:08:11+09:00"
-    },
-    {
-      "id": "estat-7a08cb2bbc0d8671",
-      "title": "青果物卸売市場調査",
-      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00500226",
-      "published": "2026-12-24T00:00:00+09:00",
-      "summary": "",
-      "source": "e-Stat 新着統計",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-24T16:08:11+09:00"
-    },
-    {
-      "id": "estat-4207a276f9796dcc",
-      "title": "自動車燃料消費量調査",
-      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00600370",
-      "published": "2026-12-24T00:00:00+09:00",
-      "summary": "",
-      "source": "e-Stat 新着統計",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-24T16:08:11+09:00"
-    },
-    {
-      "id": "estat-6942312aeac936cf",
-      "title": "国家公務員退職手当実態調査",
-      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00000003",
-      "published": "2026-12-24T00:00:00+09:00",
-      "summary": "",
-      "source": "e-Stat 新着統計",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-24T16:08:11+09:00"
-    },
-    {
-      "id": "estat-03e07102ae6a0189",
-      "title": "内航船舶輸送統計調査",
-      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00600340",
-      "published": "2026-12-24T00:00:00+09:00",
-      "summary": "",
-      "source": "e-Stat 新着統計",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [
-        "統計"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-24T16:08:11+09:00"
-    },
-    {
-      "id": "estat-ac12e2c4dda9ed6b",
-      "title": "住民基本台帳人口移動報告",
-      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00200523",
-      "published": "2026-12-24T00:00:00+09:00",
-      "summary": "",
-      "source": "e-Stat 新着統計",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-24T16:08:11+09:00"
-    },
-    {
-      "id": "estat-6cf52b654e224952",
-      "title": "雇用動向調査",
-      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00450073",
-      "published": "2026-12-24T00:00:00+09:00",
-      "summary": "",
-      "source": "e-Stat 新着統計",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [
-        "雇用",
-        "動向調査"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-24T16:08:11+09:00"
-    },
-    {
-      "id": "estat-84de6a9a303fafa0",
-      "title": "労使関係総合調査（労働組合基礎調査）",
-      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00450101",
-      "published": "2026-12-24T00:00:00+09:00",
-      "summary": "",
-      "source": "e-Stat 新着統計",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-24T16:08:11+09:00"
-    },
-    {
-      "id": "estat-c65d713a872e1fb6",
-      "title": "宿泊旅行統計調査",
-      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00601020",
-      "published": "2026-12-24T00:00:00+09:00",
-      "summary": "",
-      "source": "e-Stat 新着統計",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [
-        "統計"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-24T16:08:11+09:00"
-    },
-    {
-      "id": "estat-4dbddb66fa78995c",
-      "title": "民間事業者等における内部通報制度の実態調査",
-      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00160011",
-      "published": "2026-12-24T00:00:00+09:00",
-      "summary": "",
-      "source": "e-Stat 新着統計",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [
-        "制度"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-24T16:08:11+09:00"
-    },
-    {
-      "id": "estat-557b985d05a01ed7",
-      "title": "インバウンド消費動向調査",
-      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00601050",
-      "published": "2026-12-24T00:00:00+09:00",
-      "summary": "",
-      "source": "e-Stat 新着統計",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [
-        "消費動向",
-        "動向調査"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-24T16:08:11+09:00"
-    },
-    {
-      "id": "jftc-04e4f63dd87bb932",
-      "title": "株式会社ＣＲＯＳＳ ＦＭに対する勧告について",
-      "link": "https://www.jftc.go.jp/houdou/pressrelease/2026/dec/261224_cross%20fm.html",
-      "published": "2026-12-24T00:00:00+09:00",
-      "summary": "",
-      "source": "公正取引委員会",
+      "id": "soumu-212c1e5d81b78fe3",
+      "title": "株式会社NTTドコモに対する電気通信事故に関する適切な対応についての指導",
+      "link": "https://www.soumu.go.jp/menu_news/s-news/01kiban05_02000411.html",
+      "published": "2026-12-24T05:00:00+09:00",
+      "summary": "株式会社NTTドコモに対する電気通信事故に関する適切な対応についての指導",
+      "source": "総務省",
       "source_kind": "政府",
       "category": "safety",
-      "matched_keywords": [],
+      "matched_keywords": [
+        "事故"
+      ],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-24T16:08:11+09:00"
+      "decided_by": "rule",
+      "collected_at": "2026-12-24T19:53:35+09:00"
     },
     {
-      "id": "jamstec-75089285b7a156e3",
-      "title": "海氷変動に伴う動物プランクトンの応答を解明 ～春の海氷融解、底層昇温、ブルーム時期早期化が夏の群集と個体群構造を改変する～",
-      "link": "https://www.jamstec.go.jp/j/about/press_release/20261224/",
+      "id": "fsc-016687a7687f0fcf",
+      "title": "食品安全関係情報に令和8年10月9日までに収集した情報を収載しました",
+      "link": "https://www.fsc.go.jp/fsciis/foodSafetyMaterial/search?syu=on&query=&search=%E6%A4%9C%E7%B4%A2&_Exact=on&_Fuzzy=on&Logic=AND&year=&from=struct&fromYear=2026&fromMonth=9&fromDay=5&to=struct&toYear=2026&toMonth=10&toDay=9&areaId=00&countryId=000&informationSourceId=&classification1=--%E6%9C%AA%E9%81%B8%E6%8A%9E--&classification2=--%E6%9C%AA%E9%81%B8%E6%8A%9E--&pagesize=100&sort=date.desc",
       "published": "2026-12-24T00:00:00+09:00",
       "summary": "",
-      "source": "海洋研究開発機構",
-      "source_kind": "研究機関",
-      "category": "science",
-      "matched_keywords": [],
+      "source": "食品安全委員会",
+      "source_kind": "政府",
+      "category": "safety",
+      "matched_keywords": [
+        "食品安全"
+      ],
       "important": false,
       "important_reasons": [],
       "decided_by": "rule",
-      "collected_at": "2026-12-24T16:08:11+09:00"
-    },
-    {
-      "id": "ffpri_press-09358e7f92f6c52e",
-      "title": "ニホンジカの広域個体数推定には局所密度情報が重要 —カメラトラップの密度モデルを統合個体群モデルに直接組み込む—",
-      "link": "https://www.ffpri.go.jp/press/2026/20261224/index.html",
-      "published": "2026-12-24T00:00:00+09:00",
-      "summary": "",
-      "source": "森林総合研究所",
-      "source_kind": "研究機関",
-      "category": "science",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-24T16:08:11+09:00"
-    },
-    {
-      "id": "u_tokyo-a7d10bbf67091621",
-      "title": "ゼブラフィッシュの体色変化は「光」で成熟する",
-      "link": "https://www.s.u-tokyo.ac.jp/ja/press/11316/",
-      "published": "2026-12-24T00:00:00+09:00",
-      "summary": "",
-      "source": "東京大学",
-      "source_kind": "大学",
-      "category": "science",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-24T16:08:11+09:00"
-    },
-    {
-      "id": "jst-e483302c10220546",
-      "title": "皮膚そのものがディスプレイに～肌に密着し、伸び縮みして蒸れない極薄ディスプレイを開発～",
-      "link": "https://www.jst.go.jp/pr/announce/20261223-3/index.html",
-      "published": "2026-12-23T19:00:00+09:00",
-      "summary": "",
-      "source": "科学技術振興機構",
-      "source_kind": "研究機関",
-      "category": "science",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-24T16:08:11+09:00"
-    },
-    {
-      "id": "u_tokyo-3e3fe36b786dff8c",
-      "title": "皮膚そのものがディスプレイに――肌に密着し、伸び縮みして蒸れない極薄デ...",
-      "link": "https://www.iis.u-tokyo.ac.jp/ja/news/5228/",
-      "published": "2026-12-23T00:00:00+09:00",
-      "summary": "",
-      "source": "東京大学",
-      "source_kind": "大学",
-      "category": "science",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-24T16:08:11+09:00"
-    },
-    {
-      "id": "u_tokyo-8e8836685305d9b4",
-      "title": "1ナノメートルの「クラスター物質」の世界を体系化――100年超の研究を...",
-      "link": "https://www.iis.u-tokyo.ac.jp/ja/news/5230/",
-      "published": "2026-12-23T00:00:00+09:00",
-      "summary": "",
-      "source": "東京大学",
-      "source_kind": "大学",
-      "category": "science",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-24T16:08:11+09:00"
+      "collected_at": "2026-12-24T19:53:35+09:00"
     }
   ]
 }
