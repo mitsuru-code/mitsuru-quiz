@@ -1,10 +1,87 @@
 {
-  "fetched_at": "2026-12-24T21:52:06+09:00",
+  "fetched_at": "2026-12-24T22:51:26+09:00",
   "sources": {
+    "kantei": {
+      "name": "首相官邸",
+      "ok": true,
+      "fetched": 25,
+      "new": 3,
+      "skipped": 0
+    },
+    "egov_pcm": {
+      "name": "e-Gov パブリックコメント",
+      "ok": true,
+      "fetched": 18,
+      "new": 0,
+      "skipped": 0
+    },
+    "digital": {
+      "name": "デジタル庁",
+      "ok": true,
+      "fetched": 30,
+      "new": 0,
+      "skipped": 3
+    },
+    "meti": {
+      "name": "経済産業省",
+      "ok": true,
+      "fetched": 20,
+      "new": 0,
+      "skipped": 0
+    },
+    "mlit": {
+      "name": "国土交通省",
+      "ok": true,
+      "fetched": 14,
+      "new": 0,
+      "skipped": 0
+    },
+    "soumu": {
+      "name": "総務省",
+      "ok": true,
+      "fetched": 20,
+      "new": 0,
+      "skipped": 8
+    },
+    "mhlw": {
+      "name": "厚生労働省",
+      "ok": true,
+      "fetched": 40,
+      "new": 0,
+      "skipped": 4
+    },
+    "maff": {
+      "name": "農林水産省",
+      "ok": true,
+      "fetched": 40,
+      "new": 0,
+      "skipped": 0
+    },
     "caa": {
       "name": "消費者庁",
       "ok": true,
       "fetched": 20,
+      "new": 0,
+      "skipped": 0
+    },
+    "fsa": {
+      "name": "金融庁",
+      "ok": true,
+      "fetched": 15,
+      "new": 0,
+      "skipped": 0
+    },
+    "mof": {
+      "name": "財務省",
+      "ok": true,
+      "fetched": 40,
+      "new": 1,
+      "skipped": 10
+    },
+    "boj": {
+      "name": "日本銀行",
+      "ok": true,
+      "fetched": 40,
       "new": 0,
       "skipped": 0
     },
@@ -15,12 +92,33 @@
       "new": 0,
       "skipped": 213
     },
+    "prtimes": {
+      "name": "PR TIMES",
+      "ok": true,
+      "fetched": 60,
+      "new": 15,
+      "skipped": 25
+    },
+    "stat": {
+      "name": "総務省統計局",
+      "ok": true,
+      "fetched": 15,
+      "new": 0,
+      "skipped": 0
+    },
     "fsc": {
       "name": "食品安全委員会",
       "ok": true,
       "fetched": 22,
       "new": 0,
       "skipped": 1
+    },
+    "estat": {
+      "name": "e-Stat 新着統計",
+      "ok": true,
+      "fetched": 20,
+      "new": 1,
+      "skipped": 0
     },
     "jftc": {
       "name": "公正取引委員会",
@@ -29,134 +127,572 @@
       "new": 0,
       "skipped": 2
     },
-    "jafca": {
-      "name": "日本流行色協会（JAFCA）",
+    "jaxa": {
+      "name": "JAXA",
       "ok": true,
-      "fetched": 2,
+      "fetched": 10,
       "new": 0,
-      "skipped": 8
+      "skipped": 10
     },
-    "shibuya109lab": {
-      "name": "SHIBUYA109 lab.",
+    "nao": {
+      "name": "国立天文台",
       "ok": true,
-      "fetched": 40,
+      "fetched": 9,
       "new": 0,
-      "skipped": 187
+      "skipped": 16
     },
-    "world": {
-      "name": "ワールド",
+    "naro": {
+      "name": "農研機構",
       "ok": true,
-      "fetched": 24,
-      "new": 0,
-      "skipped": 176
-    },
-    "gu": {
-      "name": "ジーユー（GU）",
-      "ok": true,
-      "fetched": 6,
-      "new": 0,
-      "skipped": 199
-    },
-    "shimamura": {
-      "name": "しまむら",
-      "ok": true,
-      "fetched": 2,
-      "new": 0,
-      "skipped": 198
-    },
-    "yamato": {
-      "name": "きものやまと",
-      "ok": true,
-      "fetched": 40,
-      "new": 0,
-      "skipped": 154
-    },
-    "onward": {
-      "name": "オンワードホールディングス",
-      "ok": true,
-      "fetched": 21,
-      "new": 0,
-      "skipped": 151
-    },
-    "pinterest": {
-      "name": "Pinterest",
-      "ok": true,
-      "fetched": 1,
+      "fetched": 13,
       "new": 0,
       "skipped": 2
     },
-    "lycorp": {
-      "name": "LINEヤフー",
+    "riken": {
+      "name": "理化学研究所",
       "ok": true,
-      "fetched": 6,
+      "fetched": 40,
       "new": 0,
-      "skipped": 194
+      "skipped": 0
     },
-    "mercari": {
-      "name": "メルカリ",
+    "jamstec": {
+      "name": "海洋研究開発機構",
       "ok": true,
-      "fetched": 24,
+      "fetched": 40,
       "new": 0,
-      "skipped": 187
+      "skipped": 14
     },
-    "rakuten": {
-      "name": "楽天グループ",
-      "ok": true,
-      "fetched": 7,
-      "new": 0,
-      "skipped": 194
-    },
-    "mynavi_teens": {
-      "name": "マイナビティーンズラボ",
-      "ok": true,
-      "fetched": 2,
-      "new": 0,
-      "skipped": 198
-    },
-    "amf": {
-      "name": "AMF（JC・JK流行語大賞）",
-      "ok": true,
-      "fetched": 25,
-      "new": 0,
-      "skipped": 29
-    },
-    "lineresearch": {
-      "name": "LINEリサーチ",
-      "ok": true,
-      "fetched": 6,
-      "new": 0,
-      "skipped": 4
-    },
-    "intage": {
-      "name": "インテージ 知るギャラリー",
+    "nipr": {
+      "name": "国立極地研究所",
       "ok": true,
       "fetched": 3,
       "new": 0,
-      "skipped": 7
+      "skipped": 28
     },
-    "cookpad": {
-      "name": "クックパッド",
+    "ffpri": {
+      "name": "森林総合研究所",
       "ok": true,
-      "fetched": 14,
+      "fetched": 38,
       "new": 0,
-      "skipped": 197
+      "skipped": 25
     },
-    "gnavi": {
-      "name": "ぐるなび",
+    "ffpri_press": {
+      "name": "森林総合研究所",
+      "ok": true,
+      "fetched": 40,
+      "new": 0,
+      "skipped": 30
+    },
+    "fra": {
+      "name": "水産研究・教育機構",
+      "ok": true,
+      "fetched": 40,
+      "new": 0,
+      "skipped": 106
+    },
+    "u_tokyo": {
+      "name": "東京大学",
+      "ok": true,
+      "fetched": 17,
+      "new": 0,
+      "skipped": 3
+    },
+    "nagoya_u": {
+      "name": "名古屋大学",
+      "ok": true,
+      "fetched": 10,
+      "new": 0,
+      "skipped": 0
+    },
+    "bunka": {
+      "name": "文化庁",
+      "ok": true,
+      "fetched": 36,
+      "new": 0,
+      "skipped": 162
+    },
+    "mext": {
+      "name": "文部科学省",
+      "ok": true,
+      "fetched": 1,
+      "new": 0,
+      "skipped": 20
+    },
+    "jst": {
+      "name": "科学技術振興機構",
       "ok": true,
       "fetched": 8,
       "new": 0,
-      "skipped": 195
+      "skipped": 1
+    },
+    "scienceportal": {
+      "name": "サイエンスポータル",
+      "ok": true,
+      "fetched": 8,
+      "new": 0,
+      "skipped": 2
+    },
+    "ndl_ca": {
+      "name": "国立国会図書館",
+      "ok": true,
+      "fetched": 16,
+      "new": 7,
+      "skipped": 14
     }
   },
   "new_counts": {
-    "policy": 0,
-    "product": 0,
-    "corporate": 0,
-    "stats": 0,
+    "policy": 3,
+    "product": 3,
+    "corporate": 11,
+    "stats": 3,
     "safety": 0,
     "trend": 0,
-    "science": 0
+    "science": 7
   },
-  "new_items": []
+  "new_items": [
+    {
+      "id": "kantei-553f370462c1d181",
+      "title": "高市総理は令和８年第１９回経済財政諮問会議・第１２回日本成長戦略会議合同会議を開催しました",
+      "link": "https://www.kantei.go.jp/jp/105/actions/202612/24kaigi.html",
+      "published": "2026-12-25T02:30:00+09:00",
+      "summary": "",
+      "source": "首相官邸",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-24T22:51:26+09:00"
+    },
+    {
+      "id": "kantei-2ea457c8fc547605",
+      "title": "高市総理は自由民主党・治安・テロ・サイバー犯罪対策本部、情報通信戦略調査会による提言を受け取りました。",
+      "link": "https://www.kantei.go.jp/jp/105/actions/202612/24teigen.html",
+      "published": "2026-12-25T01:25:00+09:00",
+      "summary": "",
+      "source": "首相官邸",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-24T22:51:26+09:00"
+    },
+    {
+      "id": "kantei-d051bbb0cc766d4d",
+      "title": "高市総理は普天間飛行場負担軽減推進会議に出席しました",
+      "link": "https://www.kantei.go.jp/jp/105/actions/202612/24futenma.html",
+      "published": "2026-12-25T01:10:00+09:00",
+      "summary": "",
+      "source": "首相官邸",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-24T22:51:26+09:00"
+    },
+    {
+      "id": "prtimes-7eae8c343d384ad0",
+      "title": "【新レポート発行】不動産フラッシュ「2026年度 賃貸住宅市場調査速報」",
+      "link": "https://prtimes.jp/main/html/rd/p/000000412.000036656.html",
+      "published": "2026-12-24T22:40:03+09:00",
+      "summary": "[三菱ＵＦＪ信託銀行株式会社] ※MUFG不動産研究所は、三菱UFJ信託銀行が不動産分野に関する調査・研究・レポート作成等の業務を対外的に行う際の呼称です。 - 東京都心6区、東京23区、首都圏の賃貸住宅（シングル）の1年後の成約賃料は、いずれ...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "stats",
+      "matched_keywords": [
+        "速報"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-24T22:51:26+09:00"
+    },
+    {
+      "id": "prtimes-f0ce6eb95674acd3",
+      "title": "V、「家庭科のドラゴン」のサンワードとアキレス「瞬足」のコラボレーションによるVRChat向けアイテム『コーナーで差をつけろ！瞬足のドラゴン』を制作",
+      "link": "https://prtimes.jp/main/html/rd/p/000000211.000049339.html",
+      "published": "2026-12-24T22:40:03+09:00",
+      "summary": "[株式会社V] [画像1: https://prcdn.freetls.fastly.net/release_image/49339/211/49339-211-44ecd4d5598c1481c6268a31096a177d-1920x1080.png?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "コラボ"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-24T22:51:26+09:00"
+    },
+    {
+      "id": "prtimes-39fc3c7c5fd0621b",
+      "title": "テスホールディングス、ラジオNIKKEI ＆ プロネクサス共催「企業IR＆個人投資家応援イベント」に参加",
+      "link": "https://prtimes.jp/main/html/rd/p/000000200.000143072.html",
+      "published": "2026-12-24T22:40:03+09:00",
+      "summary": "[テスホールディングス株式会社] テスホールディングス株式会社（本社：大阪市淀川区、代表取締役社長：山本 一樹、以下「当社」）は、2026年12月19日（土）に、ラジオNIKKEI（株式会社日経ラジオ社）と株式会社プロネクサスが共催する「企業IR...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-24T22:51:26+09:00"
+    },
+    {
+      "id": "prtimes-c9a160b520e5a8b0",
+      "title": "株式会社エムニに対する2件の特許権侵害訴訟提起のお知らせ",
+      "link": "https://prtimes.jp/main/html/rd/p/000000037.000086119.html",
+      "published": "2026-12-24T22:40:03+09:00",
+      "summary": "[パテント・インテグレーション株式会社] パテント・インテグレーション株式会社（本社：東京都千代田区九段南1-5-6、代表取締役CEO・弁理士：大瀬 佳之、以下「当社」）は、2026年12月24日、株式会社エムニ（本社：東京都千代田区東神田1-11-5、代表取...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-24T22:51:26+09:00"
+    },
+    {
+      "id": "prtimes-db052bec8bf6c2bd",
+      "title": "sizebook、スペクトラムと資本業務提携。同社がアフィリエイト広告で培った知見を活かし、ディスプレイ広告の成果改善をさらに強化。",
+      "link": "https://prtimes.jp/main/html/rd/p/000000032.000084542.html",
+      "published": "2026-12-24T22:40:03+09:00",
+      "summary": "[株式会社sizebook] Web広告の運用代行を手がける株式会社sizebook（本社：東京都港区、代表取締役：松森 良輔、以下「sizebook」）は、このたび株式会社スペクトラム（本社：東京都目黒区、代表取締役：世一 貴大、以下「スペクトラ...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "資本業務提携",
+        "業務提携",
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-24T22:51:26+09:00"
+    },
+    {
+      "id": "prtimes-037ae41ac26f6f8d",
+      "title": "【食品メーカーの方必見】最新の食品表示動向及び、AIを活用した品質管理業務の効率化を解説するセミナーを2月26日（金）開催",
+      "link": "https://prtimes.jp/main/html/rd/p/000000153.000038371.html",
+      "published": "2026-12-24T22:40:03+09:00",
+      "summary": "[東京システムハウス株式会社] システムインテグレーターの東京システムハウス株式会社（本社：東京都品川区、代表取締役：林 知之、以下「当社」）は、食品メーカー向けに、最新の食品表示の動向およびAIを活用した品質管理業務の効率化を解説...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-24T22:51:26+09:00"
+    },
+    {
+      "id": "prtimes-bd86236d022714ba",
+      "title": "【山梨県笛吹市】石和健康ランド、「ニフティ温泉 年間ランキング2026」山梨県ユーザー投票で3年ぶり第1位",
+      "link": "https://prtimes.jp/main/html/rd/p/000000058.000151784.html",
+      "published": "2026-12-24T22:40:03+09:00",
+      "summary": "[株式会社 クア・アンド・ホテル] 株式会社クア・アンド・ホテル（本社：山梨県甲府市、代表取締役：田中 翔）が運営する石和健康ランド（山梨県笛吹市）は、2026年12月17日に発表された「第21回 ニフティ温泉 年間ランキング2026」において、山梨...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-24T22:51:26+09:00"
+    },
+    {
+      "id": "prtimes-82ab7b1ec4562b3a",
+      "title": "オルタナティブ投資プラットフォーム「オルタナバンク」、『【毎月分配】冬の陣ファンド 冬の入口の章ID1241』を公開",
+      "link": "https://prtimes.jp/main/html/rd/p/000000995.000013809.html",
+      "published": "2026-12-24T22:40:03+09:00",
+      "summary": "[SAMURAI証券株式会社] 個人投資家の皆様にさまざまな投資機会を提供するオルタナティブ投資プラットフォーム「オルタナバンク」を運営するSAMURAI 証券株式会社（本社：東京都港区、代表取締役社長：山口 慶一）は、新商品『【毎月分配...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "新商品"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-24T22:51:26+09:00"
+    },
+    {
+      "id": "prtimes-0576ea7d74407138",
+      "title": "オルタナティブ投資プラットフォーム「オルタナバンク」、『【毎月分配】年末大感謝ファンドfinal ID1240』を公開",
+      "link": "https://prtimes.jp/main/html/rd/p/000000994.000013809.html",
+      "published": "2026-12-24T22:40:03+09:00",
+      "summary": "[SAMURAI証券株式会社] 個人投資家の皆様にさまざまな投資機会を提供するオルタナティブ投資プラットフォーム「オルタナバンク」を運営するSAMURAI 証券株式会社（本社：東京都港区、代表取締役社長：山口 慶一）は、新商品『【毎月分配...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "新商品"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-24T22:51:26+09:00"
+    },
+    {
+      "id": "prtimes-e79bda09c63b716b",
+      "title": "1月は入会者数が増加！年末年始の帰省を機に、婚活へ踏み出す一歩を後押し 結婚相談所ZWEIが「新春婚活キャンペーン」を実施",
+      "link": "https://prtimes.jp/main/html/rd/p/000000246.000066446.html",
+      "published": "2026-12-24T22:40:03+09:00",
+      "summary": "[ZWEI] 全国54店舗のネットワークを持つ大手結婚相談所の株式会社ZWEI（ツヴァイ）（本社：東京都中央区、代表取締役：橋爪みずほ、以下「ZWEI」）は、2027年1月3日（日）～1月31日（日）に、新規入会者を対象に「新春婚...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-24T22:51:26+09:00"
+    },
+    {
+      "id": "prtimes-c3900d72e3ec3bf3",
+      "title": "『細木数子六星占術』で2027年の運気をチェック！2027年の運気ランキング＆300通りからなる相性ランキングを発表！",
+      "link": "https://prtimes.jp/main/html/rd/p/000002733.000001661.html",
+      "published": "2026-12-24T22:40:03+09:00",
+      "summary": "[株式会社サイバード] 薫白竜株式会社（本社：東京都新宿区、代表取締役社長 落合 伸行）は、細木 数子が独自に編み出し、細木 かおりが継承した占術“六星占術”のスマートフォン向け公式サイト『細木数子六星占術』にて、2027年の星人...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-24T22:51:26+09:00"
+    },
+    {
+      "id": "prtimes-d17837a7e93e6d5a",
+      "title": "QommonsAI活用研修を京都府福知山市（きょうとふ ふくちやまし）で実施 - 実務での活用をさらに深める中級研修",
+      "link": "https://prtimes.jp/main/html/rd/p/000000852.000088829.html",
+      "published": "2026-12-24T22:40:03+09:00",
+      "summary": "[ポリミル] 生成AIの社会実装を牽引するPolimill株式会社（本社：東京都港区／代表取締役：伊藤あやめ・谷口野乃花）は2026年11月27日、京都府福知山市の職員を対象に、自治体向け生成AI「QommonsAI（コモンズAI）」の活用研...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-24T22:51:26+09:00"
+    },
+    {
+      "id": "prtimes-9b0ef3760e2ed82a",
+      "title": "家主様とともに考える、これからの賃貸経営「家主様会」を全国16会場 計20回開催",
+      "link": "https://prtimes.jp/main/html/rd/p/000000358.000029713.html",
+      "published": "2026-12-24T22:40:03+09:00",
+      "summary": "[ハウスコム株式会社] 「住まいを通して人を幸せにする世界を創る」をミッションに掲げるハウスコム株式会社〔所在地：東京都港区、代表取締役 社長執行役員：松川 泰三、以下ハウスコム〕は、自主管理家主様の賃貸経営を支援する取...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役",
+        "役員"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-24T22:51:26+09:00"
+    },
+    {
+      "id": "prtimes-38e618ea6a3094a7",
+      "title": "株式会社オーリーズ、才流が運営する「BtoB Forum」の共創会員として参画",
+      "link": "https://prtimes.jp/main/html/rd/p/000000047.000022074.html",
+      "published": "2026-12-24T22:40:03+09:00",
+      "summary": "[株式会社才流] [画像1: https://prcdn.freetls.fastly.net/release_image/22074/47/22074-47-fee8a8587acc279d992c61d4ae624258-3403x1787.png?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&am...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "TOB"
+      ],
+      "important": true,
+      "important_reasons": [
+        "TOB"
+      ],
+      "decided_by": "rule",
+      "collected_at": "2026-12-24T22:51:26+09:00"
+    },
+    {
+      "id": "prtimes-c8db9ff60eb11d00",
+      "title": "DHCの中核物流センターにGaussyの「オムニソーター」が導入され、生産性は約2.5倍に向上",
+      "link": "https://prtimes.jp/main/html/rd/p/000000045.000103326.html",
+      "published": "2026-12-24T22:40:03+09:00",
+      "summary": "[Gaussy株式会社] Gaussy株式会社（ガウシー、東京都品川区、代表取締役社長：櫻井 進悟）は、立体型仕分けロボット 「オムニソーター」を株式会社ディーエイチシー（本社：東京都港区、代表取締役社長：宮崎 緑、以下DHC）の中核...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-24T22:51:26+09:00"
+    },
+    {
+      "id": "ndl_ca-1318bee121357a87",
+      "title": "韓国国立中央図書館（NLK）、2026年のデータ公開の成果を総括",
+      "link": "https://current.ndl.go.jp/car/289443",
+      "published": "2026-12-24T17:47:15+09:00",
+      "summary": "2026年12月21日、韓国国立中央図書館（NLK）は、2026年の図書館データの公開と民間における活用状況を総括しました。 2026年は、書誌データの公開、公共図書館のビッグデータ分析プラットフォーム“도서관 정보나루”（図書館情報の渡し場）データのModel Context Protocol（MCP）による提供、国家知識文化資源デジタルアーカイブ「コリアンメモリー」のOpenAPI提供などを行…",
+      "source": "国立国会図書館",
+      "source_kind": "紹介",
+      "category": "science",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-24T22:51:26+09:00"
+    },
+    {
+      "id": "ndl_ca-4ea608ce33aafad3",
+      "title": "『カレントアウェアネス』370号掲載",
+      "link": "https://current.ndl.go.jp/story/289438",
+      "published": "2026-12-24T17:20:26+09:00",
+      "summary": "『カレントアウェアネス』370号（2026年12月20日発行）の記事を掲載しました。 CA2110 – 中高生との「ゆるいつながり」をつくる：斜里町立図書館「YAコミュ板」の実践から / 松井卓哉 CA2111 – 公共図書館におけるAIリテラシー教育 / 鎌田均 CA2112 – ISSN再考－オンライン資源時代の役割－ / 栁澤健太郎 CA2113 – 2000年以降の米国の公共図書館における…",
+      "source": "国立国会図書館",
+      "source_kind": "紹介",
+      "category": "science",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-24T22:51:26+09:00"
+    },
+    {
+      "id": "ndl_ca-ce07e0ca59fd5d00",
+      "title": "NPO法人知的資源イニシアティブ（IRI）、Library of the Year 2026の受賞者を発表",
+      "link": "https://current.ndl.go.jp/car/289435",
+      "published": "2026-12-24T17:19:02+09:00",
+      "summary": "2026年12月23日、NPO法人知的資源イニシアティブ（IRI）が、Library of the Year 2026の受賞者をウェブサイトに掲載しました。受賞者は、21日に開催された発表会・表彰式において発表されました。 Library of the Yearには、次の4活動が選ばれました。 ・「新しい形の県立図書館の創造」石川県立図書館 ・「図書館みらいキャンパス」斜里町図書館 ・「三康図書館…",
+      "source": "国立国会図書館",
+      "source_kind": "紹介",
+      "category": "science",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-24T22:51:26+09:00"
+    },
+    {
+      "id": "ndl_ca-f3aac3253b6c290d",
+      "title": "No.370 （CA2110-CA2113） 2026.12.20",
+      "link": "https://current.ndl.go.jp/ca/no370",
+      "published": "2026-12-24T17:09:31+09:00",
+      "summary": "No.370の 表紙 と 奥付 （PDF） 続きを読む",
+      "source": "国立国会図書館",
+      "source_kind": "紹介",
+      "category": "science",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-24T22:51:26+09:00"
+    },
+    {
+      "id": "ndl_ca-2df070061aa172a1",
+      "title": "CA2113 – 2000年以降の米国の公共図書館における有料サービス / 池内淳",
+      "link": "https://current.ndl.go.jp/ca2113",
+      "published": "2026-12-24T17:08:47+09:00",
+      "summary": "PDFファイル カレントアウェアネス No.370 2026年12月20日 CA2113 動向レビュー：2000年以降の米国の公共図書館における有料サービス 筑波大学図書館情報メディア系：池内淳（いけうちあつし） 続きを読む",
+      "source": "国立国会図書館",
+      "source_kind": "紹介",
+      "category": "science",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-24T22:51:26+09:00"
+    },
+    {
+      "id": "ndl_ca-2b1a36cdf2edfd2f",
+      "title": "CA2112 – ISSN再考－オンライン資源時代の役割－ / 栁澤健太郎",
+      "link": "https://current.ndl.go.jp/ca2112",
+      "published": "2026-12-24T17:08:41+09:00",
+      "summary": "PDFファイル カレントアウェアネス No.370 2026年12月20日 CA2112 ISSN再考－オンライン資源時代の役割－ 国立国会図書館収集書誌部逐次刊行物・特別資料課：栁澤健太郎（やなぎさわけんたろう） 続きを読む",
+      "source": "国立国会図書館",
+      "source_kind": "紹介",
+      "category": "science",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-24T22:51:26+09:00"
+    },
+    {
+      "id": "ndl_ca-8cadf82ad01f3c31",
+      "title": "CA2110 – 中高生との「ゆるいつながり」をつくる：斜里町立図書館「YAコミュ板」の実践から / 松井卓哉",
+      "link": "https://current.ndl.go.jp/ca2110",
+      "published": "2026-12-24T17:08:05+09:00",
+      "summary": "PDFファイル カレントアウェアネス No.370 2026年12月20日 CA2110 中高生との「ゆるいつながり」をつくる：斜里町立図書館「YAコミュ板」の実践から 斜里町立図書館長：松井卓哉（まついたくや） 続きを読む",
+      "source": "国立国会図書館",
+      "source_kind": "紹介",
+      "category": "science",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-24T22:51:26+09:00"
+    },
+    {
+      "id": "mof-e69ef619649464cf",
+      "title": "令和9年1月から3月における物価連動債の発行額等",
+      "link": "https://www.mof.go.jp/jgbs/topics/press_release/20261224-01.htm",
+      "published": "2026-12-24T17:00:00+09:00",
+      "summary": "",
+      "source": "財務省",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "物価"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-24T22:51:26+09:00"
+    },
+    {
+      "id": "estat-6c3467a9cbcbae8c",
+      "title": "海外在留邦人数調査統計",
+      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00300100",
+      "published": "2026-12-24T00:00:00+09:00",
+      "summary": "",
+      "source": "e-Stat 新着統計",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "統計"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-24T22:51:26+09:00"
+    }
+  ]
 }

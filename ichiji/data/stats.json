@@ -1,8 +1,25 @@
 {
   "category": "stats",
   "label": "統計・経済指標",
-  "updated_at": "2026-12-24T19:53:35+09:00",
+  "updated_at": "2026-12-24T22:51:26+09:00",
   "items": [
+    {
+      "id": "prtimes-7eae8c343d384ad0",
+      "title": "【新レポート発行】不動産フラッシュ「2026年度 賃貸住宅市場調査速報」",
+      "link": "https://prtimes.jp/main/html/rd/p/000000412.000036656.html",
+      "published": "2026-12-24T22:40:03+09:00",
+      "summary": "[三菱ＵＦＪ信託銀行株式会社] ※MUFG不動産研究所は、三菱UFJ信託銀行が不動産分野に関する調査・研究・レポート作成等の業務を対外的に行う際の呼称です。 - 東京都心6区、東京23区、首都圏の賃貸住宅（シングル）の1年後の成約賃料は、いずれ...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "stats",
+      "matched_keywords": [
+        "速報"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-24T22:51:26+09:00"
+    },
     {
       "id": "prtimes-e8dd12bf509c7811",
       "title": "「東京の子供のこころと学び・生活に関する３か年アンケート」令和８年度調査結果",
@@ -19,6 +36,23 @@
       "important_reasons": [],
       "decided_by": "rule",
       "collected_at": "2026-12-24T19:53:35+09:00"
+    },
+    {
+      "id": "mof-e69ef619649464cf",
+      "title": "令和9年1月から3月における物価連動債の発行額等",
+      "link": "https://www.mof.go.jp/jgbs/topics/press_release/20261224-01.htm",
+      "published": "2026-12-24T17:00:00+09:00",
+      "summary": "",
+      "source": "財務省",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "物価"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-24T22:51:26+09:00"
     },
     {
       "id": "boj-5fc80bfd3e49d0f5",
@@ -422,6 +456,23 @@
       "important_reasons": [],
       "decided_by": "rule",
       "collected_at": "2026-12-24T16:08:11+09:00"
+    },
+    {
+      "id": "estat-6c3467a9cbcbae8c",
+      "title": "海外在留邦人数調査統計",
+      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00300100",
+      "published": "2026-12-24T00:00:00+09:00",
+      "summary": "",
+      "source": "e-Stat 新着統計",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "統計"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-24T22:51:26+09:00"
     },
     {
       "id": "prtimes-56e410136712a5d9",
