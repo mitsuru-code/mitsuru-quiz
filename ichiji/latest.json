@@ -1,11 +1,11 @@
 {
-  "fetched_at": "2026-12-24T13:10:26+09:00",
+  "fetched_at": "2026-12-24T14:09:38+09:00",
   "sources": {
     "caa": {
       "name": "消費者庁",
       "ok": true,
       "fetched": 20,
-      "new": 0,
+      "new": 1,
       "skipped": 0
     },
     "tdnet": {
@@ -31,7 +31,7 @@
     }
   },
   "new_counts": {
-    "policy": 0,
+    "policy": 1,
     "product": 0,
     "corporate": 0,
     "stats": 0,
@@ -39,5 +39,27 @@
     "trend": 0,
     "science": 0
   },
-  "new_items": []
+  "new_items": [
+    {
+      "id": "caa-6ffb6f3346807021",
+      "title": "食品、添加物等の規格基準の一部を改正する告示について(イミダクロプリド等)",
+      "link": "https://www.caa.go.jp/notice/entry/047855/",
+      "published": "2026-12-24T14:00:00+09:00",
+      "summary": "食品、添加物等の規格基準の一部を改正する告示について(イミダクロプリド等)",
+      "source": "消費者庁",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [
+        "改正",
+        "告示"
+      ],
+      "important": true,
+      "important_reasons": [
+        "規制:添加物",
+        "規制:規格基準"
+      ],
+      "decided_by": "rule",
+      "collected_at": "2026-12-24T14:09:38+09:00"
+    }
+  ]
 }

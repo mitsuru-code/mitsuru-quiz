@@ -1,12 +1,13 @@
 # 一次情報ダイジェスト
 
-最終更新: 2026-12-24 11:48 JST　／　今回の新着 48 件
+最終更新: 2026-12-24 14:09 JST　／　今回の新着 1 件
 
 政府機関・企業の発表元から直接集めた情報です。⭐は重要（法律の成立・施行、業績修正、M&A、リコール等）。
 
 ## 規制ウォッチ（食品の表示・添加物・基準値などの制度変更。直近14日）
 
 - ⭐ 2026-12-25 [遺伝子組換え食品等専門調査会（第283回）の開催について【開催】](https://www.fsc.go.jp/senmon/idensi/annai/idensi_annai_283.html)（食品安全委員会）
+- ⭐ 2026-12-24 [食品、添加物等の規格基準の一部を改正する告示について(イミダクロプリド等)](https://www.caa.go.jp/notice/entry/047855/)（消費者庁）
 - ⭐ 2026-12-23 [食品に関するリスクコミュニケーション「輸入食品の安全性確保に関する意見交換会」を開催します](https://www.mhlw.go.jp/stf/houdou/1111212865_00045.html)（厚生労働省）
 - ⭐ 2026-12-21 [令和８年度輸入食品監視指導計画に基づく監視指導結果（中間報告）の公表](https://www.mhlw.go.jp/stf/newpage_78121.html)（厚生労働省）
 - ⭐ 2026-12-18 [「令和7年度特別用途食品(特定保健用食品を除く。)、特定保健用食品及び機能性表示食品に関する買上調査」を掲載しました](https://www.caa.go.jp/notice/entry/048569/)（消費者庁）
@@ -15,10 +16,11 @@
 - ⭐ 2026-12-15 [「農林水産大臣がその生産又は流通を所管する遺伝子組換え植物に係る第一種使用規程の承認の申請について」の一部改正案についての意見・情報の募集について](https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=550004451&Mode=0)（e-Gov パブリックコメント）
 - ⭐ 2026-12-11 [第9回食物アレルギー表示に関するアドバイザー会議の開催について](https://www.caa.go.jp/notice/entry/048373/)（消費者庁）
 
-## 政策・法令（新着 11 件／保存 500 件）
+## 政策・法令（新着 1 件／保存 500 件）
 
 **重要**
 
+- ⭐ 2026-12-24 [食品、添加物等の規格基準の一部を改正する告示について(イミダクロプリド等)](https://www.caa.go.jp/notice/entry/047855/)（消費者庁）
 - ⭐ 2026-12-24 [行政機関における公益通報者保護法の施行状況調査の結果を公表しました。](https://www.caa.go.jp/notice/entry/048608/)（消費者庁）
 - ⭐ 2026-12-24 [職業能力開発促進法施行規則の一部を改正する省令案に関する御意見の募集について](https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260316&Mode=0)（e-Gov パブリックコメント）
 - ⭐ 2026-12-24 [障害者の雇用の促進等に関する法律施行規則の一部を改正する省令案及び障害者就労支援士検定実施要領（仮称）案に関する御意見の募集について](https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260324&Mode=0)（e-Gov パブリックコメント）
@@ -28,10 +30,10 @@
 - ⭐ 2026-12-23 [児童福祉法施行規則の一部を改正する内閣府令案に関する御意見の募集について](https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=141000254&Mode=0)（e-Gov パブリックコメント）
 - ⭐ 2026-12-22 [令和９年度介護報酬改定に関する審議報告](https://www.mhlw.go.jp/stf/newpage_78273.html)（厚生労働省）
 - ⭐ 2026-12-22 [ＦＰＧ:（開示事項の経過）今後の税制改正を踏まえた当社事業への影響について](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261222500429.pdf=)（TDnet適時開示）
-- ⭐ 2026-12-22 [「令和9年度税制改正大綱」速報版解説を公開開始](https://prtimes.jp/main/html/rd/p/000000063.000045801.html)（PR TIMES）
 
 **最新**
 
+- ⭐ 2026-12-24 [食品、添加物等の規格基準の一部を改正する告示について(イミダクロプリド等)](https://www.caa.go.jp/notice/entry/047855/)（消費者庁）
 - 2026-12-24 [「稲庭うどん」をはじめとする4産品を、地理的表示（GI）として登録](https://www.maff.go.jp/j/press/yusyutu_kokusai/chizai/261224.html)（農林水産省）
 - 2026-12-24 [民間事業者等における内部通報制度の実態調査の結果を公表しました。](https://www.caa.go.jp/notice/entry/048609/)（消費者庁）
 - ⭐ 2026-12-24 [行政機関における公益通報者保護法の施行状況調査の結果を公表しました。](https://www.caa.go.jp/notice/entry/048608/)（消費者庁）
@@ -46,9 +48,8 @@
 - 2026-12-24 [社会課題解決のための持続的な地域サービスをつくる「共創事業型民間連携制度」を開始](https://prtimes.jp/main/html/rd/p/000000121.000013642.html)（PR TIMES）
 - ⭐ 2026-12-24 [職業能力開発促進法施行規則の一部を改正する省令案に関する御意見の募集について](https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260316&Mode=0)（e-Gov パブリックコメント）
 - ⭐ 2026-12-24 [障害者の雇用の促進等に関する法律施行規則の一部を改正する省令案及び障害者就労支援士検定実施要領（仮称）案に関する御意見の募集について](https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260324&Mode=0)（e-Gov パブリックコメント）
-- ⭐ 2026-12-24 [障害者の雇用の促進等に関する法律施行規則の一部を改正する省令案に関する御意見の募集について](https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260325&Mode=0)（e-Gov パブリックコメント）
 
-## 新商品・サービス（新着 13 件／保存 500 件）
+## 新商品・サービス（新着 0 件／保存 500 件）
 
 **重要**
 
@@ -81,7 +82,7 @@
 - 2026-12-24 [droptip・広島ホームテレビ・広島国際空港による観光・防災情報発信サービス開始について](https://prtimes.jp/main/html/rd/p/000000027.000114735.html)（PR TIMES）
 - 2026-12-24 [ライフスタイルブランド「One/NE」初のPOP UPを代官山 蔦屋書店にて開催「美容家 小林照子さん『女の一生』× CREA FARM」との、トリプルコラボ。](https://prtimes.jp/main/html/rd/p/000000028.000078419.html)（PR TIMES）
 
-## 企業情報（決算・IR）（新着 24 件／保存 1500 件）
+## 企業情報（決算・IR）（新着 0 件／保存 1500 件）
 
 **重要**
 
