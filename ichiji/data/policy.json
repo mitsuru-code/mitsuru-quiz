@@ -1,7 +1,7 @@
 {
   "category": "policy",
   "label": "政策・法令",
-  "updated_at": "2026-12-24T15:08:47+09:00",
+  "updated_at": "2026-12-24T16:08:11+09:00",
   "items": [
     {
       "id": "digital-c6b7b5619c594ca9",
@@ -230,6 +230,24 @@
       "important_reasons": [],
       "decided_by": "fallback",
       "collected_at": "2026-12-24T15:08:47+09:00"
+    },
+    {
+      "id": "mof-6cb3db1840c499fa",
+      "title": "片山財務大臣兼内閣府特命担当大臣閣議後記者会見の概要(令和8年12月22日(火曜日))",
+      "link": "https://www.mof.go.jp/public_relations/conference/my20261222.html",
+      "published": "2026-12-24T13:40:00+09:00",
+      "summary": "",
+      "source": "財務省",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [
+        "閣議",
+        "記者会見"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-24T16:08:11+09:00"
     },
     {
       "id": "mhlw-fd336a72fbb74dd9",
@@ -675,6 +693,23 @@
       "important_reasons": [],
       "decided_by": "fallback",
       "collected_at": "2026-12-24T15:08:47+09:00"
+    },
+    {
+      "id": "estat-4dbddb66fa78995c",
+      "title": "民間事業者等における内部通報制度の実態調査",
+      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00160011",
+      "published": "2026-12-24T00:00:00+09:00",
+      "summary": "",
+      "source": "e-Stat 新着統計",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [
+        "制度"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-24T16:08:11+09:00"
     },
     {
       "id": "kantei-2c33f4380c808661",
@@ -8484,36 +8519,6 @@
       "important_reasons": [],
       "decided_by": "rule",
       "collected_at": "2026-12-11T13:43:37+09:00"
-    },
-    {
-      "id": "fsa-7587858b514b00e0",
-      "title": "その他,2027年版EDINETタクソノミについて公表しました。",
-      "link": "https://www.fsa.go.jp/search/20261211.html",
-      "published": "2026-12-11T10:00:00+09:00",
-      "summary": "",
-      "source": "金融庁",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "agent",
-      "collected_at": "2026-12-11T13:43:37+09:00"
-    },
-    {
-      "id": "mhlw-3a884a5826eaa8ff",
-      "title": "「第12回電子処方箋等検討ワーキンググループ」を開催します（開催案内）",
-      "link": "https://www.mhlw.go.jp/stf/newpage_77876.html",
-      "published": "2026-12-11T10:00:00+09:00",
-      "summary": "",
-      "source": "厚生労働省",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "agent",
-      "collected_at": "2026-12-12T07:22:34+09:00"
     }
   ]
 }

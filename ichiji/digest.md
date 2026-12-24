@@ -1,6 +1,6 @@
 # 一次情報ダイジェスト
 
-最終更新: 2026-12-24 15:08 JST　／　今回の新着 95 件
+最終更新: 2026-12-24 16:08 JST　／　今回の新着 38 件
 
 政府機関・企業の発表元から直接集めた情報です。⭐は重要（法律の成立・施行、業績修正、M&A、リコール等）。
 
@@ -16,7 +16,7 @@
 - ⭐ 2026-12-15 [「農林水産大臣がその生産又は流通を所管する遺伝子組換え植物に係る第一種使用規程の承認の申請について」の一部改正案についての意見・情報の募集について](https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=550004451&Mode=0)（e-Gov パブリックコメント）
 - ⭐ 2026-12-11 [第9回食物アレルギー表示に関するアドバイザー会議の開催について](https://www.caa.go.jp/notice/entry/048373/)（消費者庁）
 
-## 政策・法令（新着 25 件／保存 500 件）
+## 政策・法令（新着 2 件／保存 500 件）
 
 **重要**
 
@@ -47,9 +47,9 @@
 - 2026-12-24 [フォーラム「みんなでつくる未来の農山漁村」を開催します！](https://www.maff.go.jp/j/press/nousin/nousei/261224.html)（農林水産省）
 - 2026-12-24 [第20回「みどりの食料システム戦略本部」の開催について](https://www.maff.go.jp/j/press/kanbo/b_kankyo/261224.html)（農林水産省）
 - 2026-12-24 [第2回「農林水産省地域計画推進本部」の開催について](https://www.maff.go.jp/j/press/keiei/seisaku/261224.html)（農林水産省）
-- 2026-12-24 [介護報酬・障害福祉報酬改定について](https://www.mhlw.go.jp/stf/newpage_78346.html)（厚生労働省）
+- 2026-12-24 [片山財務大臣兼内閣府特命担当大臣閣議後記者会見の概要(令和8年12月22日(火曜日))](https://www.mof.go.jp/public_relations/conference/my20261222.html)（財務省）
 
-## 新商品・サービス（新着 14 件／保存 500 件）
+## 新商品・サービス（新着 0 件／保存 500 件）
 
 **重要**
 
@@ -82,7 +82,7 @@
 - 2026-12-24 [全国1,300店舗超の「社会インフラ化」を推進するエニタイムフィットネス豪雨被害の教訓から“水害に強い店舗”へ進化「新栄葵店」を12月25日（金）リニューアルオープン](https://prtimes.jp/main/html/rd/p/000000452.000134689.html)（PR TIMES）
 - ⭐ 2026-12-24 [AI解析機能を搭載したスタンドアロンネットワークビデオレコーダー「GV-GNVRC0810-P」の販売開始！](https://prtimes.jp/main/html/rd/p/000000047.000131205.html)（PR TIMES）
 
-## 企業情報（決算・IR）（新着 51 件／保存 1500 件）
+## 企業情報（決算・IR）（新着 0 件／保存 1500 件）
 
 **重要**
 
@@ -115,7 +115,7 @@
 - 2026-12-24 [【最新事例シリーズ：キューサイ・アライドアーキテクツ編】Treasure AI VoiceとUGC・VOC分析で顧客理解を深化](https://prtimes.jp/main/html/rd/p/000000012.000021147.html)（PR TIMES）
 - 2026-12-24 [耳をふさがないイヤホン「nwm WIRED」を、イマーシブシアター「百年目の晩餐 LONGING」で活用食・演劇・ダンスを一つの公演に！耳元の「声」と館内の「音楽」を重ねる究極の没入体験](https://prtimes.jp/main/html/rd/p/000000134.000106079.html)（PR TIMES）
 
-## 統計・経済指標（新着 2 件／保存 422 件）
+## 統計・経済指標（新着 20 件／保存 442 件）
 
 **重要**
 
@@ -132,23 +132,23 @@
 
 **最新**
 
+- 2026-12-24 [「債券市場参加者会合」第25回議事要旨等（2026年12月7、8日）](http://www.boj.or.jp/paym/bond/mbond_list/mbond261224.pdf)（日本銀行）
+- 2026-12-24 [DLT連携サンドボックスの取組み状況～中銀マネーのオンチェーン対応に向けた論点整理と検討状況～](http://www.boj.or.jp/paym/digital/dig261224a1.pdf)（日本銀行）
+- 2026-12-24 [事務局説明資料（2）（第12回中央銀行デジタル通貨に関する連絡協議会）](http://www.boj.or.jp/paym/digital/dig261224a.pdf)（日本銀行）
+- 2026-12-24 [事務局説明資料（1）（第12回中央銀行デジタル通貨に関する連絡協議会）](http://www.boj.or.jp/paym/digital/dig261224b.pdf)（日本銀行）
+- 2026-12-24 [（日銀レビュー）進化する決済システムと中央銀行の役割](http://www.boj.or.jp/research/wps_rev/rev_2026/rev26j15.htm)（日本銀行）
 - 2026-12-24 [令和８年上半期雇用動向調査結果の概況](https://www.mhlw.go.jp/toukei/itiran/roudou/koyou/doukou/27-1/index.html)（厚生労働省）
+- 2026-12-24 [【講演】植田総裁「AIと日本経済」（日本経済団体連合会審議員会）](http://www.boj.or.jp/about/press/koen_2026/ko261224a.htm)（日本銀行）
 - 2026-12-24 [Ｅ－ＳＳＧＡ－ＳＩＮ:アジア国債・公債ＥＴＦ（正式名称：ＡＢＦ汎アジア債券インデックス・ファンド）に関する日々の開示事項](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261224502474.pdf=)（TDnet適時開示）
+- 2026-12-24 [AIが雇用・社会に与える影響（「ファイナンス寄稿」）](https://www.mof.go.jp/insideLink/20261223154513.html)（財務省）
+- 2026-12-24 [【挨拶】神山理事「踊り場から階段へ」（第12回中央銀行デジタル通貨に関する連絡協議会）](http://www.boj.or.jp/about/press/koen_2026/ko261224b.htm)（日本銀行）
 - 2026-12-24 [企業向けサービス価格指数（11月）](http://www.boj.or.jp/statistics/pi/cspi_release/sppi2611.pdf)（日本銀行）
 - ⭐ 2026-12-24 [【AI白書2026】仕事でAIを利用したことがない人は40.8％](https://prtimes.jp/main/html/rd/p/000000026.000030502.html)（PR TIMES）
 - 2026-12-24 [2026年度 年末年始の旅客推計について](https://prtimes.jp/main/html/rd/p/000001131.000004762.html)（PR TIMES）
-- 2026-12-23 [【ママたちの本音調査】家計が「苦しくなった」74.1%、それでも守りたいのは子どもの「食材の質・安全性」と「体験」](https://prtimes.jp/main/html/rd/p/000000137.000018471.html)（PR TIMES）
-- 2026-12-23 [マーケットエンター:月次リユース売上高（速報）](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261223501197.pdf=)（TDnet適時開示）
-- 2026-12-23 [美プロ調べ「2026年11月 最低賃金から見る美容業界の給料調査」～神奈川版～](https://prtimes.jp/main/html/rd/p/000000746.000006978.html)（PR TIMES）
-- 2026-12-23 [少子化は1,000万円だけでは解決できない！？「子どもが欲しい」と思うきっかけに着目。少子化対策の新たなカギは、若い世代の『親性（おやせい）』](https://prtimes.jp/main/html/rd/p/000000314.000029931.html)（PR TIMES）
-- 2026-12-23 [介護給付費等実態統計月報（令和８（2026）年９月審査分）](https://www.mhlw.go.jp/toukei/saikin/hw/kaigo/kyufu/2026/09.html)（厚生労働省）
-- 2026-12-23 [Ｅ－ＳＳＧＡ－ＳＩＮ:アジア国債・公債ＥＴＦ（正式名称：ＡＢＦ汎アジア債券インデックス・ファンド）に関する日々の開示事項](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261223501426.pdf=)（TDnet適時開示）
-- 2026-12-23 [Public Policy Review Vol.22, No.4 : Socioeconomic Impacts of Population Aging and Strategic Policy Responses for Promoting Self-Help Effortsに2論文を掲載しました](https://www.mof.go.jp/insideLink/20261222104918.html)（財務省）
-- 2026-12-23 [Public Policy Review Vol.22, No.3 : Japan and Asian Economies: Megadisasters and Resiliencesに1論文を掲載しました](https://www.mof.go.jp/insideLink/20261222104843.html)（財務省）
-- 2026-12-23 [Public Policy Review Vol.22, No.2 : Understanding Japan’s Labor Market: Dynamics, Trends, and Challengesに1論文を掲載しました](https://www.mof.go.jp/insideLink/20261222104808.html)（財務省）
-- ⭐ 2026-12-23 [金融政策決定会合議事要旨（10月29、30日開催分）](http://www.boj.or.jp/mopo/mpmsche_minu/minu_2026/g261030.pdf)（日本銀行）
+- 2026-12-24 [統計Today No.213 実質消費のパラドックス ～ 統計数値から読み解く消費の実態 ～（PDF：655KB）](https://www.stat.go.jp/info/today/pdf/213.pdf)（総務省統計局）
+- 2026-12-24 [厚生年金基金等の未請求者の状況](https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00450743)（e-Stat 新着統計）
 
-## 安全・リスク・行政処分（新着 1 件／保存 152 件）
+## 安全・リスク・行政処分（新着 3 件／保存 155 件）
 
 **重要**
 
@@ -166,8 +166,11 @@
 **最新**
 
 - ⭐ 2026-12-25 [遺伝子組換え食品等専門調査会（第283回）の開催について【開催】](https://www.fsc.go.jp/senmon/idensi/annai/idensi_annai_283.html)（食品安全委員会）
+- 2026-12-24 [消費者安全法の重大事故等に係る公表について(12月24日)](https://www.caa.go.jp/notice/entry/048664/)（消費者庁）
+- 2026-12-24 [SNSをきっかけに、アフィリエイトに係る会員契約を締結させ、新たな会員の勧誘を行わせる事業者に関する注意喚起](https://www.caa.go.jp/notice/entry/048620/)（消費者庁）
 - 2026-12-24 [【東京都港区】環境美化の取組として、スマートごみ箱を3箇所（9基）に設置しました](https://prtimes.jp/main/html/rd/p/000000197.000140793.html)（PR TIMES）
 - 2026-12-24 [行政機関における公益通報者保護法に係る対応の徹底について](https://www.caa.go.jp/notice/entry/048610/)（消費者庁）
+- 2026-12-24 [株式会社ＣＲＯＳＳ ＦＭに対する勧告について](https://www.jftc.go.jp/houdou/pressrelease/2026/dec/261224_cross%20fm.html)（公正取引委員会）
 - 2026-12-23 [第11回匿名感染症関連情報の第三者提供に関する小委員会（持ち回り）を開催しました](https://www.mhlw.go.jp/stf/newpage_78311.html)（厚生労働省）
 - 2026-12-23 [通信販売業者【 株式会社RAVIPA 】に対する行政処分について](https://www.caa.go.jp/notice/entry/048541/)（消費者庁）
 - 2026-12-23 [訪問販売業者【 株式会社天照、株式会社茜ホームアシスト及び株式会社マリブ 】に対する行政処分について](https://www.caa.go.jp/notice/entry/048481/)（消費者庁）
@@ -177,11 +180,8 @@
 - 2026-12-23 [法執行専門職員(非常勤職員)募集について](https://www.caa.go.jp/notice/entry/048628/)（消費者庁）
 - ⭐ 2026-12-23 [愛知県豊橋市で発生した高病原性鳥インフルエンザ（国内3例目、4例目）に係る移動制限の解除について](https://www.maff.go.jp/j/press/syouan/douei/261223.html)（農林水産省）
 - 2026-12-23 [事故で失明した「片目シンガーかたのめい」、12月23日に2ndシングル「歩き出す君へ」配信！12月27日には初のワンマンライブ開催！](https://prtimes.jp/main/html/rd/p/000000017.000086466.html)（PR TIMES）
-- 2026-12-23 [ネッツトヨタ札幌株式会社に対する勧告について](https://www.jftc.go.jp/houdou/pressrelease/2026/dec/261223_netz-sapporo.html)（公正取引委員会）
-- 2026-12-23 [トヨタカローラ南茨城株式会社に対する勧告について](https://www.jftc.go.jp/houdou/pressrelease/2026/dec/261223_toyotacorollaminamiibaraki.html)（公正取引委員会）
-- 2026-12-23 [トヨタカローラ栃木株式会社に対する勧告について](https://www.jftc.go.jp/houdou/pressrelease/2026/dec/261223_toyotacorollatotigi.html)（公正取引委員会）
 
-## ファッション・流行（新着 2 件／保存 126 件）
+## ファッション・流行（新着 0 件／保存 126 件）
 
 **重要**
 
@@ -214,23 +214,23 @@
 - 2026-12-08 [Pinterest Predicts™ 2027：自分らしい生き方と日常の喜びを彩る 21 のトレンド](https://newsroom.pinterest.com/ja/news/pinterest-predicts-2027/)（Pinterest）
 - 2026-12-04 [【Reflect】洗濯機で洗える！高機能ダウンコートの特集ページを12月4日(金)よりWEBサイトにて公開](https://prtimes.jp/main/html/rd/p/000002263.000002439.html)（ワールド）
 
-## 科学・自然・文化（新着 0 件／保存 223 件）
+## 科学・自然・文化（新着 13 件／保存 236 件）
 
 **最新**
 
 - 2026-12-24 [環境試料中の微小なプルトニウム粒子を1粒ずつ分析―単一粒子同位体分析技術の保障措置への応用を目指す―](https://www.kyoto-u.ac.jp/ja/research-news/2026-12-24)（京都大学）
+- 2026-12-24 [日本図書館協会（JLA）目録委員会、『日本目録規則1987年版』及びその周辺資料をオープン化](https://current.ndl.go.jp/car/289419)（国立国会図書館）
+- 2026-12-24 [研究評価に関するサンフランシスコ宣言（DORA）、責任ある研究評価の実践のためのスターターキットを公開](https://current.ndl.go.jp/car/289417)（国立国会図書館）
+- 2026-12-24 [『カレントアウェアネス-E』537号を発行](https://current.ndl.go.jp/story/289415)（国立国会図書館）
+- 2026-12-24 [E2937 - 「4Cツールボックス」：公共空間・サービスに関するユーザー参加型イノベーションのためのガイド](https://current.ndl.go.jp/e2937)（国立国会図書館）
+- 2026-12-24 [E2936 - 調べもの体験プログラム：10年の歩みとこれから](https://current.ndl.go.jp/e2936)（国立国会図書館）
+- 2026-12-24 [No.537 （E2936-E2938） 2026.12.24](https://current.ndl.go.jp/book/289067)（国立国会図書館）
+- 2026-12-24 [コロナ禍で若者の精神科受診が増加、20代前半で顕著に 早大など調査](https://scienceportal.jst.go.jp/newsflash/20261224_n01/)（サイエンスポータル）
 - 2026-12-24 [完全化学合成によりがんワクチン用mRNAの製造を1カ月から4日へ ～キャップ化と精製を一体化し、個別化がんワクチン製造の基盤に～](https://www.nagoya-u.ac.jp/researchinfo/result/2026/12/20261224-sci.html)（名古屋大学）
+- 2026-12-24 [海氷変動に伴う動物プランクトンの応答を解明 ～春の海氷融解、底層昇温、ブルーム時期早期化が夏の群集と個体群構造を改変する～](https://www.jamstec.go.jp/j/about/press_release/20261224/)（海洋研究開発機構）
+- 2026-12-24 [ニホンジカの広域個体数推定には局所密度情報が重要 —カメラトラップの密度モデルを統合個体群モデルに直接組み込む—](https://www.ffpri.go.jp/press/2026/20261224/index.html)（森林総合研究所）
+- 2026-12-24 [ゼブラフィッシュの体色変化は「光」で成熟する](https://www.s.u-tokyo.ac.jp/ja/press/11316/)（東京大学）
 - 2026-12-23 [高尿酸血症治療薬フェブキソスタットの新たな作用を発見―褐色脂肪細胞の分化を促し、マウスの熱産生応答性を改善―](https://www.kyoto-u.ac.jp/ja/research-news/2026-12-23-3)（京都大学）
 - 2026-12-23 [培養上清の分泌タンパク質で、ヒト多能性幹細胞からドパミン神経への分化を非侵襲的にモニタリング](https://www.kyoto-u.ac.jp/ja/research-news/2026-12-23-2)（京都大学）
 - 2026-12-23 [超音波処理が「かたちの定まらない」タンパク質を選んで壊す ―プロテオーム解析に隠れていた「構造バイアス」を発見](https://www.kyoto-u.ac.jp/ja/research-news/2026-12-23-1)（京都大学）
-- 2026-12-23 [ドングリを一度“浸す”だけで長期的に虫食害を抑制～樹木の防御力を種子から高める、新たな森林再生技術の可能性～](https://www.kyoto-u.ac.jp/ja/research-news/2026-12-23-0)（京都大学）
-- 2026-12-23 [左と右を区別するキラル表面で生じる「オッド滑り」を発見―細胞表面の繊毛が生む液体の横滑りを解明―](https://www.kyoto-u.ac.jp/ja/research-news/2026-12-23)（京都大学）
-- 2026-12-23 [結果の概要-令和7年度子供の学習費調査](https://www.mext.go.jp/b_menu/toukei/chousa03/gakushuuhi/kekka/k_detail/mext_00003.html)（文部科学省）
-- 2026-12-23 [Internet Archiveの実験的プロジェクトWayback Machine Labsで“EPA Archive Search”が立ち上げられる：2026年12月31日に米・環境保護庁（EPA）のウェブアーカイブが廃止されることを受けて](https://current.ndl.go.jp/car/289097)（国立国会図書館）
-- 2026-12-23 [余った硫黄を、価値ある新素材に！～水の中で、室温かつ触媒なしで硫黄ポリマー合成を実現～](https://www.jst.go.jp/pr/announce/20261223/index.html)（科学技術振興機構）
-- 2026-12-23 [短いペプチド鎖が織りなす「カゴ編み」～高度な絡まりによる分子トポロジーの設計を可能に～](https://www.jst.go.jp/pr/announce/20261223-2/index.html)（科学技術振興機構）
-- 2026-12-23 [1分子上の「電子の出口」を光の色でスイッチ](https://www.riken.jp/press/2026/20261223_1/index.html)（理化学研究所）
-- 2026-12-23 [森林土壌のメタン吸収・放出に及ぼす地形の影響を解明 ～尾根・斜面では谷底の約2倍のメタンを吸収、渓畔域では放出～](https://www.ffpri.go.jp/press/2026/20261223/index.html)（森林総合研究所）
-- 2026-12-23 [簡便な質問票で「食事リズム」のパターンを捉える (PDFファイル：619KB)](https://www.u-tokyo.ac.jp/content/400303312.pdf)（東京大学）
-- 2026-12-23 [生きた細胞内でヌクレオソーム表面に結合する因子を探る新技術を開発](https://www.u-tokyo.ac.jp/focus/ja/press/z0111_00108.html)（東京大学）
 

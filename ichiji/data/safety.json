@@ -1,7 +1,7 @@
 {
   "category": "safety",
   "label": "安全・リスク・行政処分",
-  "updated_at": "2026-12-24T15:08:47+09:00",
+  "updated_at": "2026-12-24T16:08:11+09:00",
   "items": [
     {
       "id": "fsc-01729eb976187041",
@@ -19,6 +19,40 @@
       ],
       "decided_by": "fallback",
       "collected_at": "2026-12-23T00:23:30+09:00"
+    },
+    {
+      "id": "caa-6f5586255c2bbb62",
+      "title": "消費者安全法の重大事故等に係る公表について(12月24日)",
+      "link": "https://www.caa.go.jp/notice/entry/048664/",
+      "published": "2026-12-24T15:30:00+09:00",
+      "summary": "消費者安全法の重大事故等に係る公表について(12月24日)",
+      "source": "消費者庁",
+      "source_kind": "政府",
+      "category": "safety",
+      "matched_keywords": [
+        "事故"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-24T16:08:11+09:00"
+    },
+    {
+      "id": "caa-81dfd066716f6ac5",
+      "title": "SNSをきっかけに、アフィリエイトに係る会員契約を締結させ、新たな会員の勧誘を行わせる事業者に関する注意喚起",
+      "link": "https://www.caa.go.jp/notice/entry/048620/",
+      "published": "2026-12-24T15:30:00+09:00",
+      "summary": "SNSをきっかけに、アフィリエイトに係る会員契約を締結させ、新たな会員の勧誘を行わせる事業者に関する注意喚起",
+      "source": "消費者庁",
+      "source_kind": "政府",
+      "category": "safety",
+      "matched_keywords": [
+        "注意喚起"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-24T16:08:11+09:00"
     },
     {
       "id": "prtimes-b312998fd50d8117",
@@ -51,6 +85,21 @@
       "important_reasons": [],
       "decided_by": "fallback",
       "collected_at": "2026-12-24T10:49:20+09:00"
+    },
+    {
+      "id": "jftc-04e4f63dd87bb932",
+      "title": "株式会社ＣＲＯＳＳ ＦＭに対する勧告について",
+      "link": "https://www.jftc.go.jp/houdou/pressrelease/2026/dec/261224_cross%20fm.html",
+      "published": "2026-12-24T00:00:00+09:00",
+      "summary": "",
+      "source": "公正取引委員会",
+      "source_kind": "政府",
+      "category": "safety",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-24T16:08:11+09:00"
     },
     {
       "id": "mhlw-9fcd83bf9dd6bb1c",
