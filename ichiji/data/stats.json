@@ -1,8 +1,44 @@
 {
   "category": "stats",
   "label": "統計・経済指標",
-  "updated_at": "2026-12-24T09:49:42+09:00",
+  "updated_at": "2026-12-24T15:08:47+09:00",
   "items": [
+    {
+      "id": "mhlw-97e66a57b207b789",
+      "title": "令和８年上半期雇用動向調査結果の概況",
+      "link": "https://www.mhlw.go.jp/toukei/itiran/roudou/koyou/doukou/27-1/index.html",
+      "published": "2026-12-24T14:00:00+09:00",
+      "summary": "",
+      "source": "厚生労働省",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "調査結果",
+        "雇用",
+        "動向調査"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-24T15:08:47+09:00"
+    },
+    {
+      "id": "tdnet-a4ea860324057bc8",
+      "title": "Ｅ－ＳＳＧＡ－ＳＩＮ:アジア国債・公債ＥＴＦ（正式名称：ＡＢＦ汎アジア債券インデックス・ファンド）に関する日々の開示事項",
+      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261224502474.pdf=",
+      "published": "2026-12-24T12:25:00+09:00",
+      "summary": "アジア国債・公債ＥＴＦ（正式名称：ＡＢＦ汎アジア債券インデックス・ファンド）に関する日々の開示事項",
+      "source": "TDnet適時開示",
+      "source_kind": "決算・開示",
+      "category": "stats",
+      "matched_keywords": [
+        "国債"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-24T15:08:47+09:00"
+    },
     {
       "id": "boj-8397a7b89a7e81c1",
       "title": "企業向けサービス価格指数（11月）",
