@@ -1,8 +1,25 @@
 {
   "category": "stats",
   "label": "統計・経済指標",
-  "updated_at": "2026-12-24T05:50:53+09:00",
+  "updated_at": "2026-12-24T09:49:42+09:00",
   "items": [
+    {
+      "id": "boj-8397a7b89a7e81c1",
+      "title": "企業向けサービス価格指数（11月）",
+      "link": "http://www.boj.or.jp/statistics/pi/cspi_release/sppi2611.pdf",
+      "published": "2026-12-24T08:50:00+09:00",
+      "summary": "",
+      "source": "日本銀行",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "指数"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-24T09:49:42+09:00"
+    },
     {
       "id": "prtimes-91e52b0291dac307",
       "title": "【AI白書2026】仕事でAIを利用したことがない人は40.8％",
