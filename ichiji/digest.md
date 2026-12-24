@@ -1,6 +1,6 @@
 # 一次情報ダイジェスト
 
-最終更新: 2026-12-24 09:49 JST　／　今回の新着 3 件
+最終更新: 2026-12-24 10:49 JST　／　今回の新着 4 件
 
 政府機関・企業の発表元から直接集めた情報です。⭐は重要（法律の成立・施行、業績修正、M&A、リコール等）。
 
@@ -15,10 +15,11 @@
 - ⭐ 2026-12-15 [「農林水産大臣がその生産又は流通を所管する遺伝子組換え植物に係る第一種使用規程の承認の申請について」の一部改正案についての意見・情報の募集について](https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=550004451&Mode=0)（e-Gov パブリックコメント）
 - ⭐ 2026-12-11 [第9回食物アレルギー表示に関するアドバイザー会議の開催について](https://www.caa.go.jp/notice/entry/048373/)（消費者庁）
 
-## 政策・法令（新着 0 件／保存 500 件）
+## 政策・法令（新着 3 件／保存 500 件）
 
 **重要**
 
+- ⭐ 2026-12-24 [行政機関における公益通報者保護法の施行状況調査の結果を公表しました。](https://www.caa.go.jp/notice/entry/048608/)（消費者庁）
 - ⭐ 2026-12-23 [食品に関するリスクコミュニケーション「輸入食品の安全性確保に関する意見交換会」を開催します](https://www.mhlw.go.jp/stf/houdou/1111212865_00045.html)（厚生労働省）
 - ⭐ 2026-12-23 [健康増進法施行規則の一部を改正する省令案に関する御意見の募集について](https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260314&Mode=0)（e-Gov パブリックコメント）
 - ⭐ 2026-12-22 [令和９年度介護報酬改定に関する審議報告](https://www.mhlw.go.jp/stf/newpage_78273.html)（厚生労働省）
@@ -28,10 +29,12 @@
 - ⭐ 2026-12-22 [携帯音声通信事業者による契約者等の本人確認等及び携帯音声通信役務の不正な利用の防止に関する法律施行規則及び電気通信事業法施行規則の一部を改正する省令案に対する意見募集](https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=145210807&Mode=0)（e-Gov パブリックコメント）
 - ⭐ 2026-12-22 [電気工事士法施行令の一部を改正する政令が閣議決定されました](https://www.meti.go.jp/press/2026/12/20261222003.html)（経済産業省）
 - ⭐ 2026-12-22 [特定タンカーに係る特定賠償義務履行担保契約等に関する特別措置法の一部を改正する法律の施行に伴う国土交通省関係省令の整備に関する省令案について](https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=155261040&Mode=0)（e-Gov パブリックコメント）
-- ⭐ 2026-12-22 [障害者の日常生活及び社会生活を総合的に支援するための法律施行規則等の一部を改正する命令案に関する御意見の募集について](https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260315&Mode=0)（e-Gov パブリックコメント）
 
 **最新**
 
+- 2026-12-24 [民間事業者等における内部通報制度の実態調査の結果を公表しました。](https://www.caa.go.jp/notice/entry/048609/)（消費者庁）
+- ⭐ 2026-12-24 [行政機関における公益通報者保護法の施行状況調査の結果を公表しました。](https://www.caa.go.jp/notice/entry/048608/)（消費者庁）
+- 2026-12-24 [令和9年度食品衛生基準科学研究費補助金公募要項等について](https://www.caa.go.jp/notice/entry/048427/)（消費者庁）
 - 2026-12-24 [【オンラインセミナー】「新通達をいち早く読み解く！貸付用不動産の評価実務セミナー」開催決定！](https://prtimes.jp/main/html/rd/p/000000890.000059164.html)（PR TIMES）
 - 2026-12-24 [高市総理は第２２２回臨時国会閉会等についての会見を行いました](https://www.kantei.go.jp/jp/105/statement/2026/1223kaiken2.html)（首相官邸）
 - 2026-12-24 [ベルリン国際映画祭併設マーケット「Visitors Programme Berlinale Co-Production Market」ビジターズプログラムに参加する映画プロデューサー3名が決定！](https://prtimes.jp/main/html/rd/p/000000378.000103029.html)（PR TIMES）
@@ -44,9 +47,6 @@
 - 2026-12-23 [プレス発表 情報処理技術者試験の新試験制度の内容について](https://prtimes.jp/main/html/rd/p/000000057.000178657.html)（PR TIMES）
 - 2026-12-23 [古川大臣記者会見・臨時記者会見（令和8年12月23日）要旨を掲載しました](https://www.digital.go.jp/speech/minister-261223-01)（デジタル庁）
 - 2026-12-23 [古川大臣記者会見（令和8年12月22日）要旨を掲載しました](https://www.digital.go.jp/speech/minister-261222-01)（デジタル庁）
-- 2026-12-23 [「監査基準の改訂に関する意見書」について公表しました。](https://www.fsa.go.jp/news/r8/sonota/20261223-3/20261223-3.html)（金融庁）
-- 2026-12-23 [「サステナビリティ情報の保証業務に関する基準、品質管理に関する基準及び倫理・独立性に関する基準の設定に係る意見書」について公表しました。](https://www.fsa.go.jp/news/r8/sonota/20261223-4/20261223-4.html)（金融庁）
-- 2026-12-23 [ムラキ:設立70周年記念株主優待制度導入に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261223501522.pdf=)（TDnet適時開示）
 
 ## 新商品・サービス（新着 0 件／保存 500 件）
 
@@ -114,7 +114,7 @@
 - 2026-12-24 [代表・中園が、経済同友会「地域未来創造委員会」にて講演を行いました](https://prtimes.jp/main/html/rd/p/000000112.000062054.html)（PR TIMES）
 - 2026-12-24 [「ヤングライオンズコンペティション2027」日本国内予選 メディア部門でイニシャル社員がGOLDを受賞](https://prtimes.jp/main/html/rd/p/000000044.000150726.html)（PR TIMES）
 
-## 統計・経済指標（新着 1 件／保存 420 件）
+## 統計・経済指標（新着 0 件／保存 420 件）
 
 **重要**
 
@@ -147,7 +147,7 @@
 - 2026-12-23 [BIS国際資金取引統計および国際与信統計の日本分集計結果](http://www.boj.or.jp/statistics/bis/ibs/index.htm)（日本銀行）
 - ⭐ 2026-12-23 [金融政策決定会合議事要旨（10月29、30日開催分）](https://www.boj.or.jp/mopo/mpmsche_minu/minu_2026/g261030.pdf)（日本銀行）
 
-## 安全・リスク・行政処分（新着 0 件／保存 150 件）
+## 安全・リスク・行政処分（新着 1 件／保存 151 件）
 
 **重要**
 
@@ -165,6 +165,7 @@
 **最新**
 
 - ⭐ 2026-12-25 [遺伝子組換え食品等専門調査会（第283回）の開催について【開催】](https://www.fsc.go.jp/senmon/idensi/annai/idensi_annai_283.html)（食品安全委員会）
+- 2026-12-24 [行政機関における公益通報者保護法に係る対応の徹底について](https://www.caa.go.jp/notice/entry/048610/)（消費者庁）
 - 2026-12-23 [第11回匿名感染症関連情報の第三者提供に関する小委員会（持ち回り）を開催しました](https://www.mhlw.go.jp/stf/newpage_78311.html)（厚生労働省）
 - 2026-12-23 [通信販売業者【 株式会社RAVIPA 】に対する行政処分について](https://www.caa.go.jp/notice/entry/048541/)（消費者庁）
 - 2026-12-23 [訪問販売業者【 株式会社天照、株式会社茜ホームアシスト及び株式会社マリブ 】に対する行政処分について](https://www.caa.go.jp/notice/entry/048481/)（消費者庁）
@@ -178,7 +179,6 @@
 - 2026-12-23 [トヨタカローラ南茨城株式会社に対する勧告について](https://www.jftc.go.jp/houdou/pressrelease/2026/dec/261223_toyotacorollaminamiibaraki.html)（公正取引委員会）
 - 2026-12-23 [トヨタカローラ栃木株式会社に対する勧告について](https://www.jftc.go.jp/houdou/pressrelease/2026/dec/261223_toyotacorollatotigi.html)（公正取引委員会）
 - 2026-12-23 [ネッツトヨタ山口株式会社に対する勧告について](https://www.jftc.go.jp/houdou/pressrelease/2026/dec/261223_chugoku_toriteki.html)（公正取引委員会）
-- 2026-12-23 [株式会社西四国マツダに対する勧告について](https://www.jftc.go.jp/houdou/pressrelease/2026/dec/261223_shikoku_nisisikokumatuda.html)（公正取引委員会）
 
 ## ファッション・流行（新着 0 件／保存 124 件）
 
@@ -213,7 +213,7 @@
 - 2026-12-04 [＜「メルカリ」トレンド通信＞年間最大の取引ピークを迎える12月、「まとめ売り・セット」の取引が前月比で約19%急伸、1商品あたり平均約4分6秒のかんたん出品で大掃除の片付けもスムーズに](https://prtimes.jp/main/html/rd/p/000000601.000026386.html)（メルカリ）
 - ⭐ 2026-12-03 [【LINEヤフー】2026年に最も検索数が急上昇した“今年の顔”、「Yahoo!検索大賞2026」を発表 “りくりゅう”が「大賞」と「アスリート部門」1位を初受賞！](https://prtimes.jp/main/html/rd/p/000001866.000129774.html)（LINEヤフー）
 
-## 科学・自然・文化（新着 2 件／保存 223 件）
+## 科学・自然・文化（新着 0 件／保存 223 件）
 
 **最新**
 

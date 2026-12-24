@@ -1,8 +1,61 @@
 {
   "category": "policy",
   "label": "政策・法令",
-  "updated_at": "2026-12-24T05:50:53+09:00",
+  "updated_at": "2026-12-24T10:49:20+09:00",
   "items": [
+    {
+      "id": "caa-5fb83ca321e5972d",
+      "title": "民間事業者等における内部通報制度の実態調査の結果を公表しました。",
+      "link": "https://www.caa.go.jp/notice/entry/048609/",
+      "published": "2026-12-24T10:00:00+09:00",
+      "summary": "民間事業者等における内部通報制度の実態調査の結果を公表しました。",
+      "source": "消費者庁",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [
+        "制度"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-24T10:49:20+09:00"
+    },
+    {
+      "id": "caa-6434f0b01852eccc",
+      "title": "行政機関における公益通報者保護法の施行状況調査の結果を公表しました。",
+      "link": "https://www.caa.go.jp/notice/entry/048608/",
+      "published": "2026-12-24T10:00:00+09:00",
+      "summary": "行政機関における公益通報者保護法の施行状況調査の結果を公表しました。",
+      "source": "消費者庁",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [
+        "施行"
+      ],
+      "important": true,
+      "important_reasons": [
+        "施行"
+      ],
+      "decided_by": "rule",
+      "collected_at": "2026-12-24T10:49:20+09:00"
+    },
+    {
+      "id": "caa-1ac95b629b75fd40",
+      "title": "令和9年度食品衛生基準科学研究費補助金公募要項等について",
+      "link": "https://www.caa.go.jp/notice/entry/048427/",
+      "published": "2026-12-24T10:00:00+09:00",
+      "summary": "令和9年度食品衛生基準科学研究費補助金公募要項等について",
+      "source": "消費者庁",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [
+        "補助金"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-24T10:49:20+09:00"
+    },
     {
       "id": "prtimes-09fc0070572da17a",
       "title": "【オンラインセミナー】「新通達をいち早く読み解く！貸付用不動産の評価実務セミナー」開催決定！",
@@ -8463,55 +8516,6 @@
       "category": "policy",
       "matched_keywords": [
         "制度"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-10T20:32:40+09:00"
-    },
-    {
-      "id": "caa-6358e2fa36117f57",
-      "title": "機能性表示食品制度届出データベース届出情報の更新 (12月10日)",
-      "link": "https://www.caa.go.jp/notice/entry/048463/",
-      "published": "2026-12-10T15:00:00+09:00",
-      "summary": "機能性表示食品制度届出データベース届出情報の更新 (12月10日)",
-      "source": "消費者庁",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [
-        "制度"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-15T09:23:08+09:00"
-    },
-    {
-      "id": "digital-ad0564788de5400a",
-      "title": "令和9年度ガバメントクラウドにおける地方公共団体への窓口DXSaaS提供事業者の募集を開始しました",
-      "link": "https://www.digital.go.jp/policies/cs-dx/dxsaas/13c03906-b2ac-48e3-ab2d-e529bcd4e722",
-      "published": "2026-12-10T15:00:00+09:00",
-      "summary": "",
-      "source": "デジタル庁",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "agent",
-      "collected_at": "2026-12-10T20:32:40+09:00"
-    },
-    {
-      "id": "mhlw-40d0e41f1fab5d49",
-      "title": "第２回令和８年度管理栄養士国家試験出題基準（ガイドライン）改定検討会 資料",
-      "link": "https://www.mhlw.go.jp/stf/newpage_77952.html",
-      "published": "2026-12-10T14:00:00+09:00",
-      "summary": "",
-      "source": "厚生労働省",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [
-        "ガイドライン"
       ],
       "important": false,
       "important_reasons": [],

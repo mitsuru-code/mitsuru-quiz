@@ -1,25 +1,11 @@
 {
-  "fetched_at": "2026-12-24T09:49:42+09:00",
+  "fetched_at": "2026-12-24T10:49:20+09:00",
   "sources": {
     "caa": {
       "name": "消費者庁",
       "ok": true,
       "fetched": 20,
-      "new": 0,
-      "skipped": 0
-    },
-    "mof": {
-      "name": "財務省",
-      "ok": true,
-      "fetched": 40,
-      "new": 0,
-      "skipped": 11
-    },
-    "boj": {
-      "name": "日本銀行",
-      "ok": true,
-      "fetched": 40,
-      "new": 1,
+      "new": 4,
       "skipped": 0
     },
     "tdnet": {
@@ -29,24 +15,10 @@
       "new": 0,
       "skipped": 103
     },
-    "stat": {
-      "name": "総務省統計局",
-      "ok": true,
-      "fetched": 14,
-      "new": 0,
-      "skipped": 0
-    },
     "fsc": {
       "name": "食品安全委員会",
       "ok": true,
       "fetched": 22,
-      "new": 0,
-      "skipped": 0
-    },
-    "estat": {
-      "name": "e-Stat 新着統計",
-      "ok": true,
-      "fetched": 20,
       "new": 0,
       "skipped": 0
     },
@@ -56,183 +28,85 @@
       "fetched": 38,
       "new": 0,
       "skipped": 2
-    },
-    "jaxa": {
-      "name": "JAXA",
-      "ok": true,
-      "fetched": 10,
-      "new": 0,
-      "skipped": 10
-    },
-    "nao": {
-      "name": "国立天文台",
-      "ok": true,
-      "fetched": 9,
-      "new": 0,
-      "skipped": 16
-    },
-    "naro": {
-      "name": "農研機構",
-      "ok": true,
-      "fetched": 13,
-      "new": 0,
-      "skipped": 2
-    },
-    "riken": {
-      "name": "理化学研究所",
-      "ok": true,
-      "fetched": 40,
-      "new": 0,
-      "skipped": 0
-    },
-    "jamstec": {
-      "name": "海洋研究開発機構",
-      "ok": true,
-      "fetched": 40,
-      "new": 0,
-      "skipped": 15
-    },
-    "nipr": {
-      "name": "国立極地研究所",
-      "ok": true,
-      "fetched": 3,
-      "new": 0,
-      "skipped": 27
-    },
-    "ffpri": {
-      "name": "森林総合研究所",
-      "ok": true,
-      "fetched": 38,
-      "new": 0,
-      "skipped": 25
-    },
-    "ffpri_press": {
-      "name": "森林総合研究所",
-      "ok": true,
-      "fetched": 40,
-      "new": 0,
-      "skipped": 31
-    },
-    "fra": {
-      "name": "水産研究・教育機構",
-      "ok": true,
-      "fetched": 40,
-      "new": 0,
-      "skipped": 106
-    },
-    "kyoto_u": {
-      "name": "京都大学",
-      "ok": true,
-      "fetched": 23,
-      "new": 1,
-      "skipped": 0
-    },
-    "u_tokyo": {
-      "name": "東京大学",
-      "ok": true,
-      "fetched": 17,
-      "new": 0,
-      "skipped": 3
-    },
-    "nagoya_u": {
-      "name": "名古屋大学",
-      "ok": true,
-      "fetched": 11,
-      "new": 1,
-      "skipped": 0
-    },
-    "bunka": {
-      "name": "文化庁",
-      "ok": true,
-      "fetched": 36,
-      "new": 0,
-      "skipped": 162
-    },
-    "mext": {
-      "name": "文部科学省",
-      "ok": true,
-      "fetched": 1,
-      "new": 0,
-      "skipped": 20
-    },
-    "jst": {
-      "name": "科学技術振興機構",
-      "ok": true,
-      "fetched": 8,
-      "new": 0,
-      "skipped": 1
-    },
-    "scienceportal": {
-      "name": "サイエンスポータル",
-      "ok": true,
-      "fetched": 8,
-      "new": 0,
-      "skipped": 2
-    },
-    "ndl_ca": {
-      "name": "国立国会図書館",
-      "ok": true,
-      "fetched": 10,
-      "new": 0,
-      "skipped": 20
     }
   },
   "new_counts": {
-    "policy": 0,
+    "policy": 3,
     "product": 0,
     "corporate": 0,
-    "stats": 1,
-    "safety": 0,
+    "stats": 0,
+    "safety": 1,
     "trend": 0,
-    "science": 2
+    "science": 0
   },
   "new_items": [
     {
-      "id": "kyoto_u-294ceb81bc8af115",
-      "title": "環境試料中の微小なプルトニウム粒子を1粒ずつ分析―単一粒子同位体分析技術の保障措置への応用を目指す―",
-      "link": "https://www.kyoto-u.ac.jp/ja/research-news/2026-12-24",
-      "published": "2026-12-24T21:00:00+09:00",
-      "summary": "発表のポイント国際原子力機関（IAEA）の保障措置では、原子力施設内外のふき取りで採取した環境試料に含まれる極微量のプルトニウム（Pu）の同位体比を正確に分析する技術が求められています。しかし、マイクロ（100万分の1）メートルオーダー以下の微小なPu含有粒子を試料中から検出し、1粒ずつ同位体比を測定することは容易ではありませんでした。共同研究グループは、大型二次イオン質量分析装置（LG-SIMS…",
-      "source": "京都大学",
-      "source_kind": "大学",
-      "category": "science",
+      "id": "caa-ac3d2f33dea27df7",
+      "title": "行政機関における公益通報者保護法に係る対応の徹底について",
+      "link": "https://www.caa.go.jp/notice/entry/048610/",
+      "published": "2026-12-24T10:00:00+09:00",
+      "summary": "行政機関における公益通報者保護法に係る対応の徹底について",
+      "source": "消費者庁",
+      "source_kind": "政府",
+      "category": "safety",
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-24T09:49:42+09:00"
+      "decided_by": "fallback",
+      "collected_at": "2026-12-24T10:49:20+09:00"
     },
     {
-      "id": "boj-8397a7b89a7e81c1",
-      "title": "企業向けサービス価格指数（11月）",
-      "link": "http://www.boj.or.jp/statistics/pi/cspi_release/sppi2611.pdf",
-      "published": "2026-12-24T08:50:00+09:00",
-      "summary": "",
-      "source": "日本銀行",
+      "id": "caa-5fb83ca321e5972d",
+      "title": "民間事業者等における内部通報制度の実態調査の結果を公表しました。",
+      "link": "https://www.caa.go.jp/notice/entry/048609/",
+      "published": "2026-12-24T10:00:00+09:00",
+      "summary": "民間事業者等における内部通報制度の実態調査の結果を公表しました。",
+      "source": "消費者庁",
       "source_kind": "政府",
-      "category": "stats",
+      "category": "policy",
       "matched_keywords": [
-        "指数"
+        "制度"
       ],
       "important": false,
       "important_reasons": [],
       "decided_by": "rule",
-      "collected_at": "2026-12-24T09:49:42+09:00"
+      "collected_at": "2026-12-24T10:49:20+09:00"
     },
     {
-      "id": "nagoya_u-fa245cb470e49796",
-      "title": "完全化学合成によりがんワクチン用mRNAの製造を1カ月から4日へ ～キャップ化と精製を一体化し、個別化がんワクチン製造の基盤に～",
-      "link": "https://www.nagoya-u.ac.jp/researchinfo/result/2026/12/20261224-sci.html",
-      "published": "2026-12-24T00:00:00+09:00",
-      "summary": "",
-      "source": "名古屋大学",
-      "source_kind": "大学",
-      "category": "science",
-      "matched_keywords": [],
+      "id": "caa-6434f0b01852eccc",
+      "title": "行政機関における公益通報者保護法の施行状況調査の結果を公表しました。",
+      "link": "https://www.caa.go.jp/notice/entry/048608/",
+      "published": "2026-12-24T10:00:00+09:00",
+      "summary": "行政機関における公益通報者保護法の施行状況調査の結果を公表しました。",
+      "source": "消費者庁",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [
+        "施行"
+      ],
+      "important": true,
+      "important_reasons": [
+        "施行"
+      ],
+      "decided_by": "rule",
+      "collected_at": "2026-12-24T10:49:20+09:00"
+    },
+    {
+      "id": "caa-1ac95b629b75fd40",
+      "title": "令和9年度食品衛生基準科学研究費補助金公募要項等について",
+      "link": "https://www.caa.go.jp/notice/entry/048427/",
+      "published": "2026-12-24T10:00:00+09:00",
+      "summary": "令和9年度食品衛生基準科学研究費補助金公募要項等について",
+      "source": "消費者庁",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [
+        "補助金"
+      ],
       "important": false,
       "important_reasons": [],
       "decided_by": "rule",
-      "collected_at": "2026-12-24T09:49:42+09:00"
+      "collected_at": "2026-12-24T10:49:20+09:00"
     }
   ]
 }
