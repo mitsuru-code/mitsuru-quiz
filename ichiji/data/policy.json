@@ -1,7 +1,7 @@
 {
   "category": "policy",
   "label": "政策・法令",
-  "updated_at": "2026-12-24T19:53:35+09:00",
+  "updated_at": "2026-12-24T20:52:52+09:00",
   "items": [
     {
       "id": "kantei-1c28fd43f4bc8c3f",
@@ -98,6 +98,43 @@
       "important_reasons": [],
       "decided_by": "rule",
       "collected_at": "2026-12-24T19:53:35+09:00"
+    },
+    {
+      "id": "tdnet-58359317e60c4d6b",
+      "title": "三菱鉛筆:「コーポレート・ガバナンスに関する基本方針」一部改定のお知らせ",
+      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261217598832.pdf=",
+      "published": "2026-12-24T15:30:00+09:00",
+      "summary": "「コーポレート・ガバナンスに関する基本方針」一部改定のお知らせ",
+      "source": "TDnet適時開示",
+      "source_kind": "決算・開示",
+      "category": "policy",
+      "matched_keywords": [
+        "基本方針"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-24T20:52:52+09:00"
+    },
+    {
+      "id": "tdnet-226210f9bd3d8ace",
+      "title": "青山財産:税制改正を踏まえたアドバンテージクラブの販売方針に関するお知らせ",
+      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261224502371.pdf=",
+      "published": "2026-12-24T15:30:00+09:00",
+      "summary": "税制改正を踏まえたアドバンテージクラブの販売方針に関するお知らせ",
+      "source": "TDnet適時開示",
+      "source_kind": "決算・開示",
+      "category": "policy",
+      "matched_keywords": [
+        "改正",
+        "税制"
+      ],
+      "important": true,
+      "important_reasons": [
+        "税制改正"
+      ],
+      "decided_by": "rule",
+      "collected_at": "2026-12-24T20:52:52+09:00"
     },
     {
       "id": "digital-c6b7b5619c594ca9",
@@ -8479,38 +8516,6 @@
       "published": "2026-12-11T15:00:00+09:00",
       "summary": "",
       "source": "金融庁",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "agent",
-      "collected_at": "2026-12-12T07:22:34+09:00"
-    },
-    {
-      "id": "maff-14460d84a51d6901",
-      "title": "「食料・農業・農村政策審議会 畜産部会（令和8年度第2回）」の開催及び一般傍聴について",
-      "link": "https://www.maff.go.jp/j/press/chikusan/suisin/261211.html",
-      "published": "2026-12-11T14:00:00+09:00",
-      "summary": "",
-      "source": "農林水産省",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [
-        "審議会"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-12T07:22:34+09:00"
-    },
-    {
-      "id": "mhlw-1aa5213ab4ddd759",
-      "title": "一人親方の特別加入団体の保険関係消滅について",
-      "link": "https://www.mhlw.go.jp/stf/newpage_77987.html",
-      "published": "2026-12-11T14:00:00+09:00",
-      "summary": "",
-      "source": "厚生労働省",
       "source_kind": "政府",
       "category": "policy",
       "matched_keywords": [],
