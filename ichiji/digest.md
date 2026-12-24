@@ -1,6 +1,6 @@
 # 一次情報ダイジェスト
 
-最終更新: 2026-12-25 02:41 JST　／　今回の新着 23 件
+最終更新: 2026-12-25 05:39 JST　／　今回の新着 26 件
 
 政府機関・企業の発表元から直接集めた情報です。⭐は重要（法律の成立・施行、業績修正、M&A、リコール等）。
 
@@ -16,7 +16,7 @@
 - ⭐ 2026-12-15 [「農林水産大臣がその生産又は流通を所管する遺伝子組換え植物に係る第一種使用規程の承認の申請について」の一部改正案についての意見・情報の募集について](https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=550004451&Mode=0)（e-Gov パブリックコメント）
 - ⭐ 2026-12-11 [第9回食物アレルギー表示に関するアドバイザー会議の開催について](https://www.caa.go.jp/notice/entry/048373/)（消費者庁）
 
-## 政策・法令（新着 1 件／保存 500 件）
+## 政策・法令（新着 0 件／保存 500 件）
 
 **重要**
 
@@ -49,10 +49,12 @@
 - 2026-12-24 [水道事業等の経営状況に関するダッシュボードを更新しました](https://www.digital.go.jp/resources/govdashboard/watersupply)（デジタル庁）
 - 2026-12-24 [セーレン:当社の管理職に対する譲渡制限付株式インセンティブ制度の導入に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261224502360.pdf=)（TDnet適時開示）
 
-## 新商品・サービス（新着 11 件／保存 500 件）
+## 新商品・サービス（新着 5 件／保存 500 件）
 
 **重要**
 
+- ⭐ 2026-12-25 [開運占い｜口コミ5ツ星殺到/行列続々“開運・沙織先生”の運命鑑定所が「本格占い｜みのり」で提供開始](https://prtimes.jp/main/html/rd/p/000001389.000074768.html)（PR TIMES）
+- ⭐ 2026-12-25 [外資就活ネクスト、ベンチャー・スタートアップのハイクラス採用を支援する「副業・業務委託・長期インターン採用プラン」を提供開始](https://prtimes.jp/main/html/rd/p/000000190.000026700.html)（PR TIMES）
 - ⭐ 2026-12-25 [経営学部 田中克昌ゼミナールの学生が考案し、トミテック社とともに商品化したカップスリーブ＆チャームがハンズ北千住店で販売開始](https://prtimes.jp/main/html/rd/p/000000167.000043752.html)（PR TIMES）
 - ⭐ 2026-12-25 [株式会社100、AIアプリ開発ツール「Lovable」を使い、現場の改善案を業務アプリで試す「企業向けLovableワークショップ」を提供開始](https://prtimes.jp/main/html/rd/p/000000260.000052511.html)（PR TIMES）
 - ⭐ 2026-12-25 [「硬い浴槽でおしりが痛い！」を解決する、最新のお風呂用クッション弾力と水切れに優れた「おしりの休息」が新発売！発売記念・期間限定3,000円OFF](https://prtimes.jp/main/html/rd/p/000000088.000175731.html)（PR TIMES）
@@ -61,11 +63,14 @@
 - ⭐ 2026-12-24 [確定申告アプリ「トラストプラス」2027年分の青色申告特別控除「最大75万円」に対応する「帳簿の保存機能」をアップデートして提供開始](https://prtimes.jp/main/html/rd/p/000000007.000150718.html)（PR TIMES）
 - ⭐ 2026-12-24 [【1月3日販売開始】福岡の「おいしい」を持ち帰ろう。大丸福岡天神店にて、デパ地下のお買い物に寄り添うオリジナルエコバッグ「だいまる おいしいばっぐ。」が初登場！](https://prtimes.jp/main/html/rd/p/000004142.000025003.html)（PR TIMES）
 - ⭐ 2026-12-24 [Biz Freak、製造業向けAX支援サービス「製造業AX」を提供開始](https://prtimes.jp/main/html/rd/p/000000032.000139584.html)（PR TIMES）
-- ⭐ 2026-12-24 [povoモデルを活用したデジタルモバイルブランド「dayup」をベトナムで提供開始](https://prtimes.jp/main/html/rd/p/000000282.000128076.html)（PR TIMES）
-- ⭐ 2026-12-24 [国内唯一の取扱企業として、中国・清華大学発の量子技術企業Huayi Quantum社製イオントラップ量子コンピュータおよび関連製品を販売開始](https://prtimes.jp/main/html/rd/p/000000324.000049537.html)（PR TIMES）
 
 **最新**
 
+- 2026-12-25 [全エピソード順次無料公開＆アマギフが当たるキャンペーンも！『スマホで異世界の神になる方法』紙コミックス３.巻＆電子コミックス５.巻発売のお知らせ](https://prtimes.jp/main/html/rd/p/000001192.000014531.html)（PR TIMES）
+- ⭐ 2026-12-25 [開運占い｜口コミ5ツ星殺到/行列続々“開運・沙織先生”の運命鑑定所が「本格占い｜みのり」で提供開始](https://prtimes.jp/main/html/rd/p/000001389.000074768.html)（PR TIMES）
+- 2026-12-25 [物語の世界を楽しむ謎解きキットがQurioStoreに登場！ グループ会社・BOUKEN WORKSの謎解きブランド「THE NAZO STORE」の取り扱いを開始しました](https://prtimes.jp/main/html/rd/p/000000433.000012901.html)（PR TIMES）
+- ⭐ 2026-12-25 [外資就活ネクスト、ベンチャー・スタートアップのハイクラス採用を支援する「副業・業務委託・長期インターン採用プラン」を提供開始](https://prtimes.jp/main/html/rd/p/000000190.000026700.html)（PR TIMES）
+- 2026-12-25 [【PET LINK MORE】獣医師監修の犬猫用エイジングケア※1サプリメント2種が新登場｜特許取得成分「キングアガリクス」配合の「関節ケア」「免疫ケア」](https://prtimes.jp/main/html/rd/p/000000004.000191499.html)（PR TIMES）
 - 2026-12-25 [健康サロン、コーポレートサイトを全面リニューアル](https://prtimes.jp/main/html/rd/p/000000016.000049782.html)（PR TIMES）
 - ⭐ 2026-12-25 [経営学部 田中克昌ゼミナールの学生が考案し、トミテック社とともに商品化したカップスリーブ＆チャームがハンズ北千住店で販売開始](https://prtimes.jp/main/html/rd/p/000000167.000043752.html)（PR TIMES）
 - 2026-12-25 [quantum、トヨタ・モビリティ基金とともに高齢ドライバーの安全運転を支援する新サービス『ドラトレ』を、日本最大級の健康産業展「Wellness Tokyo 2026」に初出展](https://prtimes.jp/main/html/rd/p/000000112.000024667.html)（PR TIMES）
@@ -76,16 +81,12 @@
 - ⭐ 2026-12-25 [「硬い浴槽でおしりが痛い！」を解決する、最新のお風呂用クッション弾力と水切れに優れた「おしりの休息」が新発売！発売記念・期間限定3,000円OFF](https://prtimes.jp/main/html/rd/p/000000088.000175731.html)（PR TIMES）
 - ⭐ 2026-12-25 [顔認証による入場と体調管理を連携。利用者登録を自動化する「GenVital GATE」を提供開始](https://prtimes.jp/main/html/rd/p/000000039.000140985.html)（PR TIMES）
 - 2026-12-25 [【植物棚】まるでインテリア家具の見た目で、その場で水やりもできちゃう機能性。おしゃれな木目調天板×水受けトレー付きメッシュ棚がひとつになったプランタースタンドが登場](https://prtimes.jp/main/html/rd/p/000000456.000091052.html)（PR TIMES）
-- 2026-12-25 [柚木麻子さん『あおぞら』2027年2月5日（金）発売決定！特設サイトもオープン！](https://prtimes.jp/main/html/rd/p/000002521.000004702.html)（PR TIMES）
-- 2026-12-24 [V、「家庭科のドラゴン」のサンワードとアキレス「瞬足」のコラボレーションによるVRChat向けアイテム『コーナーで差をつけろ！瞬足のドラゴン』を制作](https://prtimes.jp/main/html/rd/p/000000211.000049339.html)（PR TIMES）
-- 2026-12-24 [オルタナティブ投資プラットフォーム「オルタナバンク」、『【毎月分配】冬の陣ファンド 冬の入口の章ID1241』を公開](https://prtimes.jp/main/html/rd/p/000000995.000013809.html)（PR TIMES）
-- 2026-12-24 [オルタナティブ投資プラットフォーム「オルタナバンク」、『【毎月分配】年末大感謝ファンドfinal ID1240』を公開](https://prtimes.jp/main/html/rd/p/000000994.000013809.html)（PR TIMES）
-- ⭐ 2026-12-24 [ノートン VPN、新機能「Content Anywhere」を提供開始](https://prtimes.jp/main/html/rd/p/000000095.000069936.html)（PR TIMES）
 
-## 企業情報（決算・IR）（新着 11 件／保存 1500 件）
+## 企業情報（決算・IR）（新着 20 件／保存 1500 件）
 
 **重要**
 
+- ⭐ 2026-12-25 [大都、不正競争防止法違反の被疑事件に関する不起訴処分のお知らせ](https://prtimes.jp/main/html/rd/p/000000063.000016894.html)（PR TIMES）
 - ⭐ 2026-12-24 [株式会社オーリーズ、才流が運営する「BtoB Forum」の共創会員として参画](https://prtimes.jp/main/html/rd/p/000000047.000022074.html)（PR TIMES）
 - ⭐ 2026-12-24 [ＯＤＫ:当社が提供する「教育研修事業総合サイト」向けシステムへの不正アクセスに関するお詫びとお知らせ（速報）](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261224502838.pdf=)（TDnet適時開示）
 - ⭐ 2026-12-24 [Ｇ－ベーシック:当社サービス「ferret One」への不正アクセスによる外部サービス連携用認証情報の不正取得および 個人情報の漏えいに関するお知らせ（第二報）](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261224503078.pdf=)（TDnet適時開示）
@@ -95,27 +96,26 @@
 - ⭐ 2026-12-24 [アドバンスクリエイト:札幌証券取引所の上場廃止基準（業績）に係る猶予期間入りに関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261224502852.pdf=)（TDnet適時開示）
 - ⭐ 2026-12-24 [加地テック:ＣＳＲＩ１７号株式会社による当社株式に対する公開買付けの結果並びに主要株主及びその他の関係会社の異動に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261215596610.pdf=)（TDnet適時開示）
 - ⭐ 2026-12-24 [三井Ｅ＆Ｓ:ＣＳＲＩ１７号株式会社による株式会社加地テックの株券等に対する公開買付けの終了に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261223501949.pdf=)（TDnet適時開示）
-- ⭐ 2026-12-24 [Ｇ－ＦＩＸＥＲ:cloud.configの運用レポート作成ツールおよび クラウド版GaiXerへの不正アクセスに関するお知らせ（第1報）](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261224502901.pdf=)（TDnet適時開示）
 
 **最新**
 
-- 2026-12-25 [底地・築古収益物件など、権利関係が複雑な不動産の権利調整を手がける「サンセイランディック」とリサーチ・カバレッジ契約を締結｜次世代型の株式リサーチ「ENVALITH（エンヴァリス）」](https://prtimes.jp/main/html/rd/p/000000122.000176312.html)（PR TIMES）
-- 2026-12-25 [新しい年に、新しくなった「つるりんちょ。」。サロン専売美容メーカー「髪にドラマを。」、大丸心斎橋店でPOP-UP「つるりんちょ。美髪初詣」を開催](https://prtimes.jp/main/html/rd/p/000000026.000168683.html)（PR TIMES）
-- 2026-12-25 [75万人の作家が登録する創作プラットフォーム「Nola」主催、『作家が選ぶ！ブック・オブ・ザ・イヤー2026』を発表！](https://prtimes.jp/main/html/rd/p/000000199.000064443.html)（PR TIMES）
-- 2026-12-25 [「フェムテックジャパンアワード2026」金賞に台湾発のプレミアムフェムケアブランド「Relove」を選出](https://prtimes.jp/main/html/rd/p/000000104.000157137.html)（PR TIMES）
-- 2026-12-25 [40年続く取り組み、神奈川の子どもたちへクリスマスケーキを贈る](https://prtimes.jp/main/html/rd/p/000000039.000104201.html)（PR TIMES）
-- 2026-12-25 [ロケットスター、吉田和弘氏とサーチャー契約を締結](https://prtimes.jp/main/html/rd/p/000000034.000136739.html)（PR TIMES）
-- 2026-12-25 [一般社団法人松江観光協会の観光DX推進プロジェクト「松江観光デジタルマップ」にイラストデジタルマップ『Stroly』が採用](https://prtimes.jp/main/html/rd/p/000000108.000086283.html)（PR TIMES）
-- 2026-12-25 [【外免切替の知識確認・初回合格率92.0％】運転免許試験対策アプリ「Drivey」、法人プラン新機能を追加](https://prtimes.jp/main/html/rd/p/000000027.000131898.html)（PR TIMES）
-- 2026-12-25 [行政デジタル改革共創会議（デッカイギ）に、KiPの井口 和也が登壇](https://prtimes.jp/main/html/rd/p/000000013.000196645.html)（PR TIMES）
-- 2026-12-25 [東京コンテンツインキュベーションセンター（TCIC）が、「TOKYO DIGICONX（第４回 TOKYO XR・メタバース＆コンテンツビジネスワールド）」に出展。](https://prtimes.jp/main/html/rd/p/000000057.000161381.html)（PR TIMES）
-- 2026-12-25 [あかり保証、横浜市と「高齢者等終身サポート事業」に係る連携協定を12月24日に締結](https://prtimes.jp/main/html/rd/p/000000102.000156029.html)（PR TIMES）
-- 2026-12-24 [テスホールディングス、ラジオNIKKEI ＆ プロネクサス共催「企業IR＆個人投資家応援イベント」に参加](https://prtimes.jp/main/html/rd/p/000000200.000143072.html)（PR TIMES）
-- 2026-12-24 [株式会社エムニに対する2件の特許権侵害訴訟提起のお知らせ](https://prtimes.jp/main/html/rd/p/000000037.000086119.html)（PR TIMES）
-- 2026-12-24 [sizebook、スペクトラムと資本業務提携。同社がアフィリエイト広告で培った知見を活かし、ディスプレイ広告の成果改善をさらに強化。](https://prtimes.jp/main/html/rd/p/000000032.000084542.html)（PR TIMES）
-- 2026-12-24 [【食品メーカーの方必見】最新の食品表示動向及び、AIを活用した品質管理業務の効率化を解説するセミナーを2月26日（金）開催](https://prtimes.jp/main/html/rd/p/000000153.000038371.html)（PR TIMES）
+- 2026-12-25 [婚活に疲れたと感じたことある？45%が「よくある」「ときどきある」、理由1位は「よい相手に出会えない」38%【男女240人調査】](https://prtimes.jp/main/html/rd/p/000000080.000044869.html)（PR TIMES）
+- 2026-12-25 [恋愛マッチングサービス「ワクワク」がWEB版のコミュニティに新たなコメント機能を追加](https://prtimes.jp/main/html/rd/p/000000095.000044869.html)（PR TIMES）
+- 2026-12-25 [レジル、トーエネックのマンション高圧一括受電事業の譲受を決定](https://prtimes.jp/main/html/rd/p/000000118.000085002.html)（PR TIMES）
+- 2026-12-25 [【採択】インドネシア／下水汚泥固形燃料化技術導入に関するJCM実現可能性調査（FS）](https://prtimes.jp/main/html/rd/p/000000167.000091727.html)（PR TIMES）
+- 2026-12-25 [埼玉県川越市とさとふる、市立川越高等学校の創立100周年を機に教育環境を整備するため寄付受け付けを開始](https://prtimes.jp/main/html/rd/p/000001509.000025119.html)（PR TIMES）
+- 2026-12-25 [「何から手をつけるべきか」に悩むグローバル人事へ｜約100のコンテンツを目的別に整理したガイドを無料公開](https://prtimes.jp/main/html/rd/p/000000661.000077877.html)（PR TIMES）
+- 2026-12-25 [「ダンボールワン」100万会員のサイト内検索データを分析、 2026年の事業者調達動向](https://prtimes.jp/main/html/rd/p/000000585.000010550.html)（PR TIMES）
+- 2026-12-25 [【健康経営セミナー】健康経営 寺子屋シリーズ 第12弾！健康経営度調査のフィードバックシートは「採点表」ではなく「カルテ」～ 2027年1月13日 開催！](https://prtimes.jp/main/html/rd/p/000000411.000027329.html)（PR TIMES）
+- 2026-12-25 [物語を通じて子どもたちに正しい靴の履き方を。ムーンスター、オリジナル絵本『かかとトントン』を1,800園の幼稚園へ献本](https://prtimes.jp/main/html/rd/p/000000373.000010541.html)（PR TIMES）
+- 2026-12-25 [タイ・プーケットに支店を開設](https://prtimes.jp/main/html/rd/p/000000267.000011000.html)（PR TIMES）
+- 2026-12-25 [2026年、タレント広告を活用した企業の業種ランキングを発表！IPプラットフォーム「Skettt」が独自データを分析](https://prtimes.jp/main/html/rd/p/000000251.000082736.html)（PR TIMES）
+- 2026-12-25 [東京貿易グループ・品川リフラ、事業展開をさらに強化。中国合弁会社が耐火材の新工場を開設](https://prtimes.jp/main/html/rd/p/000000227.000098548.html)（PR TIMES）
+- 2026-12-25 [マネーツリー、NetSuite の「Japan Bank Feeds」とMoneytree LINK を連携](https://prtimes.jp/main/html/rd/p/000000158.000007202.html)（PR TIMES）
+- 2026-12-25 [AI研修から業務の整理・実装まで伴走する「AXパートナーサービス」の本格提供を開始](https://prtimes.jp/main/html/rd/p/000000138.000027337.html)（PR TIMES）
+- 2026-12-25 [「きんゆう女子。」新取締役に馬場彩乃が就任](https://prtimes.jp/main/html/rd/p/000000011.000158667.html)（PR TIMES）
 
-## 統計・経済指標（新着 0 件／保存 446 件）
+## 統計・経済指標（新着 1 件／保存 447 件）
 
 **重要**
 
@@ -132,6 +132,7 @@
 
 **最新**
 
+- 2026-12-25 [滋賀大学と横浜国立大学が統計的因果推論研究集会を共同開催](https://prtimes.jp/main/html/rd/p/000000017.000158166.html)（PR TIMES）
 - 2026-12-24 [【新レポート発行】不動産フラッシュ「2026年度 賃貸住宅市場調査速報」](https://prtimes.jp/main/html/rd/p/000000412.000036656.html)（PR TIMES）
 - 2026-12-24 [「東京の子供のこころと学び・生活に関する３か年アンケート」令和８年度調査結果](https://prtimes.jp/main/html/rd/p/000007202.000052467.html)（PR TIMES）
 - 2026-12-24 [令和9年1月から3月における物価連動債の発行額等](https://www.mof.go.jp/jgbs/topics/press_release/20261224-01.htm)（財務省）
@@ -146,7 +147,6 @@
 - 2026-12-24 [AIが雇用・社会に与える影響（「ファイナンス寄稿」）](https://www.mof.go.jp/insideLink/20261223154513.html)（財務省）
 - 2026-12-24 [【挨拶】神山理事「踊り場から階段へ」（第12回中央銀行デジタル通貨に関する連絡協議会）](http://www.boj.or.jp/about/press/koen_2026/ko261224b.htm)（日本銀行）
 - 2026-12-24 [企業向けサービス価格指数（11月）](http://www.boj.or.jp/statistics/pi/cspi_release/sppi2611.pdf)（日本銀行）
-- ⭐ 2026-12-24 [【AI白書2026】仕事でAIを利用したことがない人は40.8％](https://prtimes.jp/main/html/rd/p/000000026.000030502.html)（PR TIMES）
 
 ## 安全・リスク・行政処分（新着 0 件／保存 157 件）
 
