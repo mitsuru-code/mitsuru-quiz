@@ -1,5 +1,5 @@
 {
-  "_説明": "一次情報コレクターの設定（集めたい情報）。いつでも変更できる。watch_keywords に書いた語（企業名・テーマ）を含む記事は分類を問わず⭐重要になる。分類（categories）と情報源（sources）をここで管理する。type が html の情報源はRSSが無いため、一覧ページから日付付きのリンクを拾う（GitHub Actionsで取得。PC不要）。alt_urls に予備のURLを書くと順に試す（{year} は今年）。min_items 件に届かないときは失敗として記録し、ページの写しを ichiji/debug/<key>.html に残す。そのときは Antigravity の /browser で集めて --import で取り込む。type が browser のものはブラウザ収集だけ。編集後は python ichiji/collect.py --force --dry-run で動作確認できる。",
+  "_説明": "一次情報コレクターの設定（集めたい情報）。いつでも変更できる。watch_keywords に書いた語（企業名・テーマ）を含む記事は分類を問わず⭐重要になる。分類（categories）と情報源（sources）をここで管理する。review_rules は、規則で分類できなかった記事をエージェントが判定するときの基準。type が html の情報源はRSSが無いため、一覧ページから日付付きのリンクを拾う（GitHub Actionsで取得。PC不要）。alt_urls に予備のURLを書くと順に試す（{year} は今年）。min_items 件に届かないときは失敗として記録し、ページの写しを ichiji/debug/<key>.html に残す。そのときは Antigravity の /browser で集めて --import で取り込む。type が browser のものはブラウザ収集だけ。編集後は python ichiji/collect.py --force --dry-run で動作確認できる。",
   "retention_days": 90,
   "max_items_per_category": 500,
   "categories": {
@@ -59,6 +59,11 @@
       "important_keywords": []
     }
   },
+  "review_rules": [
+    "other は、どの分類にも当たらないもの（イベントや会議の開催案内、外国の要人との会談や式典への出席の記録、事務連絡、人事異動の一覧など）。保存から外れるので、政策を話し合う会議の結果や資料は other にしない",
+    "important は、事業や生活への影響が大きいものだけ（法律の成立・施行、閣議決定、報酬・薬価・税などの制度改定、国の戦略の決定、金融政策の変更、業績予想の修正、M&A・TOB、リコール・自主回収、行政処分・警告、情報漏えい、家畜伝染病の発生など）",
+    "迷うものは今の分類のままにする"
+  ],
   "regulation_watch": {
     "_説明": "規制改正の影響チェック用。sources の情報源の記事で keywords を含むものは、分類を問わず⭐重要にし、理由に「規制:<語>」を付ける（見出しに exclude の語があれば付けない。制度の変更ではない日々の更新や個別企業への処分を除くため）。python ichiji/collect.py --regulation で直近の一覧を ichiji/inbox/regulation.json に書き出し、スキル ichiji-regulation が論点と影響キーを抜き出す。自社の照合（規格書・原材料DB）は PC の中だけで行い、ここには書かない",
     "sources": ["mhlw", "maff", "caa", "fsc", "egov_pcm"],

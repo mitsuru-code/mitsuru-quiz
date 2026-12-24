@@ -23,13 +23,10 @@ description: 一次情報コレクター（ichiji）のRSS収集を実行し、�
    ```bash
    python ichiji/collect.py --review > ichiji/inbox/review-src.json
    ```
-4. `ichiji/inbox/review-src.json` の各記事について、`ichiji/config.json` の各分類の `description` を基準に判定し、`ichiji/inbox/review.json` に書く。形式:
+4. `ichiji/inbox/review-src.json` の各記事について、`ichiji/config.json` の各分類の `description` と、判定の基準 `review_rules` に従って判定し、`ichiji/inbox/review.json` に書く。形式:
    ```json
    [{"id": "記事のid", "category": "policy|product|corporate|stats|safety|trend|science|other", "important": false}]
    ```
-   - `other` は「どの分類にも当たらない」（イベント告知・事務連絡・人事異動の一覧など）。保存から外れる
-   - `important: true` は、法律の成立・施行、閣議決定、業績予想の修正、M&A・TOB、リコール・自主回収、行政処分、家畜伝染病の発生など、**事業や生活への影響が大きいものだけ**
-   - 迷うものは今の分類のまま（`category` に現在の値）にする
    - 対象が0件なら手順5は飛ばす
 5. 反映する
    ```bash

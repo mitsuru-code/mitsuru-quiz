@@ -253,8 +253,9 @@ class CollectorTest(unittest.TestCase):
         bad["sources"].append({"key": "z", "name": "z", "kind": "大学", "url": "https://example.com/z.xml",
                                "default_category": "science", "title_strip": "["})
         bad["watch_keywords"] = [""]
+        bad["review_rules"] = "迷うものはそのまま"
         errs = "\n".join(collect.validate(bad))
-        for word in ("重複", "http(s)", "sports", "how", "watch_keywords", "title_include", "title_strip"):
+        for word in ("重複", "http(s)", "sports", "how", "watch_keywords", "review_rules", "title_include", "title_strip"):
             self.assertIn(word, errs)
 
     def test_dry_run_writes_nothing(self):
@@ -668,7 +669,7 @@ class CollectorTest(unittest.TestCase):
         store2 = {k: [] for k in cfg2["categories"]}
         store2["safety"] = [dict(reg)]
         collect.apply_review(decisions, store2, cfg2, NOW, dry_run=True)
-        self.assertEqual([it["id"] for it in store2["safety"]], ["caa-1"])  # 規制の記事は除外しない
+        self.assertEqual([(it["id"], it["decided_by"]) for it in store2["safety"]], [("caa-1", "agent")])  # 規制の記事は除外せず、見直し済みにする
 
     def test_regulation_survives_item_cap(self):
         """件数の上限で間引くとき、規制ウォッチの記事は消さない（論点を抜き出す前に消えるのを防ぐ）。保存期間は守る。"""

@@ -1078,7 +1078,7 @@ def apply_review(path, store, cfg, now, dry_run=False):
         old, it = where[d["id"]]
         if cat == "other" and is_regulation(it):
             print(f"[warn] 規制ウォッチの記事は除外しない（分類はそのまま）: {it['title'][:40]}", file=sys.stderr)
-            continue
+            cat = old  # 見直し済みにはする（待ちに残すと、毎日同じ記事を判定することになる）
         store[old].remove(it)
         changed.add(old)
         if cat == "other":
@@ -1116,7 +1116,7 @@ def validate(cfg):
                 errors.append(f"categories.{k}.{f} が空です")
         if not isinstance(c.get("every_hours", 0), int) or c.get("every_hours", 0) < 1:
             errors.append(f"categories.{k}.every_hours は1以上の整数にする")
-    for f in ("watch_keywords", "exclude_keywords"):
+    for f in ("watch_keywords", "exclude_keywords", "review_rules"):
         v = cfg.get(f, [])
         if not isinstance(v, list) or not all(isinstance(w, str) and w.strip() for w in v):
             errors.append(f"{f} は空でない文字列のリストにする")
