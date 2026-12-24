@@ -1,8 +1,23 @@
 {
   "category": "policy",
   "label": "政策・法令",
-  "updated_at": "2026-12-24T10:49:20+09:00",
+  "updated_at": "2026-12-24T11:48:31+09:00",
   "items": [
+    {
+      "id": "maff-027a9387513c8b1a",
+      "title": "「稲庭うどん」をはじめとする4産品を、地理的表示（GI）として登録",
+      "link": "https://www.maff.go.jp/j/press/yusyutu_kokusai/chizai/261224.html",
+      "published": "2026-12-24T10:30:00+09:00",
+      "summary": "",
+      "source": "農林水産省",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-24T11:48:31+09:00"
+    },
     {
       "id": "caa-5fb83ca321e5972d",
       "title": "民間事業者等における内部通報制度の実態調査の結果を公表しました。",
@@ -57,6 +72,38 @@
       "collected_at": "2026-12-24T10:49:20+09:00"
     },
     {
+      "id": "mhlw-743a23e1f366a9ed",
+      "title": "第143回社会保障審議会介護保険部会の資料について",
+      "link": "https://www.mhlw.go.jp/stf/newpage_78280.html",
+      "published": "2026-12-24T09:20:00+09:00",
+      "summary": "",
+      "source": "厚生労働省",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [
+        "審議会"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-24T11:48:31+09:00"
+    },
+    {
+      "id": "mhlw-e9aff06ef8cdf9ca",
+      "title": "労働基準法における「労働者」に関する研究会 第７回資料",
+      "link": "https://www.mhlw.go.jp/stf/newpage_76119.html",
+      "published": "2026-12-24T09:00:00+09:00",
+      "summary": "",
+      "source": "厚生労働省",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-24T11:48:31+09:00"
+    },
+    {
       "id": "prtimes-09fc0070572da17a",
       "title": "【オンラインセミナー】「新通達をいち早く読み解く！貸付用不動産の評価実務セミナー」開催決定！",
       "link": "https://prtimes.jp/main/html/rd/p/000000890.000059164.html",
@@ -89,6 +136,23 @@
       "important_reasons": [],
       "decided_by": "rule",
       "collected_at": "2026-12-23T22:50:16+09:00"
+    },
+    {
+      "id": "soumu-fbbdc2b31ff4ba4d",
+      "title": "情報通信審議会 電気通信事業政策部会 消費者保護政策委員会（第12回）",
+      "link": "https://www.soumu.go.jp/main_sosiki/joho_tsusin/policyreports/joho_tsusin/shohishahogo/02kiban08_04000532.html",
+      "published": "2026-12-24T05:00:00+09:00",
+      "summary": "情報通信審議会 電気通信事業政策部会 消費者保護政策委員会（第12回）",
+      "source": "総務省",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [
+        "審議会"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-24T11:48:31+09:00"
     },
     {
       "id": "prtimes-57ef0db74f3f0844",
@@ -140,6 +204,88 @@
       "important_reasons": [],
       "decided_by": "rule",
       "collected_at": "2026-12-24T02:52:24+09:00"
+    },
+    {
+      "id": "egov_pcm-0f27ce631edf02f3",
+      "title": "職業能力開発促進法施行規則の一部を改正する省令案に関する御意見の募集について",
+      "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260316&Mode=0",
+      "published": "2026-12-24T00:00:00+09:00",
+      "summary": "案の公示日：2026/12/24 受付締切日時：2027/01/24 00:00 カテゴリー：労働 問合せ先（所管省庁・部局名等）：厚生労働省人材開発統括官付能力評価担当参事官室 代表番号：03-5253-1111（内線5946）",
+      "source": "e-Gov パブリックコメント",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [
+        "改正",
+        "施行",
+        "省令"
+      ],
+      "important": true,
+      "important_reasons": [
+        "施行"
+      ],
+      "decided_by": "rule",
+      "collected_at": "2026-12-24T11:48:31+09:00"
+    },
+    {
+      "id": "egov_pcm-f67993b5478063bb",
+      "title": "障害者の雇用の促進等に関する法律施行規則の一部を改正する省令案及び障害者就労支援士検定実施要領（仮称）案に関する御意見の募集について",
+      "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260324&Mode=0",
+      "published": "2026-12-24T00:00:00+09:00",
+      "summary": "案の公示日：2026/12/24 受付締切日時：2027/01/25 00:00 カテゴリー：労働 問合せ先（所管省庁・部局名等）：厚生労働省職業安定局障害者雇用対策課 電話：03-5253-1111",
+      "source": "e-Gov パブリックコメント",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [
+        "法律",
+        "改正",
+        "施行",
+        "省令"
+      ],
+      "important": true,
+      "important_reasons": [
+        "施行"
+      ],
+      "decided_by": "rule",
+      "collected_at": "2026-12-24T11:48:31+09:00"
+    },
+    {
+      "id": "egov_pcm-a2791b91c87ade84",
+      "title": "障害者の雇用の促進等に関する法律施行規則の一部を改正する省令案に関する御意見の募集について",
+      "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260325&Mode=0",
+      "published": "2026-12-24T00:00:00+09:00",
+      "summary": "案の公示日：2026/12/24 受付締切日時：2027/01/25 00:00 カテゴリー：労働 問合せ先（所管省庁・部局名等）：厚生労働省職業安定局障害者雇用対策課 電話：03-5253-1111",
+      "source": "e-Gov パブリックコメント",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [
+        "法律",
+        "改正",
+        "施行",
+        "省令"
+      ],
+      "important": true,
+      "important_reasons": [
+        "施行"
+      ],
+      "decided_by": "rule",
+      "collected_at": "2026-12-24T11:48:31+09:00"
+    },
+    {
+      "id": "meti-e1d932b19c07ea5b",
+      "title": "「省エネコミュニケーション・ランキング制度」の評価結果を発表します",
+      "link": "https://www.meti.go.jp/press/2026/12/20261224001.html",
+      "published": "2026-12-24T00:00:00+09:00",
+      "summary": "",
+      "source": "経済産業省",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [
+        "制度"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-24T11:48:31+09:00"
     },
     {
       "id": "kantei-2c33f4380c808661",
@@ -1018,6 +1164,62 @@
       "important_reasons": [],
       "decided_by": "rule",
       "collected_at": "2026-12-23T15:35:42+09:00"
+    },
+    {
+      "id": "egov_pcm-93c648f26213786e",
+      "title": "海洋再生可能エネルギー発電設備整備促進区域指定ガイドライン（改訂案）に対する意見募集について",
+      "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=620340109&Mode=0",
+      "published": "2026-12-23T00:00:00+09:00",
+      "summary": "案の公示日：2026/12/23 受付締切日時：2027/01/29 17:00 カテゴリー：工業 問合せ先（所管省庁・部局名等）：経済産業省資源エネルギー庁省エネルギー・新エネルギー部新エネルギー課03-3501-6623 国土交通省港湾局海洋・環境課03-5253-8674",
+      "source": "e-Gov パブリックコメント",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [
+        "ガイドライン",
+        "意見募集"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-24T11:48:31+09:00"
+    },
+    {
+      "id": "egov_pcm-00b4b67932dfd5c3",
+      "title": "米穀の出荷販売事業者が遵守すべき事項を定める省令及び米穀等の取引等に係る情報の記録に関する省令の一部を改正する省令案についての意見・情報の募集について",
+      "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=550004455&Mode=0",
+      "published": "2026-12-23T00:00:00+09:00",
+      "summary": "案の公示日：2026/12/23 受付締切日時：2027/01/22 23:59 カテゴリー：農業 問合せ先（所管省庁・部局名等）：農林水産省農産局農産政策部企画課 電話：03-3502-8111（内線4971）",
+      "source": "e-Gov パブリックコメント",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [
+        "改正",
+        "省令"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-24T11:48:31+09:00"
+    },
+    {
+      "id": "egov_pcm-c677f6dcc247c20c",
+      "title": "児童福祉法施行規則の一部を改正する内閣府令案に関する御意見の募集について",
+      "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=141000254&Mode=0",
+      "published": "2026-12-23T00:00:00+09:00",
+      "summary": "案の公示日：2026/12/23 受付締切日時：2027/01/21 23:59 カテゴリー：社会福祉 問合せ先（所管省庁・部局名等）：こども家庭庁支援局障害児支援課企画法令係",
+      "source": "e-Gov パブリックコメント",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [
+        "改正",
+        "施行"
+      ],
+      "important": true,
+      "important_reasons": [
+        "施行"
+      ],
+      "decided_by": "rule",
+      "collected_at": "2026-12-24T11:48:31+09:00"
     },
     {
       "id": "kantei-f771ea9fde523ae8",
@@ -8350,177 +8552,6 @@
       "important_reasons": [],
       "decided_by": "rule",
       "collected_at": "2026-12-12T20:58:43+09:00"
-    },
-    {
-      "id": "egov_pcm-7493c7247ac95dbc",
-      "title": "指定登録施設介護支援等の事業の人員及び運営並びに指定登録施設介護予防支援等に係る介護予防のための効果的な支援の方法に関する基準（仮称）案に関する御意見の募集について",
-      "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260299&Mode=0",
-      "published": "2026-12-11T00:00:00+09:00",
-      "summary": "案の公示日：2026/12/11 受付締切日時：2027/01/10 23:59 カテゴリー：社会福祉 問合せ先（所管省庁・部局名等）：厚生労働省老健局認知症施策・地域介護推進課",
-      "source": "e-Gov パブリックコメント",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "agent",
-      "collected_at": "2026-12-12T20:58:43+09:00"
-    },
-    {
-      "id": "meti-af7d8660982f0667",
-      "title": "赤澤経済産業大臣がシェフチョビチ欧州委員会貿易・経済安全保障等担当委員とオンライン会談を行いました",
-      "link": "https://www.meti.go.jp/press/2026/12/20261211002.html",
-      "published": "2026-12-11T00:00:00+09:00",
-      "summary": "",
-      "source": "経済産業省",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "agent",
-      "collected_at": "2026-12-16T12:15:10+09:00"
-    },
-    {
-      "id": "meti-ec9b927207bf9d5e",
-      "title": "IAEAタスクフォースにより、放出開始後7回目となるALPS処理水の海洋放出に関する安全性レビューミッションが行われました",
-      "link": "https://www.meti.go.jp/press/2026/12/20261211001.html",
-      "published": "2026-12-11T00:00:00+09:00",
-      "summary": "",
-      "source": "経済産業省",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "agent",
-      "collected_at": "2026-12-16T12:15:10+09:00"
-    },
-    {
-      "id": "meti-c5eedf43a33b62fc",
-      "title": "早期事業再生法に基づき、指定確認調査機関を指定しました",
-      "link": "https://www.meti.go.jp/press/2026/12/20261211003.html",
-      "published": "2026-12-11T00:00:00+09:00",
-      "summary": "",
-      "source": "経済産業省",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "agent",
-      "collected_at": "2026-12-16T12:15:10+09:00"
-    },
-    {
-      "id": "meti-8760d799365353b0",
-      "title": "再生可能エネルギー特別措置法に基づき、納付金を納付しない電気事業者を公表します",
-      "link": "https://www.meti.go.jp/press/2026/12/20261211004.html",
-      "published": "2026-12-11T00:00:00+09:00",
-      "summary": "",
-      "source": "経済産業省",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "agent",
-      "collected_at": "2026-12-16T12:15:10+09:00"
-    },
-    {
-      "id": "kantei-f6a2e336a1727a22",
-      "title": "高市総理は日本維新の会・介護報酬に関する提言申入れを受けました",
-      "link": "https://www.kantei.go.jp/jp/105/actions/202612/10teigen.html",
-      "published": "2026-12-10T19:15:00+09:00",
-      "summary": "",
-      "source": "首相官邸",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "agent",
-      "collected_at": "2026-12-10T20:32:40+09:00"
-    },
-    {
-      "id": "prtimes-63b47b21e82a1f86",
-      "title": "D&Mカンパニー、2026 年11 月末日基準の株主優待相当額の確定に関するお知らせ",
-      "link": "https://prtimes.jp/main/html/rd/p/000000055.000174201.html",
-      "published": "2026-12-10T17:15:21+09:00",
-      "summary": "[D&Mカンパニー] 株式会社D&Mカンパニー（本社：大阪市北区 代表取締役：松下明義 証券コード：189A）は、2026年５月11日付「株主優待制度の導入に関するお知らせ」、2026年６月15日付「株主優 待制度の一部変更及び拡充に...",
-      "source": "PR TIMES",
-      "source_kind": "企業発表",
-      "category": "policy",
-      "matched_keywords": [
-        "制度"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-10T20:32:40+09:00"
-    },
-    {
-      "id": "fsa-8abc7e2e3092e3eb",
-      "title": "企業会計審議会総会 議事次第について公表しました。",
-      "link": "https://www.fsa.go.jp/singi/singi_kigyou/siryou/kaikei/20261211.html",
-      "published": "2026-12-10T17:00:00+09:00",
-      "summary": "",
-      "source": "金融庁",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [
-        "審議会"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-10T20:32:40+09:00"
-    },
-    {
-      "id": "mhlw-2ab1438d538493aa",
-      "title": "第82回ハンセン病元患者家族補償金認定審査会",
-      "link": "https://www.mhlw.go.jp/stf/newpage_77997.html",
-      "published": "2026-12-10T16:59:00+09:00",
-      "summary": "",
-      "source": "厚生労働省",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "agent",
-      "collected_at": "2026-12-10T20:32:40+09:00"
-    },
-    {
-      "id": "fsa-3a08f559ed364eec",
-      "title": "「スルガ銀行アパマン問題の全面解決に向けて」について公表しました。",
-      "link": "https://www.fsa.go.jp/news/r8/ginkou/20261210.html",
-      "published": "2026-12-10T16:30:00+09:00",
-      "summary": "",
-      "source": "金融庁",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "agent",
-      "collected_at": "2026-12-10T20:32:40+09:00"
-    },
-    {
-      "id": "tdnet-c63e852178ebf268",
-      "title": "西鉄:株主優待制度の変更（拡充および電子化）に関するお知らせ",
-      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261209593852.pdf=",
-      "published": "2026-12-10T16:00:00+09:00",
-      "summary": "株主優待制度の変更（拡充および電子化）に関するお知らせ",
-      "source": "TDnet適時開示",
-      "source_kind": "決算・開示",
-      "category": "policy",
-      "matched_keywords": [
-        "制度"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-10T20:32:40+09:00"
     }
   ]
 }
