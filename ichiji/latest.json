@@ -1,6 +1,62 @@
 {
-  "fetched_at": "2026-12-25T07:46:55+09:00",
+  "fetched_at": "2026-12-25T08:46:07+09:00",
   "sources": {
+    "kantei": {
+      "name": "首相官邸",
+      "ok": true,
+      "fetched": 25,
+      "new": 0,
+      "skipped": 0
+    },
+    "egov_pcm": {
+      "name": "e-Gov パブリックコメント",
+      "ok": true,
+      "fetched": 18,
+      "new": 0,
+      "skipped": 0
+    },
+    "digital": {
+      "name": "デジタル庁",
+      "ok": true,
+      "fetched": 30,
+      "new": 0,
+      "skipped": 3
+    },
+    "meti": {
+      "name": "経済産業省",
+      "ok": true,
+      "fetched": 20,
+      "new": 0,
+      "skipped": 0
+    },
+    "mlit": {
+      "name": "国土交通省",
+      "ok": true,
+      "fetched": 14,
+      "new": 0,
+      "skipped": 0
+    },
+    "soumu": {
+      "name": "総務省",
+      "ok": true,
+      "fetched": 20,
+      "new": 2,
+      "skipped": 6
+    },
+    "mhlw": {
+      "name": "厚生労働省",
+      "ok": true,
+      "fetched": 40,
+      "new": 1,
+      "skipped": 4
+    },
+    "maff": {
+      "name": "農林水産省",
+      "ok": true,
+      "fetched": 40,
+      "new": 0,
+      "skipped": 0
+    },
     "caa": {
       "name": "消費者庁",
       "ok": true,
@@ -8,12 +64,26 @@
       "new": 0,
       "skipped": 0
     },
+    "fsa": {
+      "name": "金融庁",
+      "ok": true,
+      "fetched": 15,
+      "new": 0,
+      "skipped": 0
+    },
     "tdnet": {
       "name": "TDnet適時開示",
       "ok": true,
-      "fetched": 272,
-      "new": 0,
+      "fetched": 273,
+      "new": 1,
       "skipped": 110
+    },
+    "prtimes": {
+      "name": "PR TIMES",
+      "ok": true,
+      "fetched": 60,
+      "new": 2,
+      "skipped": 31
     },
     "fsc": {
       "name": "食品安全委員会",
@@ -28,16 +98,144 @@
       "fetched": 37,
       "new": 0,
       "skipped": 2
+    },
+    "kyoto_u": {
+      "name": "京都大学",
+      "ok": true,
+      "fetched": 26,
+      "new": 1,
+      "skipped": 0
     }
   },
   "new_counts": {
-    "policy": 0,
-    "product": 0,
-    "corporate": 0,
-    "stats": 0,
+    "policy": 2,
+    "product": 1,
+    "corporate": 2,
+    "stats": 1,
     "safety": 0,
     "trend": 0,
-    "science": 0
+    "science": 1
   },
-  "new_items": []
+  "new_items": [
+    {
+      "id": "kyoto_u-0050a372131ca11d",
+      "title": "マダガスカルのネズミは種子捕食者か種子散布者か？―蛍光塗料を用いた種子追跡から植物更新への貢献を検証―",
+      "link": "https://www.kyoto-u.ac.jp/ja/research-news/2026-12-25",
+      "published": "2026-12-25T21:00:00+09:00",
+      "summary": "京都大学大学院アジア・アフリカ地域研究研究科の大河龍之介一貫制博士課程学生と佐藤宏樹准教授は、マダガスカルに生息するげっ歯類によって運ばれた種子の一部が、2か月以上にわたって捕食されずに生存することを明らかにしました。マダガスカル北西部の熱帯乾燥林において、蛍光塗料を塗布したタグ付きの植物種子を林床に置き、げっ歯類に持ち去られた後の行方を追跡しました。落葉に隠れて日中には発見が困難な種子も、夜間に…",
+      "source": "京都大学",
+      "source_kind": "大学",
+      "category": "science",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-25T08:46:07+09:00"
+    },
+    {
+      "id": "prtimes-ff3f1a2f4da58d84",
+      "title": "ペット政策に取り組む全国の議員・首長312名を掲載 専門メディア『ペット政策.jp』を開設",
+      "link": "https://prtimes.jp/main/html/rd/p/000000022.000038579.html",
+      "published": "2026-12-25T08:40:02+09:00",
+      "summary": "[株式会社マーブル&コー] 株式会社マーブル＆コー（東京都目黒区、代表取締役 大瀧昭一郎）は、全国の議員・首長によるペットに関する政策提案や議会での発言、活動実績を紹介するウェブメディア『ペット政策.jp』を開設しました。2026年1...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-25T08:46:07+09:00"
+    },
+    {
+      "id": "mhlw-5eaf2d5e5dc4cc86",
+      "title": "一般職業紹介状況(令和8年11月分)について",
+      "link": "https://www.mhlw.go.jp/stf/newpage_78177.html",
+      "published": "2026-12-25T08:30:00+09:00",
+      "summary": "",
+      "source": "厚生労働省",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-25T08:46:07+09:00"
+    },
+    {
+      "id": "tdnet-e482a2a78953a833",
+      "title": "ＪＴ:（第2報）Imperial Brands PLCに対する買収提案の可能性について",
+      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261225503184.pdf=",
+      "published": "2026-12-25T08:00:00+09:00",
+      "summary": "（第2報）Imperial Brands PLCに対する買収提案の可能性について",
+      "source": "TDnet適時開示",
+      "source_kind": "決算・開示",
+      "category": "corporate",
+      "matched_keywords": [
+        "買収"
+      ],
+      "important": true,
+      "important_reasons": [
+        "買収"
+      ],
+      "decided_by": "rule",
+      "collected_at": "2026-12-25T08:46:07+09:00"
+    },
+    {
+      "id": "prtimes-3acf6528891488da",
+      "title": "『DJMAX RESPECT V』、渋谷「AMNIBUS STORE -white-」にて新作グッズを先行販売！",
+      "link": "https://prtimes.jp/main/html/rd/p/000001905.000010988.html",
+      "published": "2026-12-25T06:40:02+09:00",
+      "summary": "[NEOWIZゲームオン] 株式会社NEOWIZ（本社：韓国 京畿道城南市、共同代表：朴 星俊 （パク・ソンジュン）/裵 泰根（ベ・テグン）)は、リズムゲーム『DJMAX RESPECT V』において、オリジナルグッズを販売する「AMNIBUS STORE -white-...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "先行販売"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-25T08:46:07+09:00"
+    },
+    {
+      "id": "soumu-af56440b03dfb3ce",
+      "title": "2025年基準 消費者物価指数 東京都区部 2026年(令和8年)12月分(中旬速報値)",
+      "link": "https://www.soumu.go.jp/menu_news/s-news/01toukei08_01000360.html",
+      "published": "2026-12-25T05:00:00+09:00",
+      "summary": "2025年基準 消費者物価指数 東京都区部 2026年(令和8年)12月分(中旬速報値)",
+      "source": "総務省",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "指数",
+        "物価",
+        "消費者物価",
+        "速報"
+      ],
+      "important": true,
+      "important_reasons": [
+        "消費者物価指数"
+      ],
+      "decided_by": "rule",
+      "collected_at": "2026-12-25T08:46:07+09:00"
+    },
+    {
+      "id": "soumu-35a1168355e13b74",
+      "title": "労働力調査（基本集計）2026年（令和8年）11月分",
+      "link": "https://www.soumu.go.jp/menu_news/s-news/01toukei04_01000310.html",
+      "published": "2026-12-25T05:00:00+09:00",
+      "summary": "労働力調査（基本集計）2026年（令和8年）11月分",
+      "source": "総務省",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-25T08:46:07+09:00"
+    }
+  ]
 }

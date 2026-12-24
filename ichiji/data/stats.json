@@ -1,7 +1,7 @@
 {
   "category": "stats",
   "label": "統計・経済指標",
-  "updated_at": "2026-12-25T05:39:03+09:00",
+  "updated_at": "2026-12-25T08:46:07+09:00",
   "items": [
     {
       "id": "prtimes-81fab1f09ee3004f",
@@ -19,6 +19,28 @@
       "important_reasons": [],
       "decided_by": "rule",
       "collected_at": "2026-12-25T05:39:03+09:00"
+    },
+    {
+      "id": "soumu-af56440b03dfb3ce",
+      "title": "2025年基準 消費者物価指数 東京都区部 2026年(令和8年)12月分(中旬速報値)",
+      "link": "https://www.soumu.go.jp/menu_news/s-news/01toukei08_01000360.html",
+      "published": "2026-12-25T05:00:00+09:00",
+      "summary": "2025年基準 消費者物価指数 東京都区部 2026年(令和8年)12月分(中旬速報値)",
+      "source": "総務省",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "指数",
+        "物価",
+        "消費者物価",
+        "速報"
+      ],
+      "important": true,
+      "important_reasons": [
+        "消費者物価指数"
+      ],
+      "decided_by": "rule",
+      "collected_at": "2026-12-25T08:46:07+09:00"
     },
     {
       "id": "prtimes-7eae8c343d384ad0",

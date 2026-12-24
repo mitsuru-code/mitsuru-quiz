@@ -1,6 +1,6 @@
 # 一次情報ダイジェスト
 
-最終更新: 2026-12-25 05:39 JST　／　今回の新着 26 件
+最終更新: 2026-12-25 08:46 JST　／　今回の新着 7 件
 
 政府機関・企業の発表元から直接集めた情報です。⭐は重要（法律の成立・施行、業績修正、M&A、リコール等）。
 
@@ -16,7 +16,7 @@
 - ⭐ 2026-12-15 [「農林水産大臣がその生産又は流通を所管する遺伝子組換え植物に係る第一種使用規程の承認の申請について」の一部改正案についての意見・情報の募集について](https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=550004451&Mode=0)（e-Gov パブリックコメント）
 - ⭐ 2026-12-11 [第9回食物アレルギー表示に関するアドバイザー会議の開催について](https://www.caa.go.jp/notice/entry/048373/)（消費者庁）
 
-## 政策・法令（新着 0 件／保存 500 件）
+## 政策・法令（新着 2 件／保存 500 件）
 
 **重要**
 
@@ -33,6 +33,8 @@
 
 **最新**
 
+- 2026-12-25 [一般職業紹介状況(令和8年11月分)について](https://www.mhlw.go.jp/stf/newpage_78177.html)（厚生労働省）
+- 2026-12-25 [労働力調査（基本集計）2026年（令和8年）11月分](https://www.soumu.go.jp/menu_news/s-news/01toukei04_01000310.html)（総務省）
 - 2026-12-25 [経団連審議員会 高市総理ビデオメッセージ](https://www.kantei.go.jp/jp/105/discourse/20261224message.html)（首相官邸）
 - 2026-12-25 [高市総理は令和８年第１９回経済財政諮問会議・第１２回日本成長戦略会議合同会議を開催しました](https://www.kantei.go.jp/jp/105/actions/202612/24kaigi.html)（首相官邸）
 - 2026-12-25 [高市総理は自由民主党・治安・テロ・サイバー犯罪対策本部、情報通信戦略調査会による提言を受け取りました。](https://www.kantei.go.jp/jp/105/actions/202612/24teigen.html)（首相官邸）
@@ -46,10 +48,8 @@
 - 2026-12-24 [三菱鉛筆:「コーポレート・ガバナンスに関する基本方針」一部改定のお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261217598832.pdf=)（TDnet適時開示）
 - ⭐ 2026-12-24 [青山財産:税制改正を踏まえたアドバンテージクラブの販売方針に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261224502371.pdf=)（TDnet適時開示）
 - 2026-12-24 [OSS利活用を通じた政府システムの自律性や経済性の向上を目的としたOSPO (Open Source Program Office)​の概要を掲載しました](https://www.digital.go.jp/policies/ospo)（デジタル庁）
-- 2026-12-24 [水道事業等の経営状況に関するダッシュボードを更新しました](https://www.digital.go.jp/resources/govdashboard/watersupply)（デジタル庁）
-- 2026-12-24 [セーレン:当社の管理職に対する譲渡制限付株式インセンティブ制度の導入に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261224502360.pdf=)（TDnet適時開示）
 
-## 新商品・サービス（新着 5 件／保存 500 件）
+## 新商品・サービス（新着 1 件／保存 500 件）
 
 **重要**
 
@@ -66,6 +66,7 @@
 
 **最新**
 
+- 2026-12-25 [『DJMAX RESPECT V』、渋谷「AMNIBUS STORE -white-」にて新作グッズを先行販売！](https://prtimes.jp/main/html/rd/p/000001905.000010988.html)（PR TIMES）
 - 2026-12-25 [全エピソード順次無料公開＆アマギフが当たるキャンペーンも！『スマホで異世界の神になる方法』紙コミックス３.巻＆電子コミックス５.巻発売のお知らせ](https://prtimes.jp/main/html/rd/p/000001192.000014531.html)（PR TIMES）
 - ⭐ 2026-12-25 [開運占い｜口コミ5ツ星殺到/行列続々“開運・沙織先生”の運命鑑定所が「本格占い｜みのり」で提供開始](https://prtimes.jp/main/html/rd/p/000001389.000074768.html)（PR TIMES）
 - 2026-12-25 [物語の世界を楽しむ謎解きキットがQurioStoreに登場！ グループ会社・BOUKEN WORKSの謎解きブランド「THE NAZO STORE」の取り扱いを開始しました](https://prtimes.jp/main/html/rd/p/000000433.000012901.html)（PR TIMES）
@@ -80,12 +81,12 @@
 - ⭐ 2026-12-25 [株式会社100、AIアプリ開発ツール「Lovable」を使い、現場の改善案を業務アプリで試す「企業向けLovableワークショップ」を提供開始](https://prtimes.jp/main/html/rd/p/000000260.000052511.html)（PR TIMES）
 - ⭐ 2026-12-25 [「硬い浴槽でおしりが痛い！」を解決する、最新のお風呂用クッション弾力と水切れに優れた「おしりの休息」が新発売！発売記念・期間限定3,000円OFF](https://prtimes.jp/main/html/rd/p/000000088.000175731.html)（PR TIMES）
 - ⭐ 2026-12-25 [顔認証による入場と体調管理を連携。利用者登録を自動化する「GenVital GATE」を提供開始](https://prtimes.jp/main/html/rd/p/000000039.000140985.html)（PR TIMES）
-- 2026-12-25 [【植物棚】まるでインテリア家具の見た目で、その場で水やりもできちゃう機能性。おしゃれな木目調天板×水受けトレー付きメッシュ棚がひとつになったプランタースタンドが登場](https://prtimes.jp/main/html/rd/p/000000456.000091052.html)（PR TIMES）
 
-## 企業情報（決算・IR）（新着 20 件／保存 1500 件）
+## 企業情報（決算・IR）（新着 2 件／保存 1500 件）
 
 **重要**
 
+- ⭐ 2026-12-25 [ＪＴ:（第2報）Imperial Brands PLCに対する買収提案の可能性について](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261225503184.pdf=)（TDnet適時開示）
 - ⭐ 2026-12-25 [大都、不正競争防止法違反の被疑事件に関する不起訴処分のお知らせ](https://prtimes.jp/main/html/rd/p/000000063.000016894.html)（PR TIMES）
 - ⭐ 2026-12-24 [株式会社オーリーズ、才流が運営する「BtoB Forum」の共創会員として参画](https://prtimes.jp/main/html/rd/p/000000047.000022074.html)（PR TIMES）
 - ⭐ 2026-12-24 [ＯＤＫ:当社が提供する「教育研修事業総合サイト」向けシステムへの不正アクセスに関するお詫びとお知らせ（速報）](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261224502838.pdf=)（TDnet適時開示）
@@ -95,10 +96,11 @@
 - ⭐ 2026-12-24 [スタンレー電:代表取締役の異動に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261217598830.pdf=)（TDnet適時開示）
 - ⭐ 2026-12-24 [アドバンスクリエイト:札幌証券取引所の上場廃止基準（業績）に係る猶予期間入りに関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261224502852.pdf=)（TDnet適時開示）
 - ⭐ 2026-12-24 [加地テック:ＣＳＲＩ１７号株式会社による当社株式に対する公開買付けの結果並びに主要株主及びその他の関係会社の異動に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261215596610.pdf=)（TDnet適時開示）
-- ⭐ 2026-12-24 [三井Ｅ＆Ｓ:ＣＳＲＩ１７号株式会社による株式会社加地テックの株券等に対する公開買付けの終了に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261223501949.pdf=)（TDnet適時開示）
 
 **最新**
 
+- 2026-12-25 [ペット政策に取り組む全国の議員・首長312名を掲載 専門メディア『ペット政策.jp』を開設](https://prtimes.jp/main/html/rd/p/000000022.000038579.html)（PR TIMES）
+- ⭐ 2026-12-25 [ＪＴ:（第2報）Imperial Brands PLCに対する買収提案の可能性について](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261225503184.pdf=)（TDnet適時開示）
 - 2026-12-25 [婚活に疲れたと感じたことある？45%が「よくある」「ときどきある」、理由1位は「よい相手に出会えない」38%【男女240人調査】](https://prtimes.jp/main/html/rd/p/000000080.000044869.html)（PR TIMES）
 - 2026-12-25 [恋愛マッチングサービス「ワクワク」がWEB版のコミュニティに新たなコメント機能を追加](https://prtimes.jp/main/html/rd/p/000000095.000044869.html)（PR TIMES）
 - 2026-12-25 [レジル、トーエネックのマンション高圧一括受電事業の譲受を決定](https://prtimes.jp/main/html/rd/p/000000118.000085002.html)（PR TIMES）
@@ -112,13 +114,12 @@
 - 2026-12-25 [2026年、タレント広告を活用した企業の業種ランキングを発表！IPプラットフォーム「Skettt」が独自データを分析](https://prtimes.jp/main/html/rd/p/000000251.000082736.html)（PR TIMES）
 - 2026-12-25 [東京貿易グループ・品川リフラ、事業展開をさらに強化。中国合弁会社が耐火材の新工場を開設](https://prtimes.jp/main/html/rd/p/000000227.000098548.html)（PR TIMES）
 - 2026-12-25 [マネーツリー、NetSuite の「Japan Bank Feeds」とMoneytree LINK を連携](https://prtimes.jp/main/html/rd/p/000000158.000007202.html)（PR TIMES）
-- 2026-12-25 [AI研修から業務の整理・実装まで伴走する「AXパートナーサービス」の本格提供を開始](https://prtimes.jp/main/html/rd/p/000000138.000027337.html)（PR TIMES）
-- 2026-12-25 [「きんゆう女子。」新取締役に馬場彩乃が就任](https://prtimes.jp/main/html/rd/p/000000011.000158667.html)（PR TIMES）
 
-## 統計・経済指標（新着 1 件／保存 447 件）
+## 統計・経済指標（新着 1 件／保存 448 件）
 
 **重要**
 
+- ⭐ 2026-12-25 [2025年基準 消費者物価指数 東京都区部 2026年(令和8年)12月分(中旬速報値)](https://www.soumu.go.jp/menu_news/s-news/01toukei08_01000360.html)（総務省）
 - ⭐ 2026-12-24 [【AI白書2026】仕事でAIを利用したことがない人は40.8％](https://prtimes.jp/main/html/rd/p/000000026.000030502.html)（PR TIMES）
 - ⭐ 2026-12-23 [金融政策決定会合議事要旨（10月29、30日開催分）](http://www.boj.or.jp/mopo/mpmsche_minu/minu_2026/g261030.pdf)（日本銀行）
 - ⭐ 2026-12-23 [金融政策決定会合議事要旨（10月29、30日開催分）](https://www.boj.or.jp/mopo/mpmsche_minu/minu_2026/g261030.pdf)（日本銀行）
@@ -128,11 +129,11 @@
 - ⭐ 2026-12-18 [【調査リリース】つなげーと、「大人の友達づくり白書2026」を公開【全国889人調査】](https://prtimes.jp/main/html/rd/p/000000026.000005553.html)（PR TIMES）
 - ⭐ 2026-12-18 [2025年基準 消費者物価指数 全国 2026年(令和8年)11月分](https://www.soumu.go.jp/menu_news/s-news/01toukei08_01000359.html)（総務省）
 - ⭐ 2026-12-18 [『汎用人工知能（AGI）／スーパーインテリジェンス（超知能）：現在地・近未来シナリオ白書2027』 発刊のお知らせ](https://prtimes.jp/main/html/rd/p/000000135.000115680.html)（PR TIMES）
-- ⭐ 2026-12-18 [消費者物価指数](https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00200573)（e-Stat 新着統計）
 
 **最新**
 
 - 2026-12-25 [滋賀大学と横浜国立大学が統計的因果推論研究集会を共同開催](https://prtimes.jp/main/html/rd/p/000000017.000158166.html)（PR TIMES）
+- ⭐ 2026-12-25 [2025年基準 消費者物価指数 東京都区部 2026年(令和8年)12月分(中旬速報値)](https://www.soumu.go.jp/menu_news/s-news/01toukei08_01000360.html)（総務省）
 - 2026-12-24 [【新レポート発行】不動産フラッシュ「2026年度 賃貸住宅市場調査速報」](https://prtimes.jp/main/html/rd/p/000000412.000036656.html)（PR TIMES）
 - 2026-12-24 [「東京の子供のこころと学び・生活に関する３か年アンケート」令和８年度調査結果](https://prtimes.jp/main/html/rd/p/000007202.000052467.html)（PR TIMES）
 - 2026-12-24 [令和9年1月から3月における物価連動債の発行額等](https://www.mof.go.jp/jgbs/topics/press_release/20261224-01.htm)（財務省）
@@ -146,7 +147,6 @@
 - 2026-12-24 [Ｅ－ＳＳＧＡ－ＳＩＮ:アジア国債・公債ＥＴＦ（正式名称：ＡＢＦ汎アジア債券インデックス・ファンド）に関する日々の開示事項](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261224502474.pdf=)（TDnet適時開示）
 - 2026-12-24 [AIが雇用・社会に与える影響（「ファイナンス寄稿」）](https://www.mof.go.jp/insideLink/20261223154513.html)（財務省）
 - 2026-12-24 [【挨拶】神山理事「踊り場から階段へ」（第12回中央銀行デジタル通貨に関する連絡協議会）](http://www.boj.or.jp/about/press/koen_2026/ko261224b.htm)（日本銀行）
-- 2026-12-24 [企業向けサービス価格指数（11月）](http://www.boj.or.jp/statistics/pi/cspi_release/sppi2611.pdf)（日本銀行）
 
 ## 安全・リスク・行政処分（新着 0 件／保存 157 件）
 
@@ -214,10 +214,11 @@
 - 2026-12-08 [Pinterest Predicts™ 2027：自分らしい生き方と日常の喜びを彩る 21 のトレンド](https://newsroom.pinterest.com/ja/news/pinterest-predicts-2027/)（Pinterest）
 - 2026-12-04 [【Reflect】洗濯機で洗える！高機能ダウンコートの特集ページを12月4日(金)よりWEBサイトにて公開](https://prtimes.jp/main/html/rd/p/000002263.000002439.html)（ワールド）
 
-## 科学・自然・文化（新着 0 件／保存 250 件）
+## 科学・自然・文化（新着 1 件／保存 251 件）
 
 **最新**
 
+- 2026-12-25 [マダガスカルのネズミは種子捕食者か種子散布者か？―蛍光塗料を用いた種子追跡から植物更新への貢献を検証―](https://www.kyoto-u.ac.jp/ja/research-news/2026-12-25)（京都大学）
 - 2026-12-24 [環境試料中の微小なプルトニウム粒子を1粒ずつ分析―単一粒子同位体分析技術の保障措置への応用を目指す―](https://www.kyoto-u.ac.jp/ja/research-news/2026-12-24)（京都大学）
 - 2026-12-24 [ペロブスカイト太陽電池の高効率・高耐久化を同時に実現―新たな正孔回収材料iso-PATAT-Xの開発―](https://www.kyoto-u.ac.jp/ja/research-news/2026-12-24-6)（京都大学）
 - 2026-12-24 [濃厚接触者の特定、記憶と客観記録のズレ―高精度測位技術で学校の接触履歴を評価―](https://www.kyoto-u.ac.jp/ja/research-news/2026-12-24-3)（京都大学）
@@ -232,5 +233,4 @@
 - 2026-12-24 [No.370 （CA2110-CA2113） 2026.12.20](https://current.ndl.go.jp/ca/no370)（国立国会図書館）
 - 2026-12-24 [CA2113 – 2000年以降の米国の公共図書館における有料サービス / 池内淳](https://current.ndl.go.jp/ca2113)（国立国会図書館）
 - 2026-12-24 [CA2112 – ISSN再考－オンライン資源時代の役割－ / 栁澤健太郎](https://current.ndl.go.jp/ca2112)（国立国会図書館）
-- 2026-12-24 [CA2110 – 中高生との「ゆるいつながり」をつくる：斜里町立図書館「YAコミュ板」の実践から / 松井卓哉](https://current.ndl.go.jp/ca2110)（国立国会図書館）
 
