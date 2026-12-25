@@ -1,15 +1,78 @@
 {
-  "fetched_at": "2026-12-26T04:22:42+09:00",
+  "fetched_at": "2026-12-26T05:22:20+09:00",
   "sources": {
     "nao": {
       "name": "国立天文台",
       "ok": false,
       "error": "https://www.nao.ac.jp/atom.xml → <urlopen error [Errno 101] Network is unreachable>"
     },
+    "kantei": {
+      "name": "首相官邸",
+      "ok": true,
+      "fetched": 25,
+      "new": 0,
+      "skipped": 0
+    },
+    "egov_pcm": {
+      "name": "e-Gov パブリックコメント",
+      "ok": true,
+      "fetched": 24,
+      "new": 0,
+      "skipped": 0
+    },
+    "digital": {
+      "name": "デジタル庁",
+      "ok": true,
+      "fetched": 40,
+      "new": 0,
+      "skipped": 3
+    },
+    "meti": {
+      "name": "経済産業省",
+      "ok": true,
+      "fetched": 19,
+      "new": 0,
+      "skipped": 0
+    },
+    "mlit": {
+      "name": "国土交通省",
+      "ok": true,
+      "fetched": 15,
+      "new": 0,
+      "skipped": 0
+    },
+    "soumu": {
+      "name": "総務省",
+      "ok": true,
+      "fetched": 20,
+      "new": 0,
+      "skipped": 1
+    },
+    "mhlw": {
+      "name": "厚生労働省",
+      "ok": true,
+      "fetched": 40,
+      "new": 0,
+      "skipped": 1
+    },
+    "maff": {
+      "name": "農林水産省",
+      "ok": true,
+      "fetched": 40,
+      "new": 0,
+      "skipped": 0
+    },
     "caa": {
       "name": "消費者庁",
       "ok": true,
       "fetched": 20,
+      "new": 0,
+      "skipped": 0
+    },
+    "fsa": {
+      "name": "金融庁",
+      "ok": true,
+      "fetched": 15,
       "new": 0,
       "skipped": 0
     },
@@ -19,6 +82,13 @@
       "fetched": 348,
       "new": 0,
       "skipped": 125
+    },
+    "prtimes": {
+      "name": "PR TIMES",
+      "ok": true,
+      "fetched": 60,
+      "new": 37,
+      "skipped": 23
     },
     "fsc": {
       "name": "食品安全委員会",
@@ -36,13 +106,658 @@
     }
   },
   "new_counts": {
-    "policy": 0,
-    "product": 0,
-    "corporate": 0,
+    "policy": 3,
+    "product": 14,
+    "corporate": 18,
     "stats": 0,
-    "safety": 0,
-    "trend": 0,
+    "safety": 1,
+    "trend": 1,
     "science": 0
   },
-  "new_items": []
+  "new_items": [
+    {
+      "id": "prtimes-d701f00d820c9355",
+      "title": "「2027年の注目投資テーマ Top10」を発表",
+      "link": "https://prtimes.jp/main/html/rd/p/000000361.000067873.html",
+      "published": "2026-12-26T05:10:02+09:00",
+      "summary": "[三井住友DSアセットマネジメント株式会社] 三井住友DSアセットマネジメント株式会社（所在地：東京都港区、代表取締役社長 兼 CEO：荻原亘、以下「当社」）は、「2027年の注目投資テーマ Top10」を取りまとめましたので、お知らせします。 本Top10は、世...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-26T05:22:20+09:00"
+    },
+    {
+      "id": "prtimes-6d9288fc908b5b62",
+      "title": "2026年の恋愛に満足してる？「不満」派44%、出会いに最も足りないのは「出会いの機会」24%【男女260人調査】",
+      "link": "https://prtimes.jp/main/html/rd/p/000000092.000044869.html",
+      "published": "2026-12-26T05:10:02+09:00",
+      "summary": "[株式会社ワクワクコミュニケーションズ] 国内最大級の恋愛マッチングサービス「ワクワクメール」（https://550909.com/(https://550909.com/prtimes) 運営：株式会社ワクワクコミュニケーションズ｜本社：東京都港区｜代表取締役社長：大林 正広）は、会...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-26T05:22:20+09:00"
+    },
+    {
+      "id": "prtimes-a1f50afddfeaef90",
+      "title": "船穂運送株式会社の物流倉庫が岡山県倉敷市にて竣工",
+      "link": "https://prtimes.jp/main/html/rd/p/000000372.000026371.html",
+      "published": "2026-12-26T05:10:02+09:00",
+      "summary": "[ライフデザイン・カバヤ株式会社] ライフデザイン・カバヤ株式会社（代表取締役社長：窪田健太郎/本社：岡山県岡山市）は、岡山県浅口市にて建築された、船穂運送株式会社の物流倉庫の設計・施工・監理を担当し、12月18日（金）に引渡しを行いまし...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-26T05:22:20+09:00"
+    },
+    {
+      "id": "prtimes-60ec2cfcde0637a0",
+      "title": "０歳から鏡あそびが楽しめる『かがみピカピカ』が「第19回MOE絵本屋さん大賞2026 ファーストブック賞」第１位を受賞！待望の続刊『かがみピカピカ どうぶつ』『かがみピカピカ のりもの』も好評発売中",
+      "link": "https://prtimes.jp/main/html/rd/p/000000044.000174615.html",
+      "published": "2026-12-26T05:10:02+09:00",
+      "summary": "[株式会社くもん出版] [画像1: https://prcdn.freetls.fastly.net/release_image/174615/44/174615-44-84a0be8b8d8a5561a8cb40b4b40a550d-1635x1633.jpg?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "発売"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-26T05:22:20+09:00"
+    },
+    {
+      "id": "prtimes-98a0a894085a001b",
+      "title": "『KING OF PRISM』より、ぬいパル第2弾が登場！",
+      "link": "https://prtimes.jp/main/html/rd/p/000009402.000016756.html",
+      "published": "2026-12-26T05:10:02+09:00",
+      "summary": "[株式会社アニメイトホールディングス] 時間も世界も飛び超えて―初めて出逢う、プリズムショー！ プリズムショー。それは歌、ダンス、プリズムジャンプを組み合わせた総合エンタテインメントショー！ 「KING OF PRISM」とは、そんなプリズムショーに魅...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "登場"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-26T05:22:20+09:00"
+    },
+    {
+      "id": "prtimes-411ae1f1f3b78a16",
+      "title": "TVアニメ『カナン様はあくまでチョロい』より、抱き枕カバーが受注生産商品で登場！",
+      "link": "https://prtimes.jp/main/html/rd/p/000009401.000016756.html",
+      "published": "2026-12-26T05:10:02+09:00",
+      "summary": "[株式会社アニメイトホールディングス] nonco先生によるチョロかわ悪魔×天然ポジ人間の初恋ラブコメ原作。 若くて甘美な魂を食するため、人間界の高校に降り立った美食の悪魔・カナン。 ところがなぜか一人の男子生徒・ 供犠羊司 と恋人契約を結ぶこと...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "登場"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-26T05:22:20+09:00"
+    },
+    {
+      "id": "prtimes-f86d880d8db2a0d7",
+      "title": "TVアニメ『七つの大罪 黙示録の四騎士』1期＆2期（全36話）がYouTube「フル☆アニメTV」にて期間限定で無料配信中！配信は27年1月8日(金)16:59まで！",
+      "link": "https://prtimes.jp/main/html/rd/p/000009080.000001719.html",
+      "published": "2026-12-26T05:10:02+09:00",
+      "summary": "[株式会社講談社] [画像1: https://prcdn.freetls.fastly.net/release_image/1719/9080/1719-9080-b890b3ca07bed2b8916aed27d3b1fa01-1910x2700.jpg?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "期間限定"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-26T05:22:20+09:00"
+    },
+    {
+      "id": "prtimes-244a9af173b38ebf",
+      "title": "TVアニメ『青のミブロ』第2期「芹沢暗殺編」全14話をYouTube「フル☆アニメTV」にて期間限定で無料配信中！配信は27年1月22日(金)16:59まで",
+      "link": "https://prtimes.jp/main/html/rd/p/000009068.000001719.html",
+      "published": "2026-12-26T05:10:02+09:00",
+      "summary": "[株式会社講談社] [画像1: https://prcdn.freetls.fastly.net/release_image/1719/9068/1719-9068-b8f4ae25256c46062a6f81dfb8caacdf-2500x1406.jpg?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "期間限定"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-26T05:22:20+09:00"
+    },
+    {
+      "id": "prtimes-74cb51501eab59e4",
+      "title": "「ハズレなし！KFCでモバイルVカードを提示＆スマホのタッチ決済で、最大1,000ポイントが当たる！」キャンペーンを開催！",
+      "link": "https://prtimes.jp/main/html/rd/p/000001059.000032321.html",
+      "published": "2026-12-26T05:10:02+09:00",
+      "summary": "[三井住友カード株式会社] 三井住友カード株式会社（本社：東京都江東区、代表取締役社長：佐々木 丈也、以下：「三井住友カード」）は、日本ケンタッキー・フライド・チキン株式会社（本社：神奈川県横浜市、代表取締役社長CEO：名嶋 篤史...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-26T05:22:20+09:00"
+    },
+    {
+      "id": "prtimes-f7a6b87dfa114841",
+      "title": "「HONEY BEE ISHIKAWA × UP-T」コラボグッズのオンライン販売がスタート！",
+      "link": "https://prtimes.jp/main/html/rd/p/000001035.000066462.html",
+      "published": "2026-12-26T05:10:02+09:00",
+      "summary": "[丸井織物株式会社] [画像1: https://prcdn.freetls.fastly.net/release_image/66462/1035/66462-1035-a4c3d6addee57b1a58c02c23c385e41d-1920x1080.png?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bound...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "コラボ"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-26T05:22:20+09:00"
+    },
+    {
+      "id": "prtimes-7f31875e52ee8c20",
+      "title": "「選んで会い、答えを持ち帰れる展示会」Bizcrew、横断型の展示会のキーメッセージと名称を刷新",
+      "link": "https://prtimes.jp/main/html/rd/p/000000306.000078233.html",
+      "published": "2026-12-26T05:10:02+09:00",
+      "summary": "[エバーリッジ株式会社] 展示会ブランド「Bizcrew」を展開するエバーリッジ株式会社（本社：東京都港区、代表取締役：石山 文彦）は、新しい年を迎えるにあたり、横断型の展示会に共通する新しいキーメッセージを「選んで会い、答えを持...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-26T05:22:20+09:00"
+    },
+    {
+      "id": "prtimes-be2d45185db5cc8d",
+      "title": "静かに隣にいてくれるような文章が、幅広い層から支持を得ているエッセイスト・ほうじ茶さんの最新刊『春に冬の約束をする』が絶賛発売中",
+      "link": "https://prtimes.jp/main/html/rd/p/000000046.000051460.html",
+      "published": "2026-12-26T05:10:02+09:00",
+      "summary": "[株式会社 祥伝社] [画像1: https://prcdn.freetls.fastly.net/release_image/51460/46/51460-46-03670a724ac831f9d02edcb3888cace6-1764x2591.jpg?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&am...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "発売"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-26T05:22:20+09:00"
+    },
+    {
+      "id": "prtimes-1c9c28298e44edd1",
+      "title": "ＲＥ１００電力、コーポレートサイトを全面リニューアル",
+      "link": "https://prtimes.jp/main/html/rd/p/000000042.000107409.html",
+      "published": "2026-12-26T05:10:02+09:00",
+      "summary": "[RE100電力株式会社] ＲＥ１００電力株式会社（本社：東京都中央区、代表取締役社長：小西雄大、以下「ＲＥ１００電力」）は、このたび、企業理念や事業内容、再生可能エネルギーの普及に向けた取り組みをより分かりやすくお伝えする...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "リニューアル"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-26T05:22:20+09:00"
+    },
+    {
+      "id": "prtimes-2254293fc18a5e44",
+      "title": "ミツカル、マークスライフグループと業務提携 全国約1,500の税理士事務所ネットワークとAI・財務データを活かし、不動産・相続・M&Aなど企業・経営者・個人の課題をワンストップで支援",
+      "link": "https://prtimes.jp/main/html/rd/p/000000002.000196765.html",
+      "published": "2026-12-26T05:10:02+09:00",
+      "summary": "[株式会社ミツカル] [画像: https://prcdn.freetls.fastly.net/release_image/196765/2/196765-2-4cb4539f77b560bf4bb760512e014f2b-960x720.jpg?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&b...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "M&A",
+        "業務提携"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-26T05:22:20+09:00"
+    },
+    {
+      "id": "prtimes-54db53ad2e2f6eed",
+      "title": "「歯科医師向けオンライン教育サービス」に関する市場調査《“No.1”検証調査》 結果",
+      "link": "https://prtimes.jp/main/html/rd/p/000000261.000053054.html",
+      "published": "2026-12-26T05:10:02+09:00",
+      "summary": "[株式会社未来トレンド研究機構] (株)未来トレンド研究機構（東京都千代田区、代表取締役：村岡 征晃）は、“「歯科医師向けオンライン教育サービス」に関する市場調査《“No.1”検証調査》”を実施した。 ■市場調査テーマ ・「歯科医師向けオンラ...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-26T05:22:20+09:00"
+    },
+    {
+      "id": "prtimes-dc5132c3ea88fdf2",
+      "title": "謎解き・イマーシブ・マダミスなど急成長する体験型エンタメの年間アワード「THE CAST AWARD 2026」一般投票を開始！順位をつけず“6つの感情”で選ぶ初開催の感謝祭",
+      "link": "https://prtimes.jp/main/html/rd/p/000000013.000073857.html",
+      "published": "2026-12-26T05:10:02+09:00",
+      "summary": "[caroa inc.] 株式会社caroa（本社：東京都港区、代表取締役：葉栗 雄貴）が運営する、みんなでつくる体験型エンタメの総合ガイド「THE CAST（ザ・キャスト）」（https://thecast.jp）は、2026年12月25日（金）13:00より、体験...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-26T05:22:20+09:00"
+    },
+    {
+      "id": "prtimes-bae54230a4fdb3ae",
+      "title": "REDEE WORLD、「アントニ・ガウディ. 建築と芸術 : 没後100年特別展」東京会場の現地店舗運営を受託",
+      "link": "https://prtimes.jp/main/html/rd/p/000000003.000196338.html",
+      "published": "2026-12-26T05:10:02+09:00",
+      "summary": "[REDEE WORLD株式会社] REDEE WORLD株式会社（本社：大阪府八尾市、代表取締役：古川速人）は、東急プラザ渋谷で開催中の「アントニ・ガウディ. 建築と芸術 : 没後100年特別展」において、本展の共催者である株式会社MOAT Experienceよ...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-26T05:22:20+09:00"
+    },
+    {
+      "id": "prtimes-21f03ee6e603aa2e",
+      "title": "キングオブコント決勝ネタのクセ強フレーズが満載！LINE公式スタンプ『ジェラードン しゃべるスタンプ2』「LINE」にて販売開始！",
+      "link": "https://prtimes.jp/main/html/rd/p/000005577.000029501.html",
+      "published": "2026-12-26T05:10:02+09:00",
+      "summary": "[吉本興業株式会社] 12月25日(金)より、LINEヤフー株式会社が運営するコミュニケーションアプリ「LINE」において、LINE公式スタンプ『ジェラードン しゃべるスタンプ2』の販売が開始されました。 今年のキングオブコント決勝戦ネタの...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "販売開始"
+      ],
+      "important": true,
+      "important_reasons": [
+        "販売開始"
+      ],
+      "decided_by": "rule",
+      "collected_at": "2026-12-26T05:22:20+09:00"
+    },
+    {
+      "id": "prtimes-b8eb04c8649303e4",
+      "title": "2026年「今年の漢字コンテスト」第１位は「挑」！ 515件の投稿から見えた、みんなの一年を紹介！",
+      "link": "https://prtimes.jp/main/html/rd/p/000004043.000013640.html",
+      "published": "2026-12-26T05:10:02+09:00",
+      "summary": "[株式会社小学館] [画像1: https://prcdn.freetls.fastly.net/release_image/13640/4043/13640-4043-f533f33b106a2527abd62d0c35bb103b-1973x797.png?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "trend",
+      "matched_keywords": [
+        "今年の漢字"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-26T05:22:20+09:00"
+    },
+    {
+      "id": "prtimes-0dafbb20596c3934",
+      "title": "大教宣布、教育勅語……信じていなくても国民が動員されてしまう構造――NHKブックス最新刊『「教化」する近代日本 国家は国民を変えられるのか』が12月25日に発売",
+      "link": "https://prtimes.jp/main/html/rd/p/000001406.000018219.html",
+      "published": "2026-12-26T05:10:02+09:00",
+      "summary": "[株式会社ＮＨＫ出版] [画像1: https://prcdn.freetls.fastly.net/release_image/18219/1406/18219-1406-f624772dcfc7148d24277128cef950fd-1200x630.png?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "発売"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-26T05:22:20+09:00"
+    },
+    {
+      "id": "prtimes-181f90ca148e29f8",
+      "title": "ミツウロコグリーンエネルギー、令和8年度「省エネコミュニケーション・ランキング制度」にて電気部門で5年連続「五つ星」、都市ガス部門で「四つ星」獲得",
+      "link": "https://prtimes.jp/main/html/rd/p/000000408.000070816.html",
+      "published": "2026-12-26T05:10:02+09:00",
+      "summary": "[株式会社ミツウロコグループホールディングス] 当社グループ連結子会社であるミツウロコグリーンエネルギー株式会社（以下「MGE」）は、経済産業省・資源エネルギー庁が実施する令和8年度「省エネコミュニケーション・ランキング制度」※1において、小売電気事...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "policy",
+      "matched_keywords": [
+        "制度"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-26T05:22:20+09:00"
+    },
+    {
+      "id": "prtimes-a33310061ca5be91",
+      "title": "1月の誕生石はガーネット。宝石言葉：真実・友情・勝利・忠実生まれた月には、贈る理由がある。JAM HOME MADEの1月の誕生石（ガーネット）",
+      "link": "https://prtimes.jp/main/html/rd/p/000000325.000011868.html",
+      "published": "2026-12-26T05:10:02+09:00",
+      "summary": "[株式会社 JAM HOME MADE] 株式会社JAM HOME MADE（所在地：東京都渋谷区千駄ヶ谷、代表：代表取締役社長 高橋征明）は、 誕生石プレゼントキャンペーンを2027年1月1日（金）より開始致します。 [画像1: https://prcdn.freetls.fastly.net/...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-26T05:22:20+09:00"
+    },
+    {
+      "id": "prtimes-45661c45fe533376",
+      "title": "アビタス、30年のUSCPA教育ノウハウを結集した「AI解説チューター」を提供開始",
+      "link": "https://prtimes.jp/main/html/rd/p/000000290.000089067.html",
+      "published": "2026-12-26T05:10:02+09:00",
+      "summary": "[パスメイクホールディングス株式会社] [画像1: https://prcdn.freetls.fastly.net/release_image/89067/290/89067-290-b07f22179d5dadf0a9c27e144d4eedd0-726x182.png?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&am.…",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "提供開始"
+      ],
+      "important": true,
+      "important_reasons": [
+        "提供開始"
+      ],
+      "decided_by": "rule",
+      "collected_at": "2026-12-26T05:22:20+09:00"
+    },
+    {
+      "id": "prtimes-7631b591d424f8df",
+      "title": "ツーリストホテル『ホテルリソルトリニティ京都』バレーボール選手・高橋塁さんが「1日サービスコーディネーター」に就任！宿泊者限定の特別イベントを2027年2月8 日（月）に開催",
+      "link": "https://prtimes.jp/main/html/rd/p/000000089.000136681.html",
+      "published": "2026-12-26T05:10:02+09:00",
+      "summary": "[リソル株式会社] リソル株式会社（所在地：千葉県茂原市、代表取締役社長：佐野直人）が運営するツーリストホテル「リソルホテルズ」は、2027年2月8日（月）、ホテルリソルトリニティ京都にて、バレーボール選手・高橋塁さんとの...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-26T05:22:20+09:00"
+    },
+    {
+      "id": "prtimes-c0f6dad6996f81f9",
+      "title": "蓄電所（系統用蓄電池）や発電所に払う「容量市場」のお金、電気の会社への仮の請求は2027年度分が約1兆4,606億円 前の年度の約1.6倍",
+      "link": "https://prtimes.jp/main/html/rd/p/000000075.000195288.html",
+      "published": "2026-12-26T05:10:02+09:00",
+      "summary": "[サイエンスエックス株式会社] サイエンスエックス株式会社（東京都中央区、代表取締役 中島晋也）は、電気を売る会社と送配電会社が「容量市場」に出すお金（容量拠出金）の、2027年度分の仮の請求の額を整理しました。容量市場は、いざという...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-26T05:22:20+09:00"
+    },
+    {
+      "id": "prtimes-fba7c2e695940560",
+      "title": "ゲーム開発出身のXR開発会社ブーストラーダ、現場や街を3Dで再現しApple Vision Proで実寸表示する「現場ブースト」を公開",
+      "link": "https://prtimes.jp/main/html/rd/p/000000059.000161381.html",
+      "published": "2026-12-26T05:10:02+09:00",
+      "summary": "[東京コンテンツインキュベーションセンター] 株式会社ツクリエ（本社：東京都千代田区 代表取締役：鈴木英樹 以下、ツクリエ）が東京都から受託運営する東京コンテンツインキュベーションセンター（以下、TCIC）に入居している、株式会社ブーストラーダ（本...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-26T05:22:20+09:00"
+    },
+    {
+      "id": "prtimes-50156a8b31a7a5c5",
+      "title": "電通マクロミルインサイト、『α世代のリアルとインサイト』ウェビナー開催報告",
+      "link": "https://prtimes.jp/main/html/rd/p/000000020.000104664.html",
+      "published": "2026-12-26T05:10:02+09:00",
+      "summary": "[株式会社電通マクロミルインサイト] 株式会社電通マクロミルインサイト（本社：東京都中央区、代表取締役社長：眞鍋 尚行、以下「電通マクロミルインサイト」）は、インサイトを起点にビジネスの推進を支援するウェビナー「Insight Discovery シリ...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-26T05:22:20+09:00"
+    },
+    {
+      "id": "prtimes-e55ade96c1bfd772",
+      "title": "使用済みクリアホルダー回収活動「PRE-LOVED HOLDER」の開始",
+      "link": "https://prtimes.jp/main/html/rd/p/000000007.000196235.html",
+      "published": "2026-12-26T05:10:02+09:00",
+      "summary": "[グリーンプラ株式会社] [画像: https://prcdn.freetls.fastly.net/release_image/196235/7/196235-7-9aae918a1ca92b8a931e5190cd2d40d7-1920x1280.png?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "safety",
+      "matched_keywords": [
+        "回収"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-26T05:22:20+09:00"
+    },
+    {
+      "id": "prtimes-9ffd3f6e59cc0052",
+      "title": "アスエネ、「ASUENE LCA」に米国の包装材規制「拡大生産者責任（EPR）」への対応機能を追加",
+      "link": "https://prtimes.jp/main/html/rd/p/000000807.000058538.html",
+      "published": "2026-12-26T05:10:02+09:00",
+      "summary": "[アスエネ株式会社] アスエネ、「ASUENE LCA」に米国の包装材規制「拡大生産者責任（EPR）」への対応機能を追加 包装材データを一元管理し、州ごとに異なる報告データの作成を効率化 アスエネ株式会社（本社：東京都港区、Founder 代...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "policy",
+      "matched_keywords": [
+        "規制"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-26T05:22:20+09:00"
+    },
+    {
+      "id": "prtimes-bf34f51041f3667a",
+      "title": "しつこいカイガラムシを退治し、再発も予防家庭園芸初の先進成分配合「ベニカK顆粒水和剤」新発売",
+      "link": "https://prtimes.jp/main/html/rd/p/000000077.000021479.html",
+      "published": "2026-12-26T04:40:03+09:00",
+      "summary": "[KINCHO園芸株式会社] KINCHO園芸株式会社 家庭園芸用薬品・肥料等を製造販売するKINCHO園芸株式会社（本社：東京都中央区/代表取締役社長：森本 義之）は、しつこいカイガラムシの退治と再発を予防する家庭園芸用殺虫剤「ベニカK顆粒...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "新発売",
+        "発売"
+      ],
+      "important": true,
+      "important_reasons": [
+        "新発売"
+      ],
+      "decided_by": "rule",
+      "collected_at": "2026-12-26T05:22:20+09:00"
+    },
+    {
+      "id": "prtimes-65c6bd6373287898",
+      "title": "ソニー生命、札幌市でライフプランニングを活用したひとり親家庭支援イベントを開催",
+      "link": "https://prtimes.jp/main/html/rd/p/000000448.000003638.html",
+      "published": "2026-12-26T04:40:03+09:00",
+      "summary": "[ソニー生命保険株式会社] ソニー生命保険株式会社（代表取締役社長：坪田 博行、以下「当社」）は、2026年9月27日（日）、公益社団法人札幌市母子寡婦福祉連合会（代表理事：箭原 恭子、以下「札母連」）とひとり親家庭の親子を対象とし...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-26T05:22:20+09:00"
+    },
+    {
+      "id": "prtimes-56106c56b9de1929",
+      "title": "メルカリ・PayPay・NVIDIA・Anthropicから知る人ぞ知る企業まで、世界の「稼ぐ会社」89社の儲け方を図解で丸裸にする新刊『デジタルテック・ビジネスモデル図鑑』本日発売！",
+      "link": "https://prtimes.jp/main/html/rd/p/000001079.000080658.html",
+      "published": "2026-12-26T04:40:03+09:00",
+      "summary": "[クロスメディアグループ株式会社] [画像1: https://prcdn.freetls.fastly.net/release_image/80658/1079/80658-1079-5d82f6c3a209315f1de096a6ab2ca0a2-1748x2480.jpg?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bound...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "発売"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-26T05:22:20+09:00"
+    },
+    {
+      "id": "prtimes-7fad9ecf43f9ed7d",
+      "title": "【香川ファイブアローズ】株式譲渡契約成立および新経営体制のお知らせ",
+      "link": "https://prtimes.jp/main/html/rd/p/000000769.000060406.html",
+      "published": "2026-12-26T04:40:03+09:00",
+      "summary": "[香川ファイブアローズ] いつも香川ファイブアローズを応援していただき、誠にありがとうございます。 この度、株式会社ファイブアローズは、2026年12月25日に山本彰彦氏と株式会社ヤマウチ（本社：香川県高松市、代表取締役：岡本 将）...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": true,
+      "important_reasons": [
+        "成立"
+      ],
+      "decided_by": "rule",
+      "collected_at": "2026-12-26T05:22:20+09:00"
+    },
+    {
+      "id": "prtimes-d4e560e176361465",
+      "title": "2027 年1 月1 日付 新経営体制に関するお知らせ",
+      "link": "https://prtimes.jp/main/html/rd/p/000000518.000030413.html",
+      "published": "2026-12-26T04:40:03+09:00",
+      "summary": "[DHC] 株式会社ディーエイチシー（本社:東京都港区、代表取締役社長:宮崎緑）は、2026 年12 月25 日に開催された臨時株主総会および取締役会において、2027 年1 月1 日付で下記のとおり新たな経営体制へ移行すること...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役",
+        "株主総会"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-26T05:22:20+09:00"
+    },
+    {
+      "id": "prtimes-f096c7685ea62136",
+      "title": "【2/17(水)開催】公開セミナー「データとテクノロジーで解決する地政学リスク」",
+      "link": "https://prtimes.jp/main/html/rd/p/000000107.000128655.html",
+      "published": "2026-12-26T04:40:03+09:00",
+      "summary": "[東京海上ディーアール株式会社] 昨今、米・イラン戦争、米中の輸出規制の応酬といった地政学リスク・経済安全保障リスクが顕在化し、企業のサプライチェーンに大きな影響を与えるケースが増えています。 しかし、こうしたリスクに対処することは...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "policy",
+      "matched_keywords": [
+        "規制"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-26T05:22:20+09:00"
+    },
+    {
+      "id": "prtimes-9a528133d476da98",
+      "title": "オリコ、マネーフォワードエックスと資本業務提携契約を締結",
+      "link": "https://prtimes.jp/main/html/rd/p/000000457.000084623.html",
+      "published": "2026-12-26T04:40:03+09:00",
+      "summary": "[オリコ] 株式会社オリエントコーポレーション（本社：東京都千代田区、代表取締役社長：梅宮 真、以下「オリコ」）は、2026年12月25日（金）、マネーフォワードエックス株式会社（本社：東京都港区、代表取締役社長CEO...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "資本業務提携",
+        "業務提携",
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-26T05:22:20+09:00"
+    },
+    {
+      "id": "prtimes-dad368ae34951afa",
+      "title": "加盟店から本部への「同じ質問」を減らす。AIエージェント「NetBot」、LINEから声で質問できる新機能を提供開始",
+      "link": "https://prtimes.jp/main/html/rd/p/000000016.000165497.html",
+      "published": "2026-12-26T04:40:03+09:00",
+      "summary": "[株式会社イーコース] 株式会社イーコース（東京都練馬区、代表取締役：ペイバステ ベザット）は、2026年12月25日、問い合わせ対応AIエージェント「NetBot（ネットボット）」で、フランチャイズ加盟店向けにLINE連携機能の一般提供を開...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "提供開始"
+      ],
+      "important": true,
+      "important_reasons": [
+        "提供開始"
+      ],
+      "decided_by": "rule",
+      "collected_at": "2026-12-26T05:22:20+09:00"
+    }
+  ]
 }
