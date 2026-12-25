@@ -1,6 +1,6 @@
 # 一次情報ダイジェスト
 
-最終更新: 2026-12-25 12:00 JST　／　今回の新着 1 件
+最終更新: 2026-12-25 12:59 JST　／　今回の新着 1 件
 
 政府機関・企業の発表元から直接集めた情報です。⭐は重要（法律の成立・施行、業績修正、M&A、リコール等）。
 
@@ -16,7 +16,7 @@
 - ⭐ 2026-12-15 [「農林水産大臣がその生産又は流通を所管する遺伝子組換え植物に係る第一種使用規程の承認の申請について」の一部改正案についての意見・情報の募集について](https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=550004451&Mode=0)（e-Gov パブリックコメント）
 - ⭐ 2026-12-11 [第9回食物アレルギー表示に関するアドバイザー会議の開催について](https://www.caa.go.jp/notice/entry/048373/)（消費者庁）
 
-## 政策・法令（新着 0 件／保存 500 件）
+## 政策・法令（新着 1 件／保存 500 件）
 
 **重要**
 
@@ -33,6 +33,7 @@
 
 **最新**
 
+- 2026-12-25 [フードバンク認証制度 認証申請にかかるQ&Aを更新しました。](https://www.caa.go.jp/notice/entry/048632/)（消費者庁）
 - ⭐ 2026-12-25 [令和９年度税制改正大綱における金融庁関係の主要項目について公表しました。](https://www.fsa.go.jp/news/r8/sonota/20261225_2.html)（金融庁）
 - 2026-12-25 [国際関係,「J.P.モルガン ジャパン マーケッツ フォーラム」における片山金融担当大臣の講演資料を掲載しました。](https://www.fsa.go.jp/common/conference/danwa/20261201-2.html)（金融庁）
 - 2026-12-25 [記者会見,片山財務大臣兼内閣府特命担当大臣閣議後記者会見の概要（令和８年12月15日）について掲載しました。](https://www.fsa.go.jp/common/conference/minister/2026b/20261215-1.html)（金融庁）
@@ -47,7 +48,6 @@
 - 2026-12-25 [令和９年度厚生労働省所管予算案関係](https://www.mhlw.go.jp/wp/yosan/yosan/27syokanyosan/index.html)（厚生労働省）
 - 2026-12-25 [令和８年度厚生労働省第二次補正予算案の概要](https://www.mhlw.go.jp/wp/yosan/yosan/26hosei/index.html)（厚生労働省）
 - ⭐ 2026-12-25 [税制改正の概要](https://www.mof.go.jp/tax_policy/tax_reform/outline/index.html)（財務省）
-- 2026-12-25 [令和９年度予算政府案](https://www.mof.go.jp/policy/budget/budger_workflow/budget/fy2027/seifuan2027/index.html)（財務省）
 
 ## 新商品・サービス（新着 0 件／保存 500 件）
 
@@ -214,7 +214,7 @@
 - 2026-12-08 [Pinterest Predicts™ 2027：自分らしい生き方と日常の喜びを彩る 21 のトレンド](https://newsroom.pinterest.com/ja/news/pinterest-predicts-2027/)（Pinterest）
 - 2026-12-04 [【Reflect】洗濯機で洗える！高機能ダウンコートの特集ページを12月4日(金)よりWEBサイトにて公開](https://prtimes.jp/main/html/rd/p/000002263.000002439.html)（ワールド）
 
-## 科学・自然・文化（新着 1 件／保存 255 件）
+## 科学・自然・文化（新着 0 件／保存 255 件）
 
 **最新**
 

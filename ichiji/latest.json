@@ -1,38 +1,61 @@
 {
-  "fetched_at": "2026-12-25T12:00:31+09:00",
+  "fetched_at": "2026-12-25T12:59:35+09:00",
   "sources": {
-    "nao": {
-      "name": "国立天文台",
+    "caa": {
+      "name": "消費者庁",
       "ok": true,
-      "fetched": 9,
+      "fetched": 20,
       "new": 1,
-      "skipped": 15
+      "skipped": 0
+    },
+    "tdnet": {
+      "name": "TDnet適時開示",
+      "ok": true,
+      "fetched": 272,
+      "new": 0,
+      "skipped": 110
+    },
+    "fsc": {
+      "name": "食品安全委員会",
+      "ok": true,
+      "fetched": 22,
+      "new": 0,
+      "skipped": 1
+    },
+    "jftc": {
+      "name": "公正取引委員会",
+      "ok": true,
+      "fetched": 36,
+      "new": 0,
+      "skipped": 1
     }
   },
   "new_counts": {
-    "policy": 0,
+    "policy": 1,
     "product": 0,
     "corporate": 0,
     "stats": 0,
     "safety": 0,
     "trend": 0,
-    "science": 1
+    "science": 0
   },
   "new_items": [
     {
-      "id": "nao-72512c9db2489a5f",
-      "title": "研究連携主幹が独断で選んだ2026年注目の国立天文台の研究成果",
-      "link": "https://www.nao.ac.jp/news/blog/2026/20261225-releases.html",
-      "published": "2026-12-25T10:00:00+09:00",
-      "summary": "2026年も国立天文台から数々の素晴らしい研究成果が出されました。ここでは、国立天文台の望遠鏡やスパコンなどを使った研究成果の中から、研究連携主幹が独断で選んだ注目すべきものをいくつか紹介します。 太陽系や太陽系外の惑星系の生い立ちを探る 太陽系は現在、天の川銀河の中心から2万7...",
-      "source": "国立天文台",
-      "source_kind": "研究機関",
-      "category": "science",
-      "matched_keywords": [],
+      "id": "caa-98a9fad1829d2f17",
+      "title": "フードバンク認証制度 認証申請にかかるQ&Aを更新しました。",
+      "link": "https://www.caa.go.jp/notice/entry/048632/",
+      "published": "2026-12-25T11:45:00+09:00",
+      "summary": "フードバンク認証制度 認証申請にかかるQ&Aを更新しました。",
+      "source": "消費者庁",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [
+        "制度"
+      ],
       "important": false,
       "important_reasons": [],
       "decided_by": "rule",
-      "collected_at": "2026-12-25T12:00:31+09:00"
+      "collected_at": "2026-12-25T12:59:35+09:00"
     }
   ]
 }
