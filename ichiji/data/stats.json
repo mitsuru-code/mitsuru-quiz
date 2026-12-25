@@ -1,8 +1,170 @@
 {
   "category": "stats",
   "label": "統計・経済指標",
-  "updated_at": "2026-12-25T08:46:07+09:00",
+  "updated_at": "2026-12-25T11:43:59+09:00",
   "items": [
+    {
+      "id": "mof-f4d8cccb7b701186",
+      "title": "ディスカッション・ペーパーを掲載しました「日本の金融所得の分布－2019 年と2023 年の所得税確定申告書及び法定調書データを用いた分析－」",
+      "link": "https://www.mof.go.jp/insideLink/20261224131234.html",
+      "published": "2026-12-25T11:00:00+09:00",
+      "summary": "",
+      "source": "財務省",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-25T11:43:59+09:00"
+    },
+    {
+      "id": "mof-4c262a6bb6dc1b5f",
+      "title": "個人向け国債の新商品等を公表しました",
+      "link": "https://www.mof.go.jp/jgbs/issuance_plan/kojinmuke_new/20261225.html",
+      "published": "2026-12-25T09:52:00+09:00",
+      "summary": "",
+      "source": "財務省",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "国債"
+      ],
+      "important": true,
+      "important_reasons": [
+        "新商品"
+      ],
+      "decided_by": "rule",
+      "collected_at": "2026-12-25T11:43:59+09:00"
+    },
+    {
+      "id": "mof-563c2c3bb203bcc8",
+      "title": "令和９年度国債発行計画等を策定しました",
+      "link": "https://www.mof.go.jp/jgbs/issuance_plan/fy2027/20261225.html",
+      "published": "2026-12-25T09:52:00+09:00",
+      "summary": "",
+      "source": "財務省",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "国債"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-25T11:43:59+09:00"
+    },
+    {
+      "id": "mof-95bb319a0a290d55",
+      "title": "令和９年度財政投融資計画",
+      "link": "https://www.mof.go.jp/policy/filp/plan/fy2027/20261225.html",
+      "published": "2026-12-25T09:50:00+09:00",
+      "summary": "",
+      "source": "財務省",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-25T11:43:59+09:00"
+    },
+    {
+      "id": "mof-4b100929aa9794f4",
+      "title": "財政投融資分科会（令和8年12月24日開催）資料一覧",
+      "link": "https://www.mof.go.jp/about_mof/councils/fiscal_system_council/sub-of_filp/proceedings/material/zaitoa20261224.html",
+      "published": "2026-12-25T09:49:00+09:00",
+      "summary": "",
+      "source": "財務省",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-25T11:43:59+09:00"
+    },
+    {
+      "id": "mof-1bd0e73d6d5dab8d",
+      "title": "財政融資資金預託金利（令和9年1月1日以降適用）",
+      "link": "https://www.mof.go.jp/policy/filp/reference/flf_interest_rate/kinrir8/yotaku20261225.html",
+      "published": "2026-12-25T09:30:00+09:00",
+      "summary": "",
+      "source": "財務省",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-25T11:43:59+09:00"
+    },
+    {
+      "id": "mof-f293103b867754a0",
+      "title": "財政融資資金貸付金利（令和9年1月1日以降適用）",
+      "link": "https://www.mof.go.jp/policy/filp/reference/flf_interest_rate/kinrir8/kashi20261225.html",
+      "published": "2026-12-25T09:30:00+09:00",
+      "summary": "",
+      "source": "財務省",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-25T11:43:59+09:00"
+    },
+    {
+      "id": "mof-64e92dd501d34d6f",
+      "title": "財務省FAQ",
+      "link": "https://www.mof.go.jp/faq/index.htm",
+      "published": "2026-12-25T09:30:00+09:00",
+      "summary": "",
+      "source": "財務省",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-25T11:43:59+09:00"
+    },
+    {
+      "id": "mof-e1c098b76d45b88f",
+      "title": "貿易統計(令和8年12月上旬分速報)【税関ホームページ】",
+      "link": "https://www.mof.go.jp/outside_link/20261224112344.html",
+      "published": "2026-12-25T08:50:00+09:00",
+      "summary": "",
+      "source": "財務省",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "統計",
+        "貿易統計",
+        "速報"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-25T11:43:59+09:00"
+    },
+    {
+      "id": "mof-d438f8333ce1205b",
+      "title": "新型窓口販売方式による2年利付国債（第492回）の発行条件等",
+      "link": "https://www.mof.go.jp/jgbs/individual/kojinmuke/houdouhappyou/shinmado20261225.htm",
+      "published": "2026-12-25T08:50:00+09:00",
+      "summary": "",
+      "source": "財務省",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "国債"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-25T11:43:59+09:00"
+    },
     {
       "id": "prtimes-81fab1f09ee3004f",
       "title": "滋賀大学と横浜国立大学が統計的因果推論研究集会を共同開催",
@@ -41,6 +203,272 @@
       ],
       "decided_by": "rule",
       "collected_at": "2026-12-25T08:46:07+09:00"
+    },
+    {
+      "id": "soumu-05e4d8e94e2fae92",
+      "title": "地方公務員における働き方改革に係る状況 ―令和7年度地方公共団体の勤務条件等に関する調査結果の概要―",
+      "link": "https://www.soumu.go.jp/menu_news/s-news/01gyosei11_02000267.html",
+      "published": "2026-12-25T05:00:00+09:00",
+      "summary": "地方公務員における働き方改革に係る状況 ―令和7年度地方公共団体の勤務条件等に関する調査結果の概要―",
+      "source": "総務省",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "調査結果"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-25T11:43:59+09:00"
+    },
+    {
+      "id": "soumu-84ca3c2b53be7873",
+      "title": "令和8年地方公務員給与実態調査結果等の概要",
+      "link": "https://www.soumu.go.jp/menu_news/s-news/01gyosei12_02000170.html",
+      "published": "2026-12-25T05:00:00+09:00",
+      "summary": "令和8年地方公務員給与実態調査結果等の概要",
+      "source": "総務省",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "調査結果"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-25T11:43:59+09:00"
+    },
+    {
+      "id": "soumu-4f8408e06768438c",
+      "title": "令和8年地方公共団体定員管理調査結果の概要",
+      "link": "https://www.soumu.go.jp/menu_news/s-news/01gyosei12_02000169.html",
+      "published": "2026-12-25T05:00:00+09:00",
+      "summary": "令和8年地方公共団体定員管理調査結果の概要",
+      "source": "総務省",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "調査結果"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-25T11:43:59+09:00"
+    },
+    {
+      "id": "estat-fe401dfd6c1a5728",
+      "title": "地方公共団体定員管理調査",
+      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00200216",
+      "published": "2026-12-25T00:00:00+09:00",
+      "summary": "",
+      "source": "e-Stat 新着統計",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-25T11:43:59+09:00"
+    },
+    {
+      "id": "estat-be3fe668926b778b",
+      "title": "地方公務員給与実態調査（補充調査）",
+      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00200212",
+      "published": "2026-12-25T00:00:00+09:00",
+      "summary": "",
+      "source": "e-Stat 新着統計",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-25T11:43:59+09:00"
+    },
+    {
+      "id": "estat-84744cc253a214bd",
+      "title": "地方公務員の分限処分者数、懲戒処分者数及び刑事処分者数に関する調",
+      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00200215",
+      "published": "2026-12-25T00:00:00+09:00",
+      "summary": "",
+      "source": "e-Stat 新着統計",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-25T11:43:59+09:00"
+    },
+    {
+      "id": "estat-c6d11127f487e379",
+      "title": "特別データ公表基準（SDDS）プラス",
+      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00200604",
+      "published": "2026-12-25T00:00:00+09:00",
+      "summary": "",
+      "source": "e-Stat 新着統計",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-25T11:43:59+09:00"
+    },
+    {
+      "id": "estat-582c2b450927c18e",
+      "title": "訟務事件統計",
+      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00250001",
+      "published": "2026-12-25T00:00:00+09:00",
+      "summary": "",
+      "source": "e-Stat 新着統計",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "統計"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-25T11:43:59+09:00"
+    },
+    {
+      "id": "estat-38aefe75d6cb67be",
+      "title": "検察統計調査",
+      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00250003",
+      "published": "2026-12-25T00:00:00+09:00",
+      "summary": "",
+      "source": "e-Stat 新着統計",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "統計"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-25T11:43:59+09:00"
+    },
+    {
+      "id": "estat-8a43c0e563b1d296",
+      "title": "矯正統計調査",
+      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00250005",
+      "published": "2026-12-25T00:00:00+09:00",
+      "summary": "",
+      "source": "e-Stat 新着統計",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "統計"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-25T11:43:59+09:00"
+    },
+    {
+      "id": "estat-61977954227c72a0",
+      "title": "少年矯正統計調査",
+      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00250006",
+      "published": "2026-12-25T00:00:00+09:00",
+      "summary": "",
+      "source": "e-Stat 新着統計",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "統計"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-25T11:43:59+09:00"
+    },
+    {
+      "id": "estat-cf78c0176a839bfb",
+      "title": "保護統計調査",
+      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00250007",
+      "published": "2026-12-25T00:00:00+09:00",
+      "summary": "",
+      "source": "e-Stat 新着統計",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "統計"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-25T11:43:59+09:00"
+    },
+    {
+      "id": "estat-b5c341147c22b817",
+      "title": "人権侵犯事件統計",
+      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00250010",
+      "published": "2026-12-25T00:00:00+09:00",
+      "summary": "",
+      "source": "e-Stat 新着統計",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "統計"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-25T11:43:59+09:00"
+    },
+    {
+      "id": "estat-a67afcbe3eed20cb",
+      "title": "普通貿易統計",
+      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00350300",
+      "published": "2026-12-25T00:00:00+09:00",
+      "summary": "",
+      "source": "e-Stat 新着統計",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "統計",
+        "貿易統計"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-25T11:43:59+09:00"
+    },
+    {
+      "id": "estat-20235cbde5610d96",
+      "title": "特殊貿易統計",
+      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00350310",
+      "published": "2026-12-25T00:00:00+09:00",
+      "summary": "",
+      "source": "e-Stat 新着統計",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "統計",
+        "貿易統計"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-25T11:43:59+09:00"
+    },
+    {
+      "id": "estat-516157674f7a510f",
+      "title": "船舶・航空機統計",
+      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00350320",
+      "published": "2026-12-25T00:00:00+09:00",
+      "summary": "",
+      "source": "e-Stat 新着統計",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "統計"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-25T11:43:59+09:00"
     },
     {
       "id": "prtimes-7eae8c343d384ad0",

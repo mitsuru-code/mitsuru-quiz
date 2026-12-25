@@ -1,7 +1,7 @@
 {
   "category": "safety",
   "label": "安全・リスク・行政処分",
-  "updated_at": "2026-12-25T10:44:36+09:00",
+  "updated_at": "2026-12-25T11:43:59+09:00",
   "items": [
     {
       "id": "caa-6233b6347a7648c2",
@@ -81,6 +81,25 @@
       "important_reasons": [],
       "decided_by": "fallback",
       "collected_at": "2026-12-25T10:44:36+09:00"
+    },
+    {
+      "id": "maff-5c713ed5be18b51f",
+      "title": "埼玉県杉戸町で発生した高病原性鳥インフルエンザ（国内6例目）に係る移動制限の解除について",
+      "link": "https://www.maff.go.jp/j/press/syouan/douei/261225.html",
+      "published": "2026-12-25T10:00:00+09:00",
+      "summary": "",
+      "source": "農林水産省",
+      "source_kind": "政府",
+      "category": "safety",
+      "matched_keywords": [
+        "鳥インフルエンザ"
+      ],
+      "important": true,
+      "important_reasons": [
+        "鳥インフルエンザ"
+      ],
+      "decided_by": "rule",
+      "collected_at": "2026-12-25T11:43:59+09:00"
     },
     {
       "id": "fsc-01729eb976187041",
@@ -459,6 +478,21 @@
       "important_reasons": [],
       "decided_by": "fallback",
       "collected_at": "2026-12-23T19:52:07+09:00"
+    },
+    {
+      "id": "jftc-43010469216af01c",
+      "title": "事務総長定例会見記録",
+      "link": "https://www.jftc.go.jp/houdou/teirei/2026/261223.html",
+      "published": "2026-12-23T00:00:00+09:00",
+      "summary": "",
+      "source": "公正取引委員会",
+      "source_kind": "政府",
+      "category": "safety",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-25T11:43:59+09:00"
     },
     {
       "id": "maff-30242b5c94ef0cd6",
