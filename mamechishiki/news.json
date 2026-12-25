@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-25T13:54:23+00:00",
-  "now_ms": 1798206863417,
+  "fetched_at": "2026-12-25T19:52:52+00:00",
+  "now_ms": 1798228372558,
   "counts": {
     "Yahoo!ニュース": 8,
     "時事ドットコム": 10,
@@ -16,16 +16,22 @@
       "link": "https://news.yahoo.co.jp/pickup/6607615"
     },
     {
+      "doc_id": "yahoo-451bfb6716451804",
+      "title": "26～27日 日本海側で警報級大雪か",
+      "source": "Yahoo!ニュース",
+      "link": "https://news.yahoo.co.jp/pickup/6607619"
+    },
+    {
+      "doc_id": "yahoo-bcd87d9cd33c36b3",
+      "title": "Xマス停戦 露とウ互いに違反主張",
+      "source": "Yahoo!ニュース",
+      "link": "https://news.yahoo.co.jp/pickup/6607614"
+    },
+    {
       "doc_id": "yahoo-a76aebcec6215b70",
       "title": "ホンダ 日産に少額出資を検討",
       "source": "Yahoo!ニュース",
       "link": "https://news.yahoo.co.jp/pickup/6607612"
-    },
-    {
-      "doc_id": "yahoo-65003dadac46ef67",
-      "title": "職場で2つの「見えない負荷」課題",
-      "source": "Yahoo!ニュース",
-      "link": "https://news.yahoo.co.jp/pickup/6607589"
     },
     {
       "doc_id": "yahoo-209d152e26930e0a",
@@ -40,28 +46,40 @@
       "link": "https://news.yahoo.co.jp/pickup/6607609"
     },
     {
-      "doc_id": "yahoo-1b932e30f89707de",
-      "title": "花園 シード校のV確率は100%?",
+      "doc_id": "yahoo-512579412022b227",
+      "title": "永山絢斗 兄瑛太の代役で俳優復帰",
       "source": "Yahoo!ニュース",
-      "link": "https://news.yahoo.co.jp/pickup/6607588"
+      "link": "https://news.yahoo.co.jp/pickup/6607621"
     },
     {
-      "doc_id": "yahoo-7c0050b5c56e9de5",
-      "title": "ザ・マミィ林田洋平 結婚を発表",
+      "doc_id": "yahoo-06f19c3d9ea85b99",
+      "title": "タモリ後任は草薙和輝アナ Mステ",
       "source": "Yahoo!ニュース",
-      "link": "https://news.yahoo.co.jp/pickup/6607617"
+      "link": "https://news.yahoo.co.jp/pickup/6607618"
     },
     {
-      "doc_id": "yahoo-981a062058d20728",
-      "title": "永山瑛太が舞台降板 代役に弟絢斗",
-      "source": "Yahoo!ニュース",
-      "link": "https://news.yahoo.co.jp/pickup/6607611"
-    },
-    {
-      "doc_id": "jiji-1a1aab077ad29c68",
-      "title": "中国でＸマスツリー撤去相次ぐ 香港メディアが報道",
+      "doc_id": "jiji-254feba536a0c23e",
+      "title": "成長分野「東京で人材育成を」 大学定員規制で報告書、緩和も視野―政府",
       "source": "時事ドットコム",
-      "link": "https://www.jiji.com/jc/article?k=2026122500847&g=int"
+      "link": "https://www.jiji.com/jc/article?k=2026122500735&g=soc"
+    },
+    {
+      "doc_id": "jiji-ae224bebca8e4d9b",
+      "title": "ハシナ氏が２８日帰国へ バングラデシュ前首相、前与党発表",
+      "source": "時事ドットコム",
+      "link": "https://www.jiji.com/jc/article?k=2026122500952&g=int"
+    },
+    {
+      "doc_id": "jiji-4d8c8cd0e78acb03",
+      "title": "中田璃士、堂々と演技 全日本フィギュア",
+      "source": "時事ドットコム",
+      "link": "https://www.jiji.com/jc/article?k=2026122500948&g=spo"
+    },
+    {
+      "doc_id": "jiji-62aff0d90862b44f",
+      "title": "ロシア巡航ミサイル撃墜か ＮＡＴＯが連帯表明―フィンランド",
+      "source": "時事ドットコム",
+      "link": "https://www.jiji.com/jc/article?k=2026122500953&g=int"
     },
     {
       "doc_id": "jiji-6dd1812f919fcff0",
@@ -70,22 +88,10 @@
       "link": "https://www.jiji.com/jc/article?k=2026122500761&g=pol"
     },
     {
-      "doc_id": "jiji-d74ffa1f5a6307fe",
-      "title": "京成線事故、分岐器通過後のレールに脱線痕 前日に車輪削る作業",
+      "doc_id": "jiji-23fa15be8e755b4c",
+      "title": "米半導体規制に「必ず断固対抗」 休戦延長ムード一変―中国",
       "source": "時事ドットコム",
-      "link": "https://www.jiji.com/jc/article?k=2026122500783&g=soc"
-    },
-    {
-      "doc_id": "jiji-529ba0fe0210f648",
-      "title": "高校生の大石夢陽ら本戦へ 全日本バドミントン",
-      "source": "時事ドットコム",
-      "link": "https://www.jiji.com/jc/article?k=2026122500765&g=spo"
-    },
-    {
-      "doc_id": "jiji-373cc1ffebadda81",
-      "title": "「ヤマトリノ」、コカイン使用認める 「１年前から不定期に」―東京地裁",
-      "source": "時事ドットコム",
-      "link": "https://www.jiji.com/jc/article?k=2026122500872&g=soc"
+      "link": "https://www.jiji.com/jc/article?k=2026122500831&g=int"
     },
     {
       "doc_id": "jiji-48427133171dc5d1",
@@ -94,34 +100,22 @@
       "link": "https://www.jiji.com/jc/article?k=2026122500329&g=pol"
     },
     {
-      "doc_id": "jiji-1db31e7d4cf4cd51",
-      "title": "自衛官の国歌歌唱、不起訴 自衛隊法違反容疑で告発―東京地検",
+      "doc_id": "jiji-1a1aab077ad29c68",
+      "title": "中国でＸマスツリー撤去相次ぐ 香港メディアが報道",
       "source": "時事ドットコム",
-      "link": "https://www.jiji.com/jc/article?k=2026122500883&g=soc"
+      "link": "https://www.jiji.com/jc/article?k=2026122500847&g=int"
     },
     {
-      "doc_id": "jiji-64763f0db5aefdf1",
-      "title": "消防士長、部下の頭蹴り免職 暴力容認した上司は減給―東京消防庁",
+      "doc_id": "jiji-4b688ef5c45e42ed",
+      "title": "中井亜美がＳＰ首位、島田麻央４位 男子は三浦佳生トップ―全日本フィギュア",
       "source": "時事ドットコム",
-      "link": "https://www.jiji.com/jc/article?k=2026122500856&g=soc"
+      "link": "https://www.jiji.com/jc/article?k=2026122500759&g=spo"
     },
     {
-      "doc_id": "jiji-6d40f6af5f6b515e",
-      "title": "国道１６号冠水死亡事故は「国の道路管理に瑕疵」―関東地方整備局が報告書公表",
+      "doc_id": "jiji-b07f818f20f6b8e0",
+      "title": "楽しみ尽くした三浦佳生 美しきトーループ―全日本フィギュア",
       "source": "時事ドットコム",
-      "link": "https://www.jiji.com/jc/article?k=2026122500913&g=soc"
-    },
-    {
-      "doc_id": "jiji-0d792fbe94baf15a",
-      "title": "強い冬型、日本海側中心に大雪 ２７日まで交通障害警戒―気象庁",
-      "source": "時事ドットコム",
-      "link": "https://www.jiji.com/jc/article?k=2026122500862&g=soc"
-    },
-    {
-      "doc_id": "nhk-e6886547e4d652d5",
-      "title": "後発地震注意情報呼びかけ終了 日頃からの備えは継続を",
-      "source": "NHK",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261225de97897"
+      "link": "https://www.jiji.com/jc/article?k=2026122500943&g=spo"
     },
     {
       "doc_id": "nhk-93c3c052f90feeb6",
@@ -136,6 +130,12 @@
       "link": "https://news.web.nhk/newsweb/na/nd-20261225de97879"
     },
     {
+      "doc_id": "nhk-ee2b2cf5513f959d",
+      "title": "ホンダ 日産とEV用電池で連携を検討 株式取得も交渉したい考え",
+      "source": "NHK",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261226de97918"
+    },
+    {
       "doc_id": "nhk-d4eee409eb699afa",
       "title": "マイナポータル不正アクセス 約30万人分 情報漏えいか",
       "source": "NHK",
@@ -148,16 +148,16 @@
       "link": "https://news.web.nhk/newsweb/na/nd-20261225de97817"
     },
     {
-      "doc_id": "nhk-360f51c6d7e4d8f6",
-      "title": "来年度予算案 閣議決定 総額151兆6587億円 過去最大【詳しく】",
-      "source": "NHK",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261225de97287"
-    },
-    {
       "doc_id": "nhk-86b6961c631f58a5",
       "title": "小泉防衛相 “隊員死亡事案は直接報告を指示”【会見詳細】",
       "source": "NHK",
       "link": "https://news.web.nhk/newsweb/na/nd-20261225de97397"
+    },
+    {
+      "doc_id": "nhk-3ec9ae5b7594f889",
+      "title": "中道改革連合 来年の政党交付金受け取らず 党は解散へ",
+      "source": "NHK",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261225de97913"
     },
     {
       "doc_id": "itmedia-b4c7e9910abffe3e",
