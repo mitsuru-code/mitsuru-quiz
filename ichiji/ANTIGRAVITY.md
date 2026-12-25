@@ -78,7 +78,7 @@ ichiji/ANTIGRAVITY.md を読んで、§5「エージェントが行うセット�
 | HTML（Actions。拾えないときブラウザで補う） | e-Stat 新着統計 `https://www.e-stat.go.jp/whats-new`（各府省の統計の公表。統計局の分も出る） | stats |
 | HTML（Actions。拾えないときブラウザで補う） | 食品安全委員会 `https://www.fsc.go.jp/` | safety |
 | HTML（Actions。拾えないときブラウザで補う） | 公正取引委員会 `https://www.jftc.go.jp/houdou/pressrelease/index.html`（予備: 今年の報道発表・報道発表トップ・トップページ） | safety |
-| RSS（Actions。見出しの条件 `title_include` に合うものだけ） | SHIBUYA109 lab.、ワールド、ジーユー（GU）、しまむら、きものやまと、LINEヤフー、メルカリ、楽天グループ、マイナビティーンズラボ、AMF（JC・JK流行語大賞）、LINEリサーチ、インテージ 知るギャラリー、クックパッド、ぐるなび | trend |
+| RSS（Actions。見出しの条件 `title_include` に合うものだけ） | SHIBUYA109 lab.、ワールド、ジーユー（GU）、しまむら、きものやまと、LINEヤフー、メルカリ、楽天グループ、マイナビティーンズラボ、AMF（JC・JK流行語大賞）、LINEリサーチ、インテージ 知るギャラリー、クックパッド、ぐるなび、YouTube 公式ブログ（日本・英語） | trend |
 | HTML（Actions。見出しの条件 `title_include` に合うものだけ） | 日本流行色協会（JAFCA）、オンワードホールディングス、Pinterest | trend |
 | RSS（Actions。見出しの条件 `title_include` に合うものだけ） | JAXA、国立天文台、農研機構、京都大学（研究成果のページだけ）、文部科学省、科学技術振興機構、サイエンスポータル、国立国会図書館（カレントアウェアネス） | science |
 | HTML（Actions。見出しの条件 `title_include` に合うものだけ） | 理化学研究所、海洋研究開発機構、国立極地研究所、森林総合研究所（研究最前線・プレスリリースの2ページ）、水産研究・教育機構、東京大学、名古屋大学、文化庁 | science |

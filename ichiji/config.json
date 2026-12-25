@@ -42,7 +42,7 @@
     },
     "trend": {
       "label": "ファッション・流行",
-      "description": "服・色・着こなしの流行、トレンドの予測・大賞・ランキング、流行語、ヒット商品など、調べた団体・企業が自分で発表した流行の情報。服の会社は、季節の新作と着こなしの特集だけ（店・催事・割引・コラボ・ギフトの宣伝は含めない）",
+      "description": "服・色・着こなしの流行、トレンドの予測・大賞・ランキング、流行語、ヒット商品など、YouTube で人気の動画の種類など、調べた団体・企業が自分で発表した流行の情報。服の会社は、季節の新作と着こなしの特集だけ（店・催事・割引・コラボ・ギフトの宣伝は含めない）",
       "every_hours": 6,
       "retention_days": 365,
       "max_items": 800,
@@ -111,6 +111,8 @@
     {"key": "jaxa", "name": "JAXA", "kind": "研究機関", "url": "https://www.jaxa.jp/rss/press_j.rdf", "title_strip": "^\\[[^\\]]*\\]\\s*", "title_include": "^(?!.*(説明会|人事|役員|協定|覚書|締結|募集|公募|シンポジウム|休業|不正アクセス|共創活動|共同記者会見)).", "default_category": "science"},
     {"key": "nao", "name": "国立天文台", "kind": "研究機関", "url": "https://www.nao.ac.jp/atom.xml", "title_strip": "\\s+-\\s+ニュース$", "title_include": "^(?!.*(休業|覚書|協定|委員会|褒章|受賞|開催|企画展|特別展|募集|カード|ウォーク|ニュース20\\d\\d年)).", "default_category": "science"},
     {"key": "naro", "name": "農研機構", "kind": "研究機関", "url": "https://www.naro.go.jp/publicity_report/press/top_new_feed.xml", "title_strip": "^(?:[(（\\[［][^)）\\]］]{1,14}[)）\\]］]\\s*)+", "title_include": "^(?!.*(こぼれ話|検査合格機|募集|セミナー|シンポジウム|受賞|人事|協定|開催|説明会)).", "default_category": "science"},
+    {"key": "youtube_jp", "name": "YouTube 公式ブログ（日本）", "kind": "企業HP", "url": "https://blog.youtube/intl/ja-jp/rss/", "title_include": "ランキング|ハイライト|トレンド|流行|人気|ショート|アニメ|ダンス", "default_category": "trend", "note": "YouTube で人気の動画の種類・曲・話題。会社の施策や安全の話は採らない。動画の一覧や再生回数は規約で30日しか保存できないので、ここには入れない"},
+    {"key": "youtube_en", "name": "YouTube 公式ブログ（英語）", "kind": "企業HP", "url": "https://blog.youtube/rss/", "title_include": "(?i)trend|top creators|recap|shorts|animat|dance|meme|popular|generative|best of youtube", "default_category": "trend", "note": "世界の年間の人気・動画の形式の調査（Culture & Trends）。英語の見出し"},
     {"key": "riken", "name": "理化学研究所", "kind": "研究機関", "type": "html", "url": "https://www.riken.jp/press/{year}/index.html", "alt_urls": ["https://www.riken.jp/press/{prev_year}/index.html"], "link_include": "riken\\.jp/press/20\\d\\d/", "title_include": "^(?!.*(募集|人事|協定|開催|受賞)).", "default_category": "science", "how": "プレスリリース（研究成果など）の一覧。年ごとのページ"},
     {"key": "jamstec", "name": "海洋研究開発機構", "kind": "研究機関", "type": "html", "url": "https://www.jamstec.go.jp/j/about/press_release/", "link_include": "jamstec\\.go\\.jp/j/about/press_release/20\\d\\d", "title_strip": "^Press Release\\s*プレスリリース\\s*|【[^】]*サイトに掲載】$", "title_include": "^(?!.*(引渡|人事|協定|覚書|開催|募集|公募|お知らせ|乗船|一般公開|受賞|変更について|シンポジウム)).", "default_category": "science", "how": "プレスリリースの一覧"},
     {"key": "nipr", "name": "国立極地研究所", "kind": "研究機関", "type": "html", "url": "https://www.nipr.ac.jp/info{year}/", "alt_urls": ["https://www.nipr.ac.jp/info{prev_year}/"], "title_include": "^(?!.*(カフェ|募集|公募|開催|視察|訪問|事業|企画展|特別展|応募|コンテスト|受賞|人事|案内|セミナー|シンポジウム|講演)).", "default_category": "science", "how": "お知らせの一覧（行事や公募が多い）。年ごとのページ"},
