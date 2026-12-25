@@ -1,6 +1,6 @@
 # 一次情報ダイジェスト
 
-最終更新: 2026-12-25 08:46 JST　／　今回の新着 7 件
+最終更新: 2026-12-25 09:45 JST　／　今回の新着 4 件
 
 政府機関・企業の発表元から直接集めた情報です。⭐は重要（法律の成立・施行、業績修正、M&A、リコール等）。
 
@@ -16,7 +16,7 @@
 - ⭐ 2026-12-15 [「農林水産大臣がその生産又は流通を所管する遺伝子組換え植物に係る第一種使用規程の承認の申請について」の一部改正案についての意見・情報の募集について](https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=550004451&Mode=0)（e-Gov パブリックコメント）
 - ⭐ 2026-12-11 [第9回食物アレルギー表示に関するアドバイザー会議の開催について](https://www.caa.go.jp/notice/entry/048373/)（消費者庁）
 
-## 政策・法令（新着 2 件／保存 500 件）
+## 政策・法令（新着 0 件／保存 500 件）
 
 **重要**
 
@@ -49,7 +49,7 @@
 - ⭐ 2026-12-24 [青山財産:税制改正を踏まえたアドバンテージクラブの販売方針に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261224502371.pdf=)（TDnet適時開示）
 - 2026-12-24 [OSS利活用を通じた政府システムの自律性や経済性の向上を目的としたOSPO (Open Source Program Office)​の概要を掲載しました](https://www.digital.go.jp/policies/ospo)（デジタル庁）
 
-## 新商品・サービス（新着 1 件／保存 500 件）
+## 新商品・サービス（新着 0 件／保存 500 件）
 
 **重要**
 
@@ -82,7 +82,7 @@
 - ⭐ 2026-12-25 [「硬い浴槽でおしりが痛い！」を解決する、最新のお風呂用クッション弾力と水切れに優れた「おしりの休息」が新発売！発売記念・期間限定3,000円OFF](https://prtimes.jp/main/html/rd/p/000000088.000175731.html)（PR TIMES）
 - ⭐ 2026-12-25 [顔認証による入場と体調管理を連携。利用者登録を自動化する「GenVital GATE」を提供開始](https://prtimes.jp/main/html/rd/p/000000039.000140985.html)（PR TIMES）
 
-## 企業情報（決算・IR）（新着 2 件／保存 1500 件）
+## 企業情報（決算・IR）（新着 4 件／保存 1500 件）
 
 **重要**
 
@@ -99,6 +99,10 @@
 
 **最新**
 
+- 2026-12-25 [Ｅ－ＷｉｓｄｏｍＴｒ:上場ETF（管理会社：WisdomTree、外国投資法人：MSL）に関する日々の開示事項](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261225503227.pdf=)（TDnet適時開示）
+- 2026-12-25 [Ｅ－ＷｉｓｄｏｍＴｒ:上場ETF（管理会社：WisdomTree、外国投資法人：CSL）に関する日々の開示事項](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261225503229.pdf=)（TDnet適時開示）
+- 2026-12-25 [アルピコＨＤ:名古屋証券取引所メイン市場への上場に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261225503187.pdf=)（TDnet適時開示）
+- 2026-12-25 [サンエー化研:従業員に対する譲渡制限付株式としての自己株式処分の払込完了及び一部失権に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261224502182.pdf=)（TDnet適時開示）
 - 2026-12-25 [ペット政策に取り組む全国の議員・首長312名を掲載 専門メディア『ペット政策.jp』を開設](https://prtimes.jp/main/html/rd/p/000000022.000038579.html)（PR TIMES）
 - ⭐ 2026-12-25 [ＪＴ:（第2報）Imperial Brands PLCに対する買収提案の可能性について](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261225503184.pdf=)（TDnet適時開示）
 - 2026-12-25 [婚活に疲れたと感じたことある？45%が「よくある」「ときどきある」、理由1位は「よい相手に出会えない」38%【男女240人調査】](https://prtimes.jp/main/html/rd/p/000000080.000044869.html)（PR TIMES）
@@ -110,12 +114,8 @@
 - 2026-12-25 [「ダンボールワン」100万会員のサイト内検索データを分析、 2026年の事業者調達動向](https://prtimes.jp/main/html/rd/p/000000585.000010550.html)（PR TIMES）
 - 2026-12-25 [【健康経営セミナー】健康経営 寺子屋シリーズ 第12弾！健康経営度調査のフィードバックシートは「採点表」ではなく「カルテ」～ 2027年1月13日 開催！](https://prtimes.jp/main/html/rd/p/000000411.000027329.html)（PR TIMES）
 - 2026-12-25 [物語を通じて子どもたちに正しい靴の履き方を。ムーンスター、オリジナル絵本『かかとトントン』を1,800園の幼稚園へ献本](https://prtimes.jp/main/html/rd/p/000000373.000010541.html)（PR TIMES）
-- 2026-12-25 [タイ・プーケットに支店を開設](https://prtimes.jp/main/html/rd/p/000000267.000011000.html)（PR TIMES）
-- 2026-12-25 [2026年、タレント広告を活用した企業の業種ランキングを発表！IPプラットフォーム「Skettt」が独自データを分析](https://prtimes.jp/main/html/rd/p/000000251.000082736.html)（PR TIMES）
-- 2026-12-25 [東京貿易グループ・品川リフラ、事業展開をさらに強化。中国合弁会社が耐火材の新工場を開設](https://prtimes.jp/main/html/rd/p/000000227.000098548.html)（PR TIMES）
-- 2026-12-25 [マネーツリー、NetSuite の「Japan Bank Feeds」とMoneytree LINK を連携](https://prtimes.jp/main/html/rd/p/000000158.000007202.html)（PR TIMES）
 
-## 統計・経済指標（新着 1 件／保存 448 件）
+## 統計・経済指標（新着 0 件／保存 448 件）
 
 **重要**
 
@@ -214,7 +214,7 @@
 - 2026-12-08 [Pinterest Predicts™ 2027：自分らしい生き方と日常の喜びを彩る 21 のトレンド](https://newsroom.pinterest.com/ja/news/pinterest-predicts-2027/)（Pinterest）
 - 2026-12-04 [【Reflect】洗濯機で洗える！高機能ダウンコートの特集ページを12月4日(金)よりWEBサイトにて公開](https://prtimes.jp/main/html/rd/p/000002263.000002439.html)（ワールド）
 
-## 科学・自然・文化（新着 1 件／保存 251 件）
+## 科学・自然・文化（新着 0 件／保存 251 件）
 
 **最新**
 
