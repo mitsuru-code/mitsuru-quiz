@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-25T20:18:39+09:00",
+  "fetched_at": "2026-12-25T21:17:50+09:00",
   "sources": {
     "caa": {
       "name": "消費者庁",
@@ -28,6 +28,27 @@
       "fetched": 36,
       "new": 0,
       "skipped": 1
+    },
+    "youtube_jp": {
+      "name": "YouTube 公式ブログ（日本）",
+      "ok": true,
+      "fetched": 3,
+      "new": 0,
+      "skipped": 17
+    },
+    "youtube_en": {
+      "name": "YouTube 公式ブログ（英語）",
+      "ok": true,
+      "fetched": 3,
+      "new": 0,
+      "skipped": 17
+    },
+    "kyoto_u": {
+      "name": "京都大学",
+      "ok": true,
+      "fetched": 23,
+      "new": 0,
+      "skipped": 0
     }
   },
   "new_counts": {
