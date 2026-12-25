@@ -1,8 +1,69 @@
 {
   "category": "safety",
   "label": "安全・リスク・行政処分",
-  "updated_at": "2026-12-25T14:57:59+09:00",
+  "updated_at": "2026-12-25T15:57:17+09:00",
   "items": [
+    {
+      "id": "caa-cb5901f6c8e4a99f",
+      "title": "消費生活用製品の重大製品事故:携帯電話機(スマートフォン)で火災等(12月25日)",
+      "link": "https://www.caa.go.jp/notice/entry/048680/",
+      "published": "2026-12-25T15:30:00+09:00",
+      "summary": "消費生活用製品の重大製品事故:携帯電話機(スマートフォン)で火災等(12月25日)",
+      "source": "消費者庁",
+      "source_kind": "政府",
+      "category": "safety",
+      "matched_keywords": [
+        "重大製品事故",
+        "製品事故",
+        "事故"
+      ],
+      "important": true,
+      "important_reasons": [
+        "重大製品事故"
+      ],
+      "decided_by": "rule",
+      "collected_at": "2026-12-25T15:57:17+09:00"
+    },
+    {
+      "id": "caa-cdaaf1396268167a",
+      "title": "ツインガーデン株式会社に対する景品表示法に基づく課徴金納付命令について",
+      "link": "https://www.caa.go.jp/notice/entry/048617/",
+      "published": "2026-12-25T15:30:00+09:00",
+      "summary": "ツインガーデン株式会社に対する景品表示法に基づく課徴金納付命令について",
+      "source": "消費者庁",
+      "source_kind": "政府",
+      "category": "safety",
+      "matched_keywords": [
+        "景品表示法",
+        "課徴金"
+      ],
+      "important": true,
+      "important_reasons": [
+        "課徴金"
+      ],
+      "decided_by": "rule",
+      "collected_at": "2026-12-25T15:57:17+09:00"
+    },
+    {
+      "id": "caa-afd015a4810925e6",
+      "title": "家庭用冷蔵庫の部品の自主回収のお知らせ",
+      "link": "https://www.caa.go.jp/notice/entry/048694/",
+      "published": "2026-12-25T15:11:23+09:00",
+      "summary": "家庭用冷蔵庫の部品の自主回収のお知らせ",
+      "source": "消費者庁",
+      "source_kind": "政府",
+      "category": "safety",
+      "matched_keywords": [
+        "自主回収",
+        "回収"
+      ],
+      "important": true,
+      "important_reasons": [
+        "自主回収"
+      ],
+      "decided_by": "rule",
+      "collected_at": "2026-12-25T15:57:17+09:00"
+    },
     {
       "id": "caa-5b4b89348ab74791",
       "title": "電気・ガスの契約トラブルなどに気をつけましょう(令和8年12月版)",
@@ -171,6 +232,36 @@
       ],
       "decided_by": "fallback",
       "collected_at": "2026-12-23T00:23:30+09:00"
+    },
+    {
+      "id": "jftc-3a22d6cb4672aacd",
+      "title": "株式会社ポプラ社に対する勧告について",
+      "link": "https://www.jftc.go.jp/houdou/pressrelease/2026/dec/261225_poplar.html",
+      "published": "2026-12-25T00:00:00+09:00",
+      "summary": "",
+      "source": "公正取引委員会",
+      "source_kind": "政府",
+      "category": "safety",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-25T15:57:17+09:00"
+    },
+    {
+      "id": "jftc-9bfd76bc05989904",
+      "title": "飲食料品の消費税率引下げに伴う特設ページの開設について",
+      "link": "https://www.jftc.go.jp/houdou/pressrelease/2026/dec/261225_shohizei.html",
+      "published": "2026-12-25T00:00:00+09:00",
+      "summary": "",
+      "source": "公正取引委員会",
+      "source_kind": "政府",
+      "category": "safety",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-25T15:57:17+09:00"
     },
     {
       "id": "caa-6f5586255c2bbb62",

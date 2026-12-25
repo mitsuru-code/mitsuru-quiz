@@ -1,7 +1,7 @@
 {
   "category": "policy",
   "label": "政策・法令",
-  "updated_at": "2026-12-25T14:57:59+09:00",
+  "updated_at": "2026-12-25T15:57:17+09:00",
   "items": [
     {
       "id": "kantei-82f7b0adf0085faa",
@@ -19,6 +19,40 @@
       "important_reasons": [],
       "decided_by": "rule",
       "collected_at": "2026-12-25T14:57:59+09:00"
+    },
+    {
+      "id": "caa-9475950bae6de044",
+      "title": "機能性表示食品制度届出データベース届出情報の更新 (12月25日)",
+      "link": "https://www.caa.go.jp/notice/entry/048675/",
+      "published": "2026-12-25T15:00:00+09:00",
+      "summary": "機能性表示食品制度届出データベース届出情報の更新 (12月25日)",
+      "source": "消費者庁",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [
+        "制度"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-25T15:57:17+09:00"
+    },
+    {
+      "id": "tdnet-f39927f67494cb96",
+      "title": "阪急阪神:株式報酬制度の継続に伴う追加拠出に関するお知らせ",
+      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261225503724.pdf=",
+      "published": "2026-12-25T15:00:00+09:00",
+      "summary": "株式報酬制度の継続に伴う追加拠出に関するお知らせ",
+      "source": "TDnet適時開示",
+      "source_kind": "決算・開示",
+      "category": "policy",
+      "matched_keywords": [
+        "制度"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-25T15:57:17+09:00"
     },
     {
       "id": "prtimes-10e22645c6807867",
@@ -8421,36 +8455,6 @@
       "id": "digital-7ea20524622145c2",
       "title": "【詳細案内】アドレス・ベース・レジストリシステム更改に伴う町字データのCSVフォーマット変更について掲載しました",
       "link": "https://www.digital.go.jp/policies/base_registry_address/csv-format-change",
-      "published": "2026-12-15T15:00:00+09:00",
-      "summary": "",
-      "source": "デジタル庁",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "agent",
-      "collected_at": "2026-12-16T04:50:44+09:00"
-    },
-    {
-      "id": "digital-e3c7c5cbb9c1e606",
-      "title": "第4回 日EUデジタルパートナーシップ閣僚級会合の結果",
-      "link": "https://www.digital.go.jp/news/d37c295a-17eb-4ca9-87dd-6f0ee87146ae",
-      "published": "2026-12-15T15:00:00+09:00",
-      "summary": "",
-      "source": "デジタル庁",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "agent",
-      "collected_at": "2026-12-16T04:50:44+09:00"
-    },
-    {
-      "id": "digital-1166f832bab4f7a6",
-      "title": "三角デジタル監が2026年OECD閣僚理事会に出席しました",
-      "link": "https://www.digital.go.jp/news/1261eec6-7ea5-4e5f-8935-b867a49d3d52",
       "published": "2026-12-15T15:00:00+09:00",
       "summary": "",
       "source": "デジタル庁",
