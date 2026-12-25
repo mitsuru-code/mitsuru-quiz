@@ -1,8 +1,25 @@
 {
   "category": "stats",
   "label": "統計・経済指標",
-  "updated_at": "2026-12-25T11:43:59+09:00",
+  "updated_at": "2026-12-25T13:58:47+09:00",
   "items": [
+    {
+      "id": "tdnet-f7dce6ebedd5ca12",
+      "title": "Ｅ－ＳＳＧＡ－ＳＩＮ:アジア国債・公債ＥＴＦ（正式名称：ＡＢＦ汎アジア債券インデックス・ファンド）に関する日々の開示事項",
+      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261225503552.pdf=",
+      "published": "2026-12-25T12:00:00+09:00",
+      "summary": "アジア国債・公債ＥＴＦ（正式名称：ＡＢＦ汎アジア債券インデックス・ファンド）に関する日々の開示事項",
+      "source": "TDnet適時開示",
+      "source_kind": "決算・開示",
+      "category": "stats",
+      "matched_keywords": [
+        "国債"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-25T13:58:47+09:00"
+    },
     {
       "id": "mof-f4d8cccb7b701186",
       "title": "ディスカッション・ペーパーを掲載しました「日本の金融所得の分布－2019 年と2023 年の所得税確定申告書及び法定調書データを用いた分析－」",

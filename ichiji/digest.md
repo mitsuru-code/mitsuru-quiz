@@ -1,6 +1,6 @@
 # 一次情報ダイジェスト
 
-最終更新: 2026-12-25 12:59 JST　／　今回の新着 1 件
+最終更新: 2026-12-25 13:58 JST　／　今回の新着 23 件
 
 政府機関・企業の発表元から直接集めた情報です。⭐は重要（法律の成立・施行、業績修正、M&A、リコール等）。
 
@@ -16,7 +16,7 @@
 - ⭐ 2026-12-15 [「農林水産大臣がその生産又は流通を所管する遺伝子組換え植物に係る第一種使用規程の承認の申請について」の一部改正案についての意見・情報の募集について](https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=550004451&Mode=0)（e-Gov パブリックコメント）
 - ⭐ 2026-12-11 [第9回食物アレルギー表示に関するアドバイザー会議の開催について](https://www.caa.go.jp/notice/entry/048373/)（消費者庁）
 
-## 政策・法令（新着 1 件／保存 500 件）
+## 政策・法令（新着 0 件／保存 500 件）
 
 **重要**
 
@@ -82,40 +82,40 @@
 - ⭐ 2026-12-25 [VTuber事務所「ウラロジゲームカンパニー」、1期生5名の「クリスマスグッズ2026」を12月24日よりBOOTHで販売開始](https://prtimes.jp/main/html/rd/p/000000030.000141545.html)（PR TIMES）
 - 2026-12-25 [【発売前重版決定！】新刊書籍 『The Art of Branding : beyond Marketing ブランディングの文法 意味と市場の創造』（音部大輔著）](https://prtimes.jp/main/html/rd/p/000000908.000002888.html)（PR TIMES）
 
-## 企業情報（決算・IR）（新着 0 件／保存 1500 件）
+## 企業情報（決算・IR）（新着 22 件／保存 1500 件）
 
 **重要**
 
+- ⭐ 2026-12-25 [カカクコム:「BCPE Blitz Cayman, L.P.による当社株券等に対する公開買付けの開始予定に関するお知らせ」に係る状況（2026年12月25日時点）についてのお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261225503765.pdf=)（TDnet適時開示）
+- ⭐ 2026-12-25 [あさひ:通期業績予想の修正に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261225503490.pdf=)（TDnet適時開示）
+- ⭐ 2026-12-25 [岡山製紙:業績予想の修正に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261221500392.pdf=)（TDnet適時開示）
+- ⭐ 2026-12-25 [オリックス:オリックス株式会社の子会社（OPI・ITホールディングス株式会社）によるアイビーシー株式会社（証券コード：3920）に対する公開買付けの結果について](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261221500333.pdf=)（TDnet適時開示）
+- ⭐ 2026-12-25 [アルファ:「キャンペーンシステム」への不正アクセスに関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261225503499.pdf=)（TDnet適時開示）
+- ⭐ 2026-12-25 [セカンドリテイリング:不正アクセスによる個人情報漏えいに関するお詫びとお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261225503545.pdf=)（TDnet適時開示）
 - ⭐ 2026-12-25 [c-blog、BtoB企業向けにAI検索対策の始め方と効果の測り方をまとめた『BtoB企業のLLMO、最初の一手』を無料公開](https://prtimes.jp/main/html/rd/p/000000067.000089413.html)（PR TIMES）
 - ⭐ 2026-12-25 [日本百名山・幌尻岳の額平川コースで2027年度から「ココヘリ」発信機の携行を義務化](https://prtimes.jp/main/html/rd/p/000000157.000039904.html)（PR TIMES）
 - ⭐ 2026-12-25 [ＪＴ:（第2報）Imperial Brands PLCに対する買収提案の可能性について](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261225503184.pdf=)（TDnet適時開示）
 - ⭐ 2026-12-25 [大都、不正競争防止法違反の被疑事件に関する不起訴処分のお知らせ](https://prtimes.jp/main/html/rd/p/000000063.000016894.html)（PR TIMES）
-- ⭐ 2026-12-24 [株式会社オーリーズ、才流が運営する「BtoB Forum」の共創会員として参画](https://prtimes.jp/main/html/rd/p/000000047.000022074.html)（PR TIMES）
-- ⭐ 2026-12-24 [ＯＤＫ:当社が提供する「教育研修事業総合サイト」向けシステムへの不正アクセスに関するお詫びとお知らせ（速報）](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261224502838.pdf=)（TDnet適時開示）
-- ⭐ 2026-12-24 [Ｇ－ベーシック:当社サービス「ferret One」への不正アクセスによる外部サービス連携用認証情報の不正取得および 個人情報の漏えいに関するお知らせ（第二報）](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261224503078.pdf=)（TDnet適時開示）
-- ⭐ 2026-12-24 [Ｇ－ナイル:通期連結業績予想の修正に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261222500410.pdf=)（TDnet適時開示）
-- ⭐ 2026-12-24 [Ｐ－ＲＡＶＩＰＡ:代表取締役の異動に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261224502439.pdf=)（TDnet適時開示）
-- ⭐ 2026-12-24 [スタンレー電:代表取締役の異動に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261217598830.pdf=)（TDnet適時開示）
 
 **最新**
 
-- 2026-12-25 [ＧＸ半導体１０日株:2026年11月期（2026年5月11日～2026年11月10日）決算短信](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261225503400.pdf=)（TDnet適時開示）
-- 2026-12-25 [ＧＸＵＳテック配貴族:2026年11月期（2026年5月11日～2026年11月10日）決算短信](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261225503405.pdf=)（TDnet適時開示）
-- 2026-12-25 [ＧＸＵＳ社債Ｈ:2026年11月期（2026年5月11日～2026年11月10日）決算短信](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261225503412.pdf=)（TDnet適時開示）
-- 2026-12-25 [ＧＸＵＳ社債:2026年11月期（2026年5月11日～2026年11月10日）決算短信](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261225503425.pdf=)（TDnet適時開示）
-- 2026-12-25 [日軽金ＨＤ:自己株式立会外買付取引（ToSTNeT-3）による自己株式の取得結果及び取得終了に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261225503242.pdf=)（TDnet適時開示）
-- 2026-12-25 [ＧＸシルバー:2026年11月期（2026年5月26日～2026年11月10日）決算短信](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261225503429.pdf=)（TDnet適時開示）
-- 2026-12-25 [ＧＸシルバーＨ:2026年11月期（2026年5月26日～2026年11月10日）決算短信](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261225503445.pdf=)（TDnet適時開示）
-- 2026-12-25 [ＧＸ銀ビジネス:2026年11月期（2026年5月26日～2026年11月10日）決算短信](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261225503455.pdf=)（TDnet適時開示）
-- 2026-12-25 [ＧＸ銅ビジネス:2026年11月期（2026年5月26日～2026年11月10日）決算短信](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261225503465.pdf=)（TDnet適時開示）
-- 2026-12-25 [Ｇ－フリークアウト:自己株式立会外買付取引（ToSTNeT-3）による自己株式の取得結果及び取得終了に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261225503453.pdf=)（TDnet適時開示）
-- 2026-12-25 [かんぽ生命保険:自己株式立会外買付取引（ToSTNeT-3）による自己株式の取得結果に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261224503134.pdf=)（TDnet適時開示）
-- 2026-12-25 [Ｇ－Ｒｅｔｔｙ:（訂正）「支配株主等に関する事項について」の一部訂正について](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261225503421.pdf=)（TDnet適時開示）
-- 2026-12-25 [パイフォトニクス、名証ネクスト市場に上場 創業20周年、二つの会場に「ホロライト」で虹を架ける](https://prtimes.jp/main/html/rd/p/000000051.000041665.html)（PR TIMES）
-- 2026-12-25 [Ｅ－ブラックロック:上場ETF（管理会社：ブラックロック・ジャパン）に関する日々の開示事項](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261225503291.pdf=)（TDnet適時開示）
-- 2026-12-25 [Ｅ－シンプレクス:上場ＥＴＦ(管理会社：シンプレクス・アセット・マネジメント)に関する日々の開示事項](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261225503282.pdf=)（TDnet適時開示）
+- ⭐ 2026-12-25 [カカクコム:「BCPE Blitz Cayman, L.P.による当社株券等に対する公開買付けの開始予定に関するお知らせ」に係る状況（2026年12月25日時点）についてのお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261225503765.pdf=)（TDnet適時開示）
+- 2026-12-25 [テーオーシー:親会社等の中間決算に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261223501198.pdf=)（TDnet適時開示）
+- 2026-12-25 [あさひ:2027年２月期 第３四半期 決算短信〔日本基準〕(非連結)](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261225503409.pdf=)（TDnet適時開示）
+- 2026-12-25 [あさひ:2027年2月期 第3四半期 決算説明資料](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261225503471.pdf=)（TDnet適時開示）
+- ⭐ 2026-12-25 [あさひ:通期業績予想の修正に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261225503490.pdf=)（TDnet適時開示）
+- ⭐ 2026-12-25 [岡山製紙:業績予想の修正に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261221500392.pdf=)（TDnet適時開示）
+- 2026-12-25 [東計電算:非上場の親会社等の決算情報に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261225503564.pdf=)（TDnet適時開示）
+- 2026-12-25 [チャームケア:臨時株主総会招集のための基準日設定に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261225503459.pdf=)（TDnet適時開示）
+- 2026-12-25 [ＣＣＩグループ:当社および子会社における役員の再任に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261224502966.pdf=)（TDnet適時開示）
+- ⭐ 2026-12-25 [オリックス:オリックス株式会社の子会社（OPI・ITホールディングス株式会社）によるアイビーシー株式会社（証券コード：3920）に対する公開買付けの結果について](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261221500333.pdf=)（TDnet適時開示）
+- 2026-12-25 [石原ケミカル:主要株主の異動に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261225503646.pdf=)（TDnet適時開示）
+- 2026-12-25 [Ｇ－デジタルプラス:(訂正・数値データ訂正)「2024 年９月期 第３四半期決算短信〔ＩＦＲＳ〕（連結）」の一部訂正について](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261223500415.pdf=)（TDnet適時開示）
+- 2026-12-25 [Ｐ－アップルパーク:（訂正）「支配株主等に関する事項について」の一部訂正について](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261224503100.pdf=)（TDnet適時開示）
+- ⭐ 2026-12-25 [アルファ:「キャンペーンシステム」への不正アクセスに関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261225503499.pdf=)（TDnet適時開示）
+- 2026-12-25 [Ｇ－ブリッジコンサル:（開示事項の経過）第三者割当による自己株式の処分の払込完了に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261225503345.pdf=)（TDnet適時開示）
 
-## 統計・経済指標（新着 0 件／保存 474 件）
+## 統計・経済指標（新着 1 件／保存 475 件）
 
 **重要**
 
@@ -132,6 +132,7 @@
 
 **最新**
 
+- 2026-12-25 [Ｅ－ＳＳＧＡ－ＳＩＮ:アジア国債・公債ＥＴＦ（正式名称：ＡＢＦ汎アジア債券インデックス・ファンド）に関する日々の開示事項](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261225503552.pdf=)（TDnet適時開示）
 - 2026-12-25 [ディスカッション・ペーパーを掲載しました「日本の金融所得の分布－2019 年と2023 年の所得税確定申告書及び法定調書データを用いた分析－」](https://www.mof.go.jp/insideLink/20261224131234.html)（財務省）
 - ⭐ 2026-12-25 [個人向け国債の新商品等を公表しました](https://www.mof.go.jp/jgbs/issuance_plan/kojinmuke_new/20261225.html)（財務省）
 - 2026-12-25 [令和９年度国債発行計画等を策定しました](https://www.mof.go.jp/jgbs/issuance_plan/fy2027/20261225.html)（財務省）
@@ -146,7 +147,6 @@
 - ⭐ 2026-12-25 [2025年基準 消費者物価指数 東京都区部 2026年(令和8年)12月分(中旬速報値)](https://www.soumu.go.jp/menu_news/s-news/01toukei08_01000360.html)（総務省）
 - 2026-12-25 [地方公務員における働き方改革に係る状況 ―令和7年度地方公共団体の勤務条件等に関する調査結果の概要―](https://www.soumu.go.jp/menu_news/s-news/01gyosei11_02000267.html)（総務省）
 - 2026-12-25 [令和8年地方公務員給与実態調査結果等の概要](https://www.soumu.go.jp/menu_news/s-news/01gyosei12_02000170.html)（総務省）
-- 2026-12-25 [令和8年地方公共団体定員管理調査結果の概要](https://www.soumu.go.jp/menu_news/s-news/01gyosei12_02000169.html)（総務省）
 
 ## 安全・リスク・行政処分（新着 0 件／保存 164 件）
 
