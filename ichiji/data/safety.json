@@ -1,8 +1,62 @@
 {
   "category": "safety",
   "label": "安全・リスク・行政処分",
-  "updated_at": "2026-12-25T11:43:59+09:00",
+  "updated_at": "2026-12-25T14:57:59+09:00",
   "items": [
+    {
+      "id": "caa-5b4b89348ab74791",
+      "title": "電気・ガスの契約トラブルなどに気をつけましょう(令和8年12月版)",
+      "link": "https://www.caa.go.jp/notice/entry/048673/",
+      "published": "2026-12-25T14:15:00+09:00",
+      "summary": "電気・ガスの契約トラブルなどに気をつけましょう(令和8年12月版)",
+      "source": "消費者庁",
+      "source_kind": "政府",
+      "category": "safety",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-25T14:57:59+09:00"
+    },
+    {
+      "id": "mhlw-647724233d034751",
+      "title": "家庭用冷蔵庫の部品の自主回収のお知らせ（第２報）",
+      "link": "https://www.mhlw.go.jp/stf/newpage_78339.html",
+      "published": "2026-12-25T14:00:00+09:00",
+      "summary": "",
+      "source": "厚生労働省",
+      "source_kind": "政府",
+      "category": "safety",
+      "matched_keywords": [
+        "自主回収",
+        "回収"
+      ],
+      "important": true,
+      "important_reasons": [
+        "自主回収"
+      ],
+      "decided_by": "rule",
+      "collected_at": "2026-12-25T14:57:59+09:00"
+    },
+    {
+      "id": "caa-abf745acd94e34a2",
+      "title": "令和8年熊本地震を受けた食品表示法に基づく食品表示基準の弾力的運用の終了について",
+      "link": "https://www.caa.go.jp/notice/entry/048510/",
+      "published": "2026-12-25T14:00:00+09:00",
+      "summary": "令和8年熊本地震を受けた食品表示法に基づく食品表示基準の弾力的運用の終了について",
+      "source": "消費者庁",
+      "source_kind": "政府",
+      "category": "safety",
+      "matched_keywords": [],
+      "important": true,
+      "important_reasons": [
+        "規制:表示基準",
+        "規制:食品表示",
+        "規制:食品表示法"
+      ],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-25T14:57:59+09:00"
+    },
     {
       "id": "caa-6233b6347a7648c2",
       "title": "詐欺的な事業の破綻により多数の消費者に深刻な財産被害を及ぼす悪質商法に係る対策として、早期警戒情報を公表しました。",
