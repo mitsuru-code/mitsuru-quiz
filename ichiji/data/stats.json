@@ -1,8 +1,42 @@
 {
   "category": "stats",
   "label": "統計・経済指標",
-  "updated_at": "2026-12-25T19:18:47+09:00",
+  "updated_at": "2026-12-26T02:22:53+09:00",
   "items": [
+    {
+      "id": "prtimes-d1eb9b92bef7bafd",
+      "title": "博報堂生活総研[来月の消費予報・2027年1月]（消費意欲指数）",
+      "link": "https://prtimes.jp/main/html/rd/p/000001289.000008062.html",
+      "published": "2026-12-26T02:10:02+09:00",
+      "summary": "[博報堂] 株式会社博報堂(本社・東京)のシンクタンク博報堂生活総合研究所は、20～69歳の男女1,500名を対象に「来月の消費意欲」を点数化してもらうなど、消費の先行きに関する調査を毎月実施。その結果を「来月の消費予報」...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "stats",
+      "matched_keywords": [
+        "指数"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-26T02:22:53+09:00"
+    },
+    {
+      "id": "prtimes-8418eeaeb57f1943",
+      "title": "AlonAlon（就労継続支援B型事業所：千葉県富津市）の2026年12月支給の月額平均工賃が千葉県最低賃金（時給1,195円）を超え、時給1,225円に。",
+      "link": "https://prtimes.jp/main/html/rd/p/000000040.000151464.html",
+      "published": "2026-12-26T01:10:02+09:00",
+      "summary": "[NPO法人AlonAlon] [画像1: https://prcdn.freetls.fastly.net/release_image/151464/40/151464-40-88d721fad7816c5f5658cdd383e9e438-1184x880.png?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&a...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "stats",
+      "matched_keywords": [
+        "賃金"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-26T02:22:53+09:00"
+    },
     {
       "id": "prtimes-899ccf381c223fc4",
       "title": "合同会社デルタクリエイト、代表・佐藤舞（サトマイ）のコラムサイト「サトマイコラム」を公開し、Podcast「謎解き統計学」の配信を開始",
@@ -66,6 +100,23 @@
       "important_reasons": [],
       "decided_by": "rule",
       "collected_at": "2026-12-25T19:18:47+09:00"
+    },
+    {
+      "id": "boj-8990d354c74bfd4d",
+      "title": "国債市場の流動性指標（11月）",
+      "link": "https://www.boj.or.jp/paym/bond/ryudo.pdf",
+      "published": "2026-12-25T16:00:00+09:00",
+      "summary": "",
+      "source": "日本銀行",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "国債"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-26T02:22:53+09:00"
     },
     {
       "id": "prtimes-cb7292dd5b3e0a84",
@@ -164,6 +215,70 @@
       "important_reasons": [],
       "decided_by": "fallback",
       "collected_at": "2026-12-25T19:18:47+09:00"
+    },
+    {
+      "id": "boj-76169a5897a330ce",
+      "title": "（論文）企業物価指数・2025年基準改定の最終案",
+      "link": "https://www.boj.or.jp/research/brp/ron_2026/ron261225a.htm",
+      "published": "2026-12-25T14:00:00+09:00",
+      "summary": "",
+      "source": "日本銀行",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "指数",
+        "物価",
+        "企業物価"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-26T02:22:53+09:00"
+    },
+    {
+      "id": "boj-abb4a03a998bfec3",
+      "title": "【対談】曹洞宗僧侶 藤田一照氏 vs 氷見野良三副総裁（広報誌「にちぎん」No.88 2026年冬号）",
+      "link": "https://www.boj.or.jp/about/koho_nichigin/backnumber/88-5.htm",
+      "published": "2026-12-25T14:00:00+09:00",
+      "summary": "",
+      "source": "日本銀行",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-26T02:22:53+09:00"
+    },
+    {
+      "id": "boj-ef55e66bd5ba2c95",
+      "title": "【地域の底力】北海道函館市（広報誌「にちぎん」No.88 2026年冬号）",
+      "link": "https://www.boj.or.jp/about/koho_nichigin/backnumber/88-4.htm",
+      "published": "2026-12-25T14:00:00+09:00",
+      "summary": "",
+      "source": "日本銀行",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-26T02:22:53+09:00"
+    },
+    {
+      "id": "boj-f59b4865535d66af",
+      "title": "広報誌「にちぎん」（2026年冬号掲載）",
+      "link": "https://www.boj.or.jp/about/koho_nichigin/index.htm",
+      "published": "2026-12-25T14:00:00+09:00",
+      "summary": "",
+      "source": "日本銀行",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-26T02:22:53+09:00"
     },
     {
       "id": "tdnet-f7dce6ebedd5ca12",
@@ -901,6 +1016,21 @@
       "collected_at": "2026-12-25T19:18:47+09:00"
     },
     {
+      "id": "estat-bf8528314912c6b7",
+      "title": "営利企業への従事等に係る任命権者の許可等に関する調",
+      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00200220",
+      "published": "2026-12-25T00:00:00+09:00",
+      "summary": "",
+      "source": "e-Stat 新着統計",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-26T02:22:53+09:00"
+    },
+    {
       "id": "prtimes-7eae8c343d384ad0",
       "title": "【新レポート発行】不動産フラッシュ「2026年度 賃貸住宅市場調査速報」",
       "link": "https://prtimes.jp/main/html/rd/p/000000412.000036656.html",
@@ -967,6 +1097,21 @@
       "collected_at": "2026-12-24T16:08:11+09:00"
     },
     {
+      "id": "boj-d5e6f958034a47d0",
+      "title": "「債券市場参加者会合」第25回議事要旨等（2026年12月7、8日）",
+      "link": "https://www.boj.or.jp/paym/bond/mbond_list/mbond261224.pdf",
+      "published": "2026-12-24T16:00:00+09:00",
+      "summary": "",
+      "source": "日本銀行",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-26T02:22:53+09:00"
+    },
+    {
       "id": "boj-4af1ea103b554de1",
       "title": "DLT連携サンドボックスの取組み状況～中銀マネーのオンチェーン対応に向けた論点整理と検討状況～",
       "link": "http://www.boj.or.jp/paym/digital/dig261224a1.pdf",
@@ -1027,6 +1172,66 @@
       "collected_at": "2026-12-24T16:08:11+09:00"
     },
     {
+      "id": "boj-2c226ca543a18e7a",
+      "title": "DLT連携サンドボックスの取組み状況～中銀マネーのオンチェーン対応に向けた論点整理と検討状況～",
+      "link": "https://www.boj.or.jp/paym/digital/dig261224a1.pdf",
+      "published": "2026-12-24T15:00:00+09:00",
+      "summary": "",
+      "source": "日本銀行",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-26T02:22:53+09:00"
+    },
+    {
+      "id": "boj-7e733e5b43b5d11c",
+      "title": "事務局説明資料（2）（第12回中央銀行デジタル通貨に関する連絡協議会）",
+      "link": "https://www.boj.or.jp/paym/digital/dig261224a.pdf",
+      "published": "2026-12-24T15:00:00+09:00",
+      "summary": "",
+      "source": "日本銀行",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-26T02:22:53+09:00"
+    },
+    {
+      "id": "boj-40597f49fb27afd7",
+      "title": "事務局説明資料（1）（第12回中央銀行デジタル通貨に関する連絡協議会）",
+      "link": "https://www.boj.or.jp/paym/digital/dig261224b.pdf",
+      "published": "2026-12-24T15:00:00+09:00",
+      "summary": "",
+      "source": "日本銀行",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-26T02:22:53+09:00"
+    },
+    {
+      "id": "boj-35344c41c1f2f378",
+      "title": "（日銀レビュー）進化する決済システムと中央銀行の役割",
+      "link": "https://www.boj.or.jp/research/wps_rev/rev_2026/rev26j15.htm",
+      "published": "2026-12-24T15:00:00+09:00",
+      "summary": "",
+      "source": "日本銀行",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-26T02:22:53+09:00"
+    },
+    {
       "id": "mhlw-97e66a57b207b789",
       "title": "令和８年上半期雇用動向調査結果の概況",
       "link": "https://www.mhlw.go.jp/toukei/itiran/roudou/koyou/doukou/27-1/index.html",
@@ -1059,6 +1264,21 @@
       "important_reasons": [],
       "decided_by": "fallback",
       "collected_at": "2026-12-24T16:08:11+09:00"
+    },
+    {
+      "id": "boj-7261ef59d640cf7b",
+      "title": "【講演】植田総裁「AIと日本経済」（日本経済団体連合会審議員会）",
+      "link": "https://www.boj.or.jp/about/press/koen_2026/ko261224a.htm",
+      "published": "2026-12-24T12:47:00+09:00",
+      "summary": "",
+      "source": "日本銀行",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-26T02:22:53+09:00"
     },
     {
       "id": "tdnet-a4ea860324057bc8",
@@ -1110,6 +1330,21 @@
       "collected_at": "2026-12-24T16:08:11+09:00"
     },
     {
+      "id": "boj-121ef076b7d9dca7",
+      "title": "【挨拶】神山理事「踊り場から階段へ」（第12回中央銀行デジタル通貨に関する連絡協議会）",
+      "link": "https://www.boj.or.jp/about/press/koen_2026/ko261224b.htm",
+      "published": "2026-12-24T10:00:00+09:00",
+      "summary": "",
+      "source": "日本銀行",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-26T02:22:53+09:00"
+    },
+    {
       "id": "boj-8397a7b89a7e81c1",
       "title": "企業向けサービス価格指数（11月）",
       "link": "http://www.boj.or.jp/statistics/pi/cspi_release/sppi2611.pdf",
@@ -1125,6 +1360,23 @@
       "important_reasons": [],
       "decided_by": "rule",
       "collected_at": "2026-12-24T09:49:42+09:00"
+    },
+    {
+      "id": "boj-667a8425886e504f",
+      "title": "企業向けサービス価格指数（11月）",
+      "link": "https://www.boj.or.jp/statistics/pi/cspi_release/sppi2611.pdf",
+      "published": "2026-12-24T08:50:00+09:00",
+      "summary": "",
+      "source": "日本銀行",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "指数"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-26T02:22:53+09:00"
     },
     {
       "id": "prtimes-91e52b0291dac307",
@@ -7909,262 +8161,6 @@
       "important_reasons": [],
       "decided_by": "agent",
       "collected_at": "2026-12-09T16:07:37+09:00"
-    },
-    {
-      "id": "stat-386bc9eda4e31761",
-      "title": "第76回日本統計年鑑",
-      "link": "https://www.stat.go.jp/data/nenkan/index1.html",
-      "published": "2026-11-20T00:00:00+09:00",
-      "summary": "",
-      "source": "総務省統計局",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [
-        "統計"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-06T12:32:00+09:00"
-    },
-    {
-      "id": "stat-f4df4c1f947d1cfc",
-      "title": "「統計調査ニュース」（統計局発行の広報紙）令和8年11月号",
-      "link": "https://www.stat.go.jp/info/t-news/index.html",
-      "published": "2026-11-20T00:00:00+09:00",
-      "summary": "",
-      "source": "総務省統計局",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [
-        "統計"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-06T12:32:00+09:00"
-    },
-    {
-      "id": "stat-116c1905c8c67c45",
-      "title": "統計Today No.211 売上高から見えてくる地域産業～ 2025年経済構造実態調査三次集計結果から ～（PDF：588KB）",
-      "link": "https://www.stat.go.jp/info/today/pdf/211.pdf",
-      "published": "2026-11-20T00:00:00+09:00",
-      "summary": "",
-      "source": "総務省統計局",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [
-        "統計"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-06T12:32:00+09:00"
-    },
-    {
-      "id": "stat-f7458fa9eed580a2",
-      "title": "統計Today No.212 サービス産業動態統計調査のこれまでとこれから～サービス産業の変化を、より早く、より的確に捉えるために～（PDF：812KB）",
-      "link": "https://www.stat.go.jp/info/today/pdf/212.pdf",
-      "published": "2026-11-20T00:00:00+09:00",
-      "summary": "",
-      "source": "総務省統計局",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [
-        "統計"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-06T12:32:00+09:00"
-    },
-    {
-      "id": "stat-fbc8f36b0333d6d3",
-      "title": "消費者物価指数（全国－2026年（令和8年）10月分）（2025年基準）",
-      "link": "https://www.stat.go.jp/data/cpi/sokuhou/tsuki/index-z.html",
-      "published": "2026-11-20T00:00:00+09:00",
-      "summary": "",
-      "source": "総務省統計局",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [
-        "指数",
-        "物価",
-        "消費者物価"
-      ],
-      "important": true,
-      "important_reasons": [
-        "消費者物価指数"
-      ],
-      "decided_by": "rule",
-      "collected_at": "2026-12-06T12:32:00+09:00"
-    },
-    {
-      "id": "boj-598dd967764c2780",
-      "title": "実質輸出入の動向",
-      "link": "http://www.boj.or.jp/research/research_data/reri/index.htm",
-      "published": "2026-11-19T16:00:00+09:00",
-      "summary": "",
-      "source": "日本銀行",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "agent",
-      "collected_at": "2026-12-06T11:26:02+09:00"
-    },
-    {
-      "id": "boj-6653a596446b215a",
-      "title": "実質輸出入の動向",
-      "link": "https://www.boj.or.jp/research/research_data/reri/index.htm",
-      "published": "2026-11-19T16:00:00+09:00",
-      "summary": "",
-      "source": "日本銀行",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "agent",
-      "collected_at": "2026-12-09T16:07:37+09:00"
-    },
-    {
-      "id": "boj-fd8a9ba2ef087e49",
-      "title": "金融安定理事会による本会合議事要旨の公表について",
-      "link": "http://www.boj.or.jp/intl_finance/meeting/group/gro261118a.htm",
-      "published": "2026-11-18T17:00:00+09:00",
-      "summary": "",
-      "source": "日本銀行",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "agent",
-      "collected_at": "2026-12-06T11:26:02+09:00"
-    },
-    {
-      "id": "boj-30155973b712b8a0",
-      "title": "市場レベルBCP・3市場合同訓練を実施",
-      "link": "http://www.boj.or.jp/about/bcp/fin_bcp/fbcp261118a.htm",
-      "published": "2026-11-18T10:00:00+09:00",
-      "summary": "",
-      "source": "日本銀行",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "agent",
-      "collected_at": "2026-12-06T11:26:02+09:00"
-    },
-    {
-      "id": "boj-245b1c6cc546d9b1",
-      "title": "金融安定理事会による「クロスボーダー送金の改善に向けたG20ロードマップ：2026年統合進捗報告書」の公表について",
-      "link": "http://www.boj.or.jp/intl_finance/meeting/group/gro261117a.htm",
-      "published": "2026-11-17T17:00:00+09:00",
-      "summary": "",
-      "source": "日本銀行",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "agent",
-      "collected_at": "2026-12-06T11:26:02+09:00"
-    },
-    {
-      "id": "boj-5d691418395cf99e",
-      "title": "「貸出先別貸出金」（2026年9月）等の公表について",
-      "link": "http://www.boj.or.jp/statistics/outline/notice_2026/not261117a.htm",
-      "published": "2026-11-17T08:50:00+09:00",
-      "summary": "",
-      "source": "日本銀行",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "agent",
-      "collected_at": "2026-12-06T11:26:02+09:00"
-    },
-    {
-      "id": "boj-44a707b5d7204abb",
-      "title": "バーゼル銀行監督委員会による市中協議文書「銀行勘定の金利リスクに関する追加的な第2の柱ガイダンス」の公表について",
-      "link": "http://www.boj.or.jp/finsys/intlact_fs/kisei/kis261116a.htm",
-      "published": "2026-11-16T17:00:00+09:00",
-      "summary": "",
-      "source": "日本銀行",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "agent",
-      "collected_at": "2026-12-06T11:26:02+09:00"
-    },
-    {
-      "id": "boj-46dbf45fb0b27080",
-      "title": "展望レポートのハイライト （2026年10月）",
-      "link": "http://www.boj.or.jp/mopo/outlook/highlight/ten202610.htm",
-      "published": "2026-11-16T17:00:00+09:00",
-      "summary": "",
-      "source": "日本銀行",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "agent",
-      "collected_at": "2026-12-06T11:26:02+09:00"
-    },
-    {
-      "id": "boj-4942517d7d081e97",
-      "title": "業態別の日銀当座預金残高（10月）",
-      "link": "http://www.boj.or.jp/statistics/boj/other/cabs/cabs.xlsx",
-      "published": "2026-11-16T17:00:00+09:00",
-      "summary": "",
-      "source": "日本銀行",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "agent",
-      "collected_at": "2026-12-06T11:26:02+09:00"
-    },
-    {
-      "id": "stat-10c1fdb7d2aa5689",
-      "title": "データサイエンス・オンライン講座 「“わかる・使える”統計解析プログラミング」の受講者募集開始 ―令和9年1月12日新規開講―（PDF:725KB）",
-      "link": "https://www.stat.go.jp/info/guide/public/houdou/pdf/ho261110.pdf",
-      "published": "2026-11-10T00:00:00+09:00",
-      "summary": "",
-      "source": "総務省統計局",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [
-        "統計"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-06T12:32:00+09:00"
-    },
-    {
-      "id": "stat-71fb0dd8175c36b0",
-      "title": "労働力調査（詳細集計）2026年（令和8年）7～9月期平均",
-      "link": "https://www.stat.go.jp/data/roudou/2.html",
-      "published": "2026-11-10T00:00:00+09:00",
-      "summary": "",
-      "source": "総務省統計局",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "agent",
-      "collected_at": "2026-12-06T12:32:00+09:00"
     }
   ]
 }

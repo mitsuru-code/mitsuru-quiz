@@ -1,8 +1,25 @@
 {
   "category": "policy",
   "label": "政策・法令",
-  "updated_at": "2026-12-25T22:17:01+09:00",
+  "updated_at": "2026-12-26T02:22:53+09:00",
   "items": [
+    {
+      "id": "prtimes-5584c18e08d62bc8",
+      "title": "企業誘致施策「セレクト神奈川ＮＥＸＴ」により合計360億円の立地計画を認定",
+      "link": "https://prtimes.jp/main/html/rd/p/000001889.000108051.html",
+      "published": "2026-12-26T02:10:02+09:00",
+      "summary": "[神奈川県] 県では、企業誘致施策「セレクト神奈川ＮＥＸＴ」により企業の立地を支援しています。 このたび、この支援制度を利用して、株式会社明治など５社が工場等を新設することになりましたので、お知らせします。 [画...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "policy",
+      "matched_keywords": [
+        "制度"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-26T02:22:53+09:00"
+    },
     {
       "id": "kantei-7bea3e606a1c0c30",
       "title": "高市総理は横綱・大の里関による表敬を受けました",
@@ -17,6 +34,21 @@
       "important_reasons": [],
       "decided_by": "fallback",
       "collected_at": "2026-12-25T19:18:47+09:00"
+    },
+    {
+      "id": "kantei-a880179b8cd0929a",
+      "title": "高市総理は第８回サイバーセキュリティ戦略本部を開催しました",
+      "link": "https://www.kantei.go.jp/jp/105/actions/202612/25security.html",
+      "published": "2026-12-25T23:00:00+09:00",
+      "summary": "",
+      "source": "首相官邸",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-26T02:22:53+09:00"
     },
     {
       "id": "prtimes-aa2883a1a2c674f7",
@@ -8412,38 +8444,6 @@
       "important_reasons": [],
       "decided_by": "rule",
       "collected_at": "2026-12-17T04:26:46+09:00"
-    },
-    {
-      "id": "fsa-b1695df99801e2e2",
-      "title": "基幹インフラ制度における手続きについて更新しました。",
-      "link": "https://www.fsa.go.jp/common/shinsei/economicsecurity/infrastructure.html",
-      "published": "2026-12-16T15:00:00+09:00",
-      "summary": "",
-      "source": "金融庁",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [
-        "制度"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-17T12:00:04+09:00"
-    },
-    {
-      "id": "digital-cd3ec481655c540d",
-      "title": "JP PINTの「民間事業者の取組（企業間取引編）―令和8年度」を更新しました",
-      "link": "https://www.digital.go.jp/policies/electronic_invoice/3c928a7b-780d-4b2a-b309-f48fd32f83b8",
-      "published": "2026-12-16T15:00:00+09:00",
-      "summary": "",
-      "source": "デジタル庁",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "agent",
-      "collected_at": "2026-12-16T18:11:02+09:00"
     },
     {
       "id": "egov_pcm-e030ba9b5ff376f7",
