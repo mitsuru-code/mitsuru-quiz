@@ -1,7 +1,7 @@
 {
   "category": "safety",
   "label": "安全・リスク・行政処分",
-  "updated_at": "2026-12-26T05:22:20+09:00",
+  "updated_at": "2026-12-26T07:13:40+09:00",
   "items": [
     {
       "id": "prtimes-e55ade96c1bfd772",
@@ -21,18 +21,18 @@
       "collected_at": "2026-12-26T05:22:20+09:00"
     },
     {
-      "id": "caa-7becb8f540fb2985",
-      "title": "消費者教育の取組事例(2026年度)を更新しました(岡山県消費生活センター)",
-      "link": "https://www.caa.go.jp/notice/entry/048700/",
-      "published": "2026-12-25T17:00:00+09:00",
-      "summary": "消費者教育の取組事例(2026年度)を更新しました(岡山県消費生活センター)",
-      "source": "消費者庁",
+      "id": "mof-e1cba6c959ce4324",
+      "title": "財務局 LANにおける不審なアクセスに関する調査の実施について",
+      "link": "https://www.mof.go.jp/insideLink/20261225.html",
+      "published": "2026-12-25T18:00:00+09:00",
+      "summary": "",
+      "source": "財務省",
       "source_kind": "政府",
       "category": "safety",
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-25T19:18:47+09:00"
     },
     {
@@ -108,7 +108,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-25T14:57:59+09:00"
     },
     {
@@ -132,22 +132,33 @@
       "collected_at": "2026-12-25T14:57:59+09:00"
     },
     {
-      "id": "caa-abf745acd94e34a2",
-      "title": "令和8年熊本地震を受けた食品表示法に基づく食品表示基準の弾力的運用の終了について",
-      "link": "https://www.caa.go.jp/notice/entry/048510/",
+      "id": "mhlw-fc0a7608840c239c",
+      "title": "2025年度「家庭用品に係る健康被害の 年次とりまとめ報告」を公表します",
+      "link": "https://www.mhlw.go.jp/stf/newpage_78350.html",
       "published": "2026-12-25T14:00:00+09:00",
-      "summary": "令和8年熊本地震を受けた食品表示法に基づく食品表示基準の弾力的運用の終了について",
-      "source": "消費者庁",
+      "summary": "",
+      "source": "厚生労働省",
       "source_kind": "政府",
       "category": "safety",
       "matched_keywords": [],
-      "important": true,
-      "important_reasons": [
-        "規制:表示基準",
-        "規制:食品表示",
-        "規制:食品表示法"
-      ],
-      "decided_by": "fallback",
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "agent",
+      "collected_at": "2026-12-25T14:57:59+09:00"
+    },
+    {
+      "id": "mhlw-6c78252c063ab37b",
+      "title": "「長生炭鉱における潜水・発掘調査の安全性に係る報告書」について",
+      "link": "https://www.mhlw.go.jp/stf/newpage_78219.html",
+      "published": "2026-12-25T14:00:00+09:00",
+      "summary": "",
+      "source": "厚生労働省",
+      "source_kind": "政府",
+      "category": "safety",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "agent",
       "collected_at": "2026-12-25T14:57:59+09:00"
     },
     {
@@ -168,36 +179,6 @@
       "collected_at": "2026-12-25T10:44:36+09:00"
     },
     {
-      "id": "caa-3491f21d2c6ec6ea",
-      "title": "法執行専門職員(期間業務職員)の募集について",
-      "link": "https://www.caa.go.jp/notice/entry/048649/",
-      "published": "2026-12-25T10:00:00+09:00",
-      "summary": "法執行専門職員(期間業務職員)の募集について",
-      "source": "消費者庁",
-      "source_kind": "政府",
-      "category": "safety",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-25T10:44:36+09:00"
-    },
-    {
-      "id": "caa-30fb183e69922485",
-      "title": "照会専門員(非常勤一般職国家公務員)募集について",
-      "link": "https://www.caa.go.jp/notice/entry/048645/",
-      "published": "2026-12-25T10:00:00+09:00",
-      "summary": "照会専門員(非常勤一般職国家公務員)募集について",
-      "source": "消費者庁",
-      "source_kind": "政府",
-      "category": "safety",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-25T10:44:36+09:00"
-    },
-    {
       "id": "caa-0e5b0bcc6e915f10",
       "title": "利益金等の支払いを約束し、海外アパートメントの運用等に関する投資を勧誘して出資させるも、利益金等の返金期日等が過ぎても返金等に応じな...",
       "link": "https://www.caa.go.jp/notice/entry/048630/",
@@ -212,21 +193,6 @@
       "important": false,
       "important_reasons": [],
       "decided_by": "rule",
-      "collected_at": "2026-12-25T10:44:36+09:00"
-    },
-    {
-      "id": "caa-e4cd74f9bd8deb12",
-      "title": "令和8年度「めざせ!食品ロス・ゼロ」川柳コンテスト 受賞作品決定",
-      "link": "https://www.caa.go.jp/notice/entry/048566/",
-      "published": "2026-12-25T10:00:00+09:00",
-      "summary": "令和8年度「めざせ!食品ロス・ゼロ」川柳コンテスト 受賞作品決定",
-      "source": "消費者庁",
-      "source_kind": "政府",
-      "category": "safety",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
       "collected_at": "2026-12-25T10:44:36+09:00"
     },
     {
@@ -249,53 +215,6 @@
       "collected_at": "2026-12-25T11:43:59+09:00"
     },
     {
-      "id": "fsc-01729eb976187041",
-      "title": "遺伝子組換え食品等専門調査会（第283回）の開催について【開催】",
-      "link": "https://www.fsc.go.jp/senmon/idensi/annai/idensi_annai_283.html",
-      "published": "2026-12-25T00:00:00+09:00",
-      "summary": "",
-      "source": "食品安全委員会",
-      "source_kind": "政府",
-      "category": "safety",
-      "matched_keywords": [],
-      "important": true,
-      "important_reasons": [
-        "規制:遺伝子組換え"
-      ],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-23T00:23:30+09:00"
-    },
-    {
-      "id": "jftc-3a22d6cb4672aacd",
-      "title": "株式会社ポプラ社に対する勧告について",
-      "link": "https://www.jftc.go.jp/houdou/pressrelease/2026/dec/261225_poplar.html",
-      "published": "2026-12-25T00:00:00+09:00",
-      "summary": "",
-      "source": "公正取引委員会",
-      "source_kind": "政府",
-      "category": "safety",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-25T15:57:17+09:00"
-    },
-    {
-      "id": "jftc-9bfd76bc05989904",
-      "title": "飲食料品の消費税率引下げに伴う特設ページの開設について",
-      "link": "https://www.jftc.go.jp/houdou/pressrelease/2026/dec/261225_shohizei.html",
-      "published": "2026-12-25T00:00:00+09:00",
-      "summary": "",
-      "source": "公正取引委員会",
-      "source_kind": "政府",
-      "category": "safety",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-25T15:57:17+09:00"
-    },
-    {
       "id": "meti-284bccf3fa969bcd",
       "title": "大型商業施設における爆発事故を受けた対応について（要請）",
       "link": "https://www.meti.go.jp/press/2026/12/20261225011.html",
@@ -311,6 +230,40 @@
       "important_reasons": [],
       "decided_by": "rule",
       "collected_at": "2026-12-25T19:18:47+09:00"
+    },
+    {
+      "id": "fsc-01729eb976187041",
+      "title": "遺伝子組換え食品等専門調査会（第283回）の開催について【開催】",
+      "link": "https://www.fsc.go.jp/senmon/idensi/annai/idensi_annai_283.html",
+      "published": "2026-12-25T00:00:00+09:00",
+      "summary": "",
+      "source": "食品安全委員会",
+      "source_kind": "政府",
+      "category": "safety",
+      "matched_keywords": [],
+      "important": true,
+      "important_reasons": [
+        "規制:遺伝子組換え"
+      ],
+      "decided_by": "agent",
+      "collected_at": "2026-12-23T00:23:30+09:00"
+    },
+    {
+      "id": "jftc-3a22d6cb4672aacd",
+      "title": "株式会社ポプラ社に対する勧告について",
+      "link": "https://www.jftc.go.jp/houdou/pressrelease/2026/dec/261225_poplar.html",
+      "published": "2026-12-25T00:00:00+09:00",
+      "summary": "",
+      "source": "公正取引委員会",
+      "source_kind": "政府",
+      "category": "safety",
+      "matched_keywords": [],
+      "important": true,
+      "important_reasons": [
+        "エージェント判定"
+      ],
+      "decided_by": "agent",
+      "collected_at": "2026-12-25T15:57:17+09:00"
     },
     {
       "id": "caa-6f5586255c2bbb62",
@@ -364,19 +317,19 @@
       "collected_at": "2026-12-24T15:08:47+09:00"
     },
     {
-      "id": "caa-ac3d2f33dea27df7",
-      "title": "行政機関における公益通報者保護法に係る対応の徹底について",
-      "link": "https://www.caa.go.jp/notice/entry/048610/",
-      "published": "2026-12-24T10:00:00+09:00",
-      "summary": "行政機関における公益通報者保護法に係る対応の徹底について",
-      "source": "消費者庁",
+      "id": "fsa-7526c279466abd16",
+      "title": "その他,無登録で金融商品取引業を行う者の名称等について更新しました。",
+      "link": "https://www.fsa.go.jp/ordinary/chuui/mutouroku.html",
+      "published": "2026-12-24T11:00:00+09:00",
+      "summary": "",
+      "source": "金融庁",
       "source_kind": "政府",
       "category": "safety",
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-24T10:49:20+09:00"
+      "decided_by": "agent",
+      "collected_at": "2026-12-25T11:43:59+09:00"
     },
     {
       "id": "soumu-212c1e5d81b78fe3",
@@ -396,21 +349,6 @@
       "collected_at": "2026-12-24T19:53:35+09:00"
     },
     {
-      "id": "jftc-04e4f63dd87bb932",
-      "title": "株式会社ＣＲＯＳＳ ＦＭに対する勧告について",
-      "link": "https://www.jftc.go.jp/houdou/pressrelease/2026/dec/261224_cross%20fm.html",
-      "published": "2026-12-24T00:00:00+09:00",
-      "summary": "",
-      "source": "公正取引委員会",
-      "source_kind": "政府",
-      "category": "safety",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-24T16:08:11+09:00"
-    },
-    {
       "id": "fsc-016687a7687f0fcf",
       "title": "食品安全関係情報に令和8年10月9日までに収集した情報を収載しました",
       "link": "https://www.fsc.go.jp/fsciis/foodSafetyMaterial/search?syu=on&query=&search=%E6%A4%9C%E7%B4%A2&_Exact=on&_Fuzzy=on&Logic=AND&year=&from=struct&fromYear=2026&fromMonth=9&fromDay=5&to=struct&toYear=2026&toMonth=10&toDay=9&areaId=00&countryId=000&informationSourceId=&classification1=--%E6%9C%AA%E9%81%B8%E6%8A%9E--&classification2=--%E6%9C%AA%E9%81%B8%E6%8A%9E--&pagesize=100&sort=date.desc",
@@ -426,6 +364,23 @@
       "important_reasons": [],
       "decided_by": "rule",
       "collected_at": "2026-12-24T19:53:35+09:00"
+    },
+    {
+      "id": "jftc-04e4f63dd87bb932",
+      "title": "株式会社ＣＲＯＳＳ ＦＭに対する勧告について",
+      "link": "https://www.jftc.go.jp/houdou/pressrelease/2026/dec/261224_cross%20fm.html",
+      "published": "2026-12-24T00:00:00+09:00",
+      "summary": "",
+      "source": "公正取引委員会",
+      "source_kind": "政府",
+      "category": "safety",
+      "matched_keywords": [],
+      "important": true,
+      "important_reasons": [
+        "エージェント判定"
+      ],
+      "decided_by": "agent",
+      "collected_at": "2026-12-24T16:08:11+09:00"
     },
     {
       "id": "mhlw-9fcd83bf9dd6bb1c",
@@ -533,21 +488,6 @@
       "collected_at": "2026-12-23T15:35:42+09:00"
     },
     {
-      "id": "caa-eab3b1534fbfbdff",
-      "title": "法執行専門職員(非常勤職員)募集について",
-      "link": "https://www.caa.go.jp/notice/entry/048628/",
-      "published": "2026-12-23T12:00:00+09:00",
-      "summary": "法執行専門職員(非常勤職員)募集について",
-      "source": "消費者庁",
-      "source_kind": "政府",
-      "category": "safety",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-23T12:27:56+09:00"
-    },
-    {
       "id": "maff-7f48a38357206b03",
       "title": "愛知県豊橋市で発生した高病原性鳥インフルエンザ（国内3例目、4例目）に係る移動制限の解除について",
       "link": "https://www.maff.go.jp/j/press/syouan/douei/261223.html",
@@ -593,9 +533,11 @@
       "source_kind": "政府",
       "category": "safety",
       "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
+      "important": true,
+      "important_reasons": [
+        "エージェント判定"
+      ],
+      "decided_by": "agent",
       "collected_at": "2026-12-23T15:35:42+09:00"
     },
     {
@@ -608,9 +550,11 @@
       "source_kind": "政府",
       "category": "safety",
       "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
+      "important": true,
+      "important_reasons": [
+        "エージェント判定"
+      ],
+      "decided_by": "agent",
       "collected_at": "2026-12-23T15:35:42+09:00"
     },
     {
@@ -623,9 +567,11 @@
       "source_kind": "政府",
       "category": "safety",
       "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
+      "important": true,
+      "important_reasons": [
+        "エージェント判定"
+      ],
+      "decided_by": "agent",
       "collected_at": "2026-12-23T15:35:42+09:00"
     },
     {
@@ -638,9 +584,11 @@
       "source_kind": "政府",
       "category": "safety",
       "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
+      "important": true,
+      "important_reasons": [
+        "エージェント判定"
+      ],
+      "decided_by": "agent",
       "collected_at": "2026-12-23T15:35:42+09:00"
     },
     {
@@ -653,40 +601,12 @@
       "source_kind": "政府",
       "category": "safety",
       "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
+      "important": true,
+      "important_reasons": [
+        "エージェント判定"
+      ],
+      "decided_by": "agent",
       "collected_at": "2026-12-23T15:35:42+09:00"
-    },
-    {
-      "id": "caa-6bfe891669319c30",
-      "title": "動画「昭和100年 私たちの消費生活の歩み」をYouTubeで公開しました。​​",
-      "link": "https://www.caa.go.jp/notice/entry/048581/",
-      "published": "2026-12-23T00:00:00+09:00",
-      "summary": "動画「昭和100年 私たちの消費生活の歩み」をYouTubeで公開しました。​​",
-      "source": "消費者庁",
-      "source_kind": "政府",
-      "category": "safety",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-23T19:52:07+09:00"
-    },
-    {
-      "id": "jftc-43010469216af01c",
-      "title": "事務総長定例会見記録",
-      "link": "https://www.jftc.go.jp/houdou/teirei/2026/261223.html",
-      "published": "2026-12-23T00:00:00+09:00",
-      "summary": "",
-      "source": "公正取引委員会",
-      "source_kind": "政府",
-      "category": "safety",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-25T11:43:59+09:00"
     },
     {
       "id": "maff-30242b5c94ef0cd6",
@@ -723,6 +643,23 @@
       "important_reasons": [],
       "decided_by": "rule",
       "collected_at": "2026-12-23T00:23:30+09:00"
+    },
+    {
+      "id": "fsa-826f2407f26b0b47",
+      "title": "ウリ信用組合に係る検査忌避等の告発について公表しました。",
+      "link": "https://www.fsa.go.jp/news/r8/ginkou/20261222-3/20261222-3.html",
+      "published": "2026-12-22T17:00:00+09:00",
+      "summary": "",
+      "source": "金融庁",
+      "source_kind": "政府",
+      "category": "safety",
+      "matched_keywords": [],
+      "important": true,
+      "important_reasons": [
+        "エージェント判定"
+      ],
+      "decided_by": "agent",
+      "collected_at": "2026-12-23T12:27:56+09:00"
     },
     {
       "id": "caa-63bae23664a6c5b5",

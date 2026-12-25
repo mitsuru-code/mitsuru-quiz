@@ -1,6 +1,6 @@
 # 一次情報ダイジェスト
 
-最終更新: 2026-12-26 05:22 JST　／　今回の新着 37 件
+最終更新: 2026-12-26 07:13 JST　／　今回の新着 0 件
 
 政府機関・企業の発表元から直接集めた情報です。⭐は重要（法律の成立・施行、業績修正、M&A、リコール等）。
 
@@ -18,20 +18,20 @@
 - ⭐ 2026-12-15 [「農林水産大臣がその生産又は流通を所管する遺伝子組換え植物に係る第一種使用規程の承認の申請について」の一部改正案についての意見の募集（パブリック・コメント）について](https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=195260087&Mode=0)（e-Gov パブリックコメント）
 - ⭐ 2026-12-15 [「農林水産大臣がその生産又は流通を所管する遺伝子組換え植物に係る第一種使用規程の承認の申請について」の一部改正案についての意見・情報の募集について](https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=550004451&Mode=0)（e-Gov パブリックコメント）
 
-## 政策・法令（新着 3 件／保存 500 件）
+## 政策・法令（新着 0 件／保存 453 件）
 
 **重要**
 
 - ⭐ 2026-12-25 [令和９年度予算案等閣議決定等についての会見を行いました](https://www.kantei.go.jp/jp/105/statement/2026/1225kaiken.html)（首相官邸）
 - ⭐ 2026-12-25 [「財務諸表等の用語、様式及び作成方法に関する規則等の一部を改正する内閣府令」等の公布及びパブリックコメントの結果について公表しました。](https://www.fsa.go.jp/news/r8/sonota/20261225.html)（金融庁）
 - ⭐ 2026-12-25 [「令和8年度食品表示ミス防止・食品トレーサビリティに関するセミナー」の開催について](https://www.maff.go.jp/j/press/syouan/hyoji/261225.html)（農林水産省）
+- ⭐ 2026-12-25 [G-SIB及びD-SIBの資本賦課水準の変更について公表しました。](https://www.fsa.go.jp/news/r8/ginkou/20261225.html)（金融庁）
 - ⭐ 2026-12-25 [公的給付の支給等の迅速かつ確実な実施のための預貯金口座の登録等に関する法律施行規則の一部を改正する庁令案に係る意見募集の結果が公表されました](https://www.digital.go.jp/get-involved/procedure/5681ec86-0b83-47d7-9945-1e0fcddf875a)（デジタル庁）
 - ⭐ 2026-12-25 [預貯金者の意思に基づく個人番号の利用による預貯金口座の管理等に関する法律施行規則の一部を改正する命令案に係る意見募集の結果が公表されました](https://www.digital.go.jp/get-involved/procedure/24d25794-a4b3-4924-87f3-ca7b1e3b0584)（デジタル庁）
 - ⭐ 2026-12-25 [令和8年熊本地震を受けた食品表示法に基づく 食品表示基準の弾力的運用の終了について](https://www.maff.go.jp/j/press/syouan/kansa/261225.html)（農林水産省）
+- ⭐ 2026-12-25 [令和8年熊本地震を受けた食品表示法に基づく食品表示基準の弾力的運用の終了について](https://www.caa.go.jp/notice/entry/048510/)（消費者庁）
 - ⭐ 2026-12-25 [令和９年度厚生労働省関係税制改正について](https://www.mhlw.go.jp/stf/newpage_78365.html)（厚生労働省）
 - ⭐ 2026-12-25 [令和９年度税制改正大綱における金融庁関係の主要項目について公表しました。](https://www.fsa.go.jp/news/r8/sonota/20261225_2.html)（金融庁）
-- ⭐ 2026-12-25 [税制改正の概要](https://www.mof.go.jp/tax_policy/tax_reform/outline/index.html)（財務省）
-- ⭐ 2026-12-25 [令和9年度税制改正の大綱における農林水産関係事項について](https://www.maff.go.jp/j/press/keiei/tyosei/261225.html)（農林水産省）
 
 **最新**
 
@@ -39,7 +39,6 @@
 - 2026-12-26 [アスエネ、「ASUENE LCA」に米国の包装材規制「拡大生産者責任（EPR）」への対応機能を追加](https://prtimes.jp/main/html/rd/p/000000807.000058538.html)（PR TIMES）
 - 2026-12-26 [【2/17(水)開催】公開セミナー「データとテクノロジーで解決する地政学リスク」](https://prtimes.jp/main/html/rd/p/000000107.000128655.html)（PR TIMES）
 - 2026-12-26 [企業誘致施策「セレクト神奈川ＮＥＸＴ」により合計360億円の立地計画を認定](https://prtimes.jp/main/html/rd/p/000001889.000108051.html)（PR TIMES）
-- 2026-12-26 [高市総理は横綱・大の里関による表敬を受けました](https://www.kantei.go.jp/jp/105/actions/202612/25hyoukei.html)（首相官邸）
 - 2026-12-25 [高市総理は第８回サイバーセキュリティ戦略本部を開催しました](https://www.kantei.go.jp/jp/105/actions/202612/25security.html)（首相官邸）
 - 2026-12-25 [介護施設の「紹介ルール」改正をどう受け止める？ シニア世代のAI利用率から考える、新たな集客の入口｜セミナー開催](https://prtimes.jp/main/html/rd/p/000000682.000037205.html)（PR TIMES）
 - 2026-12-25 [【2026年総まとめ】AI利用率は92.1％でも、組織としての運用は12.1％。法務と企業活動はどう変わったか？](https://prtimes.jp/main/html/rd/p/000000519.000033386.html)（PR TIMES）
@@ -50,8 +49,9 @@
 - ⭐ 2026-12-25 [令和９年度予算案等閣議決定等についての会見を行いました](https://www.kantei.go.jp/jp/105/statement/2026/1225kaiken.html)（首相官邸）
 - 2026-12-25 [閣議の概要／ゼイディー・イラク首相の訪日について](https://www.kantei.go.jp/jp/tyoukanpress/202612/25_a.html)（首相官邸）
 - 2026-12-25 [令和8年（2026年）・令和9年（2027年）の政策評価・行政事業レビューを更新しました](https://www.digital.go.jp/policies/assessment)（デジタル庁）
+- 2026-12-25 [暗号安全確保およびPQC移行に向けたタスクフォース（PQC TF）を開催しました](https://www.digital.go.jp/press/2b413c2c-c76c-4b3c-a3e9-41b22beb1f1d)（デジタル庁）
 
-## 新商品・サービス（新着 14 件／保存 500 件）
+## 新商品・サービス（新着 0 件／保存 500 件）
 
 **重要**
 
@@ -84,7 +84,7 @@
 - ⭐ 2026-12-26 [加盟店から本部への「同じ質問」を減らす。AIエージェント「NetBot」、LINEから声で質問できる新機能を提供開始](https://prtimes.jp/main/html/rd/p/000000016.000165497.html)（PR TIMES）
 - 2026-12-26 [カワサキから「KLX230 DF」の2027年モデルが登場│2027年2月27日(土)に発売](https://prtimes.jp/main/html/rd/p/000001023.000028066.html)（PR TIMES）
 
-## 企業情報（決算・IR）（新着 18 件／保存 1500 件）
+## 企業情報（決算・IR）（新着 0 件／保存 1500 件）
 
 **重要**
 
@@ -137,20 +137,20 @@
 - 2026-12-26 [博報堂生活総研［来月の消費予報・2027年1月］（消費意欲指数）](https://prtimes.jp/main/html/rd/p/000001289.000008062.html)（PR TIMES）
 - 2026-12-26 [AlonAlon（就労継続支援B型事業所：千葉県富津市）の2026年12月支給の月額平均工賃が千葉県最低賃金（時給1,195円）を超え、時給1,225円に。](https://prtimes.jp/main/html/rd/p/000000040.000151464.html)（PR TIMES）
 - 2026-12-25 [合同会社デルタクリエイト、代表・佐藤舞（サトマイ）のコラムサイト「サトマイコラム」を公開し、Podcast「謎解き統計学」の配信を開始](https://prtimes.jp/main/html/rd/p/000000013.000118049.html)（PR TIMES）
-- 2026-12-25 [財務局 LANにおける不審なアクセスに関する調査の実施について](https://www.mof.go.jp/insideLink/20261225.html)（財務省）
-- 2026-12-25 [財務省ホームページのメンテナンスによる通信断について](https://www.mof.go.jp/public_relations/ohter/2026122617.html)（財務省）
+- 2026-12-25 [職業紹介事業における職種別手数料、離職状況について](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/koyou/newpage_68032.html)（厚生労働省）
+- 2026-12-25 [令和8年11月の米穀流通の動向（集荷、販売、民間在庫）](https://www.maff.go.jp/j/press/nousan/kikaku/261225.html)（農林水産省）
+- 2026-12-25 [ファンドモニタリング調査（第３回）の結果概要について公表しました。](https://www.fsa.go.jp/news/r8/shouken/20261225/20261225.html)（金融庁）
 - 2026-12-25 [国債市場の流動性指標（11月）](http://www.boj.or.jp/paym/bond/ryudo.pdf)（日本銀行）
 - 2026-12-25 [国債市場の流動性指標（11月）](https://www.boj.or.jp/paym/bond/ryudo.pdf)（日本銀行）
+- 2026-12-25 [令和7年の農用地区域内の農地面積について](https://www.maff.go.jp/j/press/nousin/noukei/261225_1.html)（農林水産省）
+- 2026-12-25 [公金受取口座の登録状況に関するダッシュボードを更新しました](https://www.digital.go.jp/resources/govdashboard/account_registration_status)（デジタル庁）
 - 2026-12-25 [2026年ふるさと納税人気お礼品ランキング（速報版）にて 山梨県山梨市の「シャインマスカット」が初の首位に！](https://prtimes.jp/main/html/rd/p/000000004.000150877.html)（PR TIMES）
 - 2026-12-25 [2026年ふるさと納税人気お礼品ランキング（速報版）にて山梨県山梨市の「シャインマスカット」が初の首位に！](https://prtimes.jp/main/html/rd/p/000000015.000118461.html)（PR TIMES）
+- 2026-12-25 [介護職員数の推移の更新（令和７年分）について](https://www.mhlw.go.jp/stf/newpage_78204.html)（厚生労働省）
 - 2026-12-25 [（論文）企業物価指数・2025年基準改定の最終案](http://www.boj.or.jp/research/brp/ron_2026/ron261225a.htm)（日本銀行）
-- 2026-12-25 [【対談】曹洞宗僧侶 藤田一照氏 vs 氷見野良三副総裁（広報誌「にちぎん」No.88 2026年冬号）](http://www.boj.or.jp/about/koho_nichigin/backnumber/88-5.htm)（日本銀行）
-- 2026-12-25 [【地域の底力】北海道函館市（広報誌「にちぎん」No.88 2026年冬号）](http://www.boj.or.jp/about/koho_nichigin/backnumber/88-4.htm)（日本銀行）
-- 2026-12-25 [広報誌「にちぎん」（2026年冬号掲載）](http://www.boj.or.jp/about/koho_nichigin/index.htm)（日本銀行）
 - 2026-12-25 [（論文）企業物価指数・2025年基準改定の最終案](https://www.boj.or.jp/research/brp/ron_2026/ron261225a.htm)（日本銀行）
-- 2026-12-25 [【対談】曹洞宗僧侶 藤田一照氏 vs 氷見野良三副総裁（広報誌「にちぎん」No.88 2026年冬号）](https://www.boj.or.jp/about/koho_nichigin/backnumber/88-5.htm)（日本銀行）
 
-## 安全・リスク・行政処分（新着 1 件／保存 175 件）
+## 安全・リスク・行政処分（新着 0 件／保存 170 件）
 
 **重要**
 
@@ -158,32 +158,32 @@
 - ⭐ 2026-12-25 [ツインガーデン株式会社に対する景品表示法に基づく課徴金納付命令について](https://www.caa.go.jp/notice/entry/048617/)（消費者庁）
 - ⭐ 2026-12-25 [家庭用冷蔵庫の部品の自主回収のお知らせ](https://www.caa.go.jp/notice/entry/048694/)（消費者庁）
 - ⭐ 2026-12-25 [家庭用冷蔵庫の部品の自主回収のお知らせ（第２報）](https://www.mhlw.go.jp/stf/newpage_78339.html)（厚生労働省）
-- ⭐ 2026-12-25 [令和8年熊本地震を受けた食品表示法に基づく食品表示基準の弾力的運用の終了について](https://www.caa.go.jp/notice/entry/048510/)（消費者庁）
 - ⭐ 2026-12-25 [埼玉県杉戸町で発生した高病原性鳥インフルエンザ（国内6例目）に係る移動制限の解除について](https://www.maff.go.jp/j/press/syouan/douei/261225.html)（農林水産省）
 - ⭐ 2026-12-25 [遺伝子組換え食品等専門調査会（第283回）の開催について【開催】](https://www.fsc.go.jp/senmon/idensi/annai/idensi_annai_283.html)（食品安全委員会）
+- ⭐ 2026-12-25 [株式会社ポプラ社に対する勧告について](https://www.jftc.go.jp/houdou/pressrelease/2026/dec/261225_poplar.html)（公正取引委員会）
+- ⭐ 2026-12-24 [株式会社ＣＲＯＳＳ ＦＭに対する勧告について](https://www.jftc.go.jp/houdou/pressrelease/2026/dec/261224_cross%20fm.html)（公正取引委員会）
 - ⭐ 2026-12-23 [CSF(豚熱)に関する情報(2026年12月23日更新)](https://www.caa.go.jp/notice/entry/048642/)（消費者庁）
 - ⭐ 2026-12-23 [愛知県豊橋市で発生した高病原性鳥インフルエンザ（国内3例目、4例目）に係る移動制限の解除について](https://www.maff.go.jp/j/press/syouan/douei/261223.html)（農林水産省）
-- ⭐ 2026-12-22 [茨城県における豚熱の患畜の確認（国内111例目）及び「農林水産省豚熱・アフリカ豚熱防疫対策本部」の持ち回り開催について](https://www.maff.go.jp/j/press/syouan/douei/261222.html)（農林水産省）
 
 **最新**
 
 - 2026-12-26 [使用済みクリアホルダー回収活動「PRE-LOVED HOLDER」の開始](https://prtimes.jp/main/html/rd/p/000000007.000196235.html)（PR TIMES）
-- 2026-12-25 [消費者教育の取組事例(2026年度)を更新しました(岡山県消費生活センター)](https://www.caa.go.jp/notice/entry/048700/)（消費者庁）
+- 2026-12-25 [財務局 LANにおける不審なアクセスに関する調査の実施について](https://www.mof.go.jp/insideLink/20261225.html)（財務省）
 - ⭐ 2026-12-25 [消費生活用製品の重大製品事故:携帯電話機(スマートフォン)で火災等(12月25日)](https://www.caa.go.jp/notice/entry/048680/)（消費者庁）
 - ⭐ 2026-12-25 [ツインガーデン株式会社に対する景品表示法に基づく課徴金納付命令について](https://www.caa.go.jp/notice/entry/048617/)（消費者庁）
 - ⭐ 2026-12-25 [家庭用冷蔵庫の部品の自主回収のお知らせ](https://www.caa.go.jp/notice/entry/048694/)（消費者庁）
 - 2026-12-25 [電気・ガスの契約トラブルなどに気をつけましょう(令和8年12月版)](https://www.caa.go.jp/notice/entry/048673/)（消費者庁）
 - ⭐ 2026-12-25 [家庭用冷蔵庫の部品の自主回収のお知らせ（第２報）](https://www.mhlw.go.jp/stf/newpage_78339.html)（厚生労働省）
-- ⭐ 2026-12-25 [令和8年熊本地震を受けた食品表示法に基づく食品表示基準の弾力的運用の終了について](https://www.caa.go.jp/notice/entry/048510/)（消費者庁）
+- 2026-12-25 [2025年度「家庭用品に係る健康被害の 年次とりまとめ報告」を公表します](https://www.mhlw.go.jp/stf/newpage_78350.html)（厚生労働省）
+- 2026-12-25 [「長生炭鉱における潜水・発掘調査の安全性に係る報告書」について](https://www.mhlw.go.jp/stf/newpage_78219.html)（厚生労働省）
 - 2026-12-25 [詐欺的な事業の破綻により多数の消費者に深刻な財産被害を及ぼす悪質商法に係る対策として、早期警戒情報を公表しました。](https://www.caa.go.jp/notice/entry/048676/)（消費者庁）
-- 2026-12-25 [法執行専門職員(期間業務職員)の募集について](https://www.caa.go.jp/notice/entry/048649/)（消費者庁）
-- 2026-12-25 [照会専門員(非常勤一般職国家公務員)募集について](https://www.caa.go.jp/notice/entry/048645/)（消費者庁）
 - 2026-12-25 [利益金等の支払いを約束し、海外アパートメントの運用等に関する投資を勧誘して出資させるも、利益金等の返金期日等が過ぎても返金等に応じな...](https://www.caa.go.jp/notice/entry/048630/)（消費者庁）
-- 2026-12-25 [令和8年度「めざせ!食品ロス・ゼロ」川柳コンテスト 受賞作品決定](https://www.caa.go.jp/notice/entry/048566/)（消費者庁）
 - ⭐ 2026-12-25 [埼玉県杉戸町で発生した高病原性鳥インフルエンザ（国内6例目）に係る移動制限の解除について](https://www.maff.go.jp/j/press/syouan/douei/261225.html)（農林水産省）
+- 2026-12-25 [大型商業施設における爆発事故を受けた対応について（要請）](https://www.meti.go.jp/press/2026/12/20261225011.html)（経済産業省）
 - ⭐ 2026-12-25 [遺伝子組換え食品等専門調査会（第283回）の開催について【開催】](https://www.fsc.go.jp/senmon/idensi/annai/idensi_annai_283.html)（食品安全委員会）
+- ⭐ 2026-12-25 [株式会社ポプラ社に対する勧告について](https://www.jftc.go.jp/houdou/pressrelease/2026/dec/261225_poplar.html)（公正取引委員会）
 
-## ファッション・流行（新着 1 件／保存 133 件）
+## ファッション・流行（新着 0 件／保存 133 件）
 
 **重要**
 

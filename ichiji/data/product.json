@@ -1,7 +1,7 @@
 {
   "category": "product",
   "label": "新商品・サービス",
-  "updated_at": "2026-12-26T05:22:20+09:00",
+  "updated_at": "2026-12-26T07:13:40+09:00",
   "items": [
     {
       "id": "prtimes-60ec2cfcde0637a0",
@@ -759,6 +759,21 @@
       "important_reasons": [],
       "decided_by": "rule",
       "collected_at": "2026-12-25T14:57:59+09:00"
+    },
+    {
+      "id": "mhlw-ba7eae2ac523f4ff",
+      "title": "がん検診ポータルサイトを新設しました",
+      "link": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000059490.html",
+      "published": "2026-12-25T13:05:00+09:00",
+      "summary": "",
+      "source": "厚生労働省",
+      "source_kind": "政府",
+      "category": "product",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "agent",
+      "collected_at": "2026-12-25T19:18:47+09:00"
     },
     {
       "id": "prtimes-9497b9203d2cd69f",
@@ -8876,23 +8891,6 @@
       "matched_keywords": [
         "登場",
         "新登場"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-17T23:19:26+09:00"
-    },
-    {
-      "id": "prtimes-69e4c7f0c4f03aaa",
-      "title": "定期運行終了迫る新幹線500系を総力特集『JTB時刻表』2027年1月号発売500系時刻表や歴代ラッピング車両、デザイン・技術の魅力を紹介「JR電化区間・複線区間マップ」や年末年始の臨時列車情報も掲載",
-      "link": "https://prtimes.jp/main/html/rd/p/000000684.000024732.html",
-      "published": "2026-12-17T23:10:02+09:00",
-      "summary": "[株式会社JTBパブリッシング] JTB グループで旅行・ライフスタイル情報を提供する株式会社JTBパブリッシング（東京都江東区、代表取締役 社長執行役員：盛崎宏行）は、2026年12月21日に『JTB時刻表』2027年1月号を発売します。 [画像1: https:...",
-      "source": "PR TIMES",
-      "source_kind": "企業発表",
-      "category": "product",
-      "matched_keywords": [
-        "発売"
       ],
       "important": false,
       "important_reasons": [],
