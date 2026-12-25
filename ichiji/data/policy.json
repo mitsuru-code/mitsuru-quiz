@@ -1,7 +1,7 @@
 {
   "category": "policy",
   "label": "政策・法令",
-  "updated_at": "2026-12-25T08:46:07+09:00",
+  "updated_at": "2026-12-25T10:44:36+09:00",
   "items": [
     {
       "id": "mhlw-5eaf2d5e5dc4cc86",
@@ -124,6 +124,23 @@
       "important_reasons": [],
       "decided_by": "fallback",
       "collected_at": "2026-12-24T19:53:35+09:00"
+    },
+    {
+      "id": "jftc-a2006c59cea96794",
+      "title": "令和9年度当初予算（案）等の概要",
+      "link": "https://www.jftc.go.jp/houdou/pressrelease/2026/dec/261225yosan.html",
+      "published": "2026-12-25T00:00:00+09:00",
+      "summary": "",
+      "source": "公正取引委員会",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [
+        "予算"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-25T10:44:36+09:00"
     },
     {
       "id": "kantei-553d894849f23c72",
@@ -8500,21 +8517,6 @@
       "id": "digital-ef84155c5b1c16c4",
       "title": "JP PINTの「地方自治体・民間事業者の取組（ガバクラ利用料請求編）」を更新しました",
       "link": "https://www.digital.go.jp/policies/electronic_invoice",
-      "published": "2026-12-11T15:00:00+09:00",
-      "summary": "",
-      "source": "デジタル庁",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "agent",
-      "collected_at": "2026-12-12T07:22:34+09:00"
-    },
-    {
-      "id": "digital-0a2391266d2b02e5",
-      "title": "自治体が実施する健康・医療・介護分野の事業のデジタル化（PMH）ー医療費助成に関するダッシュボードを更新しました",
-      "link": "https://www.digital.go.jp/resources/govdashboard/pmh-medical-expense-subsidies",
       "published": "2026-12-11T15:00:00+09:00",
       "summary": "",
       "source": "デジタル庁",

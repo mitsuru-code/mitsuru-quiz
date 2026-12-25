@@ -1,8 +1,76 @@
 {
   "category": "corporate",
   "label": "企業情報（決算・IR）",
-  "updated_at": "2026-12-25T09:45:23+09:00",
+  "updated_at": "2026-12-25T10:44:36+09:00",
   "items": [
+    {
+      "id": "tdnet-ad5e3de79533c905",
+      "title": "Ｅ－ブラックロック:上場ETF（管理会社：ブラックロック・ジャパン）に関する日々の開示事項",
+      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261225503291.pdf=",
+      "published": "2026-12-25T10:00:00+09:00",
+      "summary": "上場ETF（管理会社：ブラックロック・ジャパン）に関する日々の開示事項",
+      "source": "TDnet適時開示",
+      "source_kind": "決算・開示",
+      "category": "corporate",
+      "matched_keywords": [
+        "上場"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-25T10:44:36+09:00"
+    },
+    {
+      "id": "tdnet-b406dc05c0b17eec",
+      "title": "Ｅ－シンプレクス:上場ＥＴＦ(管理会社：シンプレクス・アセット・マネジメント)に関する日々の開示事項",
+      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261225503282.pdf=",
+      "published": "2026-12-25T10:00:00+09:00",
+      "summary": "上場ＥＴＦ(管理会社：シンプレクス・アセット・マネジメント)に関する日々の開示事項",
+      "source": "TDnet適時開示",
+      "source_kind": "決算・開示",
+      "category": "corporate",
+      "matched_keywords": [
+        "上場"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-25T10:44:36+09:00"
+    },
+    {
+      "id": "tdnet-5990b83c257054fb",
+      "title": "あすか製薬ＨＤ:自己株式立会外買付取引（ToSTNeT-3）による自己株式の取得結果及び取得終了に関するお知らせ",
+      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261225503308.pdf=",
+      "published": "2026-12-25T10:00:00+09:00",
+      "summary": "自己株式立会外買付取引（ToSTNeT-3）による自己株式の取得結果及び取得終了に関するお知らせ",
+      "source": "TDnet適時開示",
+      "source_kind": "決算・開示",
+      "category": "corporate",
+      "matched_keywords": [
+        "自己株式"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-25T10:44:36+09:00"
+    },
+    {
+      "id": "tdnet-ec9b6722c86a50a8",
+      "title": "Ｅ－ＪＡＭＰＦＭ:上場ETF（管理会社：JAMPファンド・マネジメント）に関する日々の開示事項",
+      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261225503209.pdf=",
+      "published": "2026-12-25T10:00:00+09:00",
+      "summary": "上場ETF（管理会社：JAMPファンド・マネジメント）に関する日々の開示事項",
+      "source": "TDnet適時開示",
+      "source_kind": "決算・開示",
+      "category": "corporate",
+      "matched_keywords": [
+        "上場"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-25T10:44:36+09:00"
+    },
     {
       "id": "tdnet-310b440ff799d2b7",
       "title": "Ｅ－ＷｉｓｄｏｍＴｒ:上場ETF（管理会社：WisdomTree、外国投資法人：MSL）に関する日々の開示事項",
@@ -26357,74 +26425,6 @@
       "category": "corporate",
       "matched_keywords": [
         "自己株式"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-17T13:58:33+09:00"
-    },
-    {
-      "id": "tdnet-2426327fb4d0e971",
-      "title": "ソケッツ:重複上場記念株主優待実施に関するお知らせ",
-      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261209593635.pdf=",
-      "published": "2026-12-17T11:30:00+09:00",
-      "summary": "重複上場記念株主優待実施に関するお知らせ",
-      "source": "TDnet適時開示",
-      "source_kind": "決算・開示",
-      "category": "corporate",
-      "matched_keywords": [
-        "上場"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-17T13:58:33+09:00"
-    },
-    {
-      "id": "tdnet-dfec2662d752a3f8",
-      "title": "三陽商:主要株主の異動に関するお知らせ",
-      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261217598307.pdf=",
-      "published": "2026-12-17T11:30:00+09:00",
-      "summary": "主要株主の異動に関するお知らせ",
-      "source": "TDnet適時開示",
-      "source_kind": "決算・開示",
-      "category": "corporate",
-      "matched_keywords": [
-        "異動"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-17T13:58:33+09:00"
-    },
-    {
-      "id": "tdnet-4c4d3907ad62dd69",
-      "title": "石原ケミカル:自己株式立会外買付取引（ToSTNeT-3）による自己株式の取得結果に関するお知らせ",
-      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261216597980.pdf=",
-      "published": "2026-12-17T11:15:00+09:00",
-      "summary": "自己株式立会外買付取引（ToSTNeT-3）による自己株式の取得結果に関するお知らせ",
-      "source": "TDnet適時開示",
-      "source_kind": "決算・開示",
-      "category": "corporate",
-      "matched_keywords": [
-        "自己株式"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-17T13:58:33+09:00"
-    },
-    {
-      "id": "tdnet-2f69c913f993f87a",
-      "title": "Ｅ－ブラックロック:上場ETF（管理会社：ブラックロック・ジャパン）に関する日々の開示事項",
-      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261217598111.pdf=",
-      "published": "2026-12-17T11:00:00+09:00",
-      "summary": "上場ETF（管理会社：ブラックロック・ジャパン）に関する日々の開示事項",
-      "source": "TDnet適時開示",
-      "source_kind": "決算・開示",
-      "category": "corporate",
-      "matched_keywords": [
-        "上場"
       ],
       "important": false,
       "important_reasons": [],

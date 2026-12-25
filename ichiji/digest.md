@@ -1,6 +1,6 @@
 # 一次情報ダイジェスト
 
-最終更新: 2026-12-25 09:45 JST　／　今回の新着 4 件
+最終更新: 2026-12-25 10:44 JST　／　今回の新着 10 件
 
 政府機関・企業の発表元から直接集めた情報です。⭐は重要（法律の成立・施行、業績修正、M&A、リコール等）。
 
@@ -16,7 +16,7 @@
 - ⭐ 2026-12-15 [「農林水産大臣がその生産又は流通を所管する遺伝子組換え植物に係る第一種使用規程の承認の申請について」の一部改正案についての意見・情報の募集について](https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=550004451&Mode=0)（e-Gov パブリックコメント）
 - ⭐ 2026-12-11 [第9回食物アレルギー表示に関するアドバイザー会議の開催について](https://www.caa.go.jp/notice/entry/048373/)（消費者庁）
 
-## 政策・法令（新着 0 件／保存 500 件）
+## 政策・法令（新着 1 件／保存 500 件）
 
 **重要**
 
@@ -41,13 +41,13 @@
 - 2026-12-25 [株式会社ECC、広島県神石高原町より「企業版ふるさと納税」に関する感謝状を受領](https://prtimes.jp/main/html/rd/p/000000233.000016929.html)（PR TIMES）
 - 2026-12-25 [高市総理は普天間飛行場負担軽減推進会議に出席しました](https://www.kantei.go.jp/jp/105/actions/202612/24futenma.html)（首相官邸）
 - 2026-12-25 [高市総理は沖縄政策協議会に出席しました](https://www.kantei.go.jp/jp/105/actions/202612/24kyougikai.html)（首相官邸）
+- 2026-12-25 [令和9年度当初予算（案）等の概要](https://www.jftc.go.jp/houdou/pressrelease/2026/dec/261225yosan.html)（公正取引委員会）
 - 2026-12-24 [高市総理は政府与党政策懇談会に出席しました](https://www.kantei.go.jp/jp/105/actions/202612/24yotou_kondankai.html)（首相官邸）
 - 2026-12-24 [高市総理は海上保安能力強化に関する関係閣僚会議を開催しました](https://www.kantei.go.jp/jp/105/actions/202612/24kaijouhoan.html)（首相官邸）
 - ⭐ 2026-12-24 [「こども性暴力防止法」の施行に先立ち都が独自に行う取組について（情報提供）](https://prtimes.jp/main/html/rd/p/000007200.000052467.html)（PR TIMES）
 - 2026-12-24 [第１４回社会保障審議会年金記録訂正分科会資料](https://www.mhlw.go.jp/stf/shingi2/newpage_00324.html)（厚生労働省）
 - 2026-12-24 [三菱鉛筆:「コーポレート・ガバナンスに関する基本方針」一部改定のお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261217598832.pdf=)（TDnet適時開示）
 - ⭐ 2026-12-24 [青山財産:税制改正を踏まえたアドバンテージクラブの販売方針に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261224502371.pdf=)（TDnet適時開示）
-- 2026-12-24 [OSS利活用を通じた政府システムの自律性や経済性の向上を目的としたOSPO (Open Source Program Office)​の概要を掲載しました](https://www.digital.go.jp/policies/ospo)（デジタル庁）
 
 ## 新商品・サービス（新着 0 件／保存 500 件）
 
@@ -99,6 +99,10 @@
 
 **最新**
 
+- 2026-12-25 [Ｅ－ブラックロック:上場ETF（管理会社：ブラックロック・ジャパン）に関する日々の開示事項](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261225503291.pdf=)（TDnet適時開示）
+- 2026-12-25 [Ｅ－シンプレクス:上場ＥＴＦ(管理会社：シンプレクス・アセット・マネジメント)に関する日々の開示事項](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261225503282.pdf=)（TDnet適時開示）
+- 2026-12-25 [あすか製薬ＨＤ:自己株式立会外買付取引（ToSTNeT-3）による自己株式の取得結果及び取得終了に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261225503308.pdf=)（TDnet適時開示）
+- 2026-12-25 [Ｅ－ＪＡＭＰＦＭ:上場ETF（管理会社：JAMPファンド・マネジメント）に関する日々の開示事項](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261225503209.pdf=)（TDnet適時開示）
 - 2026-12-25 [Ｅ－ＷｉｓｄｏｍＴｒ:上場ETF（管理会社：WisdomTree、外国投資法人：MSL）に関する日々の開示事項](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261225503227.pdf=)（TDnet適時開示）
 - 2026-12-25 [Ｅ－ＷｉｓｄｏｍＴｒ:上場ETF（管理会社：WisdomTree、外国投資法人：CSL）に関する日々の開示事項](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261225503229.pdf=)（TDnet適時開示）
 - 2026-12-25 [アルピコＨＤ:名古屋証券取引所メイン市場への上場に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261225503187.pdf=)（TDnet適時開示）
@@ -110,10 +114,6 @@
 - 2026-12-25 [レジル、トーエネックのマンション高圧一括受電事業の譲受を決定](https://prtimes.jp/main/html/rd/p/000000118.000085002.html)（PR TIMES）
 - 2026-12-25 [【採択】インドネシア／下水汚泥固形燃料化技術導入に関するJCM実現可能性調査（FS）](https://prtimes.jp/main/html/rd/p/000000167.000091727.html)（PR TIMES）
 - 2026-12-25 [埼玉県川越市とさとふる、市立川越高等学校の創立100周年を機に教育環境を整備するため寄付受け付けを開始](https://prtimes.jp/main/html/rd/p/000001509.000025119.html)（PR TIMES）
-- 2026-12-25 [「何から手をつけるべきか」に悩むグローバル人事へ｜約100のコンテンツを目的別に整理したガイドを無料公開](https://prtimes.jp/main/html/rd/p/000000661.000077877.html)（PR TIMES）
-- 2026-12-25 [「ダンボールワン」100万会員のサイト内検索データを分析、 2026年の事業者調達動向](https://prtimes.jp/main/html/rd/p/000000585.000010550.html)（PR TIMES）
-- 2026-12-25 [【健康経営セミナー】健康経営 寺子屋シリーズ 第12弾！健康経営度調査のフィードバックシートは「採点表」ではなく「カルテ」～ 2027年1月13日 開催！](https://prtimes.jp/main/html/rd/p/000000411.000027329.html)（PR TIMES）
-- 2026-12-25 [物語を通じて子どもたちに正しい靴の履き方を。ムーンスター、オリジナル絵本『かかとトントン』を1,800園の幼稚園へ献本](https://prtimes.jp/main/html/rd/p/000000373.000010541.html)（PR TIMES）
 
 ## 統計・経済指標（新着 0 件／保存 448 件）
 
@@ -148,7 +148,7 @@
 - 2026-12-24 [AIが雇用・社会に与える影響（「ファイナンス寄稿」）](https://www.mof.go.jp/insideLink/20261223154513.html)（財務省）
 - 2026-12-24 [【挨拶】神山理事「踊り場から階段へ」（第12回中央銀行デジタル通貨に関する連絡協議会）](http://www.boj.or.jp/about/press/koen_2026/ko261224b.htm)（日本銀行）
 
-## 安全・リスク・行政処分（新着 0 件／保存 157 件）
+## 安全・リスク・行政処分（新着 5 件／保存 162 件）
 
 **重要**
 
@@ -165,6 +165,11 @@
 
 **最新**
 
+- 2026-12-25 [詐欺的な事業の破綻により多数の消費者に深刻な財産被害を及ぼす悪質商法に係る対策として、早期警戒情報を公表しました。](https://www.caa.go.jp/notice/entry/048676/)（消費者庁）
+- 2026-12-25 [法執行専門職員(期間業務職員)の募集について](https://www.caa.go.jp/notice/entry/048649/)（消費者庁）
+- 2026-12-25 [照会専門員(非常勤一般職国家公務員)募集について](https://www.caa.go.jp/notice/entry/048645/)（消費者庁）
+- 2026-12-25 [利益金等の支払いを約束し、海外アパートメントの運用等に関する投資を勧誘して出資させるも、利益金等の返金期日等が過ぎても返金等に応じな...](https://www.caa.go.jp/notice/entry/048630/)（消費者庁）
+- 2026-12-25 [令和8年度「めざせ!食品ロス・ゼロ」川柳コンテスト 受賞作品決定](https://www.caa.go.jp/notice/entry/048566/)（消費者庁）
 - ⭐ 2026-12-25 [遺伝子組換え食品等専門調査会（第283回）の開催について【開催】](https://www.fsc.go.jp/senmon/idensi/annai/idensi_annai_283.html)（食品安全委員会）
 - 2026-12-24 [消費者安全法の重大事故等に係る公表について(12月24日)](https://www.caa.go.jp/notice/entry/048664/)（消費者庁）
 - 2026-12-24 [SNSをきっかけに、アフィリエイトに係る会員契約を締結させ、新たな会員の勧誘を行わせる事業者に関する注意喚起](https://www.caa.go.jp/notice/entry/048620/)（消費者庁）
@@ -175,11 +180,6 @@
 - 2026-12-24 [食品安全関係情報に令和8年10月9日までに収集した情報を収載しました](https://www.fsc.go.jp/fsciis/foodSafetyMaterial/search?syu=on&query=&search=%E6%A4%9C%E7%B4%A2&_Exact=on&_Fuzzy=on&Logic=AND&year=&from=struct&fromYear=2026&fromMonth=9&fromDay=5&to=struct&toYear=2026&toMonth=10&toDay=9&areaId=00&countryId=000&informationSourceId=&classification1=--%E6%9C%AA%E9%81%B8%E6%8A%9E--&classification2=--%E6%9C%AA%E9%81%B8%E6%8A%9E--&pagesize=100&sort=date.desc)（食品安全委員会）
 - 2026-12-23 [第11回匿名感染症関連情報の第三者提供に関する小委員会（持ち回り）を開催しました](https://www.mhlw.go.jp/stf/newpage_78311.html)（厚生労働省）
 - 2026-12-23 [通信販売業者【 株式会社RAVIPA 】に対する行政処分について](https://www.caa.go.jp/notice/entry/048541/)（消費者庁）
-- 2026-12-23 [訪問販売業者【 株式会社天照、株式会社茜ホームアシスト及び株式会社マリブ 】に対する行政処分について](https://www.caa.go.jp/notice/entry/048481/)（消費者庁）
-- 2026-12-23 [適格機関投資家等特例業務届出者（合同会社メロンアセットアドバイザーズ及び合同会社ライチアセットアドバイザーズ）に対する行政処分について公表しました。](https://www.fsa.go.jp/news/r8/shouken/20261223/20261223.html)（金融庁）
-- 2026-12-23 [中部鋼鈑:製造所における事故に関するお知らせ（第２報）](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261223501505.pdf=)（TDnet適時開示）
-- ⭐ 2026-12-23 [CSF(豚熱)に関する情報(2026年12月23日更新)](https://www.caa.go.jp/notice/entry/048642/)（消費者庁）
-- 2026-12-23 [法執行専門職員(非常勤職員)募集について](https://www.caa.go.jp/notice/entry/048628/)（消費者庁）
 
 ## ファッション・流行（新着 0 件／保存 126 件）
 

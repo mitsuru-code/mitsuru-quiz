@@ -1,19 +1,19 @@
 {
-  "fetched_at": "2026-12-25T09:45:23+09:00",
+  "fetched_at": "2026-12-25T10:44:36+09:00",
   "sources": {
     "caa": {
       "name": "消費者庁",
       "ok": true,
       "fetched": 20,
-      "new": 0,
+      "new": 5,
       "skipped": 0
     },
     "tdnet": {
       "name": "TDnet適時開示",
       "ok": true,
-      "fetched": 279,
+      "fetched": 284,
       "new": 4,
-      "skipped": 112
+      "skipped": 113
     },
     "fsc": {
       "name": "食品安全委員会",
@@ -25,27 +25,225 @@
     "jftc": {
       "name": "公正取引委員会",
       "ok": true,
-      "fetched": 37,
+      "fetched": 36,
+      "new": 1,
+      "skipped": 2
+    },
+    "jafca": {
+      "name": "日本流行色協会（JAFCA）",
+      "ok": true,
+      "fetched": 2,
+      "new": 0,
+      "skipped": 8
+    },
+    "shibuya109lab": {
+      "name": "SHIBUYA109 lab.",
+      "ok": true,
+      "fetched": 40,
+      "new": 0,
+      "skipped": 187
+    },
+    "world": {
+      "name": "ワールド",
+      "ok": true,
+      "fetched": 24,
+      "new": 0,
+      "skipped": 176
+    },
+    "gu": {
+      "name": "ジーユー（GU）",
+      "ok": true,
+      "fetched": 6,
+      "new": 0,
+      "skipped": 199
+    },
+    "shimamura": {
+      "name": "しまむら",
+      "ok": true,
+      "fetched": 2,
+      "new": 0,
+      "skipped": 198
+    },
+    "yamato": {
+      "name": "きものやまと",
+      "ok": true,
+      "fetched": 40,
+      "new": 0,
+      "skipped": 154
+    },
+    "onward": {
+      "name": "オンワードホールディングス",
+      "ok": true,
+      "fetched": 21,
+      "new": 0,
+      "skipped": 151
+    },
+    "pinterest": {
+      "name": "Pinterest",
+      "ok": true,
+      "fetched": 1,
       "new": 0,
       "skipped": 2
+    },
+    "lycorp": {
+      "name": "LINEヤフー",
+      "ok": true,
+      "fetched": 6,
+      "new": 0,
+      "skipped": 194
+    },
+    "mercari": {
+      "name": "メルカリ",
+      "ok": true,
+      "fetched": 24,
+      "new": 0,
+      "skipped": 187
+    },
+    "rakuten": {
+      "name": "楽天グループ",
+      "ok": true,
+      "fetched": 7,
+      "new": 0,
+      "skipped": 194
+    },
+    "mynavi_teens": {
+      "name": "マイナビティーンズラボ",
+      "ok": true,
+      "fetched": 2,
+      "new": 0,
+      "skipped": 198
+    },
+    "amf": {
+      "name": "AMF（JC・JK流行語大賞）",
+      "ok": true,
+      "fetched": 25,
+      "new": 0,
+      "skipped": 29
+    },
+    "lineresearch": {
+      "name": "LINEリサーチ",
+      "ok": true,
+      "fetched": 6,
+      "new": 0,
+      "skipped": 4
+    },
+    "intage": {
+      "name": "インテージ 知るギャラリー",
+      "ok": true,
+      "fetched": 3,
+      "new": 0,
+      "skipped": 7
+    },
+    "cookpad": {
+      "name": "クックパッド",
+      "ok": true,
+      "fetched": 14,
+      "new": 0,
+      "skipped": 197
+    },
+    "gnavi": {
+      "name": "ぐるなび",
+      "ok": true,
+      "fetched": 8,
+      "new": 0,
+      "skipped": 195
     }
   },
   "new_counts": {
-    "policy": 0,
+    "policy": 1,
     "product": 0,
     "corporate": 4,
     "stats": 0,
-    "safety": 0,
+    "safety": 5,
     "trend": 0,
     "science": 0
   },
   "new_items": [
     {
-      "id": "tdnet-310b440ff799d2b7",
-      "title": "Ｅ－ＷｉｓｄｏｍＴｒ:上場ETF（管理会社：WisdomTree、外国投資法人：MSL）に関する日々の開示事項",
-      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261225503227.pdf=",
-      "published": "2026-12-25T09:20:00+09:00",
-      "summary": "上場ETF（管理会社：WisdomTree、外国投資法人：MSL）に関する日々の開示事項",
+      "id": "caa-6233b6347a7648c2",
+      "title": "詐欺的な事業の破綻により多数の消費者に深刻な財産被害を及ぼす悪質商法に係る対策として、早期警戒情報を公表しました。",
+      "link": "https://www.caa.go.jp/notice/entry/048676/",
+      "published": "2026-12-25T10:19:00+09:00",
+      "summary": "詐欺的な事業の破綻により多数の消費者に深刻な財産被害を及ぼす悪質商法に係る対策として、早期警戒情報を公表しました。",
+      "source": "消費者庁",
+      "source_kind": "政府",
+      "category": "safety",
+      "matched_keywords": [
+        "詐欺"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-25T10:44:36+09:00"
+    },
+    {
+      "id": "caa-3491f21d2c6ec6ea",
+      "title": "法執行専門職員(期間業務職員)の募集について",
+      "link": "https://www.caa.go.jp/notice/entry/048649/",
+      "published": "2026-12-25T10:00:00+09:00",
+      "summary": "法執行専門職員(期間業務職員)の募集について",
+      "source": "消費者庁",
+      "source_kind": "政府",
+      "category": "safety",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-25T10:44:36+09:00"
+    },
+    {
+      "id": "caa-30fb183e69922485",
+      "title": "照会専門員(非常勤一般職国家公務員)募集について",
+      "link": "https://www.caa.go.jp/notice/entry/048645/",
+      "published": "2026-12-25T10:00:00+09:00",
+      "summary": "照会専門員(非常勤一般職国家公務員)募集について",
+      "source": "消費者庁",
+      "source_kind": "政府",
+      "category": "safety",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-25T10:44:36+09:00"
+    },
+    {
+      "id": "caa-0e5b0bcc6e915f10",
+      "title": "利益金等の支払いを約束し、海外アパートメントの運用等に関する投資を勧誘して出資させるも、利益金等の返金期日等が過ぎても返金等に応じな...",
+      "link": "https://www.caa.go.jp/notice/entry/048630/",
+      "published": "2026-12-25T10:00:00+09:00",
+      "summary": "利益金等の支払いを約束し、海外アパートメントの運用等に関する投資を勧誘して出資させるも、利益金等の返金期日等が過ぎても返金等に応じない事業者に関する注意喚起",
+      "source": "消費者庁",
+      "source_kind": "政府",
+      "category": "safety",
+      "matched_keywords": [
+        "注意喚起"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-25T10:44:36+09:00"
+    },
+    {
+      "id": "caa-e4cd74f9bd8deb12",
+      "title": "令和8年度「めざせ!食品ロス・ゼロ」川柳コンテスト 受賞作品決定",
+      "link": "https://www.caa.go.jp/notice/entry/048566/",
+      "published": "2026-12-25T10:00:00+09:00",
+      "summary": "令和8年度「めざせ!食品ロス・ゼロ」川柳コンテスト 受賞作品決定",
+      "source": "消費者庁",
+      "source_kind": "政府",
+      "category": "safety",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-25T10:44:36+09:00"
+    },
+    {
+      "id": "tdnet-ad5e3de79533c905",
+      "title": "Ｅ－ブラックロック:上場ETF（管理会社：ブラックロック・ジャパン）に関する日々の開示事項",
+      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261225503291.pdf=",
+      "published": "2026-12-25T10:00:00+09:00",
+      "summary": "上場ETF（管理会社：ブラックロック・ジャパン）に関する日々の開示事項",
       "source": "TDnet適時開示",
       "source_kind": "決算・開示",
       "category": "corporate",
@@ -55,14 +253,14 @@
       "important": false,
       "important_reasons": [],
       "decided_by": "rule",
-      "collected_at": "2026-12-25T09:45:23+09:00"
+      "collected_at": "2026-12-25T10:44:36+09:00"
     },
     {
-      "id": "tdnet-203af6788a7f747a",
-      "title": "Ｅ－ＷｉｓｄｏｍＴｒ:上場ETF（管理会社：WisdomTree、外国投資法人：CSL）に関する日々の開示事項",
-      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261225503229.pdf=",
-      "published": "2026-12-25T09:20:00+09:00",
-      "summary": "上場ETF（管理会社：WisdomTree、外国投資法人：CSL）に関する日々の開示事項",
+      "id": "tdnet-b406dc05c0b17eec",
+      "title": "Ｅ－シンプレクス:上場ＥＴＦ(管理会社：シンプレクス・アセット・マネジメント)に関する日々の開示事項",
+      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261225503282.pdf=",
+      "published": "2026-12-25T10:00:00+09:00",
+      "summary": "上場ＥＴＦ(管理会社：シンプレクス・アセット・マネジメント)に関する日々の開示事項",
       "source": "TDnet適時開示",
       "source_kind": "決算・開示",
       "category": "corporate",
@@ -72,31 +270,14 @@
       "important": false,
       "important_reasons": [],
       "decided_by": "rule",
-      "collected_at": "2026-12-25T09:45:23+09:00"
+      "collected_at": "2026-12-25T10:44:36+09:00"
     },
     {
-      "id": "tdnet-7b0cac5d2bc50550",
-      "title": "アルピコＨＤ:名古屋証券取引所メイン市場への上場に関するお知らせ",
-      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261225503187.pdf=",
-      "published": "2026-12-25T09:00:00+09:00",
-      "summary": "名古屋証券取引所メイン市場への上場に関するお知らせ",
-      "source": "TDnet適時開示",
-      "source_kind": "決算・開示",
-      "category": "corporate",
-      "matched_keywords": [
-        "上場"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-25T09:45:23+09:00"
-    },
-    {
-      "id": "tdnet-69ef66035b44bdeb",
-      "title": "サンエー化研:従業員に対する譲渡制限付株式としての自己株式処分の払込完了及び一部失権に関するお知らせ",
-      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261224502182.pdf=",
-      "published": "2026-12-25T09:00:00+09:00",
-      "summary": "従業員に対する譲渡制限付株式としての自己株式処分の払込完了及び一部失権に関するお知らせ",
+      "id": "tdnet-5990b83c257054fb",
+      "title": "あすか製薬ＨＤ:自己株式立会外買付取引（ToSTNeT-3）による自己株式の取得結果及び取得終了に関するお知らせ",
+      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261225503308.pdf=",
+      "published": "2026-12-25T10:00:00+09:00",
+      "summary": "自己株式立会外買付取引（ToSTNeT-3）による自己株式の取得結果及び取得終了に関するお知らせ",
       "source": "TDnet適時開示",
       "source_kind": "決算・開示",
       "category": "corporate",
@@ -106,7 +287,41 @@
       "important": false,
       "important_reasons": [],
       "decided_by": "rule",
-      "collected_at": "2026-12-25T09:45:23+09:00"
+      "collected_at": "2026-12-25T10:44:36+09:00"
+    },
+    {
+      "id": "tdnet-ec9b6722c86a50a8",
+      "title": "Ｅ－ＪＡＭＰＦＭ:上場ETF（管理会社：JAMPファンド・マネジメント）に関する日々の開示事項",
+      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261225503209.pdf=",
+      "published": "2026-12-25T10:00:00+09:00",
+      "summary": "上場ETF（管理会社：JAMPファンド・マネジメント）に関する日々の開示事項",
+      "source": "TDnet適時開示",
+      "source_kind": "決算・開示",
+      "category": "corporate",
+      "matched_keywords": [
+        "上場"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-25T10:44:36+09:00"
+    },
+    {
+      "id": "jftc-a2006c59cea96794",
+      "title": "令和9年度当初予算（案）等の概要",
+      "link": "https://www.jftc.go.jp/houdou/pressrelease/2026/dec/261225yosan.html",
+      "published": "2026-12-25T00:00:00+09:00",
+      "summary": "",
+      "source": "公正取引委員会",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [
+        "予算"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-25T10:44:36+09:00"
     }
   ]
 }
