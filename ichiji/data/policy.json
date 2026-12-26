@@ -1,7 +1,7 @@
 {
   "category": "policy",
   "label": "政策・法令",
-  "updated_at": "2026-12-26T12:17:46+09:00",
+  "updated_at": "2026-12-26T18:00:29+09:00",
   "items": [
     {
       "id": "prtimes-ba96d3f2985da03e",
@@ -2134,8 +2134,10 @@
       "source_kind": "政府",
       "category": "policy",
       "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
+      "important": true,
+      "important_reasons": [
+        "規制:消費税率"
+      ],
       "decided_by": "agent",
       "collected_at": "2026-12-25T15:57:17+09:00"
     },
@@ -5420,23 +5422,6 @@
       "collected_at": "2026-12-21T19:12:03+09:00"
     },
     {
-      "id": "boj-f490d8b17db26850",
-      "title": "【記者会見】植田総裁（12月18日分）",
-      "link": "https://www.boj.or.jp/about/press/kaiken_2026/kk261221a.pdf",
-      "published": "2026-12-21T14:10:00+09:00",
-      "summary": "",
-      "source": "日本銀行",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [
-        "記者会見"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-23T15:35:42+09:00"
-    },
-    {
       "id": "mhlw-3df840261d28a389",
       "title": "第48回厚生科学審議会 臨床研究部会 開催案内",
       "link": "https://www.mhlw.go.jp/stf/newpage_78216.html",
@@ -6507,23 +6492,6 @@
       "collected_at": "2026-12-18T17:09:10+09:00"
     },
     {
-      "id": "boj-a113d2d75254b38d",
-      "title": "総裁記者会見（12月18日）動画の配信開始",
-      "link": "https://www.boj.or.jp/about/release/sousaidouga.htm",
-      "published": "2026-12-18T16:50:00+09:00",
-      "summary": "",
-      "source": "日本銀行",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [
-        "記者会見"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-23T15:35:42+09:00"
-    },
-    {
       "id": "prtimes-c93e5f3ee7c54db2",
       "title": "Bill One、令和9年度 税制改正大綱のポイントを解説するオンラインセミナーを12月24日に開催",
       "link": "https://prtimes.jp/main/html/rd/p/000000933.000049627.html",
@@ -6896,8 +6864,10 @@
       "matched_keywords": [
         "省令"
       ],
-      "important": false,
-      "important_reasons": [],
+      "important": true,
+      "important_reasons": [
+        "規制:消費税率"
+      ],
       "decided_by": "rule",
       "collected_at": "2026-12-18T11:12:05+09:00"
     },
@@ -6968,23 +6938,6 @@
       "important_reasons": [],
       "decided_by": "rule",
       "collected_at": "2026-12-18T11:12:05+09:00"
-    },
-    {
-      "id": "boj-b1542ccbb04b76fd",
-      "title": "報告省令レート（1月分）",
-      "link": "https://www.boj.or.jp/about/services/tame/tame_rate/syorei/hou2701.htm",
-      "published": "2026-12-18T09:00:00+09:00",
-      "summary": "",
-      "source": "日本銀行",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [
-        "省令"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-23T15:35:42+09:00"
     },
     {
       "id": "prtimes-20280c85e55f67c9",
