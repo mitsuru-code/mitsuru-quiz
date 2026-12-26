@@ -389,7 +389,7 @@ def fetch_feed_source(src, fetch, now=None):
     1つも読めなかったときは最後に受け取ったフィードを debug/<key>.xml に残す（直ったら消える）。"""
     now = now or datetime.now(JST)
     urls = [fill_url(u, now) for u in [src["url"]] + list(src.get("extra_urls", []))]
-    out, seen, errors, bad_raw = [], set(), [], None
+    best, errors, bad_raw = {}, [], None
     for url in urls:
         try:
             raw = fetch(url)
@@ -403,9 +403,10 @@ def fetch_feed_source(src, fetch, now=None):
             bad_raw = raw
             continue
         for e in entries:
-            if e["link"] not in seen:
-                seen.add(e["link"])
-                out.append(e)
+            old = best.setdefault(e["link"], e)
+            if src.get("link_reused") and (e["published"] or "") > (old["published"] or ""):
+                best[e["link"]] = e  # 前の回と今の回が一緒に載っていたら、新しいほう
+    out = list(best.values())
     if not out and errors:
         if bad_raw is not None:
             DEBUG_DIR.mkdir(exist_ok=True)
@@ -898,7 +899,8 @@ def run(args, fetch=http_get, now=None):
 
     # 保存から間引いた後もフィードに残っている記事を「新着」と誤認しないよう、既読IDは別に持つ
     seen_list = state.get("seen", [])
-    seen = set(seen_list) | {it["id"] for items in store.values() for it in items}
+    stored = {it["id"]: it for items in store.values() for it in items}
+    seen = set(seen_list) | set(stored)
 
     status, batches = {}, []
     if getattr(args, "import_file", None):
@@ -937,21 +939,36 @@ def run(args, fetch=http_get, now=None):
             entries = kept
         entries = entries[: src.get("max_items", 40)]
         for e in entries:
-            iid = item_id(src["key"], e["link"])
-            if iid in seen or item_id(src["key"], other_scheme(e["link"])) in seen:
+            iid, twin = (item_id(src["key"], link) for link in (e["link"], other_scheme(e["link"])))
+            day, old = "", None
+            if src.get("link_reused") and e["published"]:
+                # 毎回同じリンクで公表する情報源（統計など）は、公表日ごとに既読にする。新しい回は、前の回の記事と入れ替える
+                day, old = "@" + e["published"][:10], stored.get(iid) or stored.get(twin)
+            if iid + day in seen or twin + day in seen:
                 continue
+            mark = iid + day
+            if old:
+                if (old["published"] or "")[:10] >= day[1:]:  # link_reused を付ける前に集めた回。外れた後に戻らないように、既読にしておく
+                    seen.add(mark)
+                    seen_list.append(mark)
+                    continue
+                iid = old["id"]
             if is_excluded(e, cfg):
                 skipped += 1
                 continue
             cat, kw, imp, by = classify(e, src, cfg)
+            if by == "fallback" and old and old["decided_by"] == "agent" and old["title"] == e["title"]:
+                # 名前が同じ統計は、前の回に見直した判定を引き継ぐ（毎月同じものを見直しに回さない）。注目キーワードなどの⭐は、今の設定で付く
+                cat, by = old["category"], "agent"
+                imp += [r for r in old["important_reasons"] if r == "エージェント判定"]
             if src.get("require_keyword_match") and by == "fallback":
                 skipped += 1
                 continue
             if e["published"] and e["published"] < retention_limit(cfg, cat, now):
                 skipped += 1  # 保存期間より古い記事は取り込まない
                 continue
-            seen.add(iid)
-            seen_list.append(iid)
+            seen.add(mark)
+            seen_list.append(mark)
             new_items.append({
                 "id": iid,
                 "title": e["title"],
@@ -967,6 +984,7 @@ def run(args, fetch=http_get, now=None):
                 "decided_by": by,
                 "collected_at": now.isoformat(timespec="seconds"),
             })
+            stored[iid] = new_items[-1]
             added += 1
         status[src["key"]] = {"name": src["name"], "ok": True, "fetched": len(entries), "new": added, "skipped": skipped}
         state.setdefault("last_fetch", {})[src["key"]] = now.isoformat(timespec="seconds")
@@ -974,7 +992,12 @@ def run(args, fetch=http_get, now=None):
     if args.llm:
         n = llm_classify([it for it in new_items if it["decided_by"] == "fallback"], cfg)
         print(f"LLM分類: {n}件")
-    new_items = [it for it in new_items if not it.pop("_drop", False)]
+    fresh = {it["id"]: it for it in new_items if not it.pop("_drop", False)}
+    new_items = list(fresh.values())
+    for k, items in store.items():  # 次の回が出た記事は、前の回を外す
+        store[k] = [it for it in items if it["id"] not in fresh]
+        if len(store[k]) != len(items):
+            renormed.add(k)
 
     run_new = {k: 0 for k in cfg["categories"]}
     for it in new_items:
@@ -1231,6 +1254,8 @@ def validate(cfg):
         for f in ("min_items", "title_min"):
             if f in src and not (isinstance(src[f], int) and src[f] >= 1):
                 errors.append(f"sources[{label}].{f} は1以上の整数にしてください")
+        if not isinstance(src.get("link_reused", False), bool):
+            errors.append(f"sources[{label}].link_reused は true か false にしてください")
         alt = src.get("alt_urls", [])
         if not (isinstance(alt, list) and all(isinstance(u, str) and u.startswith(("http://", "https://")) for u in alt)):
             errors.append(f"sources[{label}].alt_urls は http(s) で始まるURLのリストにしてください")

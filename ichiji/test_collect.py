@@ -9,7 +9,7 @@ import sys
 import tempfile
 import unittest
 from argparse import Namespace
-from datetime import datetime
+from datetime import datetime, timedelta
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -252,11 +252,12 @@ class CollectorTest(unittest.TestCase):
         bad["sources"].append({"key": "y", "name": "y", "kind": "企業発表", "url": "https://example.com/y.xml",
                                "default_category": "trend", "title_include": "("})  # 正規表現の誤り
         bad["sources"].append({"key": "z", "name": "z", "kind": "大学", "url": "https://example.com/z.xml",
-                               "default_category": "science", "title_strip": "[", "title_min": "3"})
+                               "default_category": "science", "title_strip": "[", "title_min": "3",
+                               "link_reused": "true"})
         bad["watch_keywords"] = [""]
         bad["review_rules"] = "迷うものはそのまま"
         errs = "\n".join(collect.validate(bad))
-        for word in ("重複", "http(s)", "sports", "how", "watch_keywords", "review_rules", "title_include", "title_strip", "title_min"):
+        for word in ("重複", "http(s)", "sports", "how", "watch_keywords", "review_rules", "title_include", "title_strip", "title_min", "link_reused"):
             self.assertIn(word, errs)
 
     def test_dry_run_writes_nothing(self):
@@ -769,6 +770,64 @@ class CollectorTest(unittest.TestCase):
         ]), encoding="utf-8")
         self.assertEqual(collect.run(self.args(apply_review=str(decisions)), now=NOW), 0)
         self.assertNotIn("令和8年度物流パートナーシップ優良事業者を募集します", self.load("policy"))
+
+    def test_reused_link_brings_in_the_next_release(self):
+        # 統計は毎回同じリンクで公表される。公表日が新しければ次の回とみなして入れ替える（労働力調査の 2026年11月分を拾えなかった）
+        url, http = "https://www.e-stat.go.jp/whats-new", "http://www.e-stat.go.jp"
+        names = {"kakei": "家計調査", "byoin": "病院報告", "annai": "利用案内"}
+
+        def stored():
+            return json.loads((self.tmp / "data" / "stats.json").read_text(encoding="utf-8"))["items"]
+
+        def run(days, date, reused=True, base="", watch=()):
+            cfg = self.fix_words(json.loads(collect.CONFIG_PATH.read_text(encoding="utf-8")))
+            cfg["categories"]["stats"]["keywords"], cfg["watch_keywords"] = ["家計"], list(watch)
+            cfg["sources"] = [{"key": "estat", "name": "e-Stat 新着統計", "kind": "政府", "type": "html", "url": url,
+                               "default_category": "stats", "how": "新着", "title_min": 3, "link_reused": reused}]
+            collect.CONFIG_PATH.write_text(json.dumps(cfg, ensure_ascii=False), encoding="utf-8")
+            self.urls[url] = "<ul>" + "".join(f"<li>{date} <a href='{base}/stat-search/files?toukei={k}'>{t}</a></li>" for k, t in names.items()) + "</ul>"
+            collect.run(self.args(), fetch=self.fetch, now=NOW + timedelta(days=days))
+            return sorted((i["title"], i["published"][:10], i["decided_by"]) for i in stored())
+
+        def review(days):  # 病院報告は⭐にして残し、利用案内は外す
+            decisions = self.tmp / "review.json"
+            decisions.write_text(json.dumps([{"id": i["id"], "category": "stats" if i["title"] == "病院報告" else "other", "important": True}
+                                             for i in stored() if i["decided_by"] == "fallback"]), encoding="utf-8")
+            collect.run(self.args(apply_review=str(decisions)), now=NOW + timedelta(days=days))
+
+        run(0, "2026.12.4", reused=False)
+        run(1, "2026.12.4")
+        self.assertEqual(json.loads(collect.LATEST_PATH.read_text(encoding="utf-8"))["new_items"], [])  # 設定を足す前に集めた回は、新着にしない
+        review(1)
+        first = [("家計調査", "2026-12-04", "rule"), ("病院報告", "2026-12-04", "agent")]
+        self.assertEqual(run(2, "2026.12.4"), first)  # 同じ回は足さない。見直しで外した記事も戻らない
+        self.assertEqual(run(34, "2027.1.8", reused=False), first)  # 設定の無い情報源は、日付だけが動いても足さない
+        second = [("利用案内", "2027-01-08", "fallback"), ("家計調査", "2027-01-08", "rule"), ("病院報告", "2027-01-08", "agent")]
+        self.assertEqual(run(35, "2027.1.8", watch=["病院"]), second)  # 前の回と入れ替わる。名前が同じなら、見直した判定を引き継ぐ
+        self.assertEqual([i["important_reasons"] for i in stored() if i["title"] == "病院報告"], [["注目:病院", "エージェント判定"]])
+        review(35)
+        self.assertEqual(run(36, "2027.1.8", base=http), second[1:])  # http と https だけの違いは、同じ回
+        del names["annai"]
+        self.assertEqual(run(37, "2026.12.4"), second[1:])  # 前の回には戻らない
+        names["byoin"] = "病院報告（確報）"
+        self.assertEqual(run(42, "2027.1.15", base=http),
+                         [("家計調査", "2027-01-15", "rule"), ("病院報告（確報）", "2027-01-15", "fallback")])  # 名前が違えば、見直しに回す
+
+    def test_two_releases_of_one_link_keep_the_newer(self):
+        # 配信や取り込みに前の回と今の回が一緒に載っていても、残すのは新しいほうだけ
+        url, link = "https://www.stat.go.jp/whatsnew/news.rdf", "https://www.stat.go.jp/data/{}/index.html"
+        cfg = self.fix_words(json.loads(collect.CONFIG_PATH.read_text(encoding="utf-8")))
+        cfg["sources"] = [{"key": "stat", "name": "総務省統計局", "kind": "政府", "url": url, "default_category": "stats", "link_reused": True}]
+        collect.CONFIG_PATH.write_text(json.dumps(cfg, ensure_ascii=False), encoding="utf-8")
+        self.urls[url] = ('<rss version="2.0"><channel>' + "".join(
+            f"<item><title>労働力調査 2026年{m}月分</title><link>{link.format('roudou')}</link><pubDate>{d} Dec 2026 08:30:00 +0900</pubDate></item>"
+            for m, d in ((10, "01"), (11, "04"))) + "</channel></rss>").encode()
+        collect.run(self.args(), fetch=self.fetch, now=NOW)
+        inbox = self.tmp / "in.json"
+        inbox.write_text(json.dumps([{"source_key": "stat", "title": f"家計調査 2026年{m}月分", "link": link.format("kakei"), "published": d}
+                                     for m, d in ((9, "2026-11-06"), (10, "2026-12-04"))], ensure_ascii=False), encoding="utf-8")
+        collect.run(self.args(import_file=str(inbox)), now=NOW)
+        self.assertEqual(set(self.load("stats")), {"労働力調査 2026年11月分", "家計調査 2026年10月分"})
 
     def test_http_and_https_links_are_the_same_article(self):
         """リンクの http と https だけが違う記事は、新しく足さない。前に両方保存した分は1件にまとめる（⭐は残す）。"""
