@@ -1,6 +1,62 @@
 {
-  "fetched_at": "2026-12-26T14:16:14+09:00",
+  "fetched_at": "2026-12-26T15:15:27+09:00",
   "sources": {
+    "kantei": {
+      "name": "首相官邸",
+      "ok": true,
+      "fetched": 25,
+      "new": 0,
+      "skipped": 0
+    },
+    "egov_pcm": {
+      "name": "e-Gov パブリックコメント",
+      "ok": true,
+      "fetched": 32,
+      "new": 0,
+      "skipped": 0
+    },
+    "digital": {
+      "name": "デジタル庁",
+      "ok": true,
+      "fetched": 40,
+      "new": 0,
+      "skipped": 3
+    },
+    "meti": {
+      "name": "経済産業省",
+      "ok": true,
+      "fetched": 19,
+      "new": 0,
+      "skipped": 0
+    },
+    "mlit": {
+      "name": "国土交通省",
+      "ok": true,
+      "fetched": 15,
+      "new": 0,
+      "skipped": 0
+    },
+    "soumu": {
+      "name": "総務省",
+      "ok": true,
+      "fetched": 20,
+      "new": 0,
+      "skipped": 1
+    },
+    "mhlw": {
+      "name": "厚生労働省",
+      "ok": true,
+      "fetched": 40,
+      "new": 0,
+      "skipped": 1
+    },
+    "maff": {
+      "name": "農林水産省",
+      "ok": true,
+      "fetched": 40,
+      "new": 0,
+      "skipped": 0
+    },
     "caa": {
       "name": "消費者庁",
       "ok": true,
@@ -8,12 +64,40 @@
       "new": 0,
       "skipped": 0
     },
+    "fsa": {
+      "name": "金融庁",
+      "ok": true,
+      "fetched": 15,
+      "new": 0,
+      "skipped": 0
+    },
+    "mof": {
+      "name": "財務省",
+      "ok": true,
+      "fetched": 40,
+      "new": 0,
+      "skipped": 10
+    },
     "tdnet": {
       "name": "TDnet適時開示",
       "ok": true,
       "fetched": 348,
       "new": 0,
       "skipped": 125
+    },
+    "prtimes": {
+      "name": "PR TIMES",
+      "ok": true,
+      "fetched": 60,
+      "new": 24,
+      "skipped": 35
+    },
+    "stat": {
+      "name": "総務省統計局",
+      "ok": true,
+      "fetched": 14,
+      "new": 0,
+      "skipped": 0
     },
     "fsc": {
       "name": "食品安全委員会",
@@ -28,16 +112,664 @@
       "fetched": 36,
       "new": 0,
       "skipped": 1
+    },
+    "jafca": {
+      "name": "日本流行色協会（JAFCA）",
+      "ok": true,
+      "fetched": 2,
+      "new": 0,
+      "skipped": 8
+    },
+    "shibuya109lab": {
+      "name": "SHIBUYA109 lab.",
+      "ok": true,
+      "fetched": 40,
+      "new": 0,
+      "skipped": 187
+    },
+    "world": {
+      "name": "ワールド",
+      "ok": true,
+      "fetched": 24,
+      "new": 0,
+      "skipped": 176
+    },
+    "gu": {
+      "name": "ジーユー（GU）",
+      "ok": true,
+      "fetched": 6,
+      "new": 0,
+      "skipped": 199
+    },
+    "shimamura": {
+      "name": "しまむら",
+      "ok": true,
+      "fetched": 2,
+      "new": 0,
+      "skipped": 198
+    },
+    "yamato": {
+      "name": "きものやまと",
+      "ok": true,
+      "fetched": 40,
+      "new": 0,
+      "skipped": 154
+    },
+    "onward": {
+      "name": "オンワードホールディングス",
+      "ok": true,
+      "fetched": 21,
+      "new": 0,
+      "skipped": 151
+    },
+    "pinterest": {
+      "name": "Pinterest",
+      "ok": true,
+      "fetched": 1,
+      "new": 0,
+      "skipped": 2
+    },
+    "lycorp": {
+      "name": "LINEヤフー",
+      "ok": true,
+      "fetched": 6,
+      "new": 0,
+      "skipped": 194
+    },
+    "mercari": {
+      "name": "メルカリ",
+      "ok": true,
+      "fetched": 24,
+      "new": 0,
+      "skipped": 187
+    },
+    "rakuten": {
+      "name": "楽天グループ",
+      "ok": true,
+      "fetched": 7,
+      "new": 0,
+      "skipped": 194
+    },
+    "mynavi_teens": {
+      "name": "マイナビティーンズラボ",
+      "ok": true,
+      "fetched": 2,
+      "new": 0,
+      "skipped": 198
+    },
+    "amf": {
+      "name": "AMF（JC・JK流行語大賞）",
+      "ok": true,
+      "fetched": 25,
+      "new": 0,
+      "skipped": 29
+    },
+    "lineresearch": {
+      "name": "LINEリサーチ",
+      "ok": true,
+      "fetched": 6,
+      "new": 0,
+      "skipped": 4
+    },
+    "intage": {
+      "name": "インテージ 知るギャラリー",
+      "ok": true,
+      "fetched": 3,
+      "new": 0,
+      "skipped": 7
+    },
+    "cookpad": {
+      "name": "クックパッド",
+      "ok": true,
+      "fetched": 14,
+      "new": 0,
+      "skipped": 197
+    },
+    "gnavi": {
+      "name": "ぐるなび",
+      "ok": true,
+      "fetched": 8,
+      "new": 0,
+      "skipped": 195
+    },
+    "jaxa": {
+      "name": "JAXA",
+      "ok": true,
+      "fetched": 10,
+      "new": 0,
+      "skipped": 10
+    },
+    "naro": {
+      "name": "農研機構",
+      "ok": true,
+      "fetched": 13,
+      "new": 0,
+      "skipped": 2
+    },
+    "riken": {
+      "name": "理化学研究所",
+      "ok": true,
+      "fetched": 40,
+      "new": 0,
+      "skipped": 0
+    },
+    "jamstec": {
+      "name": "海洋研究開発機構",
+      "ok": true,
+      "fetched": 40,
+      "new": 0,
+      "skipped": 13
+    },
+    "nipr": {
+      "name": "国立極地研究所",
+      "ok": true,
+      "fetched": 3,
+      "new": 0,
+      "skipped": 28
+    },
+    "ffpri": {
+      "name": "森林総合研究所",
+      "ok": true,
+      "fetched": 38,
+      "new": 0,
+      "skipped": 25
+    },
+    "ffpri_press": {
+      "name": "森林総合研究所",
+      "ok": true,
+      "fetched": 40,
+      "new": 0,
+      "skipped": 30
+    },
+    "fra": {
+      "name": "水産研究・教育機構",
+      "ok": true,
+      "fetched": 40,
+      "new": 0,
+      "skipped": 105
+    },
+    "u_tokyo": {
+      "name": "東京大学",
+      "ok": true,
+      "fetched": 16,
+      "new": 0,
+      "skipped": 4
+    },
+    "nagoya_u": {
+      "name": "名古屋大学",
+      "ok": true,
+      "fetched": 11,
+      "new": 0,
+      "skipped": 0
+    },
+    "bunka": {
+      "name": "文化庁",
+      "ok": true,
+      "fetched": 37,
+      "new": 0,
+      "skipped": 163
+    },
+    "mext": {
+      "name": "文部科学省",
+      "ok": true,
+      "fetched": 0,
+      "new": 0,
+      "skipped": 21
+    },
+    "jst": {
+      "name": "科学技術振興機構",
+      "ok": true,
+      "fetched": 8,
+      "new": 0,
+      "skipped": 1
+    },
+    "scienceportal": {
+      "name": "サイエンスポータル",
+      "ok": true,
+      "fetched": 8,
+      "new": 0,
+      "skipped": 2
+    },
+    "ndl_ca": {
+      "name": "国立国会図書館",
+      "ok": true,
+      "fetched": 17,
+      "new": 0,
+      "skipped": 13
     }
   },
   "new_counts": {
     "policy": 0,
-    "product": 0,
-    "corporate": 0,
+    "product": 11,
+    "corporate": 13,
     "stats": 0,
     "safety": 0,
     "trend": 0,
     "science": 0
   },
-  "new_items": []
+  "new_items": [
+    {
+      "id": "prtimes-7b57f4198f06017b",
+      "title": "25回目となるITエンジニア向けカンファレンス「Developers Summit 2027」、2月17日～19日に開催 過去の講演を探せる「デブサミライブラリー」も公開",
+      "link": "https://prtimes.jp/main/html/rd/p/000000843.000034873.html",
+      "published": "2026-12-26T15:10:02+09:00",
+      "summary": "[翔泳社] 株式会社翔泳社（本社：東京都新宿区舟町5、代表取締役社長：臼井かおる）は、ITエンジニア向けカンファレンス「Developers Summit 2027」を、2027年2月17日（水）～19日（金）に有明セントラルタワーホール＆カ...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-26T15:15:27+09:00"
+    },
+    {
+      "id": "prtimes-da77176bd3c07eb9",
+      "title": "【令和9年度試験対策】過去8年分の問題を詳しく解説！『1級電気工事施工管理第一次検定問題解説集 2027年版』発売",
+      "link": "https://prtimes.jp/main/html/rd/p/000000109.000157640.html",
+      "published": "2026-12-26T15:10:02+09:00",
+      "summary": "[一般財団法人地域開発研究所] [画像1: https://prcdn.freetls.fastly.net/release_image/157640/109/157640-109-d81056ef74edfb2f5e4b34910c6a2b4c-1916x2700.jpg?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bound...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "発売"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-26T15:15:27+09:00"
+    },
+    {
+      "id": "prtimes-473f13773e85bc28",
+      "title": "クラスメソッドとSTCLabが「NetFUNNEL 販売及び紹介契約書」を締結。AWS Marketplace（CPPO）を活用し、仮想待合室「NetFUNNEL」の提供を開始",
+      "link": "https://prtimes.jp/main/html/rd/p/000000016.000162961.html",
+      "published": "2026-12-26T15:10:02+09:00",
+      "summary": "[STCLab Inc.] クラウドを中心とした技術支援を提供するクラスメソッド株式会社（本社：東京都港区、代表取締役：横田 聡、以下「クラスメソッド」）と、世界中のWebサービスを支える総合トラフィックマネジメントカンパニーで...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-26T15:15:27+09:00"
+    },
+    {
+      "id": "prtimes-c03007de7dbf2185",
+      "title": "「LiPro（婚活）」、目的別にまとめた『2027年マッチングアプリカオスマップ』を公開！",
+      "link": "https://prtimes.jp/main/html/rd/p/000000644.000004642.html",
+      "published": "2026-12-26T15:10:02+09:00",
+      "summary": "[イード] 株式会社イード（本社：東京都中野区、代表取締役：宮川 洋）は、婚活に役立つ最新情報をお届けするメディア「LiPro（婚活）」において、2027年最新版のマッチングアプリのカオスマップを公開しました。 国の調...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-26T15:15:27+09:00"
+    },
+    {
+      "id": "prtimes-478e54845067b8b6",
+      "title": "GINZA SIXに本社を構えるファミリーコーポレーション、銀座の消火栓標識3カ所に協賛看板を設置",
+      "link": "https://prtimes.jp/main/html/rd/p/000000060.000039610.html",
+      "published": "2026-12-26T15:00:00+09:00",
+      "summary": "[株式会社ファミリーコーポレーション] 株式会社ファミリーコーポレーション（本社：東京都中央区、代表取締役：冨吉 範明）は、本社を構えるGINZA SIX周辺の消火栓標識3カ所に協賛し、2026年12月24日に看板を設置しました。協賛費は消火栓標識の維持管...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-26T15:15:27+09:00"
+    },
+    {
+      "id": "prtimes-2cd2fc2e1905f2e3",
+      "title": "人気怪談師「たっくー」全面監修の完全新作ホラーゲーム『八月三十二日 Endless Summer Break;』2027年春に発売決定！KV＆ティザー映像を公開",
+      "link": "https://prtimes.jp/main/html/rd/p/000000925.000008567.html",
+      "published": "2026-12-26T15:00:00+09:00",
+      "summary": "[UUUM] LiTMUS株式会社（本社：東京都港区、代表取締役社長：桑村 崇一郎、以下「LiTMUS」）と株式会社ナウプロダクション（本社：大阪府大阪市中央区、代表取締役：粟村 敏明、以下「ナウプロダクション」）は、人気怪...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "発売"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-26T15:15:27+09:00"
+    },
+    {
+      "id": "prtimes-e2d6fb60888a6f31",
+      "title": "障害福祉現場向けDXアプリ「AI支援さん」、面談記録から家族関係図を自動生成・編集できる「ジェノグラム生成機能」を提供開始！",
+      "link": "https://prtimes.jp/main/html/rd/p/000000063.000098762.html",
+      "published": "2026-12-26T15:00:00+09:00",
+      "summary": "[パパゲーノ] 「生きててよかった」と誰もが実感できる社会を目指し、就労継続支援B型事業所「パパゲーノ Work & Recovery」の運営や障害福祉現場向けDXアプリ「AI支援さん」の開発を行うパパゲーノ（本社：東京都杉並区、...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "提供開始"
+      ],
+      "important": true,
+      "important_reasons": [
+        "提供開始"
+      ],
+      "decided_by": "rule",
+      "collected_at": "2026-12-26T15:15:27+09:00"
+    },
+    {
+      "id": "prtimes-171ab66da317d357",
+      "title": "『スヌーピードロップス』が『博多スヌーピーフェスティバル』とのコラボイベントやステッカープレゼントを開催！",
+      "link": "https://prtimes.jp/main/html/rd/p/000006216.000013450.html",
+      "published": "2026-12-26T15:00:00+09:00",
+      "summary": "[株式会社カプコン] [画像1: https://prcdn.freetls.fastly.net/release_image/13450/6216/13450-6216-08988eaed3b1538004a3f6bb37da9637-1040x569.png?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "コラボ"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-26T15:15:27+09:00"
+    },
+    {
+      "id": "prtimes-c50a2ea29464976f",
+      "title": "少数株ドットコム、創業者・山中裕 読書会「森・濱田松本法律事務所 編『ミニ株主総会化する取締役会』を読む」を1月15日に開催",
+      "link": "https://prtimes.jp/main/html/rd/p/000000630.000158730.html",
+      "published": "2026-12-26T14:45:17+09:00",
+      "summary": "[少数株ドットコム株式会社] 非上場企業の株式流動化プラットフォームを運営する少数株ドットコム株式会社（本社：東京都練馬区、代表取締役会長：山中 裕、以下「当社」）は、2027年1月15日17時より、『ミニ株主総会化する取締役会 令和に...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役",
+        "株主総会",
+        "上場"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-26T15:15:27+09:00"
+    },
+    {
+      "id": "prtimes-d3a6977e58650e66",
+      "title": "選ぶ楽しさ、贈る喜び。リーガロイヤルホテルのショコラ2ブランド全16種が勢揃い。Valentine’s Day Collection 2027",
+      "link": "https://prtimes.jp/main/html/rd/p/000002571.000016682.html",
+      "published": "2026-12-26T14:45:17+09:00",
+      "summary": "[ロイヤルホテル] 株式会社ロイヤルホテル（大阪市北区中之島、代表取締役社長 植田 文一）は、2027年1月4日（月）から2月14日（日）まで、「リーガロイヤルホテル大阪 ヴィニェット コレクション」1階のテイクアウトショップ「...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-26T15:15:27+09:00"
+    },
+    {
+      "id": "prtimes-7b566402ee2170da",
+      "title": "【WEB限定】ハワイ発パワーストーン専門店「マルラニハワイ」より、「金運と厄除けの浄化パック 2027」、期間限定で発売開始！",
+      "link": "https://prtimes.jp/main/html/rd/p/000001810.000006302.html",
+      "published": "2026-12-26T14:45:17+09:00",
+      "summary": "[H1GLOBAL株式会社] [画像1: https://prcdn.freetls.fastly.net/release_image/6302/1810/6302-1810-5eedddf04623e0dd45fa9df8d3f0b826-900x500.jpg?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&am...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "発売",
+        "期間限定"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-26T15:15:27+09:00"
+    },
+    {
+      "id": "prtimes-0d2737d8a3c0ded8",
+      "title": "氷川きよし『ＫＩＩＮＡ． ＲＥＬＥＡＳＥ ＬＩＶＥ』ＬＩＶＥ ＤＶＤ＆ＣＤ発売決定！",
+      "link": "https://prtimes.jp/main/html/rd/p/000005273.000019470.html",
+      "published": "2026-12-26T14:40:40+09:00",
+      "summary": "[日本コロムビア株式会社] [画像1: https://prcdn.freetls.fastly.net/release_image/19470/5273/19470-5273-d51e86698e25aea16115059f418fdd1a-1200x1699.jpg?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bound...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "発売"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-26T15:15:27+09:00"
+    },
+    {
+      "id": "prtimes-c8af6158616eb400",
+      "title": "【丸眞株式会社】アパレルブランド「キャラジャン」ポップアップストアがSHIBUYA TSUTAYAに期間限定オープン！",
+      "link": "https://prtimes.jp/main/html/rd/p/000000015.000166961.html",
+      "published": "2026-12-26T14:40:40+09:00",
+      "summary": "[丸眞株式会社] 丸眞株式会社（本社：愛知県名古屋市守山区、代表取締役：眞下 一成）が展開するアパレルブランド「キャラジャン」は、2026年12月30日（水）から2027年1月13日（水）までの期間、SHIBUYA TSUTAYA 1Fにてポップア...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "期間限定"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-26T15:15:27+09:00"
+    },
+    {
+      "id": "prtimes-5a71ed95d6ad2831",
+      "title": "【社長限定】IR Robotics主催、上場企業社長を囲んだ新年会を1月に3日程開催",
+      "link": "https://prtimes.jp/main/html/rd/p/000000364.000054393.html",
+      "published": "2026-12-26T14:40:40+09:00",
+      "summary": "[IR Robotics] 株式会社IR Robotics（本社：東京都千代田区、代表取締役：金 成柱、HP：https://ir-robotics.co.jp/）は、2027年1月に企業の代表取締役のみを対象とした「上場企業社長を囲んだ経営者限定新年会」を3日程にわた...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役",
+        "上場"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-26T15:15:27+09:00"
+    },
+    {
+      "id": "prtimes-fa725ff0f19749c3",
+      "title": "少数株ドットコム、創業者・山中裕 読書会「倉橋雄作『株主総会の新機軸』を読む」を1月14日に開催",
+      "link": "https://prtimes.jp/main/html/rd/p/000000629.000158730.html",
+      "published": "2026-12-26T14:40:40+09:00",
+      "summary": "[少数株ドットコム株式会社] 非上場企業の株式流動化プラットフォームを運営する少数株ドットコム株式会社（本社：東京都練馬区、代表取締役会長：山中 裕、以下「当社」）は、2027年1月14日17時より、『株主総会の新機軸』（倉橋雄作 著、商...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役",
+        "株主総会",
+        "上場"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-26T15:15:27+09:00"
+    },
+    {
+      "id": "prtimes-38d23e777ebf6ff1",
+      "title": "【浜松マリオットホテル】濃厚なカカオの香りに包まれる、バレンタインシーズンにもぴったりの贅沢なひととき「ショコラアフタヌーンティーセット」を発売",
+      "link": "https://prtimes.jp/main/html/rd/p/000000404.000031330.html",
+      "published": "2026-12-26T14:40:40+09:00",
+      "summary": "[HMIホテルグループ] 浜松マリオットホテル（静岡県浜松市中央区、ホテルマネージャー：足立雄高）では,2027年1月1日（金・祝）から、2月28日（日）までの期間、1階 ラウンジ＆バー「グレートルーム」にて、芳醇なカカオの魅力を存分...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "発売"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-26T15:15:27+09:00"
+    },
+    {
+      "id": "prtimes-8ecca57bebc06de2",
+      "title": "人気ロックバンドSaucy Dog石原慎也、初となる書き下ろしエッセイを発売！",
+      "link": "https://prtimes.jp/main/html/rd/p/000020964.000007006.html",
+      "published": "2026-12-26T14:40:40+09:00",
+      "summary": "[株式会社KADOKAWA] 株式会社KADOKAWA（本社：東京都千代田区）は、2027年3月3日(水)に『三途』（読み：さんず）を発行いたします。本書は、人気3ピースロックバンドSaucy Dogでボーカル＆ギターを務める、石原慎也さんの初著書。彼...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "発売"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-26T15:15:27+09:00"
+    },
+    {
+      "id": "prtimes-c3dc6ea8e8e142d7",
+      "title": "『起業家のためのスタートアップM&A入門』松井克成 著 読書会開催のお知らせ",
+      "link": "https://prtimes.jp/main/html/rd/p/000000076.000183816.html",
+      "published": "2026-12-26T14:40:40+09:00",
+      "summary": "[AIマネー大学株式会社] AIマネー大学株式会社（本社：東京都練馬区、以下「当社」）は『起業家のためのスタートアップM&A入門――企業価値を最大化するもう1つの方法』（松井克成著）をテーマとした読書会を開催いたします。なお、本...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "M&A"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-26T15:15:27+09:00"
+    },
+    {
+      "id": "prtimes-24324447733c0991",
+      "title": "長期インターンの『DayTry』、仕事タイプ診断の結果と「企業が求めるタイプ」を照らし合わせるマッチング機能を開始",
+      "link": "https://prtimes.jp/main/html/rd/p/000000002.000196140.html",
+      "published": "2026-12-26T14:40:40+09:00",
+      "summary": "[株式会社未来VISION] 株式会社未来VISION（本社：東京都千代田区、代表取締役社長：中野 敬太）は、1～3日の「おためし体験」から長期インターンを始められる大学生向けサービス『DayTry（デイトライ）』（https://daytry.jp）におい...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-26T15:15:27+09:00"
+    },
+    {
+      "id": "prtimes-faa88ef2c67f8fcc",
+      "title": "[12/27(日)～12/31(木)]【最後の5日間】をファッションプラザ[パシオス]にて開催！",
+      "link": "https://prtimes.jp/main/html/rd/p/000000145.000120375.html",
+      "published": "2026-12-26T14:40:40+09:00",
+      "summary": "[株式会社田原屋] 株式会社田原屋（本社所在地：神奈川県川崎市、代表取締役会長：田熊 太郎、代表取締役社長：甲斐 直裕）は、12/27(日)よりファッションプラザ[パシオス（https://www.paseos.co.jp/）]で【最後の5日間】を開催い...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-26T15:15:27+09:00"
+    },
+    {
+      "id": "prtimes-990198d9393570c9",
+      "title": "オーダーメイドの『KASHIYAMA』ラグビー「東京サントリーサンゴリアス」のオフィシャルセットアップを数量限定で販売",
+      "link": "https://prtimes.jp/main/html/rd/p/000000168.000028904.html",
+      "published": "2026-12-26T14:40:40+09:00",
+      "summary": "[株式会社オンワードパーソナルスタイル] 株式会社オンワードパーソナルスタイル（本社：東京都港区 代表取締役社長：関口 猛）は、オーダーメイドの『KASHIYAMA』（https://kashiyama1927.jp）において、NTT ジャパンラグビー リーグワン 2026-27に所属...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "数量限定"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-26T15:15:27+09:00"
+    },
+    {
+      "id": "prtimes-62001a636e5310bc",
+      "title": "「関東大家祭り2026」参加のきっかけは7割超が「人づて」 77.4%がすでに大家コミュニティに参加、当日の受付フォーム369件を集計",
+      "link": "https://prtimes.jp/main/html/rd/p/000000005.000197023.html",
+      "published": "2026-12-26T14:40:40+09:00",
+      "summary": "[株式会社三春ソリューション] 株式会社三春ソリューション（代表取締役：春木尊裕）が運営する不動産投資家コミュニティ「バランス大家」は、2026年8月15日（土）に開催した「関東大家祭り2026」の参加者を対象としたアンケートの結果をまとめ...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-26T15:15:27+09:00"
+    },
+    {
+      "id": "prtimes-fe60b82f645a41f7",
+      "title": "ファン投票10年連続1位！ガールズケイリン児玉碧衣選手の密着ドキュメンタリーを公開",
+      "link": "https://prtimes.jp/main/html/rd/p/000000087.000172252.html",
+      "published": "2026-12-26T14:40:40+09:00",
+      "summary": "[オッズ・パーク株式会社] 公営競技のインターネット投票サービスサイト「オッズパーク」を運営するオッズ・パーク株式会社（本社：東京都中央区、代表取締役社長 兼 CEO：高松俊和、以下「オッズ・パーク」）は、当社初となる競輪選手の密...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-26T15:15:27+09:00"
+    },
+    {
+      "id": "prtimes-887630f2b2110824",
+      "title": "≪2月22日はネコの日！ネコ好きに贈る、かわいい新商品≫1月2日(土)新発売！【ネコシェフ】 よりネコ型の箱が目印の『ネコシェフ Happy』が新登場。",
+      "link": "https://prtimes.jp/main/html/rd/p/000001879.000016051.html",
+      "published": "2026-12-26T14:40:40+09:00",
+      "summary": "[株式会社シュクレイ] [画像1: https://prcdn.freetls.fastly.net/release_image/16051/1879/16051-1879-4c9d95365edbd26e76d6e223bec1c82d-1200x800.jpg?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "新発売",
+        "発売",
+        "新商品",
+        "登場",
+        "新登場"
+      ],
+      "important": true,
+      "important_reasons": [
+        "新商品",
+        "新発売"
+      ],
+      "decided_by": "rule",
+      "collected_at": "2026-12-26T15:15:27+09:00"
+    }
+  ]
 }
