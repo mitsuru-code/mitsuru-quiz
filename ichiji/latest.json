@@ -1,38 +1,12 @@
 {
-  "fetched_at": "2026-12-26T11:09:46+09:00",
+  "fetched_at": "2026-12-26T11:18:42+09:00",
   "sources": {
     "nao": {
       "name": "国立天文台",
-      "ok": false,
-      "error": "https://www.nao.ac.jp/atom.xml → <urlopen error [Errno 101] Network is unreachable>"
-    },
-    "caa": {
-      "name": "消費者庁",
       "ok": true,
-      "fetched": 20,
+      "fetched": 9,
       "new": 0,
-      "skipped": 0
-    },
-    "tdnet": {
-      "name": "TDnet適時開示",
-      "ok": true,
-      "fetched": 348,
-      "new": 0,
-      "skipped": 125
-    },
-    "fsc": {
-      "name": "食品安全委員会",
-      "ok": true,
-      "fetched": 20,
-      "new": 0,
-      "skipped": 1
-    },
-    "jftc": {
-      "name": "公正取引委員会",
-      "ok": true,
-      "fetched": 36,
-      "new": 0,
-      "skipped": 1
+      "skipped": 15
     }
   },
   "new_counts": {
