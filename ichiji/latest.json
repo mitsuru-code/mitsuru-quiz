@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-26T10:10:01+09:00",
+  "fetched_at": "2026-12-26T11:09:46+09:00",
   "sources": {
     "nao": {
       "name": "国立天文台",
@@ -12,13 +12,6 @@
       "fetched": 20,
       "new": 0,
       "skipped": 0
-    },
-    "boj": {
-      "name": "日本銀行",
-      "ok": true,
-      "fetched": 40,
-      "new": 0,
-      "skipped": 1
     },
     "tdnet": {
       "name": "TDnet適時開示",
@@ -34,40 +27,12 @@
       "new": 0,
       "skipped": 1
     },
-    "estat": {
-      "name": "e-Stat 新着統計",
-      "ok": true,
-      "fetched": 20,
-      "new": 0,
-      "skipped": 0
-    },
     "jftc": {
       "name": "公正取引委員会",
       "ok": true,
       "fetched": 36,
       "new": 0,
       "skipped": 1
-    },
-    "youtube_jp": {
-      "name": "YouTube 公式ブログ（日本）",
-      "ok": true,
-      "fetched": 3,
-      "new": 0,
-      "skipped": 17
-    },
-    "youtube_en": {
-      "name": "YouTube 公式ブログ（英語）",
-      "ok": true,
-      "fetched": 3,
-      "new": 0,
-      "skipped": 17
-    },
-    "kyoto_u": {
-      "name": "京都大学",
-      "ok": true,
-      "fetched": 23,
-      "new": 0,
-      "skipped": 0
     }
   },
   "new_counts": {
