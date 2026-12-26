@@ -10,6 +10,7 @@ GitHub Actions から毎時実行される（.github/workflows/ichiji-collect.ym
 
 出力（変更があればワークフローがコミットする）:
   ichiji/data/<分類>.json  分類ごとの蓄積（新しい順。retention_days / max_items_per_category で間引く）
+  ichiji/data/trivia.json  豆知識の題材になりそうな記事の一覧（config.json の trivia で選ぶ）
   ichiji/latest.json       直近の実行結果（情報源ごとの成否・今回の新着）
   ichiji/digest.md         スマホで読む用の要約（分類ごとの重要・新着）
   ichiji/state.json        情報源ごとの最終取得時刻
@@ -1072,6 +1073,42 @@ def save_store(store, cfg, now, changed):
         if k in changed or not (DATA_DIR / f"{k}.json").exists():
             write_json(DATA_DIR / f"{k}.json", {"category": k, "label": cat["label"],
                                                 "updated_at": now.isoformat(timespec="seconds"), "items": store[k]})
+    items = trivia_items(store, cfg, now)
+    if cfg.get("trivia") and load_json(DATA_DIR / "trivia.json", {}).get("items") != items:
+        write_json(DATA_DIR / "trivia.json", {"category": "trivia", "label": "豆知識の題材",
+                                              "updated_at": now.isoformat(timespec="seconds"), "items": items})
+
+
+# ---------------------------------------------------------------- 豆知識の題材
+
+TRIVIA_FIELDS = ("id", "title", "link", "published", "summary", "source", "category")
+
+
+def word_in(text, word):
+    """語が文にあるか。カタカナだけの語は、別の語の一部（「メカニズム」のカニ、「コンサル」のサルなど）を拾わない。"""
+    if re.fullmatch(r"[ァ-ヴー]+", word):
+        return re.search(rf"(?<![ァ-ヴー]){word}(?![ァ-ヴー])", text) is not None
+    return word.lower() in text.lower()
+
+
+def trivia_items(store, cfg, now):
+    """豆知識の題材になりそうな記事を、集めた記事から選ぶ（条件は config.json の trivia。見出しだけで選ぶ）。
+    topics に書いた順にまとめ、その中は新しい順。複数の機関が発表した同じ成果は、見出しの出だしで見分けて1件にする。"""
+    tv = cfg.get("trivia") or {}
+    limit = (now - timedelta(days=tv.get("days", 60))).isoformat(timespec="seconds")
+    always, sources = tv.get("always", {}), set(tv.get("sources", []))
+    groups, starts = {name: [] for name in tv.get("topics", {})}, set()
+    for it in sorted((it for items in store.values() for it in items), key=lambda it: (sort_key(it), it["id"]), reverse=True):
+        key, title = it["id"].rsplit("-", 1)[0], it["title"]
+        if sort_key(it) < limit or hits(title, tv.get("exclude", [])):
+            continue
+        topic = always.get(key) or next((name for name, words in tv.get("topics", {}).items()
+                                         if key in sources and any(word_in(title, w) for w in words)), None)
+        start = re.sub(r"[\W_]+", "", title)[:12]
+        if topic and start not in starts:
+            starts.add(start)
+            groups.setdefault(topic, []).append({"topic": topic, **{f: it.get(f) for f in TRIVIA_FIELDS}})
+    return [it for items in groups.values() for it in items[:tv.get("max_per_topic", 30)]]
 
 
 # ---------------------------------------------------------------- エージェントによる見直し
@@ -1162,6 +1199,15 @@ def validate(cfg):
         for k in rw.get("sources", []):
             if k not in known:
                 errors.append(f"regulation_watch.sources の '{k}' が sources にありません")
+    tv = cfg.get("trivia")
+    if tv is not None:
+        known = {s.get("key") for s in cfg.get("sources", [])}
+        for k in [*tv.get("sources", []), *tv.get("always", {})]:
+            if k not in known:
+                errors.append(f"trivia の情報源 '{k}' が sources にありません")
+        for name, words in {**tv.get("topics", {}), "exclude": tv.get("exclude", [])}.items():
+            if not isinstance(words, list) or not all(isinstance(w, str) and w.strip() for w in words):
+                errors.append(f"trivia の {name} は空でない文字列のリストにする")
     keys = set()
     for n, src in enumerate(cfg.get("sources", []), 1):
         label = src.get("key") or f"{n}番目"

@@ -111,6 +111,7 @@ class CollectorTest(unittest.TestCase):
                     src.pop(k, None)
                 src["url"] = "https://www.meti.go.jp/test-atom.xml"
             src.pop("extra_urls", None)
+        cfg["trivia"].update(sources=["maff"], always={})  # 上で外した情報源を指したままにしない
         self.urls = {s["url"]: FEEDS.get(s["key"]) for s in cfg["sources"]}
         (self.tmp / "config.json").write_text(json.dumps(cfg, ensure_ascii=False), encoding="utf-8")
         self.orig = {k: getattr(collect, k) for k in ("CONFIG_PATH", "DATA_DIR", "STATE_PATH", "LATEST_PATH", "DIGEST_PATH", "DEBUG_DIR", "INBOX_DIR",
@@ -778,6 +779,70 @@ class CollectorTest(unittest.TestCase):
         self.assertEqual([it["id"] for it in kept], [first["id"]])  # 先に集めたほうが残る
         self.assertTrue(kept[0]["important"])
         self.assertIn("エージェント判定", kept[0]["important_reasons"])  # ⭐の理由は、消したほうの分も残す
+
+    def test_trivia_list(self):
+        """豆知識の題材: 決めた情報源の、題材の語がある直近の記事を、題材の順にまとめて1つの一覧にする。"""
+        cfg = json.loads(self.orig["CONFIG_PATH"].read_text(encoding="utf-8"))
+        cfg["trivia"] = {"days": 60, "max_per_topic": 2, "sources": ["kyoto_u", "u_tokyo"], "always": {"intage": "暮らし"},
+                         "topics": {"食べ物": ["うどん"], "暮らし": ["初詣"], "生き物": ["魚", "カニ"]}, "exclude": ["治療"]}
+
+        def it(n, key, title, published="2026-12-01"):
+            return {"id": f"{key}-{n}", "title": title, "link": f"https://example.jp/{n}", "published": published, "source": key,
+                    "summary": "", "category": "science", "important": False}
+        store = {"science": [
+            it(1, "kyoto_u", "魚も「立体視」で距離を測っていた―実験で解明", "2026-12-04"),
+            it(2, "u_tokyo", "魚も立体視で距離を測っていた――京都大学と共同", "2026-12-03"),  # 同じ成果の別の発表
+            it(3, "kyoto_u", "老化のメカニズムを解明", "2026-12-02"),                         # 「カニ」は別の語の一部
+            it(4, "kyoto_u", "カニの殻の新しい使い道"),
+            it(5, "kyoto_u", "魚の油を使う治療の研究"),                                       # 外す語
+            it(6, "riken", "魚の群れの動き"),                                                 # 決めた情報源ではない
+            it(7, "kyoto_u", "うどんが伸びるしくみ", "2026-10-01"),                           # 60日より前
+            it(8, "u_tokyo", "うどんのコシの正体"),
+            it(9, "kyoto_u", "川の魚が海へ下る理由", "2026-11-01"),                           # 1つの題材は2件まで
+        ], "trend": [it(10, "intage", "推し活にかけるお金", "2026-11-20")]}
+        items = collect.trivia_items(store, cfg, NOW)
+        self.assertEqual([(i["topic"], i["id"].rsplit("-", 1)[1]) for i in items], [("食べ物", "8"), ("暮らし", "10"), ("生き物", "1"), ("生き物", "4")])
+        self.assertEqual(set(items[0]), {"topic", *collect.TRIVIA_FIELDS})
+        self.assertEqual(collect.validate(cfg), [])
+        cfg["trivia"]["sources"] = ["nai"]
+        self.assertTrue(any("trivia" in e for e in collect.validate(cfg)))
+
+    def test_trivia_file_is_rewritten_only_when_it_changes(self):
+        """一覧は data/trivia.json に保存し、中身が同じ回は書き直さない（毎時のコミットを増やさない）。"""
+        cfg = json.loads(collect.CONFIG_PATH.read_text(encoding="utf-8"))
+        cfg["trivia"].update(topics={"調査": ["農業構造"]}, exclude=[])
+        collect.CONFIG_PATH.write_text(json.dumps(cfg, ensure_ascii=False), encoding="utf-8")
+        path = collect.DATA_DIR / "trivia.json"
+        collect.run(self.args(), fetch=self.fetch, now=NOW)
+        first = path.read_text(encoding="utf-8")
+        self.assertEqual([i["title"] for i in json.loads(first)["items"]], ["令和8年 農業構造動態調査結果"])
+        collect.run(self.args(), fetch=self.fetch, now=NOW.replace(hour=18))
+        self.assertEqual(path.read_text(encoding="utf-8"), first)
+        decisions = self.tmp / "review.json"
+        decisions.write_text(json.dumps([{"id": json.loads(first)["items"][0]["id"], "category": "other"}]), encoding="utf-8")
+        collect.run(self.args(apply_review=str(decisions)), now=NOW)
+        self.assertEqual(json.loads(path.read_text(encoding="utf-8"))["items"], [])  # 見直しで外した記事は、題材からも消える
+
+    def test_shipped_trivia_picks(self):
+        """出荷時の設定で、題材に向く見出しを選び、向かない見出しを選ばないこと（見出しは2026-12の実物）。"""
+        cfg = json.loads(self.orig["CONFIG_PATH"].read_text(encoding="utf-8"))
+        rows = [
+            ("maff", "「稲庭うどん」をはじめとする4産品を、地理的表示（GI）として登録", "食べ物"),
+            ("intage", "初詣の「狙い目時間」、10年でどう変わった？位置情報ビッグデータで見る全国の初詣", "暮らしと季節"),
+            ("bunka", "「書道」のユネスコ無形文化遺産代表一覧表登録", "ことばと歴史"),
+            ("kyoto_u", "船舶音と共存するスナメリ―10年にわたる音響観測から見えてきたこと―", "生き物"),
+            ("riken", "エタノール処理で植物が塩害に強くなる仕組みを解明", "植物と森"),
+            ("jamstec", "太平洋プレートの下に15億年以上前の地球の記録を発見", "宇宙と地球"),
+            ("maff", "宮崎県で確認された高病原性鳥インフルエンザ（国内7例目）の遺伝子解析結果並びに患畜及びNA亜型の確定について", None),
+            ("maff", "令和8年11月の米穀流通の動向（集荷、販売、民間在庫）", None),
+            ("mof", "日米財務大臣会談（令和8年12月3日（木））", None),
+            ("kyoto_u", "マウスの体内で多能性幹細胞から機能的な心臓を丸ごと作製することに成功", None),
+            ("jaxa", "H3ロケット12号機によるSDA衛星の打上げ", None),
+            ("prtimes", "九州の甘口か、関東の生姜醤油か。大分の郷土料理「りゅうきゅう」に食べ比べ商品が12月から新登場！", None),
+        ]
+        store = {"science": [{"id": f"{k}-{n}", "title": t, "link": "", "published": "2026-12-04"} for n, (k, t, _) in enumerate(rows)]}
+        got = {i["title"]: i["topic"] for i in collect.trivia_items(store, cfg, NOW)}
+        self.assertEqual(got, {t: topic for _, t, topic in rows if topic})
 
     def test_review_move_updates_category(self):
         import io

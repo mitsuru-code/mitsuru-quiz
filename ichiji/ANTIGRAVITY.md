@@ -107,6 +107,7 @@ HTML 型（`"type": "html"`）は、一覧ページの中で「日付（令和8�
 | `ichiji/agy-daily.ps1` / `ichiji/daily.py` | 毎朝の定期実行（§5-B (3)）。前者は準備・最後の確認・記録、後者は判定の依頼・反映・試験・コミット・push | 仕様変更時のみ |
 | `ichiji/test_*.py` | オフライン試験（件数は §7 #1 の合格条件を参照） | 仕様変更時のみ |
 | `ichiji/data/<分類>.json` | 分類ごとの蓄積 | 手で編集しない |
+| `ichiji/data/trivia.json` | 豆知識の題材になりそうな記事の一覧（§6「豆知識の題材」） | 自動生成 |
 | `ichiji/digest.md` | スマホで読む要約（分類ごとの⭐重要と最新15件） | 自動生成 |
 | `ichiji/latest.json` | 直近の実行結果（情報源ごとの成否） | 自動生成 |
 | `ichiji/state.json` | 情報源ごとの最終取得時刻・既読ID | 手で編集しない |
@@ -173,7 +174,7 @@ HTML 型（`"type": "html"`）は、一覧ページの中で「日付（令和8�
 1. 前提を確認する: `python3 --version`（3.10以上）、`git status`（ルートが `mitsuru-quiz`）、`git remote -v`（GitHubにpushできる認証があること。`git push --dry-run` で確認）
 2. `.agents/rules/ichiji.md` と `.agents/skills/` の2つのスキルが読み込まれていることを確認する（Customizations の一覧に出る）
 3. 作業フォルダを用意する: `mkdir -p ichiji/inbox`（`.gitignore` 済み）
-4. 試験を実行する: `python -m unittest discover -s ichiji -p "test_*.py"` → 全件合格（2026-12-26 時点で66件）
+4. 試験を実行する: `python -m unittest discover -s ichiji -p "test_*.py"` → 全件合格（2026-12-26 時点で69件）
 5. 書き込みなしで実際に取得してみる: `python ichiji/collect.py --force --dry-run` → 失敗した情報源があれば名前を控える
 6. §5-B をユーザーに案内し、完了を待つ
 7. §7 の受け入れ試験を実行する
@@ -219,7 +220,7 @@ Antigravity CLI（`agy`）を入れてあれば、Windows のタスクスケジ�
 - **直したとき**: `daily.py` と `config.json` は `git pull` した日から効く。`agy-daily.ps1` は動き始めに読み込まれるので、効くのは次の回から
 
 1. インストールと確認（初回のみ）: PowerShell で `irm https://antigravity.google/cli/install.ps1 | iex` → 開き直して `agy login` → `agy --version`。`agy` が見つからないときは `%LOCALAPPDATA%\agy\bin` を PATH に足す。リポジトリのフォルダで `git config user.name` と `git config user.email` が表示されることも確かめる（空ならコミットできないので、`git config user.name "名前"`・`git config user.email "メール"` で設定する。アプリは自分で名前を付けてコミットするが、CLI はこの設定を使う。未設定のときスクリプトは実行せずに記録に書いて止まる）
-2. 試運転: リポジトリのルートで `agy -p "ichiji/ANTIGRAVITY.md の §7 の表の #1 だけを実行し、結果を1行で報告して" --model claude-sonnet-5-5-medium --mode auto --print-timeout 10m` →「66件合格」が返る（終了コードが 1 でも、PowerShell の `InitializeDefaultDrives` 警告だけなら問題なし）
+2. 試運転: リポジトリのルートで `agy -p "ichiji/ANTIGRAVITY.md の §7 の表の #1 だけを実行し、結果を1行で報告して" --model claude-sonnet-5-5-medium --mode auto --print-timeout 10m` →「69件合格」が返る（終了コードが 1 でも、PowerShell の `InitializeDefaultDrives` 警告だけなら問題なし）
 3. タスクスケジューラに登録（PowerShell。パスは自分のリポジトリの場所に合わせる）:
    ```powershell
    $a = New-ScheduledTaskAction -Execute 'powershell.exe' -Argument '-NoProfile -ExecutionPolicy Bypass -File "C:\AG作業\mitsuru-quiz\ichiji\agy-daily.ps1"'
@@ -305,6 +306,12 @@ git add ichiji/ && git commit -m "ichiji: 一次情報を更新（Antigravity）
 - 照合は `python ichiji/impact/match.py`（PC で実行）。文字列の一致だけで行い、AI モデルには渡さない。要確認リストは `local.json` の出力先（W: など）にだけ書き、画面と記録には件数だけ出す。公布・施行済みの規制は、経過措置が終わる日まで毎回使う。出力先がリポジトリの中だと止まる。詳しくは `ichiji/impact/README.md`
 - 要確認リストの「確認結果」は担当者が原本（規格書）を見て記入する。照合は候補を出すだけで、影響の有無は決めない
 
+### 豆知識の題材（2026-12-26 追加）
+
+- 集めた記事のうち、豆知識の題材になりそうなものを `ichiji/data/trivia.json` に自動でまとめる（食べ物・暮らしと季節・ことばと歴史・生き物・植物と森・宇宙と地球の順。直近60日）。AI は使わず、見出しの語で選ぶ。中身が変わった回だけ書き直す
+- 選び方は `config.json` の `trivia`。欲しい題材が入らないときは `topics` に語を足し、向かない記事が続けて入るときは `exclude` に語を足す
+- これは題材の候補で、豆知識にするかどうかと事実の確認は、使う側が元のページ（`link`）を開いて行う
+
 ### 分類の精度を上げる
 
 - 同じ誤りが2回出たら `config.json` のキーワードに反映する（`keywords` は分類用、`important_keywords` は⭐判定用、`exclude_keywords` は除外）
@@ -319,7 +326,7 @@ git add ichiji/ && git commit -m "ichiji: 一次情報を更新（Antigravity）
 
 | # | 確認内容 | 合格条件 |
 |---|---|---|
-| 1 | `python -m unittest discover -s ichiji -p "test_*.py"` | 全件合格（2026-12-26 時点で66件） |
+| 1 | `python -m unittest discover -s ichiji -p "test_*.py"` | 全件合格（2026-12-26 時点で69件） |
 | 2 | `python ichiji/collect.py --force --dry-run` | 情報源の成功が54件中48件以上。失敗した情報源の名前を報告 |
 | 2b | `python ichiji/collect.py --validate` | 「問題なし（RSS 38 / HTML 16 / ブラウザ 0 / …）」 |
 | 2c | HTML 型の取得 | #2 の結果で 経済産業省・e-Stat 新着統計・食品安全委員会・公正取引委員会 がそれぞれ min_items 件以上、日本流行色協会・オンワードホールディングス・Pinterest と、科学の9ページ（理研・海洋研究開発機構・極地研・森林総研2・水産研究・教育機構・東大・名大・文化庁）が失敗していない。0件の情報源は名前を報告（科学以外はブラウザ補完の対象になる） |
