@@ -252,11 +252,11 @@ class CollectorTest(unittest.TestCase):
         bad["sources"].append({"key": "y", "name": "y", "kind": "企業発表", "url": "https://example.com/y.xml",
                                "default_category": "trend", "title_include": "("})  # 正規表現の誤り
         bad["sources"].append({"key": "z", "name": "z", "kind": "大学", "url": "https://example.com/z.xml",
-                               "default_category": "science", "title_strip": "["})
+                               "default_category": "science", "title_strip": "[", "title_min": "3"})
         bad["watch_keywords"] = [""]
         bad["review_rules"] = "迷うものはそのまま"
         errs = "\n".join(collect.validate(bad))
-        for word in ("重複", "http(s)", "sports", "how", "watch_keywords", "review_rules", "title_include", "title_strip"):
+        for word in ("重複", "http(s)", "sports", "how", "watch_keywords", "review_rules", "title_include", "title_strip", "title_min"):
             self.assertIn(word, errs)
 
     def test_dry_run_writes_nothing(self):
@@ -384,6 +384,20 @@ class CollectorTest(unittest.TestCase):
                   "<li>2026年12月4日 <a href='/news1'>鳥インフルエンザに関する情報を更新しました</a></li></ul>")
         self.assertEqual([x["link"] for x in collect.parse_html_list(future, "https://www.fsc.go.jp/", NOW)],
                          ["https://www.fsc.go.jp/news1"])  # 締切日など発表日でない未来の日付は記事にしない
+
+    def test_short_names_are_titles_when_title_min_is_lowered(self):
+        # e-Stat の新着は「日付・新着／更新・府省・統計名のリンク」が1行に並ぶ。名前が5文字以下の統計は、名前が消えて「新着 総務省」になっていた
+        url = "https://www.e-stat.go.jp/whats-new"
+        self.urls[url] = "<ul>" + "".join(
+            f"<li>2026年12月4日 {row} <a href='/stat-search/files?toukei={n}'>{name}</a></li>" for n, (row, name) in enumerate([
+                ("新着 総務省", "家計調査"), ("新着 厚生労働省", "生命表"), ("更新 農林水産省", "農林水産物輸出入統計"),
+                ("統計の利用案内を更新しました", "詳細")])) + "</ul>"
+        cfg = json.loads(collect.CONFIG_PATH.read_text(encoding="utf-8"))
+        cfg["sources"] = [{"key": "estat", "name": "e-Stat 新着統計", "kind": "政府", "type": "html", "url": url,
+                           "default_category": "stats", "how": "新着", "title_min": 3}]
+        collect.CONFIG_PATH.write_text(json.dumps(cfg, ensure_ascii=False), encoding="utf-8")
+        collect.run(self.args(), fetch=self.fetch, now=NOW)
+        self.assertEqual(set(self.load("stats")), {"家計調査", "生命表", "農林水産物輸出入統計", "統計の利用案内を更新しました"})
 
     def test_time_datetime_inherited_by_nested_links(self):
         # 統計局トップの形（2026-12-06 の実ページの写しから）: li > time[datetime] + div > div > a

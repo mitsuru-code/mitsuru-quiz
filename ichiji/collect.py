@@ -367,7 +367,7 @@ def fetch_html_source(src, fetch, now):
         except Exception as e:
             tried.append(f"{url} → {str(e)[:80]}")
             continue
-        entries = parse_html_list(raw, url, now, src.get("link_include"))
+        entries = parse_html_list(raw, url, now, src.get("link_include"), src.get("title_min", TITLE_MIN))
         tried.append(f"{url} → {len(entries)}件")
         if len(entries) >= need:
             (DEBUG_DIR / f"{src['key']}.html").unlink(missing_ok=True)
@@ -435,7 +435,10 @@ def tidy_title(title):
     return title
 
 
-def parse_html_list(raw, base_url, now, include=None):
+TITLE_MIN = 6  # これより短いリンクの文字（「詳細」「PDF」など）は見出しとみなさない。名前が短い情報源は config.json の title_min で下げる
+
+
+def parse_html_list(raw, base_url, now, include=None, title_min=TITLE_MIN):
     """新着一覧のHTMLから [{title, link, published, summary}] を作る。
     日付が「リンクと同じブロック」か「直前のブロック（dt→dd 等）」にあるリンクだけを記事とみなす（メニュー等を除くため）。"""
     p = _ListParser()
@@ -465,15 +468,15 @@ def parse_html_list(raw, base_url, now, include=None):
             if not date or datetime.fromisoformat(date) > future_limit:  # 締切日・開催日など、発表日でない未来の日付は記事にしない
                 continue
             title = atext.replace(dtext, "").strip(" 　:：-－|｜") if adate else atext
-            if len(title) < 6:  # 「詳細」「PDF」などはブロックの文字（日付と短いリンク文字を除く）を見出しにする
+            if len(title) < title_min:  # 「詳細」「PDF」などはブロックの文字（日付と短いリンク文字を除く）を見出しにする
                 title = text.replace(find_jdate(text, now)[1], "")
                 for o in b["anchors"]:
                     ot = clean_text("".join(o["text"]))
-                    if ot and len(ot) < 6:
+                    if ot and len(ot) < title_min:
                         title = title.replace(ot, "")
                 title = clean_text(title).strip(" 　:：-－|｜")
             title = tidy_title(re.sub(r"\s*[（(]\s*(PDF|pdf)[^）)]*[）)]\s*$", "", title))
-            if len(title) < 6:
+            if len(title) < title_min:
                 continue
             seen.add(link)
             out.append({"title": title[:200], "link": link, "published": date, "summary": ""})
@@ -1225,8 +1228,9 @@ def validate(cfg):
             errors.append(f"sources[{label}].type は html・browser か、書かない（RSS）のどれか")
         if src.get("type") in ("browser", "html") and not src.get("how"):
             errors.append(f"sources[{label}] はRSSが無いので how（どの欄を読むか。ブラウザ収集の手がかり）を書く")
-        if "min_items" in src and not (isinstance(src["min_items"], int) and src["min_items"] >= 1):
-            errors.append(f"sources[{label}].min_items は1以上の整数にしてください")
+        for f in ("min_items", "title_min"):
+            if f in src and not (isinstance(src[f], int) and src[f] >= 1):
+                errors.append(f"sources[{label}].{f} は1以上の整数にしてください")
         alt = src.get("alt_urls", [])
         if not (isinstance(alt, list) and all(isinstance(u, str) and u.startswith(("http://", "https://")) for u in alt)):
             errors.append(f"sources[{label}].alt_urls は http(s) で始まるURLのリストにしてください")
