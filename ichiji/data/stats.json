@@ -1,7 +1,7 @@
 {
   "category": "stats",
   "label": "統計・経済指標",
-  "updated_at": "2026-12-26T18:00:29+09:00",
+  "updated_at": "2026-12-26T21:57:42+09:00",
   "items": [
     {
       "id": "prtimes-d1eb9b92bef7bafd",
@@ -1160,6 +1160,61 @@
       "collected_at": "2026-12-26T02:22:53+09:00"
     },
     {
+      "id": "stat-682a3d6aa5bd15c7",
+      "title": "労働力調査（基本集計）2026年（令和8年）11月分",
+      "link": "https://www.stat.go.jp/data/roudou/sokuhou/tsuki/index.html",
+      "published": "2026-12-25T00:00:00+09:00",
+      "summary": "",
+      "source": "総務省統計局",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-26T21:57:42+09:00"
+    },
+    {
+      "id": "stat-e4099d6b3f0cdc82",
+      "title": "消費者物価指数（東京都区部－2026年（令和8年）12月分中旬速報値）（2025年基準）",
+      "link": "https://www.stat.go.jp/data/cpi/sokuhou/tsuki/index-t.html",
+      "published": "2026-12-25T00:00:00+09:00",
+      "summary": "",
+      "source": "総務省統計局",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "指数",
+        "物価",
+        "消費者物価",
+        "速報"
+      ],
+      "important": true,
+      "important_reasons": [
+        "消費者物価指数"
+      ],
+      "decided_by": "rule",
+      "collected_at": "2026-12-26T21:57:42+09:00"
+    },
+    {
+      "id": "stat-42fdc8615b3e9eec",
+      "title": "小売物価統計調査 主要品目の東京都区部小売価格及び全国統一価格品目の価格（2026年12月分）",
+      "link": "https://www.stat.go.jp/data/kouri/doukou/3.html",
+      "published": "2026-12-25T00:00:00+09:00",
+      "summary": "",
+      "source": "総務省統計局",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "統計",
+        "物価"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-26T21:57:42+09:00"
+    },
+    {
       "id": "prtimes-7eae8c343d384ad0",
       "title": "【新レポート発行】不動産フラッシュ「2026年度 賃貸住宅市場調査速報」",
       "link": "https://prtimes.jp/main/html/rd/p/000000412.000036656.html",
@@ -1659,6 +1714,21 @@
       "important_reasons": [],
       "decided_by": "agent",
       "collected_at": "2026-12-24T16:08:11+09:00"
+    },
+    {
+      "id": "stat-676ef500d0b9460f",
+      "title": "住民基本台帳人口移動報告 2026年（令和8年）11月分",
+      "link": "https://www.stat.go.jp/data/idou/sokuhou/tsuki/index.html",
+      "published": "2026-12-24T00:00:00+09:00",
+      "summary": "",
+      "source": "総務省統計局",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-26T21:57:42+09:00"
     },
     {
       "id": "prtimes-56e410136712a5d9",
@@ -2610,6 +2680,60 @@
       "collected_at": "2026-12-21T19:12:03+09:00"
     },
     {
+      "id": "stat-a9e6efc729480b63",
+      "title": "人口推計（2026年（令和8年）12月報）",
+      "link": "https://www.stat.go.jp/data/jinsui/new.html",
+      "published": "2026-12-21T00:00:00+09:00",
+      "summary": "",
+      "source": "総務省統計局",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "月報",
+        "推計"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-26T21:57:42+09:00"
+    },
+    {
+      "id": "stat-f4df4c1f947d1cfc",
+      "title": "「統計調査ニュース」（統計局発行の広報紙）令和8年12月号",
+      "link": "https://www.stat.go.jp/info/t-news/index.html",
+      "published": "2026-12-21T00:00:00+09:00",
+      "summary": "",
+      "source": "総務省統計局",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "統計"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-26T21:57:42+09:00"
+    },
+    {
+      "id": "stat-54360fc7682afc91",
+      "title": "サービス産業動態統計調査（2026年（令和8年）10月分速報、2026年（令和8年）7月分確報）",
+      "link": "https://www.stat.go.jp/data/mbss/kekka.html",
+      "published": "2026-12-21T00:00:00+09:00",
+      "summary": "",
+      "source": "総務省統計局",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "統計",
+        "速報",
+        "確報"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-26T21:57:42+09:00"
+    },
+    {
       "id": "prtimes-680d33bc3f33662f",
       "title": "円普通預金金利を0.50％から0.60％へ 来年1/1より引き上げ",
       "link": "https://prtimes.jp/main/html/rd/p/000000365.000034650.html",
@@ -3237,6 +3361,42 @@
       "important_reasons": [],
       "decided_by": "rule",
       "collected_at": "2026-12-21T19:12:03+09:00"
+    },
+    {
+      "id": "stat-5720cc68cdb79807",
+      "title": "令和7年国勢調査 移動人口の男女・年齢等集計結果",
+      "link": "https://www.stat.go.jp/data/kokusei/2025/kekka.html",
+      "published": "2026-12-18T00:00:00+09:00",
+      "summary": "",
+      "source": "総務省統計局",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-26T21:57:42+09:00"
+    },
+    {
+      "id": "stat-fbc8f36b0333d6d3",
+      "title": "消費者物価指数（全国－2026年（令和8年）11月分）（2025年基準）",
+      "link": "https://www.stat.go.jp/data/cpi/sokuhou/tsuki/index-z.html",
+      "published": "2026-12-18T00:00:00+09:00",
+      "summary": "",
+      "source": "総務省統計局",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "指数",
+        "物価",
+        "消費者物価"
+      ],
+      "important": true,
+      "important_reasons": [
+        "消費者物価指数"
+      ],
+      "decided_by": "rule",
+      "collected_at": "2026-12-26T21:57:42+09:00"
     },
     {
       "id": "tdnet-0c5e48ed798079af",
@@ -6954,36 +7114,6 @@
       "collected_at": "2026-12-06T11:59:24+09:00"
     },
     {
-      "id": "stat-5720cc68cdb79807",
-      "title": "令和7年国勢調査 小地域集計（人口等基本集計に関する集計）結果",
-      "link": "https://www.stat.go.jp/data/kokusei/2025/kekka.html",
-      "published": "2026-12-01T00:00:00+09:00",
-      "summary": "",
-      "source": "総務省統計局",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "agent",
-      "collected_at": "2026-12-06T12:32:00+09:00"
-    },
-    {
-      "id": "stat-682a3d6aa5bd15c7",
-      "title": "労働力調査（基本集計）2026年（令和8年）10月分",
-      "link": "https://www.stat.go.jp/data/roudou/sokuhou/tsuki/index.html",
-      "published": "2026-12-01T00:00:00+09:00",
-      "summary": "",
-      "source": "総務省統計局",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "agent",
-      "collected_at": "2026-12-06T12:32:00+09:00"
-    },
-    {
       "id": "boj-932046b1922f8046",
       "title": "決済動向（10月）",
       "link": "http://www.boj.or.jp/statistics/set/kess/release/2026/kess2610.pdf",
@@ -7035,46 +7165,6 @@
       "collected_at": "2026-12-06T11:59:24+09:00"
     },
     {
-      "id": "stat-e4099d6b3f0cdc82",
-      "title": "消費者物価指数（東京都区部－2026年（令和8年）11月分中旬速報値）（2025年基準）",
-      "link": "https://www.stat.go.jp/data/cpi/sokuhou/tsuki/index-t.html",
-      "published": "2026-11-27T00:00:00+09:00",
-      "summary": "",
-      "source": "総務省統計局",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [
-        "指数",
-        "物価",
-        "消費者物価",
-        "速報"
-      ],
-      "important": true,
-      "important_reasons": [
-        "消費者物価指数"
-      ],
-      "decided_by": "rule",
-      "collected_at": "2026-12-06T12:32:00+09:00"
-    },
-    {
-      "id": "stat-42fdc8615b3e9eec",
-      "title": "小売物価統計調査 主要品目の東京都区部小売価格及び全国統一価格品目の価格（2026年11月分）",
-      "link": "https://www.stat.go.jp/data/kouri/doukou/3.html",
-      "published": "2026-11-27T00:00:00+09:00",
-      "summary": "",
-      "source": "総務省統計局",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [
-        "統計",
-        "物価"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-06T12:32:00+09:00"
-    },
-    {
       "id": "boj-66b5586e571b3dd7",
       "title": "金融安定理事会による「グローバルなシステム上重要な銀行（G-SIB）の2026年リスト」の公表について",
       "link": "http://www.boj.or.jp/finsys/intlact_fs/kisei/kis261126a.htm",
@@ -7121,21 +7211,6 @@
       "important_reasons": [],
       "decided_by": "rule",
       "collected_at": "2026-12-06T11:26:02+09:00"
-    },
-    {
-      "id": "stat-676ef500d0b9460f",
-      "title": "住民基本台帳人口移動報告 2026年（令和8年）10月分",
-      "link": "https://www.stat.go.jp/data/idou/sokuhou/tsuki/index.html",
-      "published": "2026-11-26T00:00:00+09:00",
-      "summary": "",
-      "source": "総務省統計局",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "agent",
-      "collected_at": "2026-12-06T12:32:00+09:00"
     },
     {
       "id": "boj-b8eca9083b033818",

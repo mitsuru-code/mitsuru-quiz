@@ -1,6 +1,62 @@
 {
-  "fetched_at": "2026-12-26T20:58:31+09:00",
+  "fetched_at": "2026-12-26T21:57:42+09:00",
   "sources": {
+    "kantei": {
+      "name": "首相官邸",
+      "ok": true,
+      "fetched": 25,
+      "new": 0,
+      "skipped": 0
+    },
+    "egov_pcm": {
+      "name": "e-Gov パブリックコメント",
+      "ok": true,
+      "fetched": 32,
+      "new": 0,
+      "skipped": 0
+    },
+    "digital": {
+      "name": "デジタル庁",
+      "ok": true,
+      "fetched": 40,
+      "new": 0,
+      "skipped": 3
+    },
+    "meti": {
+      "name": "経済産業省",
+      "ok": true,
+      "fetched": 19,
+      "new": 0,
+      "skipped": 0
+    },
+    "mlit": {
+      "name": "国土交通省",
+      "ok": true,
+      "fetched": 15,
+      "new": 0,
+      "skipped": 0
+    },
+    "soumu": {
+      "name": "総務省",
+      "ok": true,
+      "fetched": 20,
+      "new": 0,
+      "skipped": 1
+    },
+    "mhlw": {
+      "name": "厚生労働省",
+      "ok": true,
+      "fetched": 40,
+      "new": 0,
+      "skipped": 1
+    },
+    "maff": {
+      "name": "農林水産省",
+      "ok": true,
+      "fetched": 40,
+      "new": 0,
+      "skipped": 0
+    },
     "caa": {
       "name": "消費者庁",
       "ok": true,
@@ -8,12 +64,40 @@
       "new": 0,
       "skipped": 0
     },
+    "fsa": {
+      "name": "金融庁",
+      "ok": true,
+      "fetched": 15,
+      "new": 0,
+      "skipped": 0
+    },
+    "mof": {
+      "name": "財務省",
+      "ok": true,
+      "fetched": 40,
+      "new": 0,
+      "skipped": 10
+    },
     "tdnet": {
       "name": "TDnet適時開示",
       "ok": true,
       "fetched": 348,
       "new": 0,
       "skipped": 125
+    },
+    "prtimes": {
+      "name": "PR TIMES",
+      "ok": true,
+      "fetched": 60,
+      "new": 3,
+      "skipped": 35
+    },
+    "stat": {
+      "name": "総務省統計局",
+      "ok": true,
+      "fetched": 14,
+      "new": 9,
+      "skipped": 0
     },
     "fsc": {
       "name": "食品安全委員会",
@@ -28,16 +112,454 @@
       "fetched": 36,
       "new": 0,
       "skipped": 1
+    },
+    "jafca": {
+      "name": "日本流行色協会（JAFCA）",
+      "ok": true,
+      "fetched": 2,
+      "new": 0,
+      "skipped": 8
+    },
+    "shibuya109lab": {
+      "name": "SHIBUYA109 lab.",
+      "ok": true,
+      "fetched": 40,
+      "new": 0,
+      "skipped": 187
+    },
+    "world": {
+      "name": "ワールド",
+      "ok": true,
+      "fetched": 24,
+      "new": 0,
+      "skipped": 176
+    },
+    "gu": {
+      "name": "ジーユー（GU）",
+      "ok": true,
+      "fetched": 6,
+      "new": 0,
+      "skipped": 199
+    },
+    "shimamura": {
+      "name": "しまむら",
+      "ok": true,
+      "fetched": 2,
+      "new": 0,
+      "skipped": 198
+    },
+    "yamato": {
+      "name": "きものやまと",
+      "ok": true,
+      "fetched": 40,
+      "new": 0,
+      "skipped": 154
+    },
+    "onward": {
+      "name": "オンワードホールディングス",
+      "ok": true,
+      "fetched": 21,
+      "new": 0,
+      "skipped": 151
+    },
+    "pinterest": {
+      "name": "Pinterest",
+      "ok": true,
+      "fetched": 1,
+      "new": 0,
+      "skipped": 2
+    },
+    "lycorp": {
+      "name": "LINEヤフー",
+      "ok": true,
+      "fetched": 6,
+      "new": 0,
+      "skipped": 194
+    },
+    "mercari": {
+      "name": "メルカリ",
+      "ok": true,
+      "fetched": 24,
+      "new": 0,
+      "skipped": 187
+    },
+    "rakuten": {
+      "name": "楽天グループ",
+      "ok": true,
+      "fetched": 7,
+      "new": 0,
+      "skipped": 194
+    },
+    "mynavi_teens": {
+      "name": "マイナビティーンズラボ",
+      "ok": true,
+      "fetched": 2,
+      "new": 0,
+      "skipped": 198
+    },
+    "amf": {
+      "name": "AMF（JC・JK流行語大賞）",
+      "ok": true,
+      "fetched": 25,
+      "new": 0,
+      "skipped": 29
+    },
+    "lineresearch": {
+      "name": "LINEリサーチ",
+      "ok": true,
+      "fetched": 6,
+      "new": 0,
+      "skipped": 4
+    },
+    "intage": {
+      "name": "インテージ 知るギャラリー",
+      "ok": true,
+      "fetched": 3,
+      "new": 0,
+      "skipped": 7
+    },
+    "cookpad": {
+      "name": "クックパッド",
+      "ok": true,
+      "fetched": 14,
+      "new": 0,
+      "skipped": 197
+    },
+    "gnavi": {
+      "name": "ぐるなび",
+      "ok": true,
+      "fetched": 8,
+      "new": 0,
+      "skipped": 195
+    },
+    "jaxa": {
+      "name": "JAXA",
+      "ok": true,
+      "fetched": 10,
+      "new": 0,
+      "skipped": 10
+    },
+    "naro": {
+      "name": "農研機構",
+      "ok": true,
+      "fetched": 13,
+      "new": 0,
+      "skipped": 2
+    },
+    "riken": {
+      "name": "理化学研究所",
+      "ok": true,
+      "fetched": 40,
+      "new": 0,
+      "skipped": 0
+    },
+    "jamstec": {
+      "name": "海洋研究開発機構",
+      "ok": true,
+      "fetched": 40,
+      "new": 0,
+      "skipped": 13
+    },
+    "nipr": {
+      "name": "国立極地研究所",
+      "ok": true,
+      "fetched": 3,
+      "new": 0,
+      "skipped": 28
+    },
+    "ffpri": {
+      "name": "森林総合研究所",
+      "ok": true,
+      "fetched": 38,
+      "new": 0,
+      "skipped": 25
+    },
+    "ffpri_press": {
+      "name": "森林総合研究所",
+      "ok": true,
+      "fetched": 40,
+      "new": 0,
+      "skipped": 30
+    },
+    "fra": {
+      "name": "水産研究・教育機構",
+      "ok": true,
+      "fetched": 40,
+      "new": 0,
+      "skipped": 105
+    },
+    "u_tokyo": {
+      "name": "東京大学",
+      "ok": true,
+      "fetched": 16,
+      "new": 0,
+      "skipped": 4
+    },
+    "nagoya_u": {
+      "name": "名古屋大学",
+      "ok": true,
+      "fetched": 11,
+      "new": 0,
+      "skipped": 0
+    },
+    "bunka": {
+      "name": "文化庁",
+      "ok": true,
+      "fetched": 37,
+      "new": 0,
+      "skipped": 163
+    },
+    "mext": {
+      "name": "文部科学省",
+      "ok": true,
+      "fetched": 0,
+      "new": 0,
+      "skipped": 21
+    },
+    "jst": {
+      "name": "科学技術振興機構",
+      "ok": true,
+      "fetched": 8,
+      "new": 0,
+      "skipped": 1
+    },
+    "scienceportal": {
+      "name": "サイエンスポータル",
+      "ok": true,
+      "fetched": 8,
+      "new": 0,
+      "skipped": 2
+    },
+    "ndl_ca": {
+      "name": "国立国会図書館",
+      "ok": true,
+      "fetched": 17,
+      "new": 0,
+      "skipped": 13
     }
   },
   "new_counts": {
     "policy": 0,
-    "product": 0,
-    "corporate": 0,
-    "stats": 0,
+    "product": 1,
+    "corporate": 2,
+    "stats": 9,
     "safety": 0,
     "trend": 0,
     "science": 0
   },
-  "new_items": []
+  "new_items": [
+    {
+      "id": "prtimes-697a92a28ec5f0d0",
+      "title": "株式会社外為どっとコム、全取引サービスのログイン認証に「パスキー（Passkey）」導入",
+      "link": "https://prtimes.jp/main/html/rd/p/000000939.000052387.html",
+      "published": "2026-12-26T21:40:02+09:00",
+      "summary": "[株式会社外為どっとコム] 株式会社外為どっとコム（本社：東京都港区、代表取締役社長：竹内 淳）は、2026年12月19日（土）より、お客様の大切な資産をより強固に保護し、快適なお取引環境を提供するため、全取引サービスのログイン認証方...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-26T21:57:42+09:00"
+    },
+    {
+      "id": "prtimes-c395c76b3e2cb9c5",
+      "title": "【上場達成】Next IPO Club、41社目の新規上場企業が誕生～M&Aロイヤルアドバイザリー～",
+      "link": "https://prtimes.jp/main/html/rd/p/000000369.000054393.html",
+      "published": "2026-12-26T21:40:02+09:00",
+      "summary": "[IR Robotics] 株式会社IR Robotics（本社：東京都千代田区、代表取締役 金 成柱、HP：http://ir-robotics.co.jp/）が運営する、本気でIPOを実現したい企業のための会員制コミュニティ「Next IPO Club」から41社目の新規上場企...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "M&A",
+        "代表取締役",
+        "上場"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-26T21:57:42+09:00"
+    },
+    {
+      "id": "prtimes-8ab3c6aefac00931",
+      "title": "高原クリニックイノベーティブスキャン、公式ホームページをリニューアル ― 症例画像を通じた画像診断医療の情報発信を強化",
+      "link": "https://prtimes.jp/main/html/rd/p/000000003.000188663.html",
+      "published": "2026-12-26T20:10:02+09:00",
+      "summary": "[高原クリニックイノベーティブスキャン] 高原クリニック イノベーティブスキャン（東京都世田谷区宮坂、院長：高原太郎）は、2026年12月1日、公式ホームページをリニューアルしました。 今回のリニューアルを機に、検査内容や施設の紹介に加え、今後はMR...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "リニューアル"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-26T21:57:42+09:00"
+    },
+    {
+      "id": "stat-682a3d6aa5bd15c7",
+      "title": "労働力調査（基本集計）2026年（令和8年）11月分",
+      "link": "https://www.stat.go.jp/data/roudou/sokuhou/tsuki/index.html",
+      "published": "2026-12-25T00:00:00+09:00",
+      "summary": "",
+      "source": "総務省統計局",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-26T21:57:42+09:00"
+    },
+    {
+      "id": "stat-e4099d6b3f0cdc82",
+      "title": "消費者物価指数（東京都区部－2026年（令和8年）12月分中旬速報値）（2025年基準）",
+      "link": "https://www.stat.go.jp/data/cpi/sokuhou/tsuki/index-t.html",
+      "published": "2026-12-25T00:00:00+09:00",
+      "summary": "",
+      "source": "総務省統計局",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "指数",
+        "物価",
+        "消費者物価",
+        "速報"
+      ],
+      "important": true,
+      "important_reasons": [
+        "消費者物価指数"
+      ],
+      "decided_by": "rule",
+      "collected_at": "2026-12-26T21:57:42+09:00"
+    },
+    {
+      "id": "stat-42fdc8615b3e9eec",
+      "title": "小売物価統計調査 主要品目の東京都区部小売価格及び全国統一価格品目の価格（2026年12月分）",
+      "link": "https://www.stat.go.jp/data/kouri/doukou/3.html",
+      "published": "2026-12-25T00:00:00+09:00",
+      "summary": "",
+      "source": "総務省統計局",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "統計",
+        "物価"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-26T21:57:42+09:00"
+    },
+    {
+      "id": "stat-676ef500d0b9460f",
+      "title": "住民基本台帳人口移動報告 2026年（令和8年）11月分",
+      "link": "https://www.stat.go.jp/data/idou/sokuhou/tsuki/index.html",
+      "published": "2026-12-24T00:00:00+09:00",
+      "summary": "",
+      "source": "総務省統計局",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-26T21:57:42+09:00"
+    },
+    {
+      "id": "stat-a9e6efc729480b63",
+      "title": "人口推計（2026年（令和8年）12月報）",
+      "link": "https://www.stat.go.jp/data/jinsui/new.html",
+      "published": "2026-12-21T00:00:00+09:00",
+      "summary": "",
+      "source": "総務省統計局",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "月報",
+        "推計"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-26T21:57:42+09:00"
+    },
+    {
+      "id": "stat-f4df4c1f947d1cfc",
+      "title": "「統計調査ニュース」（統計局発行の広報紙）令和8年12月号",
+      "link": "https://www.stat.go.jp/info/t-news/index.html",
+      "published": "2026-12-21T00:00:00+09:00",
+      "summary": "",
+      "source": "総務省統計局",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "統計"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-26T21:57:42+09:00"
+    },
+    {
+      "id": "stat-54360fc7682afc91",
+      "title": "サービス産業動態統計調査（2026年（令和8年）10月分速報、2026年（令和8年）7月分確報）",
+      "link": "https://www.stat.go.jp/data/mbss/kekka.html",
+      "published": "2026-12-21T00:00:00+09:00",
+      "summary": "",
+      "source": "総務省統計局",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "統計",
+        "速報",
+        "確報"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-26T21:57:42+09:00"
+    },
+    {
+      "id": "stat-5720cc68cdb79807",
+      "title": "令和7年国勢調査 移動人口の男女・年齢等集計結果",
+      "link": "https://www.stat.go.jp/data/kokusei/2025/kekka.html",
+      "published": "2026-12-18T00:00:00+09:00",
+      "summary": "",
+      "source": "総務省統計局",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-26T21:57:42+09:00"
+    },
+    {
+      "id": "stat-fbc8f36b0333d6d3",
+      "title": "消費者物価指数（全国－2026年（令和8年）11月分）（2025年基準）",
+      "link": "https://www.stat.go.jp/data/cpi/sokuhou/tsuki/index-z.html",
+      "published": "2026-12-18T00:00:00+09:00",
+      "summary": "",
+      "source": "総務省統計局",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "指数",
+        "物価",
+        "消費者物価"
+      ],
+      "important": true,
+      "important_reasons": [
+        "消費者物価指数"
+      ],
+      "decided_by": "rule",
+      "collected_at": "2026-12-26T21:57:42+09:00"
+    }
+  ]
 }
