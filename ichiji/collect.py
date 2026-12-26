@@ -671,6 +671,13 @@ def item_id(source_key, link):
     return f"{source_key}-{hashlib.sha1(link.encode('utf-8')).hexdigest()[:16]}"
 
 
+def other_scheme(link):
+    """http と https を入れ替えたリンク。日銀の RSS は、同じ発表のリンクを日によって両方の形で配るため、同じ記事として扱う。"""
+    if link.startswith("https://"):
+        return "http://" + link[8:]
+    return "https://" + link[7:] if link.startswith("http://") else link
+
+
 def sort_key(it):
     return it.get("published") or it.get("collected_at") or ""
 
@@ -709,7 +716,7 @@ def build_digest(store, cfg, now, run_new):
     ]
     reg = regulation_items(store, now)[:15]
     if reg:
-        lines += ["## 規制ウォッチ（食品の表示・添加物・基準値などの制度変更。直近14日）", ""]
+        lines += ["## 規制ウォッチ（食品の表示・添加物・基準値・消費税率などの制度変更。直近14日）", ""]
         lines += [f"- ⭐ {fmt_line(it)}" for it in reg]
         lines.append("")
     for key, cat in cfg["categories"].items():
@@ -733,6 +740,29 @@ def build_digest(store, cfg, now, run_new):
             lines.append(f"- {mark}{fmt_line(it)}")
         lines.append("")
     return "\n".join(lines)
+
+
+def merge_schemes(store):
+    """リンクの http と https だけが違う保存済みの記事を1件にまとめる（先に集めたほうを残し、⭐はどちらかにあれば残す）。
+    消したほうの id は既読（state.json の seen）に残るので、次の収集で戻ることはない。戻り値は変わった分類。"""
+    groups = {}
+    for k, items in store.items():
+        for it in items:
+            groups.setdefault((it["id"].rsplit("-", 1)[0], it["link"].split("://", 1)[-1]), []).append((k, it))
+    changed = set()
+    for rows in groups.values():
+        if len(rows) < 2:
+            continue
+        rows.sort(key=lambda r: r[1].get("collected_at") or "")
+        (home, keep), twins = rows[0], rows[1:]
+        for k, it in twins:
+            if it.get("important"):
+                keep["important"] = True
+                keep["important_reasons"] = sorted(set((keep.get("important_reasons") or []) + (it.get("important_reasons") or [])))
+            store[k] = [x for x in store[k] if x is not it]
+            changed.add(k)
+        changed.add(home)
+    return changed
 
 
 def is_regulation(it):
@@ -854,6 +884,7 @@ def run(args, fetch=http_get, now=None):
     state = load_json(STATE_PATH, {"last_fetch": {}})
     renormed = set()
     store = load_store(cfg, renormed)
+    renormed |= merge_schemes(store)
     renormed |= retag_regulation(store, cfg)
 
     if getattr(args, "review", False):
@@ -903,7 +934,7 @@ def run(args, fetch=http_get, now=None):
         entries = entries[: src.get("max_items", 40)]
         for e in entries:
             iid = item_id(src["key"], e["link"])
-            if iid in seen:
+            if iid in seen or item_id(src["key"], other_scheme(e["link"])) in seen:
                 continue
             if is_excluded(e, cfg):
                 skipped += 1

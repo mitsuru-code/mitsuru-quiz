@@ -703,6 +703,18 @@ class CollectorTest(unittest.TestCase):
         self.assertEqual([r["link"][-1] for r in rows], ["x", "m", "n"])
         self.assertEqual(rows[2]["title"], "添加物の使用基準の改正")  # 収集した記事のほうを使う
 
+    def test_shipped_watch_covers_consumption_tax(self):
+        """出荷時の設定で、消費税率の変更が規制ウォッチに入ること（見出しは2026-12の実物）。税の話でも税率に触れないものは入れない。"""
+        cfg = json.loads(self.orig["CONFIG_PATH"].read_text(encoding="utf-8"))
+        src = {s["key"]: s for s in cfg["sources"]}
+        for key, title, want in (
+                ("mof", "令和９年度及び令和10年度の飲食料品に係る消費税率の臨時的な引下げに関する政省令", True),
+                ("jftc", "飲食料品の消費税率引下げに伴う特設ページの開設について", True),
+                ("maff", "飲食料品消費税率の臨時的な引下げに伴う食品事業者及び外食事業者への支援策に関する地方説明会の開催について", True),
+                ("mof", "令和８年度 10月末租税及び印紙収入、収入額調", False)):
+            _, _, imp, _ = collect.classify({"title": title}, src[key], cfg)
+            self.assertEqual("規制:消費税率" in imp, want, title)
+
     def test_shipped_regulation_extra_is_valid(self):
         """リポジトリに入れてある「手で足す記事」が全件使えること（書き間違いがあると黙って対象から外れるため）。"""
         collect.REGULATION_EXTRA = self.orig["REGULATION_EXTRA"]
@@ -742,6 +754,30 @@ class CollectorTest(unittest.TestCase):
         ]), encoding="utf-8")
         self.assertEqual(collect.run(self.args(apply_review=str(decisions)), now=NOW), 0)
         self.assertNotIn("令和8年度物流パートナーシップ優良事業者を募集します", self.load("policy"))
+
+    def test_http_and_https_links_are_the_same_article(self):
+        """リンクの http と https だけが違う記事は、新しく足さない。前に両方保存した分は1件にまとめる（⭐は残す）。"""
+        url = next(u for u, body in self.urls.items() if body is CAA)
+        collect.run(self.args(), fetch=self.fetch, now=NOW)
+        before = {k: list(self.load(k)) for k in collect.CATEGORIES}
+        self.urls[url] = CAA.replace(b"https://www.caa.go.jp", b"http://www.caa.go.jp")
+        collect.run(self.args(), fetch=self.fetch, now=NOW)
+        self.assertEqual(json.loads(collect.LATEST_PATH.read_text(encoding="utf-8"))["new_items"], [])
+        self.assertEqual({k: list(self.load(k)) for k in collect.CATEGORIES}, before)
+
+        first = next(it for it in self.load("safety").values() if it["link"].endswith("/notice/1"))
+        self.assertNotIn("エージェント判定", first["important_reasons"])
+        twin = dict(first, id=collect.item_id("caa", "http://www.caa.go.jp/notice/1"), link="http://www.caa.go.jp/notice/1",
+                    collected_at="2026-12-06T00:00:00+09:00", important=True, important_reasons=["エージェント判定"])
+        path = collect.DATA_DIR / "safety.json"
+        data = json.loads(path.read_text(encoding="utf-8"))
+        data["items"].insert(0, twin)
+        path.write_text(json.dumps(data, ensure_ascii=False), encoding="utf-8")
+        collect.run(self.args(), fetch=self.fetch, now=NOW)
+        kept = [it for it in json.loads(path.read_text(encoding="utf-8"))["items"] if it["link"].endswith("/notice/1")]
+        self.assertEqual([it["id"] for it in kept], [first["id"]])  # 先に集めたほうが残る
+        self.assertTrue(kept[0]["important"])
+        self.assertIn("エージェント判定", kept[0]["important_reasons"])  # ⭐の理由は、消したほうの分も残す
 
     def test_review_move_updates_category(self):
         import io

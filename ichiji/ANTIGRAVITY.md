@@ -46,7 +46,7 @@ ichiji/ANTIGRAVITY.md を読んで、§5「エージェントが行うセット�
 ```
 【PC が寝ていても動く】
 ┌─ GitHub Actions（毎時・無料）──────────────────────────────┐
-│ RSS 36件＋RSSの無い16ページ（一覧ページから日付付きリンクを抽出）       │
+│ RSS 38件＋RSSの無い16ページ（一覧ページから日付付きリンクを抽出）       │
 │ → キーワード規則で7分類 → ichiji/data/ にコミット                   │
 └────────────────────────────────────────────────┘
 ┌─ クラウド連携係（Claude のクラウド定期タスク・1日2回）──────────────┐
@@ -132,7 +132,7 @@ HTML 型（`"type": "html"`）は、一覧ページの中で「日付（令和8�
 
 | 項目 | 内容 |
 |---|---|
-| `id` | `情報源キー-URLのSHA1先頭16桁`。重複排除のキー |
+| `id` | `情報源キー-URLのSHA1先頭16桁`。重複排除のキー。URL の http と https だけが違うものは同じ記事として扱い、先に集めた1件だけを残す |
 | `title` / `link` / `summary` | 見出し / 個別ページのURL（utm等は除去）/ 要約（RSSにあれば。200字まで） |
 | `published` | 発表日時（JST、ISO 8601）。不明なら null |
 | `source` / `source_kind` | 情報源名 / 政府・決算開示・企業発表・企業HP・団体・調査・研究機関・大学・紹介 |
@@ -173,7 +173,7 @@ HTML 型（`"type": "html"`）は、一覧ページの中で「日付（令和8�
 1. 前提を確認する: `python3 --version`（3.10以上）、`git status`（ルートが `mitsuru-quiz`）、`git remote -v`（GitHubにpushできる認証があること。`git push --dry-run` で確認）
 2. `.agents/rules/ichiji.md` と `.agents/skills/` の2つのスキルが読み込まれていることを確認する（Customizations の一覧に出る）
 3. 作業フォルダを用意する: `mkdir -p ichiji/inbox`（`.gitignore` 済み）
-4. 試験を実行する: `python -m unittest discover -s ichiji -p "test_*.py"` → 全件合格（2026-12-24 時点で64件）
+4. 試験を実行する: `python -m unittest discover -s ichiji -p "test_*.py"` → 全件合格（2026-12-26 時点で66件）
 5. 書き込みなしで実際に取得してみる: `python ichiji/collect.py --force --dry-run` → 失敗した情報源があれば名前を控える
 6. §5-B をユーザーに案内し、完了を待つ
 7. §7 の受け入れ試験を実行する
@@ -219,7 +219,7 @@ Antigravity CLI（`agy`）を入れてあれば、Windows のタスクスケジ�
 - **直したとき**: `daily.py` と `config.json` は `git pull` した日から効く。`agy-daily.ps1` は動き始めに読み込まれるので、効くのは次の回から
 
 1. インストールと確認（初回のみ）: PowerShell で `irm https://antigravity.google/cli/install.ps1 | iex` → 開き直して `agy login` → `agy --version`。`agy` が見つからないときは `%LOCALAPPDATA%\agy\bin` を PATH に足す。リポジトリのフォルダで `git config user.name` と `git config user.email` が表示されることも確かめる（空ならコミットできないので、`git config user.name "名前"`・`git config user.email "メール"` で設定する。アプリは自分で名前を付けてコミットするが、CLI はこの設定を使う。未設定のときスクリプトは実行せずに記録に書いて止まる）
-2. 試運転: リポジトリのルートで `agy -p "ichiji/ANTIGRAVITY.md の §7 の表の #1 だけを実行し、結果を1行で報告して" --model claude-sonnet-5-5-medium --mode auto --print-timeout 10m` →「64件合格」が返る（終了コードが 1 でも、PowerShell の `InitializeDefaultDrives` 警告だけなら問題なし）
+2. 試運転: リポジトリのルートで `agy -p "ichiji/ANTIGRAVITY.md の §7 の表の #1 だけを実行し、結果を1行で報告して" --model claude-sonnet-5-5-medium --mode auto --print-timeout 10m` →「66件合格」が返る（終了コードが 1 でも、PowerShell の `InitializeDefaultDrives` 警告だけなら問題なし）
 3. タスクスケジューラに登録（PowerShell。パスは自分のリポジトリの場所に合わせる）:
    ```powershell
    $a = New-ScheduledTaskAction -Execute 'powershell.exe' -Argument '-NoProfile -ExecutionPolicy Bypass -File "C:\AG作業\mitsuru-quiz\ichiji\agy-daily.ps1"'
@@ -296,7 +296,7 @@ git add ichiji/ && git commit -m "ichiji: 一次情報を更新（Antigravity）
 
 ### 規制ウォッチ（規制改正の影響チェックの入口。2026-12-19 追加）
 
-- `config.json` の `regulation_watch` にある官庁（厚労省・農水省・消費者庁・食品安全委員会・e-Gov パブコメ）の記事で、食品の表示・アレルゲン・添加物・残留農薬などの語を含むものは、分類を問わず⭐にし、理由に「規制:<語>」を付ける。制度の変更ではない日々の更新や個別企業への処分は `exclude` の語で外す。保存済みの記事にも、次の実行で印が付く
+- `config.json` の `regulation_watch` にある官庁（厚労省・農水省・消費者庁・食品安全委員会・e-Gov パブコメ・財務省・公取委）の記事で、食品の表示・アレルゲン・添加物・残留農薬・消費税率などの語を含むものは、分類を問わず⭐にし、理由に「規制:<語>」を付ける。制度の変更ではない日々の更新や個別企業への処分は `exclude` の語で外す。保存済みの記事にも、次の実行で印が付く
 - `ichiji/digest.md` の先頭に「規制ウォッチ」の欄（直近14日）が出る。見直し（`--apply-review`）で other にされても、規制ウォッチの記事は外さない
 - `python ichiji/collect.py --regulation` で、まだ抜き出していない記事を古い順に `ichiji/inbox/regulation.json` に書き出し、スキル `ichiji-regulation` が原文から論点と影響キーを出典付きで抜き出して `ichiji/regulation/` に置く。抜き出し済みの記事は次から出ない
 - 自動で拾えなかった発表は `ichiji/regulation_extra.json` に足すと、同じ一覧に入る
@@ -319,9 +319,9 @@ git add ichiji/ && git commit -m "ichiji: 一次情報を更新（Antigravity）
 
 | # | 確認内容 | 合格条件 |
 |---|---|---|
-| 1 | `python -m unittest discover -s ichiji -p "test_*.py"` | 全件合格（2026-12-24 時点で64件） |
-| 2 | `python ichiji/collect.py --force --dry-run` | 情報源の成功が52件中46件以上。失敗した情報源の名前を報告 |
-| 2b | `python ichiji/collect.py --validate` | 「問題なし（RSS 36 / HTML 16 / ブラウザ 0 / …）」 |
+| 1 | `python -m unittest discover -s ichiji -p "test_*.py"` | 全件合格（2026-12-26 時点で66件） |
+| 2 | `python ichiji/collect.py --force --dry-run` | 情報源の成功が54件中48件以上。失敗した情報源の名前を報告 |
+| 2b | `python ichiji/collect.py --validate` | 「問題なし（RSS 38 / HTML 16 / ブラウザ 0 / …）」 |
 | 2c | HTML 型の取得 | #2 の結果で 経済産業省・e-Stat 新着統計・食品安全委員会・公正取引委員会 がそれぞれ min_items 件以上、日本流行色協会・オンワードホールディングス・Pinterest と、科学の9ページ（理研・海洋研究開発機構・極地研・森林総研2・水産研究・教育機構・東大・名大・文化庁）が失敗していない。0件の情報源は名前を報告（科学以外はブラウザ補完の対象になる） |
 | 3 | ルールとスキルの読み込み | Customizations にルール `ichiji` とスキル4つ（ichiji-collect / ichiji-browser / ichiji-escalate / ichiji-regulation）が表示される |
 | 4 | ブラウザ収集（スキル ichiji-browser を1回、手動で実行） | 3つのサイトから各1件以上を `browser.json` に書けた。無作為の3件で見出し・日付がページと一致 |
