@@ -1,6 +1,62 @@
 {
-  "fetched_at": "2026-12-26T18:00:29+09:00",
+  "fetched_at": "2026-12-26T19:00:05+09:00",
   "sources": {
+    "kantei": {
+      "name": "首相官邸",
+      "ok": true,
+      "fetched": 25,
+      "new": 0,
+      "skipped": 0
+    },
+    "egov_pcm": {
+      "name": "e-Gov パブリックコメント",
+      "ok": true,
+      "fetched": 32,
+      "new": 0,
+      "skipped": 0
+    },
+    "digital": {
+      "name": "デジタル庁",
+      "ok": true,
+      "fetched": 40,
+      "new": 0,
+      "skipped": 3
+    },
+    "meti": {
+      "name": "経済産業省",
+      "ok": true,
+      "fetched": 19,
+      "new": 0,
+      "skipped": 0
+    },
+    "mlit": {
+      "name": "国土交通省",
+      "ok": true,
+      "fetched": 15,
+      "new": 0,
+      "skipped": 0
+    },
+    "soumu": {
+      "name": "総務省",
+      "ok": true,
+      "fetched": 20,
+      "new": 0,
+      "skipped": 1
+    },
+    "mhlw": {
+      "name": "厚生労働省",
+      "ok": true,
+      "fetched": 40,
+      "new": 0,
+      "skipped": 1
+    },
+    "maff": {
+      "name": "農林水産省",
+      "ok": true,
+      "fetched": 40,
+      "new": 0,
+      "skipped": 0
+    },
     "caa": {
       "name": "消費者庁",
       "ok": true,
@@ -8,12 +64,12 @@
       "new": 0,
       "skipped": 0
     },
-    "boj": {
-      "name": "日本銀行",
+    "fsa": {
+      "name": "金融庁",
       "ok": true,
-      "fetched": 40,
+      "fetched": 15,
       "new": 0,
-      "skipped": 1
+      "skipped": 0
     },
     "tdnet": {
       "name": "TDnet適時開示",
@@ -22,19 +78,19 @@
       "new": 0,
       "skipped": 125
     },
+    "prtimes": {
+      "name": "PR TIMES",
+      "ok": true,
+      "fetched": 60,
+      "new": 7,
+      "skipped": 23
+    },
     "fsc": {
       "name": "食品安全委員会",
       "ok": true,
       "fetched": 20,
-      "new": 0,
-      "skipped": 1
-    },
-    "estat": {
-      "name": "e-Stat 新着統計",
-      "ok": true,
-      "fetched": 20,
-      "new": 0,
-      "skipped": 0
+      "new": 4,
+      "skipped": 2
     },
     "jftc": {
       "name": "公正取引委員会",
@@ -42,44 +98,208 @@
       "fetched": 36,
       "new": 0,
       "skipped": 1
-    },
-    "nao": {
-      "name": "国立天文台",
-      "ok": true,
-      "fetched": 9,
-      "new": 0,
-      "skipped": 15
-    },
-    "youtube_jp": {
-      "name": "YouTube 公式ブログ（日本）",
-      "ok": true,
-      "fetched": 3,
-      "new": 0,
-      "skipped": 17
-    },
-    "youtube_en": {
-      "name": "YouTube 公式ブログ（英語）",
-      "ok": true,
-      "fetched": 3,
-      "new": 0,
-      "skipped": 17
-    },
-    "kyoto_u": {
-      "name": "京都大学",
-      "ok": true,
-      "fetched": 23,
-      "new": 0,
-      "skipped": 0
     }
   },
   "new_counts": {
     "policy": 0,
-    "product": 0,
-    "corporate": 0,
+    "product": 4,
+    "corporate": 3,
     "stats": 0,
-    "safety": 0,
+    "safety": 4,
     "trend": 0,
     "science": 0
   },
-  "new_items": []
+  "new_items": [
+    {
+      "id": "prtimes-4eea724add1f30b3",
+      "title": "【日本上陸史上最大値引き！！】16日間も“福”をお届け！グランドカステラから5周年の感謝を込めたお得すぎる福袋が登場！",
+      "link": "https://prtimes.jp/main/html/rd/p/000000029.000147679.html",
+      "published": "2026-12-26T18:40:31+09:00",
+      "summary": "[株式会社グランドカステラジャパン] 台湾・淡水区に本店を構え、世界8カ国に展開する台湾カステラ専門店「GRAND CASTELLA（グランドカステラ）」では、日本上陸5周年を迎えた記念すべき一年の締めくくりとして、これまでのご愛顧に感謝を込め、2026...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "登場"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-26T19:00:05+09:00"
+    },
+    {
+      "id": "prtimes-b787f1509aafb234",
+      "title": "伏瀬先生・もりょ先生・みっつばー先生直筆サイン入りシールをランダムで封入「リムルからのお年玉フェア開催」開催！『転生したらスライムだった件 とある時空の物語１７.（下）』2027年1月15日発売！",
+      "link": "https://prtimes.jp/main/html/rd/p/000002919.000048095.html",
+      "published": "2026-12-26T18:40:02+09:00",
+      "summary": "[株式会社マイクロマガジン社] マイクロマガジン社（東京都中央区）は、かなで文庫『転生したらスライムだった件 とある時空の物語１７.（上）』を、2027年1月15日（金）に発売いたします！ [画像1: https://prcdn.freetls.fastly.net/release...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "発売"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-26T19:00:05+09:00"
+    },
+    {
+      "id": "prtimes-86c537cf436f811f",
+      "title": "株式会社関西テレビハッズ【『リンネル』ベストコスメ選出】エシカル×本格派スキンケアブランド『Earth derma(アスデルマ)』の美白※1美容液「ブライトニングセラム」がMYベストコスメ部門に",
+      "link": "https://prtimes.jp/main/html/rd/p/000000004.000179585.html",
+      "published": "2026-12-26T18:15:18+09:00",
+      "summary": "[株式会社関西テレビハッズ] 株式会社関西テレビハッズ（本社：大阪市北区、代表取締役社長：山岡 重行）が展開するライフスタイルブランド「Earth derma（アスデルマ）」の「アスデルマ ブライトニングセラム」（医薬部外品）が、2026年12月...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-26T19:00:05+09:00"
+    },
+    {
+      "id": "prtimes-e6ed955ab0c51cb9",
+      "title": "神戸布引ハーブ園で「Winter Garden Fair 2027」を開催。ほっこり、心温まる冬の散歩道。赤い花が温室にハートを描きます。ハートのオブジェやリボンが演出するガーデンが各所に登場します！",
+      "link": "https://prtimes.jp/main/html/rd/p/000000281.000031184.html",
+      "published": "2026-12-26T17:15:18+09:00",
+      "summary": "[神戸リゾートサービス株式会社] [画像1: https://prcdn.freetls.fastly.net/release_image/31184/281/31184-281-3373d7a9a97c99db7ebb06353a21b7c2-3900x2598.jpg?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "登場"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-26T19:00:05+09:00"
+    },
+    {
+      "id": "prtimes-9f60ee657600df40",
+      "title": "『プロジェクトセカイ カラフルステージ！ feat. 初音ミク』「まるで二重振り子のセカイ！」をリズムゲーム楽曲として追加！",
+      "link": "https://prtimes.jp/main/html/rd/p/000007948.000005397.html",
+      "published": "2026-12-26T17:15:18+09:00",
+      "summary": "[株式会社セガ] 株式会社セガ（本社：東京都品川区、代表取締役 社長執行役員COO：内海州史）と株式会社Colorful Palette（本社：東京都目黒区、代表取締役社長：近藤裕一郎）は、iOS/Android向けリズム&アドベンチャー『プ...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役",
+        "役員"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-26T19:00:05+09:00"
+    },
+    {
+      "id": "prtimes-fe235e9f1e385ef3",
+      "title": "船井総研SC、受講者限定だったセミナーの知見を荷主企業へ無料公開する取り組みを開始／第1弾は特定荷主向け「中長期計画」策定ロードマップ",
+      "link": "https://prtimes.jp/main/html/rd/p/000001421.000059144.html",
+      "published": "2026-12-26T16:45:18+09:00",
+      "summary": "[株式会社船井総研サプライチェーンコンサルティング] 株式会社船井総研サプライチェーンコンサルティング（本社：東京都中央区、代表取締役社長：橋本 直行、略称：船井総研SC）は、これまで原則として受講者に限って提供してきたセミナーの内容を、荷主企業の物流担...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-26T19:00:05+09:00"
+    },
+    {
+      "id": "prtimes-c25540c73954fc05",
+      "title": "伊豆 VS 長崎 VS 埼玉 VS 那須 VS 石川 5園国コラボ！「第15回 カピバラの長風呂対決」2027年1月9日（土）開催！ ～一番長くお風呂に入っているのはどのカピバラ！？～",
+      "link": "https://prtimes.jp/main/html/rd/p/000000311.000038159.html",
+      "published": "2026-12-26T16:40:36+09:00",
+      "summary": "[株式会社伊豆シャボテン公園] [画像1: https://prcdn.freetls.fastly.net/release_image/38159/311/38159-311-90833da66252c36f1f7aeeae91291aad-2008x886.jpg?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&a...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "コラボ"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-26T19:00:05+09:00"
+    },
+    {
+      "id": "fsc-3469ca5e1c09ded8",
+      "title": "ｅ‐マガジンのバックナンバー",
+      "link": "https://www.fsc.go.jp/mailmagazine_back_number.html",
+      "published": "2026-12-24T00:00:00+09:00",
+      "summary": "",
+      "source": "食品安全委員会",
+      "source_kind": "政府",
+      "category": "safety",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "agent",
+      "collected_at": "2026-12-26T19:00:05+09:00"
+    },
+    {
+      "id": "fsc-1432524677093555",
+      "title": "「豚熱（CSF）について」を更新しました",
+      "link": "https://www.fsc.go.jp/sonota/csf/",
+      "published": "2026-12-23T00:00:00+09:00",
+      "summary": "",
+      "source": "食品安全委員会",
+      "source_kind": "政府",
+      "category": "safety",
+      "matched_keywords": [
+        "豚熱",
+        "CSF"
+      ],
+      "important": true,
+      "important_reasons": [
+        "豚熱"
+      ],
+      "decided_by": "rule",
+      "collected_at": "2026-12-26T19:00:05+09:00"
+    },
+    {
+      "id": "fsc-c1b019f503abc04b",
+      "title": "高病原性鳥インフルエンザに関するお知らせ【更新】",
+      "link": "https://www.fsc.go.jp/sonota/tori/tori_infl_ah7n9.html",
+      "published": "2026-12-07T00:00:00+09:00",
+      "summary": "",
+      "source": "食品安全委員会",
+      "source_kind": "政府",
+      "category": "safety",
+      "matched_keywords": [
+        "鳥インフルエンザ"
+      ],
+      "important": true,
+      "important_reasons": [
+        "鳥インフルエンザ"
+      ],
+      "decided_by": "rule",
+      "collected_at": "2026-12-26T19:00:05+09:00"
+    },
+    {
+      "id": "fsc-4ade0bc5a37651c7",
+      "title": "令和９年度食品安全モニター募集について【令和9年1月29日締切】",
+      "link": "https://www.fsc.go.jp/monitor/bosyu/2027monitor-bosyu.html",
+      "published": "2026-12-01T00:00:00+09:00",
+      "summary": "",
+      "source": "食品安全委員会",
+      "source_kind": "政府",
+      "category": "safety",
+      "matched_keywords": [
+        "食品安全"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-26T19:00:05+09:00"
+    }
+  ]
 }

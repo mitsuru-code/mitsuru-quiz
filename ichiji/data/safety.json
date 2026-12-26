@@ -1,7 +1,7 @@
 {
   "category": "safety",
   "label": "安全・リスク・行政処分",
-  "updated_at": "2026-12-26T07:13:40+09:00",
+  "updated_at": "2026-12-26T19:00:05+09:00",
   "items": [
     {
       "id": "prtimes-e55ade96c1bfd772",
@@ -383,6 +383,21 @@
       "collected_at": "2026-12-24T16:08:11+09:00"
     },
     {
+      "id": "fsc-3469ca5e1c09ded8",
+      "title": "ｅ‐マガジンのバックナンバー",
+      "link": "https://www.fsc.go.jp/mailmagazine_back_number.html",
+      "published": "2026-12-24T00:00:00+09:00",
+      "summary": "",
+      "source": "食品安全委員会",
+      "source_kind": "政府",
+      "category": "safety",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "agent",
+      "collected_at": "2026-12-26T19:00:05+09:00"
+    },
+    {
       "id": "mhlw-9fcd83bf9dd6bb1c",
       "title": "第11回匿名感染症関連情報の第三者提供に関する小委員会（持ち回り）を開催しました",
       "link": "https://www.mhlw.go.jp/stf/newpage_78311.html",
@@ -607,6 +622,26 @@
       ],
       "decided_by": "agent",
       "collected_at": "2026-12-23T15:35:42+09:00"
+    },
+    {
+      "id": "fsc-1432524677093555",
+      "title": "「豚熱（CSF）について」を更新しました",
+      "link": "https://www.fsc.go.jp/sonota/csf/",
+      "published": "2026-12-23T00:00:00+09:00",
+      "summary": "",
+      "source": "食品安全委員会",
+      "source_kind": "政府",
+      "category": "safety",
+      "matched_keywords": [
+        "豚熱",
+        "CSF"
+      ],
+      "important": true,
+      "important_reasons": [
+        "豚熱"
+      ],
+      "decided_by": "rule",
+      "collected_at": "2026-12-26T19:00:05+09:00"
     },
     {
       "id": "maff-30242b5c94ef0cd6",
@@ -1932,6 +1967,25 @@
       "collected_at": "2026-12-12T07:22:34+09:00"
     },
     {
+      "id": "fsc-c1b019f503abc04b",
+      "title": "高病原性鳥インフルエンザに関するお知らせ【更新】",
+      "link": "https://www.fsc.go.jp/sonota/tori/tori_infl_ah7n9.html",
+      "published": "2026-12-07T00:00:00+09:00",
+      "summary": "",
+      "source": "食品安全委員会",
+      "source_kind": "政府",
+      "category": "safety",
+      "matched_keywords": [
+        "鳥インフルエンザ"
+      ],
+      "important": true,
+      "important_reasons": [
+        "鳥インフルエンザ"
+      ],
+      "decided_by": "rule",
+      "collected_at": "2026-12-26T19:00:05+09:00"
+    },
+    {
       "id": "prtimes-fa72f0d037efd10a",
       "title": "年末の大掃除・帰省で急増する「実家の動かないバイク」整理に対応｜バイク廃車110番、特大リアゲート回収車を増台し年末年始の「不動車・重量車 無料回収強化月間」を実施",
       "link": "https://prtimes.jp/main/html/rd/p/000000010.000182468.html",
@@ -2314,25 +2368,6 @@
       "collected_at": "2026-12-06T11:26:02+09:00"
     },
     {
-      "id": "fsc-c1b019f503abc04b",
-      "title": "高病原性鳥インフルエンザに関するお知らせ【更新】",
-      "link": "https://www.fsc.go.jp/sonota/tori/tori_infl_ah7n9.html",
-      "published": "2026-12-01T00:00:00+09:00",
-      "summary": "",
-      "source": "食品安全委員会",
-      "source_kind": "政府",
-      "category": "safety",
-      "matched_keywords": [
-        "鳥インフルエンザ"
-      ],
-      "important": true,
-      "important_reasons": [
-        "鳥インフルエンザ"
-      ],
-      "decided_by": "rule",
-      "collected_at": "2026-12-06T11:26:02+09:00"
-    },
-    {
       "id": "jftc-e0730320ec658d48",
       "title": "マーレジャパン株式会社に対する勧告について",
       "link": "https://www.jftc.go.jp/houdou/pressrelease/2026/dec/261201_mahlejapan.html",
@@ -2365,6 +2400,23 @@
       ],
       "decided_by": "agent",
       "collected_at": "2026-12-12T07:22:34+09:00"
+    },
+    {
+      "id": "fsc-4ade0bc5a37651c7",
+      "title": "令和９年度食品安全モニター募集について【令和9年1月29日締切】",
+      "link": "https://www.fsc.go.jp/monitor/bosyu/2027monitor-bosyu.html",
+      "published": "2026-12-01T00:00:00+09:00",
+      "summary": "",
+      "source": "食品安全委員会",
+      "source_kind": "政府",
+      "category": "safety",
+      "matched_keywords": [
+        "食品安全"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-26T19:00:05+09:00"
     },
     {
       "id": "caa-7e93717e3f863bf7",
@@ -2505,26 +2557,6 @@
       "collected_at": "2026-12-12T07:22:34+09:00"
     },
     {
-      "id": "fsc-1432524677093555",
-      "title": "「豚熱（CSF）について」を更新しました",
-      "link": "https://www.fsc.go.jp/sonota/csf/",
-      "published": "2026-11-24T00:00:00+09:00",
-      "summary": "",
-      "source": "食品安全委員会",
-      "source_kind": "政府",
-      "category": "safety",
-      "matched_keywords": [
-        "豚熱",
-        "CSF"
-      ],
-      "important": true,
-      "important_reasons": [
-        "豚熱"
-      ],
-      "decided_by": "rule",
-      "collected_at": "2026-12-06T11:26:02+09:00"
-    },
-    {
       "id": "fsc-2f1f4189905a3f6f",
       "title": "農薬「イソフェンホス」に係る食品健康影響評価を公表しました",
       "link": "https://www.fsc.go.jp/fsciis/evaluationDocument/show/kya20261111175",
@@ -2651,21 +2683,6 @@
       "important_reasons": [
         "エージェント判定"
       ],
-      "decided_by": "agent",
-      "collected_at": "2026-12-06T11:26:02+09:00"
-    },
-    {
-      "id": "fsc-3469ca5e1c09ded8",
-      "title": "ｅ‐マガジンのバックナンバー",
-      "link": "https://www.fsc.go.jp/mailmagazine_back_number.html",
-      "published": "2026-11-11T00:00:00+09:00",
-      "summary": "",
-      "source": "食品安全委員会",
-      "source_kind": "政府",
-      "category": "safety",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
       "decided_by": "agent",
       "collected_at": "2026-12-06T11:26:02+09:00"
     },
