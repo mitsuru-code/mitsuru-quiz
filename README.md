@@ -101,6 +101,7 @@ Xアプリで投稿（共有モーダルからコピー / X起動）
 | [docs/pixel10a-x-monetization-guide.md](docs/pixel10a-x-monetization-guide.md) | PC不要・Pixel 10a単体でX収益化を目指す運用手順書（端末設定・1日のルーティン・インプレッション最大化のコツ） |
 | [docs/growth-log.md](docs/growth-log.md) | 認証済みフォロワーの成長ログ。週1回の実測値と、その週に変えたことを記録する（2026-08-08にベースライン測定: フォロワー113人 / 90日インプレッション1,700回） |
 | [docs/pc-integration.md](docs/pc-integration.md) | PC自動化システムとの連携仕様（Webhookペイロード・CORS要件・Flask/n8nサンプル・耐障害設計） |
+| [docs/trivia-db.md](docs/trivia-db.md) | 豆知識DB（Googleスプレッドシート＋入力フォーム）の初期設定・運用ルール・Botストックへの取り込み手順 |
 
 ---
 
