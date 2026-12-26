@@ -1,7 +1,7 @@
 {
   "category": "stats",
   "label": "統計・経済指標",
-  "updated_at": "2026-12-26T21:57:42+09:00",
+  "updated_at": "2026-12-27T00:39:28+09:00",
   "items": [
     {
       "id": "prtimes-d1eb9b92bef7bafd",
@@ -1215,6 +1215,117 @@
       "collected_at": "2026-12-26T21:57:42+09:00"
     },
     {
+      "id": "estat-ebd2ef6a9a55aa59",
+      "title": "建設副産物実態調査",
+      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00600010",
+      "published": "2026-12-25T00:00:00+09:00",
+      "summary": "",
+      "source": "e-Stat 新着統計",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "agent",
+      "collected_at": "2026-12-27T00:39:28+09:00"
+    },
+    {
+      "id": "estat-c0f4a49534d30c4a",
+      "title": "作物統計調査",
+      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00500215",
+      "published": "2026-12-25T00:00:00+09:00",
+      "summary": "",
+      "source": "e-Stat 新着統計",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "統計"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-27T00:39:28+09:00"
+    },
+    {
+      "id": "estat-b5226206b0711709",
+      "title": "牛乳乳製品統計調査",
+      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00500225",
+      "published": "2026-12-25T00:00:00+09:00",
+      "summary": "",
+      "source": "e-Stat 新着統計",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "統計"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-27T00:39:28+09:00"
+    },
+    {
+      "id": "estat-2ac483ace1de3e55",
+      "title": "水産物流通調査",
+      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00500228",
+      "published": "2026-12-25T00:00:00+09:00",
+      "summary": "",
+      "source": "e-Stat 新着統計",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "agent",
+      "collected_at": "2026-12-27T00:39:28+09:00"
+    },
+    {
+      "id": "estat-25b06728cfc75a67",
+      "title": "生産動態統計",
+      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00550205",
+      "published": "2026-12-25T00:00:00+09:00",
+      "summary": "",
+      "source": "e-Stat 新着統計",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "統計"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-27T00:39:28+09:00"
+    },
+    {
+      "id": "estat-5f14d3e75328e365",
+      "title": "福祉行政報告例",
+      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00450046",
+      "published": "2026-12-25T00:00:00+09:00",
+      "summary": "",
+      "source": "e-Stat 新着統計",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "agent",
+      "collected_at": "2026-12-27T00:39:28+09:00"
+    },
+    {
+      "id": "estat-ee4f5c07a6655d98",
+      "title": "国勢調査",
+      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00200521",
+      "published": "2026-12-25T00:00:00+09:00",
+      "summary": "",
+      "source": "e-Stat 新着統計",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "agent",
+      "collected_at": "2026-12-27T00:39:28+09:00"
+    },
+    {
       "id": "prtimes-7eae8c343d384ad0",
       "title": "【新レポート発行】不動産フラッシュ「2026年度 賃貸住宅市場調査速報」",
       "link": "https://prtimes.jp/main/html/rd/p/000000412.000036656.html",
@@ -2143,21 +2254,6 @@
       "collected_at": "2026-12-23T15:35:42+09:00"
     },
     {
-      "id": "estat-ebd2ef6a9a55aa59",
-      "title": "建設副産物実態調査",
-      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00600010",
-      "published": "2026-12-23T00:00:00+09:00",
-      "summary": "",
-      "source": "e-Stat 新着統計",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "agent",
-      "collected_at": "2026-12-23T15:35:42+09:00"
-    },
-    {
       "id": "estat-6014e60a10f4d364",
       "title": "子供の学習費調査",
       "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00400201",
@@ -2336,23 +2432,6 @@
       "important_reasons": [],
       "decided_by": "rule",
       "collected_at": "2026-12-22T16:49:31+09:00"
-    },
-    {
-      "id": "estat-b5226206b0711709",
-      "title": "牛乳乳製品統計調査",
-      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00500225",
-      "published": "2026-12-22T00:00:00+09:00",
-      "summary": "",
-      "source": "e-Stat 新着統計",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [
-        "統計"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-22T20:26:22+09:00"
     },
     {
       "id": "estat-f5c1ea088a4c8cbe",
@@ -3304,21 +3383,6 @@
       "id": "estat-f0de62728829a14a",
       "title": "公害苦情調査",
       "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00201001",
-      "published": "2026-12-18T00:00:00+09:00",
-      "summary": "",
-      "source": "e-Stat 新着統計",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "agent",
-      "collected_at": "2026-12-18T17:09:10+09:00"
-    },
-    {
-      "id": "estat-5f14d3e75328e365",
-      "title": "福祉行政報告例",
-      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00450046",
       "published": "2026-12-18T00:00:00+09:00",
       "summary": "",
       "source": "e-Stat 新着統計",
@@ -4636,23 +4700,6 @@
       "collected_at": "2026-12-16T04:50:44+09:00"
     },
     {
-      "id": "estat-25b06728cfc75a67",
-      "title": "生産動態統計",
-      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00550205",
-      "published": "2026-12-14T00:00:00+09:00",
-      "summary": "",
-      "source": "e-Stat 新着統計",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [
-        "統計"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-16T04:50:44+09:00"
-    },
-    {
       "id": "prtimes-ab04e20a9a55b040",
       "title": "第66回「社会貢献者表彰」を受賞。授賞式典で表彰状を授与～昭和35年から続く障がい者雇用と人材育成の取り組みが高く評価～",
       "link": "https://prtimes.jp/main/html/rd/p/000000059.000164943.html",
@@ -4896,23 +4943,6 @@
       "collected_at": "2026-12-11T13:43:37+09:00"
     },
     {
-      "id": "estat-c0f4a49534d30c4a",
-      "title": "作物統計調査",
-      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00500215",
-      "published": "2026-12-11T00:00:00+09:00",
-      "summary": "",
-      "source": "e-Stat 新着統計",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [
-        "統計"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-12T07:22:34+09:00"
-    },
-    {
       "id": "estat-be0021189ee59388",
       "title": "登記統計",
       "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00250002",
@@ -4928,21 +4958,6 @@
       "important_reasons": [],
       "decided_by": "rule",
       "collected_at": "2026-12-11T13:43:37+09:00"
-    },
-    {
-      "id": "estat-2ac483ace1de3e55",
-      "title": "水産物流通調査",
-      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00500228",
-      "published": "2026-12-11T00:00:00+09:00",
-      "summary": "",
-      "source": "e-Stat 新着統計",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "agent",
-      "collected_at": "2026-12-12T07:22:34+09:00"
     },
     {
       "id": "boj-f9f982e460af02f6",
@@ -7066,21 +7081,6 @@
       "important": false,
       "important_reasons": [],
       "decided_by": "rule",
-      "collected_at": "2026-12-06T11:59:24+09:00"
-    },
-    {
-      "id": "estat-ee4f5c07a6655d98",
-      "title": "国勢調査",
-      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00200521",
-      "published": "2026-12-01T00:00:00+09:00",
-      "summary": "",
-      "source": "e-Stat 新着統計",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "agent",
       "collected_at": "2026-12-06T11:59:24+09:00"
     },
     {
