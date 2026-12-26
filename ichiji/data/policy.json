@@ -1,7 +1,7 @@
 {
   "category": "policy",
   "label": "政策・法令",
-  "updated_at": "2026-12-26T07:13:40+09:00",
+  "updated_at": "2026-12-26T09:09:26+09:00",
   "items": [
     {
       "id": "prtimes-181f90ca148e29f8",
@@ -70,6 +70,85 @@
       "important_reasons": [],
       "decided_by": "rule",
       "collected_at": "2026-12-26T02:22:53+09:00"
+    },
+    {
+      "id": "egov_pcm-c0e7018d8d3f0e44",
+      "title": "「国土交通大臣が設置し、及び管理する空港の使用料に関する告示」、「国土交通大臣が設置し、及び管理する空港の使用料に関する告示の特例に関する告示」、「航行援助施設利用料に関する告示」及び「航行援助施設利用料に関する告示の特例に関する告示」の一部改正（案）に関する意見募集について",
+      "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=155261244&Mode=0",
+      "published": "2026-12-26T00:00:00+09:00",
+      "summary": "案の公示日：2026/12/26 受付締切日時：2027/01/24 23:59 カテゴリー：航空 問合せ先（所管省庁・部局名等）：国土交通省航空局 電話番号０３－５２５３－８１１１（代表）",
+      "source": "e-Gov パブリックコメント",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [
+        "改正",
+        "告示",
+        "意見募集"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-26T09:09:26+09:00"
+    },
+    {
+      "id": "egov_pcm-019d1507cd2364cf",
+      "title": "医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法律施行令第八十条第二項第五号の規定に基づき厚生労働大臣が指定する医薬品の種類等の一部を改正する件（案）及び胃腸薬製造販売承認基準の一部を改正する件（案）について",
+      "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260317&Mode=0",
+      "published": "2026-12-26T00:00:00+09:00",
+      "summary": "案の公示日：2026/12/26 受付締切日時：2027/01/25 00:00 カテゴリー：厚生 問合せ先（所管省庁・部局名等）：厚生労働省医薬局医薬品審査管理課 電話：０３－５２５３－１１１１（内線２７３８）",
+      "source": "e-Gov パブリックコメント",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [
+        "法律",
+        "改正",
+        "施行"
+      ],
+      "important": true,
+      "important_reasons": [
+        "施行"
+      ],
+      "decided_by": "rule",
+      "collected_at": "2026-12-26T09:09:26+09:00"
+    },
+    {
+      "id": "egov_pcm-050e8ef19dd737a9",
+      "title": "「開発中の小型無操縦者航空機を用いて行う有償実証飛行における航空運送事業及び航空機使用事業の許可及び事業計画変更の認可審査要領（安全関係）I.2.1における「同等な方法」を示す通達」、「開発中の小型無操縦者航空機を用いて行う有償実証飛行（航空運送事業）に関する運航規程審査要領細則第１章３.における「同等な方法」を示す通達」及び「開発中の小型無操縦者航空機を用いて行う有償実証飛行（航空運送事業）に関する整備規程審査実施要領細則 I.2.における「同等な方法」を示す通達」に関する意見募集について",
+      "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=155261245&Mode=0",
+      "published": "2026-12-26T00:00:00+09:00",
+      "summary": "案の公示日：2026/12/26 受付締切日時：2027/01/25 17:00 カテゴリー：航空 問合せ先（所管省庁・部局名等）：国土交通省航空局安全部無人航空機安全課",
+      "source": "e-Gov パブリックコメント",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [
+        "通達",
+        "意見募集"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-26T09:09:26+09:00"
+    },
+    {
+      "id": "egov_pcm-9c3634c45dbb752d",
+      "title": "健康保険法施行令の一部を改正する政令案に関する御意見の募集について",
+      "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260333&Mode=0",
+      "published": "2026-12-26T00:00:00+09:00",
+      "summary": "案の公示日：2026/12/26 受付締切日時：2027/01/25 00:00 カテゴリー：社会保険 問合せ先（所管省庁・部局名等）：厚生労働省保険局保険課",
+      "source": "e-Gov パブリックコメント",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [
+        "改正",
+        "施行",
+        "政令"
+      ],
+      "important": true,
+      "important_reasons": [
+        "施行"
+      ],
+      "decided_by": "rule",
+      "collected_at": "2026-12-26T09:09:26+09:00"
     },
     {
       "id": "kantei-a880179b8cd0929a",
@@ -1978,6 +2057,291 @@
       "important_reasons": [],
       "decided_by": "agent",
       "collected_at": "2026-12-25T15:57:17+09:00"
+    },
+    {
+      "id": "egov_pcm-bfd28548b96230ff",
+      "title": "「教育情報セキュリティポリシーに関するガイドライン」（改訂案）に関する意見募集の実施について",
+      "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=185001521&Mode=0",
+      "published": "2026-12-25T00:00:00+09:00",
+      "summary": "案の公示日：2026/12/25 受付締切日時：2027/01/07 23:59 カテゴリー：教育 問合せ先（所管省庁・部局名等）：初等中等教育局参事官(デジタル学習基盤担当)付教育DX推進室校務データ連携企画係(内線3263）",
+      "source": "e-Gov パブリックコメント",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [
+        "ガイドライン",
+        "意見募集"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-26T09:09:26+09:00"
+    },
+    {
+      "id": "egov_pcm-04e53a81566dfad3",
+      "title": "経済施策を一体的に講ずることによる安全保障の確保の推進に関する法律施行令の一部を改正する政令案（法第７条関係）に関する御意見の募集について",
+      "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=095261040&Mode=0",
+      "published": "2026-12-25T00:00:00+09:00",
+      "summary": "案の公示日：2026/12/25 受付締切日時：2027/01/24 00:00 カテゴリー：国民生活の安全・安心の確保 問合せ先（所管省庁・部局名等）：内閣府政策統括官（経済安保担当）",
+      "source": "e-Gov パブリックコメント",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [
+        "法律",
+        "改正",
+        "施行",
+        "政令"
+      ],
+      "important": true,
+      "important_reasons": [
+        "施行"
+      ],
+      "decided_by": "rule",
+      "collected_at": "2026-12-26T09:09:26+09:00"
+    },
+    {
+      "id": "egov_pcm-5fc4be62ed88fb73",
+      "title": "「臓器の移植に関する法律」の運用に関する指針の一部改正及び「脳死下での臓器提供事例に係る検証会議」における検証方法の見直しについて",
+      "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260335&Mode=0",
+      "published": "2026-12-25T00:00:00+09:00",
+      "summary": "案の公示日：2026/12/25 受付締切日時：2027/01/24 23:59 カテゴリー：厚生 問合せ先（所管省庁・部局名等）：厚生労働省健康・生活衛生局難病対策課移植医療対策推進室",
+      "source": "e-Gov パブリックコメント",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [
+        "法律",
+        "改正"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-26T09:09:26+09:00"
+    },
+    {
+      "id": "egov_pcm-01a6cd99de884571",
+      "title": "医療法施行規則の一部を改正する省令案に関する御意見の募集について",
+      "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260336&Mode=0",
+      "published": "2026-12-25T00:00:00+09:00",
+      "summary": "案の公示日：2026/12/25 受付締切日時：2027/01/24 15:00 カテゴリー：厚生 問合せ先（所管省庁・部局名等）：厚生労働省医政局地域医療計画課 電話：03-3595-2194（内線:4128）",
+      "source": "e-Gov パブリックコメント",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [
+        "改正",
+        "施行",
+        "省令"
+      ],
+      "important": true,
+      "important_reasons": [
+        "施行"
+      ],
+      "decided_by": "rule",
+      "collected_at": "2026-12-26T09:09:26+09:00"
+    },
+    {
+      "id": "egov_pcm-98da1ebf7d4aeb4c",
+      "title": "電気用品安全法施行令の一部を改正する政令案に対する意見公募",
+      "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=595320135&Mode=0",
+      "published": "2026-12-25T00:00:00+09:00",
+      "summary": "案の公示日：2026/12/25 受付締切日時：2027/01/23 17:00 カテゴリー：国民生活の安全・安心の確保 問合せ先（所管省庁・部局名等）：経済産業省大臣官房産業保安・安全グループ 製品安全課 パブリックコメント担当",
+      "source": "e-Gov パブリックコメント",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [
+        "改正",
+        "施行",
+        "政令",
+        "パブリックコメント"
+      ],
+      "important": true,
+      "important_reasons": [
+        "施行"
+      ],
+      "decided_by": "rule",
+      "collected_at": "2026-12-26T09:09:26+09:00"
+    },
+    {
+      "id": "egov_pcm-1a8601cc9b5ea31e",
+      "title": "電気用品安全法施行規則の一部を改正する省令 （案）等に対する意見公募",
+      "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=595320136&Mode=0",
+      "published": "2026-12-25T00:00:00+09:00",
+      "summary": "案の公示日：2026/12/25 受付締切日時：2027/01/23 17:00 カテゴリー：国民生活の安全・安心の確保 問合せ先（所管省庁・部局名等）：経済産業省大臣官房産業保安・安全グループ 製品安全課 パブリックコメント担当",
+      "source": "e-Gov パブリックコメント",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [
+        "改正",
+        "施行",
+        "省令",
+        "パブリックコメント"
+      ],
+      "important": true,
+      "important_reasons": [
+        "施行"
+      ],
+      "decided_by": "rule",
+      "collected_at": "2026-12-26T09:09:26+09:00"
+    },
+    {
+      "id": "egov_pcm-52f5a12a9fa62ffa",
+      "title": "電気用品の技術上の基準を定める省令の解釈について及び電気用品の範囲等の解釈についての一部を改正する通達（案）等に対する意見公募",
+      "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=595320149&Mode=0",
+      "published": "2026-12-25T00:00:00+09:00",
+      "summary": "案の公示日：2026/12/25 受付締切日時：2027/01/23 17:00 カテゴリー：国民生活の安全・安心の確保 問合せ先（所管省庁・部局名等）：経済産業省産業保安・安全グループ 製品安全課 パブリックコメント担当",
+      "source": "e-Gov パブリックコメント",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [
+        "改正",
+        "省令",
+        "通達",
+        "パブリックコメント"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-26T09:09:26+09:00"
+    },
+    {
+      "id": "egov_pcm-6d06ddde520d5d0b",
+      "title": "国民健康保険法施行令の一部を改正する政令案に関する御意見の募集について",
+      "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260326&Mode=0",
+      "published": "2026-12-25T00:00:00+09:00",
+      "summary": "案の公示日：2026/12/25 受付締切日時：2027/01/12 00:00 カテゴリー：社会保険 問合せ先（所管省庁・部局名等）：厚生労働省保険局国民健康保険課",
+      "source": "e-Gov パブリックコメント",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [
+        "改正",
+        "施行",
+        "政令"
+      ],
+      "important": true,
+      "important_reasons": [
+        "施行"
+      ],
+      "decided_by": "rule",
+      "collected_at": "2026-12-26T09:09:26+09:00"
+    },
+    {
+      "id": "egov_pcm-b18689fc87ddf737",
+      "title": "特定タンカーに係る特定賠償義務履行担保契約等に関する特別措置法の一部を改正する法律の施行に伴う関係政令の整備に関する政令案について",
+      "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=155261043&Mode=0",
+      "published": "2026-12-25T00:00:00+09:00",
+      "summary": "案の公示日：2026/12/25 受付締切日時：2027/01/24 18:15 カテゴリー：海運 問合せ先（所管省庁・部局名等）：国土交通省海事局安全政策課意見募集担当 電話番号０３－５２５３－８１１１（内線４３－５６７）",
+      "source": "e-Gov パブリックコメント",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [
+        "法律",
+        "改正",
+        "施行",
+        "政令",
+        "意見募集"
+      ],
+      "important": true,
+      "important_reasons": [
+        "施行"
+      ],
+      "decided_by": "rule",
+      "collected_at": "2026-12-26T09:09:26+09:00"
+    },
+    {
+      "id": "egov_pcm-9fcc53fd2d48e451",
+      "title": "学校保健安全法施行規則の一部を改正する省令案に関するパブリック・コメント（意見公募手続）の実施について",
+      "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=185001522&Mode=0",
+      "published": "2026-12-25T00:00:00+09:00",
+      "summary": "案の公示日：2026/12/25 受付締切日時：2027/01/24 23:59 カテゴリー：教育 問合せ先（所管省庁・部局名等）：総合教育政策局男女共同参画共生社会学習・安全課 メールアドレス：anzen@mext.go.jp",
+      "source": "e-Gov パブリックコメント",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [
+        "改正",
+        "施行",
+        "省令"
+      ],
+      "important": true,
+      "important_reasons": [
+        "施行"
+      ],
+      "decided_by": "rule",
+      "collected_at": "2026-12-26T09:09:26+09:00"
+    },
+    {
+      "id": "egov_pcm-6ab987cb40dfdd42",
+      "title": "「学校の『危機管理マニュアル』等の評価・見直しガイドライン」改訂案に関するパブリック・コメント（意見公募手続）の実施について",
+      "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=185001523&Mode=0",
+      "published": "2026-12-25T00:00:00+09:00",
+      "summary": "案の公示日：2026/12/25 受付締切日時：2027/01/24 23:59 カテゴリー：教育 問合せ先（所管省庁・部局名等）：総合教育政策局男女共同参画共生社会学習・安全課 メールアドレス：anzen@mext.go.jp",
+      "source": "e-Gov パブリックコメント",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [
+        "ガイドライン"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-26T09:09:26+09:00"
+    },
+    {
+      "id": "egov_pcm-3a1d9d7003f9e0d5",
+      "title": "介護保険法施行規則及び東日本大震災に対処するための特別の財政援助及び助成に関する法律の厚生労働省関係規定の施行等に関する省令の一部を改正する省令案及び厚生労働大臣が定める地域案に関する御意見の募集について",
+      "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260328&Mode=0",
+      "published": "2026-12-25T00:00:00+09:00",
+      "summary": "案の公示日：2026/12/25 受付締切日時：2027/01/05 00:00 カテゴリー：社会福祉 問合せ先（所管省庁・部局名等）：厚生労働省老健局介護保険計画課 電話：03-3595-2890",
+      "source": "e-Gov パブリックコメント",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [
+        "法律",
+        "改正",
+        "施行",
+        "省令"
+      ],
+      "important": true,
+      "important_reasons": [
+        "施行"
+      ],
+      "decided_by": "rule",
+      "collected_at": "2026-12-26T09:09:26+09:00"
+    },
+    {
+      "id": "egov_pcm-e42cb65989846ebf",
+      "title": "「安定的な国際海上輸送を確保するための造船業の基盤整備に向けた方策について」（案）（交通政策審議会海事分科会答申（案））に対する意見募集について",
+      "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=155261041&Mode=0",
+      "published": "2026-12-25T00:00:00+09:00",
+      "summary": "案の公示日：2026/12/25 受付締切日時：2027/01/07 23:59 カテゴリー：海運 問合せ先（所管省庁・部局名等）：国土交通省海事局船舶産業課",
+      "source": "e-Gov パブリックコメント",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [
+        "意見募集",
+        "答申",
+        "審議会"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-26T09:09:26+09:00"
+    },
+    {
+      "id": "egov_pcm-60b9ae44bd9f328c",
+      "title": "「安定的な国際海上輸送の確保に向けた方策について」（案）（交通政策審議会海事分科会答申（案））に対する意見募集について",
+      "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=155261042&Mode=0",
+      "published": "2026-12-25T00:00:00+09:00",
+      "summary": "案の公示日：2026/12/25 受付締切日時：2027/01/07 23:59 カテゴリー：海運 問合せ先（所管省庁・部局名等）：国土交通省海事局外航課",
+      "source": "e-Gov パブリックコメント",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [
+        "意見募集",
+        "答申",
+        "審議会"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-26T09:09:26+09:00"
     },
     {
       "id": "kantei-868d82aa32faf578",
