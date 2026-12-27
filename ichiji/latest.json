@@ -1,10 +1,66 @@
 {
-  "fetched_at": "2026-12-27T09:40:53+09:00",
+  "fetched_at": "2026-12-27T10:40:30+09:00",
   "sources": {
     "nao": {
       "name": "国立天文台",
       "ok": false,
       "error": "https://www.nao.ac.jp/atom.xml → <urlopen error [Errno 101] Network is unreachable>"
+    },
+    "kantei": {
+      "name": "首相官邸",
+      "ok": true,
+      "fetched": 25,
+      "new": 0,
+      "skipped": 0
+    },
+    "egov_pcm": {
+      "name": "e-Gov パブリックコメント",
+      "ok": true,
+      "fetched": 32,
+      "new": 0,
+      "skipped": 0
+    },
+    "digital": {
+      "name": "デジタル庁",
+      "ok": true,
+      "fetched": 40,
+      "new": 0,
+      "skipped": 3
+    },
+    "meti": {
+      "name": "経済産業省",
+      "ok": true,
+      "fetched": 19,
+      "new": 0,
+      "skipped": 0
+    },
+    "mlit": {
+      "name": "国土交通省",
+      "ok": true,
+      "fetched": 15,
+      "new": 0,
+      "skipped": 0
+    },
+    "soumu": {
+      "name": "総務省",
+      "ok": true,
+      "fetched": 20,
+      "new": 0,
+      "skipped": 1
+    },
+    "mhlw": {
+      "name": "厚生労働省",
+      "ok": true,
+      "fetched": 40,
+      "new": 0,
+      "skipped": 1
+    },
+    "maff": {
+      "name": "農林水産省",
+      "ok": true,
+      "fetched": 40,
+      "new": 1,
+      "skipped": 0
     },
     "caa": {
       "name": "消費者庁",
@@ -13,10 +69,38 @@
       "new": 0,
       "skipped": 0
     },
+    "fsa": {
+      "name": "金融庁",
+      "ok": true,
+      "fetched": 15,
+      "new": 0,
+      "skipped": 0
+    },
+    "mof": {
+      "name": "財務省",
+      "ok": true,
+      "fetched": 40,
+      "new": 0,
+      "skipped": 10
+    },
     "tdnet": {
       "name": "TDnet適時開示",
       "ok": true,
       "fetched": 0,
+      "new": 0,
+      "skipped": 0
+    },
+    "prtimes": {
+      "name": "PR TIMES",
+      "ok": true,
+      "fetched": 60,
+      "new": 14,
+      "skipped": 33
+    },
+    "stat": {
+      "name": "総務省統計局",
+      "ok": true,
+      "fetched": 14,
       "new": 0,
       "skipped": 0
     },
@@ -33,16 +117,501 @@
       "fetched": 36,
       "new": 0,
       "skipped": 1
+    },
+    "jafca": {
+      "name": "日本流行色協会（JAFCA）",
+      "ok": true,
+      "fetched": 2,
+      "new": 0,
+      "skipped": 8
+    },
+    "shibuya109lab": {
+      "name": "SHIBUYA109 lab.",
+      "ok": true,
+      "fetched": 40,
+      "new": 0,
+      "skipped": 187
+    },
+    "world": {
+      "name": "ワールド",
+      "ok": true,
+      "fetched": 24,
+      "new": 0,
+      "skipped": 176
+    },
+    "gu": {
+      "name": "ジーユー（GU）",
+      "ok": true,
+      "fetched": 6,
+      "new": 0,
+      "skipped": 199
+    },
+    "shimamura": {
+      "name": "しまむら",
+      "ok": true,
+      "fetched": 2,
+      "new": 0,
+      "skipped": 198
+    },
+    "yamato": {
+      "name": "きものやまと",
+      "ok": true,
+      "fetched": 40,
+      "new": 0,
+      "skipped": 154
+    },
+    "onward": {
+      "name": "オンワードホールディングス",
+      "ok": true,
+      "fetched": 21,
+      "new": 0,
+      "skipped": 151
+    },
+    "pinterest": {
+      "name": "Pinterest",
+      "ok": true,
+      "fetched": 1,
+      "new": 0,
+      "skipped": 2
+    },
+    "lycorp": {
+      "name": "LINEヤフー",
+      "ok": true,
+      "fetched": 6,
+      "new": 0,
+      "skipped": 194
+    },
+    "mercari": {
+      "name": "メルカリ",
+      "ok": true,
+      "fetched": 24,
+      "new": 0,
+      "skipped": 187
+    },
+    "rakuten": {
+      "name": "楽天グループ",
+      "ok": true,
+      "fetched": 7,
+      "new": 0,
+      "skipped": 194
+    },
+    "mynavi_teens": {
+      "name": "マイナビティーンズラボ",
+      "ok": true,
+      "fetched": 2,
+      "new": 0,
+      "skipped": 198
+    },
+    "amf": {
+      "name": "AMF（JC・JK流行語大賞）",
+      "ok": true,
+      "fetched": 25,
+      "new": 0,
+      "skipped": 29
+    },
+    "lineresearch": {
+      "name": "LINEリサーチ",
+      "ok": true,
+      "fetched": 6,
+      "new": 0,
+      "skipped": 4
+    },
+    "intage": {
+      "name": "インテージ 知るギャラリー",
+      "ok": true,
+      "fetched": 3,
+      "new": 0,
+      "skipped": 7
+    },
+    "cookpad": {
+      "name": "クックパッド",
+      "ok": true,
+      "fetched": 14,
+      "new": 0,
+      "skipped": 197
+    },
+    "gnavi": {
+      "name": "ぐるなび",
+      "ok": true,
+      "fetched": 8,
+      "new": 0,
+      "skipped": 195
+    },
+    "jaxa": {
+      "name": "JAXA",
+      "ok": true,
+      "fetched": 10,
+      "new": 0,
+      "skipped": 10
+    },
+    "naro": {
+      "name": "農研機構",
+      "ok": true,
+      "fetched": 13,
+      "new": 0,
+      "skipped": 2
+    },
+    "riken": {
+      "name": "理化学研究所",
+      "ok": true,
+      "fetched": 40,
+      "new": 0,
+      "skipped": 0
+    },
+    "jamstec": {
+      "name": "海洋研究開発機構",
+      "ok": true,
+      "fetched": 40,
+      "new": 0,
+      "skipped": 13
+    },
+    "nipr": {
+      "name": "国立極地研究所",
+      "ok": true,
+      "fetched": 3,
+      "new": 0,
+      "skipped": 28
+    },
+    "ffpri": {
+      "name": "森林総合研究所",
+      "ok": true,
+      "fetched": 38,
+      "new": 0,
+      "skipped": 25
+    },
+    "ffpri_press": {
+      "name": "森林総合研究所",
+      "ok": true,
+      "fetched": 40,
+      "new": 0,
+      "skipped": 30
+    },
+    "fra": {
+      "name": "水産研究・教育機構",
+      "ok": true,
+      "fetched": 40,
+      "new": 0,
+      "skipped": 105
+    },
+    "u_tokyo": {
+      "name": "東京大学",
+      "ok": true,
+      "fetched": 16,
+      "new": 0,
+      "skipped": 4
+    },
+    "nagoya_u": {
+      "name": "名古屋大学",
+      "ok": true,
+      "fetched": 11,
+      "new": 0,
+      "skipped": 0
+    },
+    "bunka": {
+      "name": "文化庁",
+      "ok": true,
+      "fetched": 37,
+      "new": 0,
+      "skipped": 163
+    },
+    "mext": {
+      "name": "文部科学省",
+      "ok": true,
+      "fetched": 0,
+      "new": 0,
+      "skipped": 21
+    },
+    "jst": {
+      "name": "科学技術振興機構",
+      "ok": true,
+      "fetched": 8,
+      "new": 0,
+      "skipped": 1
+    },
+    "scienceportal": {
+      "name": "サイエンスポータル",
+      "ok": true,
+      "fetched": 8,
+      "new": 0,
+      "skipped": 2
+    },
+    "ndl_ca": {
+      "name": "国立国会図書館",
+      "ok": true,
+      "fetched": 17,
+      "new": 0,
+      "skipped": 13
     }
   },
   "new_counts": {
-    "policy": 0,
-    "product": 0,
-    "corporate": 0,
+    "policy": 2,
+    "product": 5,
+    "corporate": 6,
     "stats": 0,
-    "safety": 0,
-    "trend": 0,
+    "safety": 1,
+    "trend": 1,
     "science": 0
   },
-  "new_items": []
+  "new_items": [
+    {
+      "id": "maff-8e8e1d74ccefa782",
+      "title": "新潟県阿賀町で発生した高病原性鳥インフルエンザ（国内5例目）に係る移動制限の解除について",
+      "link": "https://www.maff.go.jp/j/press/syouan/douei/261227.html",
+      "published": "2026-12-27T10:00:00+09:00",
+      "summary": "",
+      "source": "農林水産省",
+      "source_kind": "政府",
+      "category": "safety",
+      "matched_keywords": [
+        "鳥インフルエンザ"
+      ],
+      "important": true,
+      "important_reasons": [
+        "鳥インフルエンザ"
+      ],
+      "decided_by": "rule",
+      "collected_at": "2026-12-27T10:40:30+09:00"
+    },
+    {
+      "id": "prtimes-a114d0ab008eb5b8",
+      "title": "会社を売った人・買った人が本音で語る。経営者限定のクローズド交流会「第八回 M&A本音ナイト」を2月18日(木)に参謀BAR新宿で開催",
+      "link": "https://prtimes.jp/main/html/rd/p/000000281.000016218.html",
+      "published": "2026-12-27T09:45:17+09:00",
+      "summary": "[株式会社 経営参謀] ビジネスコミュニティバー「参謀BAR」を運営する株式会社経営参謀（本社：東京都新宿区、代表取締役：新谷 健司）は、白潟総合研究所株式会社、株式会社日本提携支援とともに、2027年2月18日（木）に参謀BAR新宿...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "M&A",
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-27T10:40:30+09:00"
+    },
+    {
+      "id": "prtimes-31adf082892bd4b2",
+      "title": "12月26日(土) スターズ神戸戦 試合結果 勢いとまらず6連勝、4-1で勝利！",
+      "link": "https://prtimes.jp/main/html/rd/p/000000372.000038561.html",
+      "published": "2026-12-27T09:45:17+09:00",
+      "summary": "[株式会社栃木日光アイスバックス] H.C.栃木日光アイスバックスは（運営会社：株式会社栃木日光アイスバックス、日光市、代表取締役・土田英二、以下日光アイスバックス） 、本日12月26日（土）、神戸市立ポートアイランドスポーツセンターにて、ア...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-27T10:40:30+09:00"
+    },
+    {
+      "id": "prtimes-831dc2b4c4e43342",
+      "title": "女性向けゲームブランド「オトメイト」×ゲームアプリ『ヒプノシスマイク -Alternative Rap Battle-』コラボ開催決定！コラボ対象作品も解禁！",
+      "link": "https://prtimes.jp/main/html/rd/p/000000369.000053906.html",
+      "published": "2026-12-27T09:45:17+09:00",
+      "summary": "[株式会社オルトプラス] [画像1: https://prcdn.freetls.fastly.net/release_image/53906/369/53906-369-70ca649e64aa88a020b4f71b9d82078b-1200x675.png?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&a...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "コラボ"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-27T10:40:30+09:00"
+    },
+    {
+      "id": "prtimes-88c1fcbe1c181179",
+      "title": "【ヴァンドームブティック】可憐なシェルフラワーとベビーパールの２本セットネックレスが登場",
+      "link": "https://prtimes.jp/main/html/rd/p/000000693.000040747.html",
+      "published": "2026-12-27T09:40:39+09:00",
+      "summary": "[株式会社ヴァンドームヤマダ] 素材の美しさを生かしたコスチュームジュエリーを提案するヴァンドームブティックより、可憐なフラワーモチーフのネックレスと、タイムレスな美しさが魅力の貝パールネックレスを組み合わせた2本セットアイテムを...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "登場"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-27T10:40:30+09:00"
+    },
+    {
+      "id": "prtimes-466fb9f5b2ef26eb",
+      "title": "女性向けゲームブランド「オトメイト」×ゲームアプリ『ヒプノシスマイク -Alternative Rap Battle-』コラボ開催決定！コラボ対象作品も解禁！",
+      "link": "https://prtimes.jp/main/html/rd/p/000001143.000080401.html",
+      "published": "2026-12-27T09:40:39+09:00",
+      "summary": "[アイディアファクトリー株式会社] [画像1: https://prcdn.freetls.fastly.net/release_image/80401/1143/80401-1143-292092522c5bd00bb43ef95d59bde8ef-1200x675.png?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "コラボ"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-27T10:40:30+09:00"
+    },
+    {
+      "id": "prtimes-a2c370f1d858c41b",
+      "title": "【初日開催報告】「こども未来フェス2026」が奈良・平城宮跡で開幕！明日27日はオリンピック柔道メダリスト3名が登場",
+      "link": "https://prtimes.jp/main/html/rd/p/000000016.000057207.html",
+      "published": "2026-12-27T09:40:39+09:00",
+      "summary": "[株式会社創縁舎] 「こども未来フェス2026 in 奈良平城宮跡」が、2026年12月26日（土）、奈良県奈良市の平城宮跡歴史公園・朱雀門前広場にて開幕し、初日の開催を終了いたしました。 スポーツ・食・体験をテーマに、子どもから大人...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "登場"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-27T10:40:30+09:00"
+    },
+    {
+      "id": "prtimes-98edd84e52a5a599",
+      "title": "物流の6つの重要法改正を約16分で整理する新任物流責任者向け動画を無料公開／船井総研サプライチェーンコンサルティング",
+      "link": "https://prtimes.jp/main/html/rd/p/000001426.000059144.html",
+      "published": "2026-12-27T09:40:39+09:00",
+      "summary": "[株式会社船井総研サプライチェーンコンサルティング] 2026年12月7日(月)、株式会社船井総研サプライチェーンコンサルティング（本社：東京都中央区、代表：橋本直行、略称：船井総研SC）は、新たに物流部門の責任者に着任された方に向けたセミナーアーカイブ動画「新...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "policy",
+      "matched_keywords": [
+        "改正"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-27T10:40:30+09:00"
+    },
+    {
+      "id": "prtimes-2a7d2dcc208bff30",
+      "title": "今年の漢字「嵐」が御朱印に。福岡・福島八幡宮、12月26日から6日間限定で特別御朱印を頒布",
+      "link": "https://prtimes.jp/main/html/rd/p/000000050.000112996.html",
+      "published": "2026-12-27T09:40:39+09:00",
+      "summary": "[福島八幡宮] [画像1: https://prcdn.freetls.fastly.net/release_image/112996/50/112996-50-b8f35576006eb90124fd8531a136913d-1920x1080.png?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "trend",
+      "matched_keywords": [
+        "今年の漢字"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-27T10:40:30+09:00"
+    },
+    {
+      "id": "prtimes-07767ef671124f4f",
+      "title": "5人編成の新体制で活動再開！終末のダイヤモンドがFanicon(ファニコン)にて公式ファンコミュニティ【宝石箱】をオープン",
+      "link": "https://prtimes.jp/main/html/rd/p/000000647.000015650.html",
+      "published": "2026-12-27T09:40:39+09:00",
+      "summary": "[THECOO株式会社] THECOO株式会社（本社：東京都渋谷区、代表取締役CEO：平良真人、証券コード：4255）は、同社が運営する会員制ファンコミュニティプラットフォーム「Fanicon（ファニコン）」にて、5人編成の新体制で活動を再開し...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-27T10:40:30+09:00"
+    },
+    {
+      "id": "prtimes-f820a0f4696bc731",
+      "title": "電力会社と住宅・建設会社はなぜ組むのか――東京電力と大和ハウス工業の系統用蓄電所提携を読み解くウェビナーを開催",
+      "link": "https://prtimes.jp/main/html/rd/p/000000321.000181124.html",
+      "published": "2026-12-27T09:40:39+09:00",
+      "summary": "[ジャパンブランディング株式会社] 蓄電システムの企画・設計から運営までを手がけるジャパンブランディング株式会社（本店：愛知県犬山市、代表取締役：前田雄吉、以下「当社」）は、GUS Technology（格斯科技）蓄電池の日本総代理店として、再生...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-27T10:40:30+09:00"
+    },
+    {
+      "id": "prtimes-f02c51f72a25c3c2",
+      "title": "次期学習指導要領で「総合的な探究の時間」はどう変わるのか 中教審答申の内容を整理したレポートを公開",
+      "link": "https://prtimes.jp/main/html/rd/p/000000010.000135962.html",
+      "published": "2026-12-27T09:40:39+09:00",
+      "summary": "[株式会社クアリア] [画像: https://prcdn.freetls.fastly.net/release_image/135962/10/135962-10-a8df31e483462755dab2e69dcc380858-2908x1636.png?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&a...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "policy",
+      "matched_keywords": [
+        "答申"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-27T10:40:30+09:00"
+    },
+    {
+      "id": "prtimes-70aec436ddc8ad1b",
+      "title": "2027年の運勢｜木下レオンがグラフで占う2027年あなたの全体運。公式占いサイトにて一般公開中",
+      "link": "https://prtimes.jp/main/html/rd/p/000001412.000074768.html",
+      "published": "2026-12-27T09:40:39+09:00",
+      "summary": "[株式会社レンサ] 株式会社レンサ（本社：東京都渋谷区、代表取締役：武井哲也）は、2026年12月26日（土）より、運営する公式占いサイト『木下レオンの占い』にて、「木下レオンが占う2027年運勢グラフ」を一般向けに提供開始い...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "提供開始"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-27T10:40:30+09:00"
+    },
+    {
+      "id": "prtimes-b473074109c2c26d",
+      "title": "アートリフォーム、「TDYリモデルデザインアワード2026」ブロック部門 奨励賞を受賞",
+      "link": "https://prtimes.jp/main/html/rd/p/000000153.000092375.html",
+      "published": "2026-12-27T09:15:17+09:00",
+      "summary": "[株式会社アートリフォーム] 株式会社アートリフォーム（所在地：大阪府吹田市、代表取締役社長：大本哲也）は、TOTO・DAIKEN・YKK APが主催する「TDYリモデルデザインアワード2026」において、当社の施工事例「“一直線の洗う~干す~しまう”動...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-27T10:40:30+09:00"
+    },
+    {
+      "id": "prtimes-29b099762bf3b510",
+      "title": "BtoB購買調査、売り手接触の63.5％は候補作成以降。TorchUp、社員寮の検索流入を法人商談につなげる実務レポートを公開",
+      "link": "https://prtimes.jp/main/html/rd/p/000000054.000171490.html",
+      "published": "2026-12-27T09:15:17+09:00",
+      "summary": "[TorchUp] 株式会社TorchUp（本社：東京都品川区）は、社員寮・社宅事業の検索広告やSEOを法人商談につなげる考え方を整理しレポートとして公開します。 自社サイトで提供している『社員寮の検索流入を法人商談につなげる...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "TOB"
+      ],
+      "important": true,
+      "important_reasons": [
+        "TOB"
+      ],
+      "decided_by": "rule",
+      "collected_at": "2026-12-27T10:40:30+09:00"
+    }
+  ]
 }
