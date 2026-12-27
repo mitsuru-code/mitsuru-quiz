@@ -1,12 +1,26 @@
 {
-  "fetched_at": "2026-12-28T06:24:53+09:00",
+  "fetched_at": "2026-12-28T07:24:02+09:00",
   "sources": {
-    "egov_pcm": {
-      "name": "e-Gov パブリックコメント",
+    "caa": {
+      "name": "消費者庁",
       "ok": true,
-      "fetched": 32,
+      "fetched": 20,
       "new": 0,
       "skipped": 0
+    },
+    "tdnet": {
+      "name": "TDnet適時開示",
+      "ok": true,
+      "fetched": 0,
+      "new": 0,
+      "skipped": 0
+    },
+    "fsc": {
+      "name": "食品安全委員会",
+      "ok": true,
+      "fetched": 20,
+      "new": 0,
+      "skipped": 2
     },
     "jftc": {
       "name": "公正取引委員会",
@@ -14,13 +28,6 @@
       "fetched": 36,
       "new": 0,
       "skipped": 1
-    },
-    "nao": {
-      "name": "国立天文台",
-      "ok": true,
-      "fetched": 9,
-      "new": 0,
-      "skipped": 15
     }
   },
   "new_counts": {
