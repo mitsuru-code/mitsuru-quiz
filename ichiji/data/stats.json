@@ -1,7 +1,7 @@
 {
   "category": "stats",
   "label": "統計・経済指標",
-  "updated_at": "2026-12-27T00:39:28+09:00",
+  "updated_at": "2026-12-27T09:11:45+09:00",
   "items": [
     {
       "id": "prtimes-d1eb9b92bef7bafd",
@@ -1160,21 +1160,6 @@
       "collected_at": "2026-12-26T02:22:53+09:00"
     },
     {
-      "id": "stat-682a3d6aa5bd15c7",
-      "title": "労働力調査（基本集計）2026年（令和8年）11月分",
-      "link": "https://www.stat.go.jp/data/roudou/sokuhou/tsuki/index.html",
-      "published": "2026-12-25T00:00:00+09:00",
-      "summary": "",
-      "source": "総務省統計局",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-26T21:57:42+09:00"
-    },
-    {
       "id": "stat-e4099d6b3f0cdc82",
       "title": "消費者物価指数（東京都区部－2026年（令和8年）12月分中旬速報値）（2025年基準）",
       "link": "https://www.stat.go.jp/data/cpi/sokuhou/tsuki/index-t.html",
@@ -1324,6 +1309,21 @@
       "important_reasons": [],
       "decided_by": "agent",
       "collected_at": "2026-12-27T00:39:28+09:00"
+    },
+    {
+      "id": "stat-682a3d6aa5bd15c7",
+      "title": "労働力調査（基本集計）2026年（令和8年）11月分",
+      "link": "https://www.stat.go.jp/data/roudou/sokuhou/tsuki/index.html",
+      "published": "2026-12-25T00:00:00+09:00",
+      "summary": "",
+      "source": "総務省統計局",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "agent",
+      "collected_at": "2026-12-26T21:57:42+09:00"
     },
     {
       "id": "prtimes-7eae8c343d384ad0",
@@ -1838,7 +1838,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-26T21:57:42+09:00"
     },
     {
@@ -3427,21 +3427,6 @@
       "collected_at": "2026-12-21T19:12:03+09:00"
     },
     {
-      "id": "stat-5720cc68cdb79807",
-      "title": "令和7年国勢調査 移動人口の男女・年齢等集計結果",
-      "link": "https://www.stat.go.jp/data/kokusei/2025/kekka.html",
-      "published": "2026-12-18T00:00:00+09:00",
-      "summary": "",
-      "source": "総務省統計局",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-26T21:57:42+09:00"
-    },
-    {
       "id": "stat-fbc8f36b0333d6d3",
       "title": "消費者物価指数（全国－2026年（令和8年）11月分）（2025年基準）",
       "link": "https://www.stat.go.jp/data/cpi/sokuhou/tsuki/index-z.html",
@@ -3460,6 +3445,21 @@
         "消費者物価指数"
       ],
       "decided_by": "rule",
+      "collected_at": "2026-12-26T21:57:42+09:00"
+    },
+    {
+      "id": "stat-5720cc68cdb79807",
+      "title": "令和7年国勢調査 移動人口の男女・年齢等集計結果",
+      "link": "https://www.stat.go.jp/data/kokusei/2025/kekka.html",
+      "published": "2026-12-18T00:00:00+09:00",
+      "summary": "",
+      "source": "総務省統計局",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "agent",
       "collected_at": "2026-12-26T21:57:42+09:00"
     },
     {
