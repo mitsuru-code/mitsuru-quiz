@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-27T01:33:21+00:00",
-  "now_ms": 1798335201754,
+  "fetched_at": "2026-12-27T08:53:40+00:00",
+  "now_ms": 1798361620808,
   "counts": {
     "Yahoo!ニュース": 8,
     "時事ドットコム": 10,
@@ -10,52 +10,82 @@
   },
   "candidates": [
     {
-      "doc_id": "yahoo-d676d2500628327e",
-      "title": "新聞販売店から出火か 5人不明",
+      "doc_id": "yahoo-d5efe6b1efab027f",
+      "title": "能登イエロー 夫婦で過疎地照らす",
       "source": "Yahoo!ニュース",
-      "link": "https://news.yahoo.co.jp/pickup/6607760"
+      "link": "https://news.yahoo.co.jp/pickup/6607802"
     },
     {
-      "doc_id": "yahoo-23e4de32a9ef59ee",
-      "title": "日本海側中心に雪 車立ち往生警戒",
+      "doc_id": "yahoo-7bbd297c8459a326",
+      "title": "露が「挑発」 防衛強化を急ぐ欧州",
       "source": "Yahoo!ニュース",
-      "link": "https://news.yahoo.co.jp/pickup/6607746"
+      "link": "https://news.yahoo.co.jp/pickup/6607792"
     },
     {
-      "doc_id": "yahoo-7bf7af699802184d",
-      "title": "視察の宿泊先など 蔵内氏が選定か",
+      "doc_id": "yahoo-de04800df3f7dc17",
+      "title": "アルファベットの校名 込めた期待",
       "source": "Yahoo!ニュース",
-      "link": "https://news.yahoo.co.jp/pickup/6607749"
+      "link": "https://news.yahoo.co.jp/pickup/6607799"
     },
     {
-      "doc_id": "yahoo-d517a54980aca0ca",
-      "title": "高市氏に再選してほしい 吉村氏",
+      "doc_id": "yahoo-6ad1738cea788849",
+      "title": "橋の欄干にシカはさまる 無事救出",
       "source": "Yahoo!ニュース",
-      "link": "https://news.yahoo.co.jp/pickup/6607761"
+      "link": "https://news.yahoo.co.jp/pickup/6607794"
     },
     {
-      "doc_id": "yahoo-389bf1261968fb99",
-      "title": "3歳死亡 幼稚園の活動で雪遊び",
+      "doc_id": "yahoo-822936d5606f78e9",
+      "title": "国内観光客の京都離れ 変化の兆し",
       "source": "Yahoo!ニュース",
-      "link": "https://news.yahoo.co.jp/pickup/6607743"
+      "link": "https://news.yahoo.co.jp/pickup/6607793"
     },
     {
-      "doc_id": "yahoo-da07c0e7c1652732",
-      "title": "研修医に密着 理想と現実に葛藤",
+      "doc_id": "yahoo-537120fbd6ef0c37",
+      "title": "「すごくハッピー」紀平2冠を喜ぶ",
       "source": "Yahoo!ニュース",
-      "link": "https://news.yahoo.co.jp/pickup/6607755"
+      "link": "https://news.yahoo.co.jp/pickup/6607806"
     },
     {
-      "doc_id": "yahoo-a41df4472d418c9c",
-      "title": "島田麻央の連勝止まる 一番悔しい",
+      "doc_id": "yahoo-01f4e1c80a1e5db1",
+      "title": "紀平梨花が快挙 全日本2種目制覇",
       "source": "Yahoo!ニュース",
-      "link": "https://news.yahoo.co.jp/pickup/6607757"
+      "link": "https://news.yahoo.co.jp/pickup/6607796"
     },
     {
-      "doc_id": "yahoo-c56fe76293de8c33",
-      "title": "住吉りをん 氷上に銀メダル落ちる",
+      "doc_id": "yahoo-c3711d65bf881774",
+      "title": "池崎 結婚発表時間は「いい夫婦」",
       "source": "Yahoo!ニュース",
-      "link": "https://news.yahoo.co.jp/pickup/6607744"
+      "link": "https://news.yahoo.co.jp/pickup/6607808"
+    },
+    {
+      "doc_id": "jiji-642b77e7c7a1251d",
+      "title": "世界一から１年で窮地に 男子エペ、ロス五輪へ黄信号―フェンシング・クローズアップ",
+      "source": "時事ドットコム",
+      "link": "https://www.jiji.com/jc/article?k=2026122600166&g=spo"
+    },
+    {
+      "doc_id": "jiji-faf32bd5e93e1473",
+      "title": "クロワデュノール、ＧI５勝目 Ｃ・デムーロ騎手は連覇―競馬有馬記念",
+      "source": "時事ドットコム",
+      "link": "https://www.jiji.com/jc/article?k=2026122700172&g=spo"
+    },
+    {
+      "doc_id": "jiji-4150851363f5e58c",
+      "title": "イスラエル軍、ヒズボラ軍事部門トップを殺害 政権交代後も攻撃継続",
+      "source": "時事ドットコム",
+      "link": "https://www.jiji.com/jc/article?k=2026122700177&g=int"
+    },
+    {
+      "doc_id": "jiji-ea765bd7efa5c57b",
+      "title": "新聞販売店で火災、２人死亡 ３人安否不明、計６棟焼く―北海道岩内町",
+      "source": "時事ドットコム",
+      "link": "https://www.jiji.com/jc/article?k=2026122700122&g=soc"
+    },
+    {
+      "doc_id": "jiji-7adb612279ef9e6a",
+      "title": "倉敷、持ち味発揮 高校ラグビー",
+      "source": "時事ドットコム",
+      "link": "https://www.jiji.com/jc/article?k=2026122700159&g=spo"
     },
     {
       "doc_id": "jiji-82ba775aa4ac90fd",
@@ -64,16 +94,16 @@
       "link": "https://www.jiji.com/jc/article?k=2026122600157&g=pol"
     },
     {
+      "doc_id": "jiji-a9b5c572728396ab",
+      "title": "Ｇ大阪が決勝進出 鹿島は横浜Ｃと対戦―天皇杯サッカー",
+      "source": "時事ドットコム",
+      "link": "https://www.jiji.com/jc/article?k=2026122700167&g=spo"
+    },
+    {
       "doc_id": "jiji-dc020e3e9d548ab5",
       "title": "韓国与党、弾劾巡り深まるジレンマ ８０年代民主化勢力、窮地に―学生抗議拡大も大統領沈黙",
       "source": "時事ドットコム",
       "link": "https://www.jiji.com/jc/article?k=2026122600196&g=int"
-    },
-    {
-      "doc_id": "jiji-b417a3eaa22f9863",
-      "title": "外国人「抑制方向の量的管理を」 日本維新の会の藤田文武共同代表―外国人政策・インタビュー（１）",
-      "source": "時事ドットコム",
-      "link": "https://www.jiji.com/jc/article?k=2026122600158&g=pol"
     },
     {
       "doc_id": "jiji-d1d57a4cdb0b0d67",
@@ -82,82 +112,58 @@
       "link": "https://www.jiji.com/jc/article?k=2026122600042&g=pol"
     },
     {
-      "doc_id": "jiji-90e1f6d91018a91c",
-      "title": "外国人増加、影響分析が先決 国立社会保障・人口問題研究所の是川夕国際関係部長―外国人政策・インタビュー（２）",
+      "doc_id": "jiji-b417a3eaa22f9863",
+      "title": "外国人「抑制方向の量的管理を」 日本維新の会の藤田文武共同代表―外国人政策・インタビュー（１）",
       "source": "時事ドットコム",
-      "link": "https://www.jiji.com/jc/article?k=2026122600160&g=pol"
-    },
-    {
-      "doc_id": "jiji-b18b2d52d6738d8e",
-      "title": "ＡＩでいつでも悩み相談、自殺予防へ活用検証 厚労省、来年度から民間とモデル事業",
-      "source": "時事ドットコム",
-      "link": "https://www.jiji.com/jc/article?k=2026122600162&g=soc"
-    },
-    {
-      "doc_id": "jiji-e74fad7465ef7fca",
-      "title": "箱根駅伝、２０年ぶり優勝へ「復路の順大」復活なるか 経験者８人が強み",
-      "source": "時事ドットコム",
-      "link": "https://www.jiji.com/jc/article?k=2026122500830&g=spo"
-    },
-    {
-      "doc_id": "jiji-c1f06dc59a38eae1",
-      "title": "ブライトン好調続く 三笘不在も響かず―欧州サッカー",
-      "source": "時事ドットコム",
-      "link": "https://www.jiji.com/jc/article?k=2026122700096&g=spo"
-    },
-    {
-      "doc_id": "jiji-d7191d1265d05523",
-      "title": "フーシ派ミサイル迎撃、２人死亡 イエメンでは避難所に無人機―サウジ",
-      "source": "時事ドットコム",
-      "link": "https://www.jiji.com/jc/article?k=2026122700074&g=int"
-    },
-    {
-      "doc_id": "jiji-1a1aab077ad29c68",
-      "title": "中国でＸマスツリー撤去相次ぐ 香港メディアが報道",
-      "source": "時事ドットコム",
-      "link": "https://www.jiji.com/jc/article?k=2026122500847&g=int"
-    },
-    {
-      "doc_id": "nhk-7e5fa8b453a5c930",
-      "title": "北海道 住宅兼新聞販売店など5棟焼ける火事 5人と連絡取れず",
-      "source": "NHK",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261227de98430"
+      "link": "https://www.jiji.com/jc/article?k=2026122600158&g=pol"
     },
     {
       "doc_id": "nhk-8aed0b466efc606d",
-      "title": "【大雪情報】東～西日本の日本海側 大雪おそれ 交通影響に警戒",
+      "title": "【大雪情報】東～西日本の日本海側 交通影響に引き続き警戒を",
       "source": "NHK",
       "link": "https://news.web.nhk/newsweb/na/nd-20261227de98358"
     },
     {
       "doc_id": "nhk-ed8104240b8b399c",
-      "title": "【交通影響】北海道や関西の鉄道 運休や遅れ続く",
+      "title": "【大雪】交通影響 北海道や関西の鉄道 運休や遅れ続く",
       "source": "NHK",
       "link": "https://news.web.nhk/newsweb/na/nd-20261227de98377"
     },
     {
-      "doc_id": "nhk-11bae04707068a9e",
-      "title": "新潟 湯沢町 側溝で3歳男児見つかり死亡 雪遊び後行方分からず",
+      "doc_id": "nhk-ddfc550347d38bdb",
+      "title": "能登半島地震3年 深刻な介護の人手不足 石川 奥能登地域",
       "source": "NHK",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261227de98352"
+      "link": "https://news.web.nhk/newsweb/na/nd-20261227de98478"
     },
     {
-      "doc_id": "nhk-bd4f4298ad09082e",
-      "title": "オーバードーズ 当事者を長期的に支援 新たな取り組み始まる",
+      "doc_id": "nhk-7e5fa8b453a5c930",
+      "title": "北海道で火事 5人と連絡取れず 現場で2人遺体見つかる 岩内町",
       "source": "NHK",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261226de98304"
+      "link": "https://news.web.nhk/newsweb/na/nd-20261227de98430"
     },
     {
-      "doc_id": "nhk-dd7aa54808c68f7f",
-      "title": "名古屋連続強盗 「1億円以上持参を」やりとり詳細明らかに",
+      "doc_id": "nhk-db9c990d38042a52",
+      "title": "有馬記念 クロワデュノールが優勝 G1レース5勝目 競馬",
       "source": "NHK",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261227de98338"
+      "link": "https://news.web.nhk/newsweb/na/nd-20261227de98558"
     },
     {
-      "doc_id": "nhk-aeefeede332d36e3",
-      "title": "石川 能登 観光客地震前の6割 和倉温泉が温泉街の魅力向上模索",
+      "doc_id": "nhk-ed156a4ded291804",
+      "title": "【新年を前に各地では】干支の引き継ぎ式 餅つき大会",
       "source": "NHK",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261227de98371"
+      "link": "https://news.web.nhk/newsweb/na/nd-20261227de98537"
+    },
+    {
+      "doc_id": "nhk-70986d8228db9c64",
+      "title": "シカが橋の柵に挟まりレスキュー隊が救助 けが人なし 静岡",
+      "source": "NHK",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261227de98588"
+    },
+    {
+      "doc_id": "itmedia-9287c96758739bb8",
+      "title": "履歴書100通に1通「AIだけが読める文字」 20万件調査でわかった“就活ハック”の手口 米研究",
+      "source": "ITmedia",
+      "link": "https://www.itmedia.co.jp/news/article/2612/27/2000004423/"
     },
     {
       "doc_id": "itmedia-97b48ebc28076097",
@@ -226,10 +232,28 @@
       "link": "https://www.itmedia.co.jp/news/article/2612/25/2000004403/"
     },
     {
-      "doc_id": "itmedia-6a5981f857c68d33",
-      "title": "老舗ISP「ベッコアメ」終了へ 32年の歴史に幕 「設備老朽化」で GMOインターネットが発表",
-      "source": "ITmedia",
-      "link": "https://www.itmedia.co.jp/news/article/2612/25/2000004401/"
+      "doc_id": "nazology-d1b76e119fd9ed9d",
+      "title": "子ども時代に悲しみを抱えた人ほど、恋人との満足度に差が出ると判明",
+      "source": "ナゾロジー",
+      "link": "https://nazology.kusuguru.co.jp/archives/220528"
+    },
+    {
+      "doc_id": "nazology-8be333d7868eec1a",
+      "title": "「電気の抵抗がゼロ」になる現象が、ほぼマイナス3度で始まると確認",
+      "source": "ナゾロジー",
+      "link": "https://nazology.kusuguru.co.jp/archives/222134"
+    },
+    {
+      "doc_id": "nazology-08b1b4830dd713b4",
+      "title": "メタルバンドで最も死亡率が高いのはドラマーでなく「ボーカル」と判明",
+      "source": "ナゾロジー",
+      "link": "https://nazology.kusuguru.co.jp/archives/219002"
+    },
+    {
+      "doc_id": "nazology-11e3ec0adc727e9d",
+      "title": "熱帯のコンドルの口からマッコウクジラのDNAが見つかった",
+      "source": "ナゾロジー",
+      "link": "https://nazology.kusuguru.co.jp/archives/220527"
     },
     {
       "doc_id": "nazology-94d1c7a501e296ee",
@@ -266,30 +290,6 @@
       "title": "普段は捨ててしまう「みかんの皮」が老犬の認知機能を改善する",
       "source": "ナゾロジー",
       "link": "https://nazology.kusuguru.co.jp/archives/222131"
-    },
-    {
-      "doc_id": "nazology-7a76d83e82201962",
-      "title": "透明マントなしで三角の柱を見えなくする「光の当て方」を計算で発見",
-      "source": "ナゾロジー",
-      "link": "https://nazology.kusuguru.co.jp/archives/220526"
-    },
-    {
-      "doc_id": "nazology-9255fdbe6fba13fc",
-      "title": "性格の悪い人は、性格の悪い恋人を好んでいた",
-      "source": "ナゾロジー",
-      "link": "https://nazology.kusuguru.co.jp/archives/220523"
-    },
-    {
-      "doc_id": "nazology-40313d27df3bcde1",
-      "title": "アニメキャラに本気で恋するファンほど孤独を感じやすいと判明",
-      "source": "ナゾロジー",
-      "link": "https://nazology.kusuguru.co.jp/archives/219076"
-    },
-    {
-      "doc_id": "nazology-124b77281925ff43",
-      "title": "犬と猫に「絶対に解けない課題」を与えると決定的な違いが判明",
-      "source": "ナゾロジー",
-      "link": "https://nazology.kusuguru.co.jp/archives/219183"
     }
   ]
 }
