@@ -1,10 +1,66 @@
 {
-  "fetched_at": "2026-12-27T15:40:07+09:00",
+  "fetched_at": "2026-12-27T16:39:41+09:00",
   "sources": {
     "nao": {
       "name": "国立天文台",
       "ok": false,
       "error": "https://www.nao.ac.jp/atom.xml → <urlopen error [Errno 101] Network is unreachable>"
+    },
+    "kantei": {
+      "name": "首相官邸",
+      "ok": true,
+      "fetched": 25,
+      "new": 0,
+      "skipped": 0
+    },
+    "egov_pcm": {
+      "name": "e-Gov パブリックコメント",
+      "ok": true,
+      "fetched": 32,
+      "new": 0,
+      "skipped": 0
+    },
+    "digital": {
+      "name": "デジタル庁",
+      "ok": true,
+      "fetched": 40,
+      "new": 0,
+      "skipped": 3
+    },
+    "meti": {
+      "name": "経済産業省",
+      "ok": true,
+      "fetched": 19,
+      "new": 0,
+      "skipped": 0
+    },
+    "mlit": {
+      "name": "国土交通省",
+      "ok": true,
+      "fetched": 15,
+      "new": 0,
+      "skipped": 0
+    },
+    "soumu": {
+      "name": "総務省",
+      "ok": true,
+      "fetched": 20,
+      "new": 0,
+      "skipped": 1
+    },
+    "mhlw": {
+      "name": "厚生労働省",
+      "ok": true,
+      "fetched": 40,
+      "new": 0,
+      "skipped": 1
+    },
+    "maff": {
+      "name": "農林水産省",
+      "ok": true,
+      "fetched": 40,
+      "new": 0,
+      "skipped": 0
     },
     "caa": {
       "name": "消費者庁",
@@ -13,10 +69,38 @@
       "new": 0,
       "skipped": 0
     },
+    "fsa": {
+      "name": "金融庁",
+      "ok": true,
+      "fetched": 15,
+      "new": 0,
+      "skipped": 0
+    },
+    "mof": {
+      "name": "財務省",
+      "ok": true,
+      "fetched": 40,
+      "new": 0,
+      "skipped": 10
+    },
     "tdnet": {
       "name": "TDnet適時開示",
       "ok": true,
       "fetched": 0,
+      "new": 0,
+      "skipped": 0
+    },
+    "prtimes": {
+      "name": "PR TIMES",
+      "ok": true,
+      "fetched": 60,
+      "new": 7,
+      "skipped": 33
+    },
+    "stat": {
+      "name": "総務省統計局",
+      "ok": true,
+      "fetched": 14,
       "new": 0,
       "skipped": 0
     },
@@ -33,16 +117,360 @@
       "fetched": 36,
       "new": 0,
       "skipped": 1
+    },
+    "jafca": {
+      "name": "日本流行色協会（JAFCA）",
+      "ok": true,
+      "fetched": 2,
+      "new": 0,
+      "skipped": 8
+    },
+    "shibuya109lab": {
+      "name": "SHIBUYA109 lab.",
+      "ok": true,
+      "fetched": 40,
+      "new": 0,
+      "skipped": 187
+    },
+    "world": {
+      "name": "ワールド",
+      "ok": true,
+      "fetched": 24,
+      "new": 0,
+      "skipped": 176
+    },
+    "gu": {
+      "name": "ジーユー（GU）",
+      "ok": true,
+      "fetched": 6,
+      "new": 0,
+      "skipped": 199
+    },
+    "shimamura": {
+      "name": "しまむら",
+      "ok": true,
+      "fetched": 2,
+      "new": 0,
+      "skipped": 198
+    },
+    "yamato": {
+      "name": "きものやまと",
+      "ok": true,
+      "fetched": 40,
+      "new": 0,
+      "skipped": 154
+    },
+    "onward": {
+      "name": "オンワードホールディングス",
+      "ok": true,
+      "fetched": 21,
+      "new": 0,
+      "skipped": 151
+    },
+    "pinterest": {
+      "name": "Pinterest",
+      "ok": true,
+      "fetched": 1,
+      "new": 0,
+      "skipped": 2
+    },
+    "lycorp": {
+      "name": "LINEヤフー",
+      "ok": true,
+      "fetched": 6,
+      "new": 0,
+      "skipped": 194
+    },
+    "mercari": {
+      "name": "メルカリ",
+      "ok": true,
+      "fetched": 24,
+      "new": 0,
+      "skipped": 187
+    },
+    "rakuten": {
+      "name": "楽天グループ",
+      "ok": true,
+      "fetched": 7,
+      "new": 0,
+      "skipped": 194
+    },
+    "mynavi_teens": {
+      "name": "マイナビティーンズラボ",
+      "ok": true,
+      "fetched": 2,
+      "new": 0,
+      "skipped": 198
+    },
+    "amf": {
+      "name": "AMF（JC・JK流行語大賞）",
+      "ok": true,
+      "fetched": 25,
+      "new": 0,
+      "skipped": 29
+    },
+    "lineresearch": {
+      "name": "LINEリサーチ",
+      "ok": true,
+      "fetched": 6,
+      "new": 0,
+      "skipped": 4
+    },
+    "intage": {
+      "name": "インテージ 知るギャラリー",
+      "ok": true,
+      "fetched": 3,
+      "new": 0,
+      "skipped": 7
+    },
+    "cookpad": {
+      "name": "クックパッド",
+      "ok": true,
+      "fetched": 14,
+      "new": 0,
+      "skipped": 197
+    },
+    "gnavi": {
+      "name": "ぐるなび",
+      "ok": true,
+      "fetched": 8,
+      "new": 0,
+      "skipped": 195
+    },
+    "jaxa": {
+      "name": "JAXA",
+      "ok": true,
+      "fetched": 10,
+      "new": 0,
+      "skipped": 10
+    },
+    "naro": {
+      "name": "農研機構",
+      "ok": true,
+      "fetched": 13,
+      "new": 0,
+      "skipped": 2
+    },
+    "riken": {
+      "name": "理化学研究所",
+      "ok": true,
+      "fetched": 40,
+      "new": 0,
+      "skipped": 0
+    },
+    "jamstec": {
+      "name": "海洋研究開発機構",
+      "ok": true,
+      "fetched": 40,
+      "new": 0,
+      "skipped": 13
+    },
+    "nipr": {
+      "name": "国立極地研究所",
+      "ok": true,
+      "fetched": 3,
+      "new": 0,
+      "skipped": 28
+    },
+    "ffpri": {
+      "name": "森林総合研究所",
+      "ok": true,
+      "fetched": 38,
+      "new": 0,
+      "skipped": 25
+    },
+    "ffpri_press": {
+      "name": "森林総合研究所",
+      "ok": true,
+      "fetched": 40,
+      "new": 0,
+      "skipped": 30
+    },
+    "fra": {
+      "name": "水産研究・教育機構",
+      "ok": true,
+      "fetched": 40,
+      "new": 0,
+      "skipped": 105
+    },
+    "u_tokyo": {
+      "name": "東京大学",
+      "ok": true,
+      "fetched": 16,
+      "new": 0,
+      "skipped": 4
+    },
+    "nagoya_u": {
+      "name": "名古屋大学",
+      "ok": true,
+      "fetched": 11,
+      "new": 0,
+      "skipped": 0
+    },
+    "bunka": {
+      "name": "文化庁",
+      "ok": true,
+      "fetched": 37,
+      "new": 0,
+      "skipped": 163
+    },
+    "mext": {
+      "name": "文部科学省",
+      "ok": true,
+      "fetched": 0,
+      "new": 0,
+      "skipped": 21
+    },
+    "jst": {
+      "name": "科学技術振興機構",
+      "ok": true,
+      "fetched": 8,
+      "new": 0,
+      "skipped": 1
+    },
+    "scienceportal": {
+      "name": "サイエンスポータル",
+      "ok": true,
+      "fetched": 8,
+      "new": 0,
+      "skipped": 2
+    },
+    "ndl_ca": {
+      "name": "国立国会図書館",
+      "ok": true,
+      "fetched": 17,
+      "new": 0,
+      "skipped": 13
     }
   },
   "new_counts": {
-    "policy": 0,
-    "product": 0,
-    "corporate": 0,
+    "policy": 1,
+    "product": 3,
+    "corporate": 3,
     "stats": 0,
     "safety": 0,
     "trend": 0,
     "science": 0
   },
-  "new_items": []
+  "new_items": [
+    {
+      "id": "prtimes-099c3b457765928c",
+      "title": "「乃木坂46 43rdSGアンダーライブ」舞台裏密着ドキュメンタリーがTBSチャンネル1で放送決定！伊藤理々杏が貫いてきたアイドルとしての“信念”を密着取材から紐解く 乃木坂46に残したかったものとは",
+      "link": "https://prtimes.jp/main/html/rd/p/000001496.000003065.html",
+      "published": "2026-12-27T16:10:02+09:00",
+      "summary": "[株式会社TBSテレビ] 株式会社TBSテレビ（本社：東京都港区、代表取締役社長：龍宝正峰、以下TBS）が運営するCS放送「TBSチャンネル1 最新ドラマ・音楽・映画」では、「乃木坂46アンダーライブ」に密着したドキュメンタリー番組の最新...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-27T16:39:41+09:00"
+    },
+    {
+      "id": "prtimes-1f300b64ec70e4ed",
+      "title": "アニメーション映画『超かぐや姫！』よりCDアルバム“『超かぐや姫！』MUSIC COLLECTION” 2027年3月31日(水)発売決定！",
+      "link": "https://prtimes.jp/main/html/rd/p/000000034.000125209.html",
+      "published": "2026-12-27T16:10:02+09:00",
+      "summary": "[株式会社インクストゥエンター] [画像: https://prcdn.freetls.fastly.net/release_image/125209/34/125209-34-418fb973bc146a39d0e7141afd4d7793-1461x2064.png?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&a...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "発売"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-27T16:39:41+09:00"
+    },
+    {
+      "id": "prtimes-28816b3bd4ef903f",
+      "title": "ワイン歌謡グループ・SHiZUKU 4月29日「しずくの日」に初のミニアルバム発売！5月にはグループ初の東名阪ツアーも開催決定！",
+      "link": "https://prtimes.jp/main/html/rd/p/000000706.000041036.html",
+      "published": "2026-12-27T16:10:02+09:00",
+      "summary": "[株式会社レプロエンタテインメント] [画像1: https://prcdn.freetls.fastly.net/release_image/41036/706/41036-706-cfaea19b52b421a0c448850b1b8aa598-1920x1080.jpg?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&..…",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "発売"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-27T16:39:41+09:00"
+    },
+    {
+      "id": "prtimes-8f8edafbd31e8db4",
+      "title": "2.5次元タレントグループ「シクフォニ」ゴールデンボンバー・鬼龍院翔と夢の共演！名曲「女々しくて」のMVをオマージュした3Dコラボ動画をYouTubeで公開！",
+      "link": "https://prtimes.jp/main/html/rd/p/000000072.000147694.html",
+      "published": "2026-12-27T16:10:02+09:00",
+      "summary": "[株式会社Noark] 2.5次元タレントグループ「シクフォニ」は、ゴールデンボンバーの鬼龍院翔さんとのコラボした「女々しくて」動画をYouTubeに公開いたしました。 [動画: https://www.youtube.com/watch?v=1LeFgxHHozQ ] 今回のコ...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "コラボ"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-27T16:39:41+09:00"
+    },
+    {
+      "id": "prtimes-d7bc96f4b2709ab7",
+      "title": "柴咲コウの全国ツアー「ACTOR'S THE BEST ～泡沫～」ファイナル公演の独占生配信がU-NEXTで決定！",
+      "link": "https://prtimes.jp/main/html/rd/p/000003108.000031998.html",
+      "published": "2026-12-27T16:10:02+09:00",
+      "summary": "[株式会社 U-NEXT] USEN＆U-NEXT GROUPの株式会社U-NEXT（本社：東京都品川区、代表取締役社長：堤 天心）が運営する動画配信サービス「U-NEXT」は、2027年1月31日（日）に東京・SGC HALL ARIAKEで開催される『KO SHIBASAKI LIVE TO...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-27T16:39:41+09:00"
+    },
+    {
+      "id": "prtimes-fa7b78368b604e27",
+      "title": "1979年デビューのフュージョンバンド CASIOPEAがFanicon(ファニコン)にて公式グローバルファンコミュニティ【CASIOPEA UNIVERSE】をオープン",
+      "link": "https://prtimes.jp/main/html/rd/p/000000646.000015650.html",
+      "published": "2026-12-27T16:10:02+09:00",
+      "summary": "[THECOO株式会社] THECOO株式会社（本社:東京都渋谷区、代表取締役CEO:平良真人、証券コード:4255）は同社が運営する会員制ファンコミュニティプラットフォーム「Fanicon（ファニコン）」にて、CASIOPEAの公式グローバルファンコミ...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-27T16:39:41+09:00"
+    },
+    {
+      "id": "prtimes-baea40f55e0bf8d7",
+      "title": "【2027年リユース大予言】出張買取「買いクル」が2026年の全データで読み解く、リユース業界の転換点。環境省ガイドライン策定を見据えた年間チェーン分析データを公開",
+      "link": "https://prtimes.jp/main/html/rd/p/000000142.000163489.html",
+      "published": "2026-12-27T16:10:02+09:00",
+      "summary": "[株式会社RC] 全国で出張買取専門フランチャイズチェーン「買いクル」を展開する株式会社RC（本社：東京都大田区、代表取締役：大堀直樹）は、2026年の事業実績および内部データの分析結果を総括するとともに、2027年のリユー...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "policy",
+      "matched_keywords": [
+        "ガイドライン"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-27T16:39:41+09:00"
+    }
+  ]
 }
