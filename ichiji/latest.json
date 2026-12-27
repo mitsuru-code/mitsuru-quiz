@@ -1,10 +1,66 @@
 {
-  "fetched_at": "2026-12-27T12:40:12+09:00",
+  "fetched_at": "2026-12-27T13:40:54+09:00",
   "sources": {
     "nao": {
       "name": "国立天文台",
       "ok": false,
       "error": "https://www.nao.ac.jp/atom.xml → <urlopen error [Errno 101] Network is unreachable>"
+    },
+    "kantei": {
+      "name": "首相官邸",
+      "ok": true,
+      "fetched": 25,
+      "new": 0,
+      "skipped": 0
+    },
+    "egov_pcm": {
+      "name": "e-Gov パブリックコメント",
+      "ok": true,
+      "fetched": 32,
+      "new": 0,
+      "skipped": 0
+    },
+    "digital": {
+      "name": "デジタル庁",
+      "ok": true,
+      "fetched": 40,
+      "new": 0,
+      "skipped": 3
+    },
+    "meti": {
+      "name": "経済産業省",
+      "ok": true,
+      "fetched": 19,
+      "new": 0,
+      "skipped": 0
+    },
+    "mlit": {
+      "name": "国土交通省",
+      "ok": true,
+      "fetched": 15,
+      "new": 0,
+      "skipped": 0
+    },
+    "soumu": {
+      "name": "総務省",
+      "ok": true,
+      "fetched": 20,
+      "new": 0,
+      "skipped": 1
+    },
+    "mhlw": {
+      "name": "厚生労働省",
+      "ok": true,
+      "fetched": 40,
+      "new": 0,
+      "skipped": 1
+    },
+    "maff": {
+      "name": "農林水産省",
+      "ok": true,
+      "fetched": 40,
+      "new": 0,
+      "skipped": 0
     },
     "caa": {
       "name": "消費者庁",
@@ -13,12 +69,12 @@
       "new": 0,
       "skipped": 0
     },
-    "boj": {
-      "name": "日本銀行",
+    "fsa": {
+      "name": "金融庁",
       "ok": true,
-      "fetched": 40,
+      "fetched": 15,
       "new": 0,
-      "skipped": 1
+      "skipped": 0
     },
     "tdnet": {
       "name": "TDnet適時開示",
@@ -27,6 +83,13 @@
       "new": 0,
       "skipped": 0
     },
+    "prtimes": {
+      "name": "PR TIMES",
+      "ok": true,
+      "fetched": 60,
+      "new": 1,
+      "skipped": 34
+    },
     "fsc": {
       "name": "食品安全委員会",
       "ok": true,
@@ -34,50 +97,40 @@
       "new": 0,
       "skipped": 2
     },
-    "estat": {
-      "name": "e-Stat 新着統計",
-      "ok": true,
-      "fetched": 20,
-      "new": 0,
-      "skipped": 0
-    },
     "jftc": {
       "name": "公正取引委員会",
       "ok": true,
       "fetched": 36,
       "new": 0,
       "skipped": 1
-    },
-    "youtube_jp": {
-      "name": "YouTube 公式ブログ（日本）",
-      "ok": true,
-      "fetched": 3,
-      "new": 0,
-      "skipped": 17
-    },
-    "youtube_en": {
-      "name": "YouTube 公式ブログ（英語）",
-      "ok": true,
-      "fetched": 3,
-      "new": 0,
-      "skipped": 17
-    },
-    "kyoto_u": {
-      "name": "京都大学",
-      "ok": true,
-      "fetched": 23,
-      "new": 0,
-      "skipped": 0
     }
   },
   "new_counts": {
     "policy": 0,
-    "product": 0,
+    "product": 1,
     "corporate": 0,
     "stats": 0,
     "safety": 0,
     "trend": 0,
     "science": 0
   },
-  "new_items": []
+  "new_items": [
+    {
+      "id": "prtimes-21b21e06c508fe4c",
+      "title": "ブランディング支援サービス「branding.bz」の構築ツールに5つ目となる『ロゴ規定ツール』が登場",
+      "link": "https://prtimes.jp/main/html/rd/p/000000014.000103642.html",
+      "published": "2026-12-27T13:10:02+09:00",
+      "summary": "[ID株式会社] [画像1: https://prcdn.freetls.fastly.net/release_image/103642/14/103642-14-6eb6a707f68fea7328cd10f37bea74f2-1920x1280.png?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "登場"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-27T13:40:54+09:00"
+    }
+  ]
 }
