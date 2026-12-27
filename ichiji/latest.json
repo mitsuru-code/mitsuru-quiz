@@ -1,41 +1,26 @@
 {
-  "fetched_at": "2026-12-28T05:55:07+09:00",
+  "fetched_at": "2026-12-28T06:24:53+09:00",
   "sources": {
     "egov_pcm": {
       "name": "e-Gov パブリックコメント",
-      "ok": false,
-      "error": "https://public-comment.e-gov.go.jp/rss/pcm_list.xml → HTTP Error 403: Forbidden"
+      "ok": true,
+      "fetched": 32,
+      "new": 0,
+      "skipped": 0
     },
     "jftc": {
       "name": "公正取引委員会",
-      "ok": false,
-      "error": "日付付きのリンクが1件に届かない（https://www.jftc.go.jp/houdou/pressrelease/index.html → HTTP Error 403: Forbidden / https://www.jftc.go.jp/houdou/pressrelease/2026/index.html → HTTP Error 403: Forbidden / https://ww"
+      "ok": true,
+      "fetched": 36,
+      "new": 0,
+      "skipped": 1
     },
     "nao": {
       "name": "国立天文台",
-      "ok": false,
-      "error": "https://www.nao.ac.jp/atom.xml → <urlopen error [Errno 101] Network is unreachable>"
-    },
-    "caa": {
-      "name": "消費者庁",
       "ok": true,
-      "fetched": 20,
+      "fetched": 9,
       "new": 0,
-      "skipped": 0
-    },
-    "tdnet": {
-      "name": "TDnet適時開示",
-      "ok": true,
-      "fetched": 0,
-      "new": 0,
-      "skipped": 0
-    },
-    "fsc": {
-      "name": "食品安全委員会",
-      "ok": true,
-      "fetched": 20,
-      "new": 0,
-      "skipped": 2
+      "skipped": 15
     }
   },
   "new_counts": {
