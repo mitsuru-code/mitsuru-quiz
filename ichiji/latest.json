@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-28T03:55:40+09:00",
+  "fetched_at": "2026-12-28T04:55:10+09:00",
   "sources": {
     "egov_pcm": {
       "name": "e-Gov パブリックコメント",
@@ -16,6 +16,55 @@
       "ok": false,
       "error": "https://www.nao.ac.jp/atom.xml → <urlopen error [Errno 101] Network is unreachable>"
     },
+    "kantei": {
+      "name": "首相官邸",
+      "ok": true,
+      "fetched": 25,
+      "new": 0,
+      "skipped": 0
+    },
+    "digital": {
+      "name": "デジタル庁",
+      "ok": true,
+      "fetched": 40,
+      "new": 0,
+      "skipped": 3
+    },
+    "meti": {
+      "name": "経済産業省",
+      "ok": true,
+      "fetched": 19,
+      "new": 0,
+      "skipped": 0
+    },
+    "mlit": {
+      "name": "国土交通省",
+      "ok": true,
+      "fetched": 15,
+      "new": 0,
+      "skipped": 0
+    },
+    "soumu": {
+      "name": "総務省",
+      "ok": true,
+      "fetched": 20,
+      "new": 0,
+      "skipped": 2
+    },
+    "mhlw": {
+      "name": "厚生労働省",
+      "ok": true,
+      "fetched": 40,
+      "new": 0,
+      "skipped": 1
+    },
+    "maff": {
+      "name": "農林水産省",
+      "ok": true,
+      "fetched": 40,
+      "new": 0,
+      "skipped": 0
+    },
     "caa": {
       "name": "消費者庁",
       "ok": true,
@@ -23,10 +72,38 @@
       "new": 0,
       "skipped": 0
     },
+    "fsa": {
+      "name": "金融庁",
+      "ok": true,
+      "fetched": 15,
+      "new": 0,
+      "skipped": 0
+    },
+    "mof": {
+      "name": "財務省",
+      "ok": true,
+      "fetched": 40,
+      "new": 0,
+      "skipped": 10
+    },
     "tdnet": {
       "name": "TDnet適時開示",
       "ok": true,
       "fetched": 0,
+      "new": 0,
+      "skipped": 0
+    },
+    "prtimes": {
+      "name": "PR TIMES",
+      "ok": true,
+      "fetched": 60,
+      "new": 1,
+      "skipped": 35
+    },
+    "stat": {
+      "name": "総務省統計局",
+      "ok": true,
+      "fetched": 14,
       "new": 0,
       "skipped": 0
     },
@@ -36,16 +113,258 @@
       "fetched": 20,
       "new": 0,
       "skipped": 2
+    },
+    "jafca": {
+      "name": "日本流行色協会（JAFCA）",
+      "ok": true,
+      "fetched": 2,
+      "new": 0,
+      "skipped": 8
+    },
+    "shibuya109lab": {
+      "name": "SHIBUYA109 lab.",
+      "ok": true,
+      "fetched": 40,
+      "new": 0,
+      "skipped": 187
+    },
+    "world": {
+      "name": "ワールド",
+      "ok": true,
+      "fetched": 24,
+      "new": 0,
+      "skipped": 176
+    },
+    "gu": {
+      "name": "ジーユー（GU）",
+      "ok": true,
+      "fetched": 6,
+      "new": 0,
+      "skipped": 199
+    },
+    "shimamura": {
+      "name": "しまむら",
+      "ok": true,
+      "fetched": 2,
+      "new": 0,
+      "skipped": 198
+    },
+    "yamato": {
+      "name": "きものやまと",
+      "ok": true,
+      "fetched": 40,
+      "new": 0,
+      "skipped": 154
+    },
+    "onward": {
+      "name": "オンワードホールディングス",
+      "ok": true,
+      "fetched": 21,
+      "new": 0,
+      "skipped": 151
+    },
+    "pinterest": {
+      "name": "Pinterest",
+      "ok": true,
+      "fetched": 1,
+      "new": 0,
+      "skipped": 2
+    },
+    "lycorp": {
+      "name": "LINEヤフー",
+      "ok": true,
+      "fetched": 6,
+      "new": 0,
+      "skipped": 194
+    },
+    "mercari": {
+      "name": "メルカリ",
+      "ok": true,
+      "fetched": 24,
+      "new": 0,
+      "skipped": 187
+    },
+    "rakuten": {
+      "name": "楽天グループ",
+      "ok": true,
+      "fetched": 7,
+      "new": 0,
+      "skipped": 194
+    },
+    "mynavi_teens": {
+      "name": "マイナビティーンズラボ",
+      "ok": true,
+      "fetched": 2,
+      "new": 0,
+      "skipped": 198
+    },
+    "amf": {
+      "name": "AMF（JC・JK流行語大賞）",
+      "ok": true,
+      "fetched": 25,
+      "new": 0,
+      "skipped": 29
+    },
+    "lineresearch": {
+      "name": "LINEリサーチ",
+      "ok": true,
+      "fetched": 6,
+      "new": 0,
+      "skipped": 4
+    },
+    "intage": {
+      "name": "インテージ 知るギャラリー",
+      "ok": true,
+      "fetched": 3,
+      "new": 0,
+      "skipped": 7
+    },
+    "cookpad": {
+      "name": "クックパッド",
+      "ok": true,
+      "fetched": 14,
+      "new": 0,
+      "skipped": 197
+    },
+    "gnavi": {
+      "name": "ぐるなび",
+      "ok": true,
+      "fetched": 8,
+      "new": 0,
+      "skipped": 195
+    },
+    "jaxa": {
+      "name": "JAXA",
+      "ok": true,
+      "fetched": 10,
+      "new": 0,
+      "skipped": 10
+    },
+    "naro": {
+      "name": "農研機構",
+      "ok": true,
+      "fetched": 13,
+      "new": 0,
+      "skipped": 2
+    },
+    "riken": {
+      "name": "理化学研究所",
+      "ok": true,
+      "fetched": 40,
+      "new": 0,
+      "skipped": 0
+    },
+    "jamstec": {
+      "name": "海洋研究開発機構",
+      "ok": true,
+      "fetched": 40,
+      "new": 0,
+      "skipped": 13
+    },
+    "nipr": {
+      "name": "国立極地研究所",
+      "ok": true,
+      "fetched": 3,
+      "new": 0,
+      "skipped": 28
+    },
+    "ffpri": {
+      "name": "森林総合研究所",
+      "ok": true,
+      "fetched": 38,
+      "new": 0,
+      "skipped": 25
+    },
+    "ffpri_press": {
+      "name": "森林総合研究所",
+      "ok": true,
+      "fetched": 40,
+      "new": 0,
+      "skipped": 30
+    },
+    "fra": {
+      "name": "水産研究・教育機構",
+      "ok": true,
+      "fetched": 40,
+      "new": 0,
+      "skipped": 105
+    },
+    "u_tokyo": {
+      "name": "東京大学",
+      "ok": true,
+      "fetched": 16,
+      "new": 0,
+      "skipped": 4
+    },
+    "nagoya_u": {
+      "name": "名古屋大学",
+      "ok": true,
+      "fetched": 11,
+      "new": 0,
+      "skipped": 0
+    },
+    "bunka": {
+      "name": "文化庁",
+      "ok": true,
+      "fetched": 37,
+      "new": 0,
+      "skipped": 163
+    },
+    "mext": {
+      "name": "文部科学省",
+      "ok": true,
+      "fetched": 0,
+      "new": 0,
+      "skipped": 21
+    },
+    "jst": {
+      "name": "科学技術振興機構",
+      "ok": true,
+      "fetched": 8,
+      "new": 0,
+      "skipped": 1
+    },
+    "scienceportal": {
+      "name": "サイエンスポータル",
+      "ok": true,
+      "fetched": 8,
+      "new": 0,
+      "skipped": 2
+    },
+    "ndl_ca": {
+      "name": "国立国会図書館",
+      "ok": true,
+      "fetched": 17,
+      "new": 0,
+      "skipped": 13
     }
   },
   "new_counts": {
     "policy": 0,
-    "product": 0,
+    "product": 1,
     "corporate": 0,
     "stats": 0,
     "safety": 0,
     "trend": 0,
     "science": 0
   },
-  "new_items": []
+  "new_items": [
+    {
+      "id": "prtimes-b9190e0c3419181a",
+      "title": "【関東初出店】濃厚抹茶スイーツブランド「MAMIDORI」が日本橋三越本店の「あんこ博覧会(R)」に2027年1月27日から期間限定出店！",
+      "link": "https://prtimes.jp/main/html/rd/p/000000059.000120051.html",
+      "published": "2026-12-28T02:40:02+09:00",
+      "summary": "[合同会社firstfan] [画像1: https://prcdn.freetls.fastly.net/release_image/120051/59/120051-59-ac3baffa23b7fd12c72411f4f7c5b40e-1920x1280.png?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "期間限定"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-28T04:55:10+09:00"
+    }
+  ]
 }
