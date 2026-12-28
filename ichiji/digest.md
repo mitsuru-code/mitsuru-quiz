@@ -1,6 +1,6 @@
 # 一次情報ダイジェスト
 
-最終更新: 2026-12-29 04:58 JST　／　今回の新着 102 件
+最終更新: 2026-12-29 07:56 JST　／　今回の新着 5 件
 
 政府機関・企業の発表元から直接集めた情報です。⭐は重要（法律の成立・施行、業績修正、M&A、リコール等）。
 
@@ -21,7 +21,7 @@
 - ⭐ 2026-12-15 [「農林水産大臣がその生産又は流通を所管する遺伝子組換え植物に係る第一種使用規程の承認の申請について」の一部改正案についての意見の募集（パブリック・コメント）について](https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=195260087&Mode=0)（e-Gov パブリックコメント）
 - ⭐ 2026-12-15 [「農林水産大臣がその生産又は流通を所管する遺伝子組換え植物に係る第一種使用規程の承認の申請について」の一部改正案についての意見・情報の募集について](https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=550004451&Mode=0)（e-Gov パブリックコメント）
 
-## 政策・法令（新着 5 件／保存 491 件）
+## 政策・法令（新着 0 件／保存 491 件）
 
 **重要**
 
@@ -54,7 +54,7 @@
 - 2026-12-28 [駅探:株主優待制度の拡充に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261225503862.pdf=)（TDnet適時開示）
 - 2026-12-28 [古川大臣記者会見（令和8年12月25日）要旨を掲載しました](https://www.digital.go.jp/speech/minister-261225-01)（デジタル庁）
 
-## 新商品・サービス（新着 3 件／保存 500 件）
+## 新商品・サービス（新着 0 件／保存 500 件）
 
 **重要**
 
@@ -87,10 +87,11 @@
 - 2026-12-28 [18世紀パリの寝室の装飾を、手織りカシミヤのショールに](https://prtimes.jp/main/html/rd/p/000000001.000197481.html)（PR TIMES）
 - 2026-12-28 [「ムイカスノーリゾート」2026年12月28日（月）より営業開始！センターロッヂをリニューアル！国際フリーライド大会も開催](https://prtimes.jp/main/html/rd/p/000000146.000078364.html)（PR TIMES）
 
-## 企業情報（決算・IR）（新着 89 件／保存 1500 件）
+## 企業情報（決算・IR）（新着 5 件／保存 1500 件）
 
 **重要**
 
+- ⭐ 2026-12-29 [少数株ドットコム、創業者・山中裕 読書会「飯田秀総『企業買収法の課題』を読む」を1月13日に開催](https://prtimes.jp/main/html/rd/p/000000628.000158730.html)（PR TIMES）
 - ⭐ 2026-12-28 [瑞光:2027年２月期 通期業績予想の修正に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261228504281.pdf=)（TDnet適時開示）
 - ⭐ 2026-12-28 [ファベル:【速報】不正アクセスによる情報漏えいに関するお知らせとお詫び](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261228504609.pdf=)（TDnet適時開示）
 - ⭐ 2026-12-28 [カカクコム:Kamgras １株式会社による株式会社カカクコム（証券コード：2371）の株券等に対する公開買付けの買付条件等の変更に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261228504697.pdf=)（TDnet適時開示）
@@ -100,10 +101,14 @@
 - ⭐ 2026-12-28 [アップル:第三者委員会設置のお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261228504349.pdf=)（TDnet適時開示）
 - ⭐ 2026-12-28 [Ｇ－ミンカブ:当社システムへの不正アクセスによる個人情報等の漏洩に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261228504603.pdf=)（TDnet適時開示）
 - ⭐ 2026-12-28 [Ｇ－ＢＡＳＥ:当社連結子会社のEストアーにおける不正アクセスの発生及びサービス一時停止に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261228504571.pdf=)（TDnet適時開示）
-- ⭐ 2026-12-28 [イクヨ:（開示事項の変更）「ムラキ株式会社（証券コード：7477）に対する公開買付けの開始予定に関するお知らせ」の一部変更について](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261228504353.pdf=)（TDnet適時開示）
 
 **最新**
 
+- 2026-12-29 [【令和の虎が浜松発・学生起業家の挑戦を後押し】株式会社EMOLVA代表・榊󠄀原清一、浜松市主催「Doer Tribe Hamamatsu DEMODAY」特別ゲスト登壇決定！次世代育成へ参画](https://prtimes.jp/main/html/rd/p/000000245.000021425.html)（PR TIMES）
+- 2026-12-29 [少数株ドットコム、創業者・山中裕 読書会「原真人『異次元緩和』を読む」を2月5日に開催](https://prtimes.jp/main/html/rd/p/000000638.000158730.html)（PR TIMES）
+- 2026-12-29 [Innovation BASE 北海道、あいちデジタル技術活用相談窓口の「ITサービス提供事業者」に登録](https://prtimes.jp/main/html/rd/p/000000022.000135076.html)（PR TIMES）
+- 2026-12-29 [少数株ドットコム、創業者・山中裕 読書会「中島茂『会社と株主の世界史』を読む」を1月22日に開催](https://prtimes.jp/main/html/rd/p/000000633.000158730.html)（PR TIMES）
+- ⭐ 2026-12-29 [少数株ドットコム、創業者・山中裕 読書会「飯田秀総『企業買収法の課題』を読む」を1月13日に開催](https://prtimes.jp/main/html/rd/p/000000628.000158730.html)（PR TIMES）
 - 2026-12-29 [少数株ドットコム、創業者・山中裕 読書会「木村祐基 編著『機関投資家によるスチュワードシップの実践と展望』を読む」を1月29日に開催](https://prtimes.jp/main/html/rd/p/000000635.000158730.html)（PR TIMES）
 - 2026-12-29 [有信アクロス、上半期報告会を開催 放課後等デイサービス「ウィズ・ユー」の療育質担保と新部署「AX推進室」の人事・方針を発表](https://prtimes.jp/main/html/rd/p/000000039.000147816.html)（PR TIMES）
 - 2026-12-29 [海外投資先選びで22.3％が「インフラ整備」を重視交通網の発展は不動産価値にどう影響するのか？](https://prtimes.jp/main/html/rd/p/000000009.000162781.html)（PR TIMES）
@@ -114,13 +119,8 @@
 - ⭐ 2026-12-28 [瑞光:2027年２月期 通期業績予想の修正に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261228504281.pdf=)（TDnet適時開示）
 - 2026-12-28 [Ｇ－フィスコ:株式会社ＣＡＩＣＡ ＤＩＧＩＴＡＬによる自己株式の買付けへの応募並びに特別利益及び法人税等調整額（益）の計上見込みに関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261228504627.pdf=)（TDnet適時開示）
 - 2026-12-28 [防災イベントに「トレカ」を。ゲームで学んで防災カードを集める「防災イベントパック」の相談受付を開始](https://prtimes.jp/main/html/rd/p/000000092.000161935.html)（PR TIMES）
-- 2026-12-28 [IPOか、M&Aか。15億円でエグジットした土屋範夫氏と、東証グロース上場を経験した永田基樹氏が「会社と創業者の未来の選び方」をテーマに対談。1月19日(火)虎ノ門で経営者向け勉強会を開催](https://prtimes.jp/main/html/rd/p/000000003.000194815.html)（PR TIMES）
-- 2026-12-28 [「ふるなび」が、令和8年12月豪雨の災害支援として佐賀県鹿島市の寄附受付を開始](https://prtimes.jp/main/html/rd/p/000001792.000007821.html)（PR TIMES）
-- 2026-12-28 [【2027年GW・夏休み・お盆の愛犬旅行】三重県・伊勢志摩・鳥羽で愛犬と泊まれる2施設が2027年8月31日までの宿泊予約受付を開始！](https://prtimes.jp/main/html/rd/p/000000052.000098576.html)（PR TIMES）
-- 2026-12-28 [トランクデイズ12月新店舗情報！物置タイプとバイクガレージを全2店舗オープン](https://prtimes.jp/main/html/rd/p/000000045.000128859.html)（PR TIMES）
-- 2026-12-28 [「キューピットバレイ」 2026年12月28日（月）より営業開始！良質なパウダースノーが魅力！滑走後は源泉かけ流しの温泉も満喫](https://prtimes.jp/main/html/rd/p/000000144.000078364.html)（PR TIMES）
 
-## 統計・経済指標（新着 3 件／保存 469 件）
+## 統計・経済指標（新着 0 件／保存 469 件）
 
 **重要**
 
@@ -153,7 +153,7 @@
 - 2026-12-28 [厚生年金保険・国民年金事業統計](https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00450463)（e-Stat 新着統計）
 - 2026-12-28 [ガス事業生産動態統計調査](https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00551130)（e-Stat 新着統計）
 
-## 安全・リスク・行政処分（新着 1 件／保存 180 件）
+## 安全・リスク・行政処分（新着 0 件／保存 180 件）
 
 **重要**
 
@@ -219,7 +219,7 @@
 - ⭐ 2026-12-15 [【ヤフー・データソリューション】ネクストトレンド予測2027を公開](https://prtimes.jp/main/html/rd/p/000001878.000129774.html)（LINEヤフー）
 - 2026-12-11 [推し活、健康、物価高 「2026年、売れたものランキング」](https://www.intage.co.jp/gallery/2026ranking/)（インテージ 知るギャラリー）
 
-## 科学・自然・文化（新着 1 件／保存 270 件）
+## 科学・自然・文化（新着 0 件／保存 270 件）
 
 **最新**
 
