@@ -62,11 +62,17 @@ class ImpactTest(unittest.TestCase):
                     "columns": {"code": 1, "name": 2, "allergen": 4, "source": 9, "updated": 10}}
         self.cfg_path = self.tmp / "local.json"
         self.cfg_path.write_text(json.dumps(self.cfg, ensure_ascii=False), encoding="utf-8")
-        self.syn = match.load_synonyms()
+        self.syn, self.nots = match.load_synonyms(), match.load_nots()
 
     def hits(self, targets):
         _, rows = match.read_db(self.cfg)
-        return match.match([reg("r1", targets)], rows, self.syn)
+        return match.match([reg("r1", targets)], rows, self.syn, self.nots)[0]
+
+    def by_name(self, target, names, allergen=""):
+        """作り物の原材料名のうち、その影響キーに当たったもの。"""
+        rows = [{"line": n, "code": "", "name": x, "allergen": allergen, "source": "", "updated": ""} for n, x in enumerate(names, 2)]
+        hits, grouped = match.match([reg("r1", [target])], rows, self.syn, self.nots)
+        return [h["material"] for h in hits], [n for _, _, n in grouped]
 
     def test_normalizes_kana_width_and_synonyms(self):
         codes = lambda h: sorted({x["code"] for x in h})  # noqa: E731
@@ -78,6 +84,24 @@ class ImpactTest(unittest.TestCase):
     def test_one_char_does_not_match_inside_words(self):
         codes = sorted({x["code"] for x in self.hits([{"type": "アレルゲン", "name": "乳"}])})
         self.assertEqual(codes, ["A003"])  # 「乳化剤」（A002）には当てない
+
+    def test_similar_words_are_not_mixed_up(self):
+        for name, same, other in (("もも", ["白桃缶", "もも果汁"], ["鶏もも肉", "国産若鶏モモ", "豚もも", "すもも"]),
+                                  ("ぶどう", ["ぶどう果汁"], ["ぶどう糖", "果糖ぶどう糖液糖"]),
+                                  ("ねぎ", ["青ねぎ"], ["たまねぎ", "玉ねぎスライス"]),
+                                  ("そば", ["そば粉"], ["焼きそば", "焼そばソース", "中華そば"]),
+                                  ("にら", ["冷凍ニラ"], ["バニラ香料"]),
+                                  ("いんげん", ["いんげん豆"], ["さやいんげん"])):
+            self.assertEqual(self.by_name({"type": "規格基準", "name": name}, same + other), (same, []), name)
+        # 「焼そば」と「そば粉」が同じ欄にあれば、そば粉の方で当てる
+        self.assertEqual(self.by_name({"type": "アレルゲン", "name": "そば"}, ["焼そば用そば粉"])[0], ["焼そば用そば粉"])
+
+    def test_crop_limits_list_names_and_group_allergens(self):
+        wheat = {"type": "規格基準", "name": "小麦", "detail": "基準値の例"}
+        names = ["強力粉", "合わせ調味料", "天ぷら粉"]
+        self.assertEqual(self.by_name(wheat, names, "小麦・大豆"), (["強力粉"], [2]))   # アレルゲン欄だけの2行は数だけ
+        self.assertEqual(self.by_name(wheat, names[1:]), ([], []))
+        self.assertEqual(self.by_name(dict(wheat, type="アレルゲン"), names, "小麦・大豆"), (names, []))   # アレルゲンの改正は今までどおり全部
 
     def test_only_recent_and_relevant_regulations(self):
         d = self.tmp / "reg"
@@ -107,20 +131,23 @@ class ImpactTest(unittest.TestCase):
         d = self.tmp / "reg"
         d.mkdir()
         today = datetime.now(match.JST).strftime("%Y-%m-%d")  # main は今日の日付で選ぶので、固定の日付にすると後で落ちる
-        for r in (reg("r1", [{"type": "アレルゲン", "name": "くるみ"}], published=today), reg("r2", [], published=today)):
+        crop = {"type": "規格基準", "name": "小麦", "detail": "基準値の例"}
+        for r in (reg("r1", [{"type": "アレルゲン", "name": "くるみ", "detail": "表示の対象"}], published=today), reg("r2", [], published=today),
+                  reg("r3", [crop], published=today)):
             (d / f"{r['id']}.json").write_text(json.dumps(r, ensure_ascii=False), encoding="utf-8")
         orig = match.REGULATION_DIR
         match.REGULATION_DIR = d
         try:
             code, out = self.run_main(match, ["--config", str(self.cfg_path)])
             (d / "r1.json").unlink()  # 影響キーの無い規制だけでも、一覧は書く
+            (d / "r3.json").unlink()
             self.cfg_path.write_text(json.dumps(dict(self.cfg, out_dir=str(self.tmp / "出力2")), ensure_ascii=False), encoding="utf-8")
             only = self.run_main(match, ["--config", str(self.cfg_path)])[1]
         finally:
             match.REGULATION_DIR = orig
         self.assertEqual(code, 0)
-        self.assertIn("要確認 1 件（1 行）・商品の表示で確認する規制 1 件", out)
-        self.assertIn("要確認 0 件（0 行）・商品の表示で確認する規制 1 件", only)
+        self.assertIn("要確認 1 件（1 行）・商品の表示で確認する規制 1 件・アレルゲン欄だけで当たり、1行にまとめた品目 1 個", out)
+        self.assertIn("要確認 0 件（0 行）・商品の表示で確認する規制 1 件\n", only)
         self.assertEqual(len(list((self.tmp / "出力2").glob("*.csv"))), 1)
         for secret in ("A001", "クルミ", "a.xlsm"):
             self.assertNotIn(secret, out)  # 画面・記録には実データを出さない
@@ -128,8 +155,11 @@ class ImpactTest(unittest.TestCase):
         self.assertEqual(len(files), 1)
         with open(files[0], encoding="utf-8-sig", newline="") as f:
             rows = list(csv.reader(f))
-        self.assertEqual(rows[1][7], "A001")
-        self.assertEqual((rows[2][0], rows[2][3], len(rows[2])), ("r2", match.NO_KEY_NOTE, len(rows[0])))
+        one, group, no_key = (dict(zip(rows[0], x)) for x in rows[1:])
+        self.assertEqual((one["コード"], one["影響キー"], one["内容"]), ("A001", "くるみ", "表示の対象"))
+        self.assertEqual((group["規制ID"], group["内容"], group["一致した欄"], group["コード"]), ("r3", "基準値の例", "アレルゲン欄だけ（1 行をまとめた）", ""))
+        self.assertEqual((no_key["規制ID"], no_key["影響キー"]), ("r2", match.NO_KEY_NOTE))
+        self.assertEqual({len(x) for x in rows}, {len(rows[0])})
 
     def run_main(self, module, argv):
         buf = io.StringIO()

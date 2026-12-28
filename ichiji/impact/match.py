@@ -36,6 +36,7 @@ MIN_TERM = 2          # 部分一致に使う語の最短の長さ（「乳」�
 SEP = re.compile(r"[、,，・/／()（）\[\]［］「」]+")
 DATE = re.compile(r"\d{4}-\d{2}-\d{2}")
 DECIDED = ("公布", "施行", "通知・Q&A")   # 決まった規制。経過措置などの期日が来るまで、公布が古くても使う（案や会議は期間だけで選ぶ）
+CROP = "規格基準"      # 残留農薬など、作物そのものの基準。原材料名で当たった行だけを並べ、アレルゲン欄だけの一致は品目ごとに1行へまとめる
 NO_KEY_NOTE = "（影響キーなし。原材料では照合できないので、商品の表示で確認）"
 ALLOWED_DIVISIONS = {"コンビニ事業"}   # 今はコンビニ事業だけ（スーパー事業は照合先が未登録）
 # 原材料DB.csv の列を見つける手がかり（空白を除いた見出しに対する正規表現）。必須は name と allergen
@@ -113,6 +114,12 @@ def load_synonyms(path=SYNONYMS_PATH):
     return index
 
 
+def load_nots(path=SYNONYMS_PATH):
+    """語ごとの「字は含むが別のもの」（もも → 鶏もも、ぶどう → ぶどう糖 など）。"""
+    nots = json.loads(Path(path).read_text(encoding="utf-8")).get("not", {})
+    return {norm(k): [norm(v) for v in vs] for k, vs in nots.items()}
+
+
 def load_regulations(days, now, reg_dir=None):
     """関係度 高・中 のうち、直近 days 日に出たものと、決まった規制で effective の最後の日付がまだ来ていないもの。"""
     reg_dir = REGULATION_DIR if reg_dir is None else reg_dir
@@ -146,34 +153,51 @@ def read_db(cfg):
                      "source": col(r, "source"), "updated": col(r, "updated")} for n, r in enumerate(body, 2)]
 
 
-def match(regs, db_rows, synonyms):
-    """戻り値: 一致の一覧（実データを含む。出力先の CSV にだけ書く）。"""
-    hits = []
+def found(terms, text, tokens, nots):
+    """欄の中で当たった語。「字は含むが別のもの」は、その部分を除いてから比べる。"""
+    hit = []
+    for w in terms:
+        rest = text
+        for other in nots.get(w, ()):
+            rest = rest.replace(other, "、")
+        if w in tokens or (len(w) >= MIN_TERM and w in rest):
+            hit.append(w)
+    return hit
+
+
+def match(regs, db_rows, synonyms, nots=None):
+    """戻り値: (1行ずつの一致, まとめた品目)。一致は実データを含むので、出力先の CSV にだけ書く。"""
+    hits, grouped, nots = [], [], nots or {}
+    texts = [(norm(row["name"]), norm(row["allergen"])) for row in db_rows]
     for r in regs:
         for t in r.get("targets") or []:
-            terms = terms_for(t, synonyms)
-            fields = ("allergen", "name") if t.get("type") == "アレルゲン" else ("name", "allergen")
-            for row in db_rows:
-                for field in fields:
-                    text = norm(row[field])
-                    tokens = set(SEP.split(text)) if field == "allergen" else set()
-                    found = [w for w in terms if w in tokens or (len(w) >= MIN_TERM and w in text)]
-                    if found:
-                        hits.append({"regulation_id": r["id"], "regulation_title": r.get("title", ""),
-                                     "effective": r.get("effective", ""), "target": t.get("name", ""),
-                                     "matched": "／".join(found), "field": {"name": "原材料名", "allergen": "アレルゲン"}[field],
-                                     "db_line": row["line"], "code": row["code"], "material": row["name"],
-                                     "source": row["source"], "updated": row["updated"]})
-                        break
-    return hits
+            terms, only_allergen = terms_for(t, synonyms), 0
+            for row, (name, allergen) in zip(db_rows, texts):
+                fields = [("原材料名", found(terms, name, (), nots)),
+                          ("アレルゲン", found(terms, allergen, set(SEP.split(allergen)), nots))]
+                if t.get("type") == CROP and fields[1][1] and not fields[0][1]:
+                    only_allergen += 1   # 小麦・大豆などは、含む原材料が全部当たって一覧が埋まるので数だけにする
+                    continue
+                if t.get("type") == "アレルゲン":
+                    fields.reverse()
+                field, words = next((f for f in fields if f[1]), ("", []))
+                if words:
+                    hits.append({"regulation_id": r["id"], "regulation_title": r.get("title", ""),
+                                 "effective": r.get("effective", ""), "target": t.get("name", ""),
+                                 "detail": t.get("detail", ""), "matched": "／".join(words), "field": field,
+                                 "db_line": row["line"], "code": row["code"], "material": row["name"],
+                                 "source": row["source"], "updated": row["updated"]})
+            if only_allergen:
+                grouped.append((r, t, only_allergen))
+    return hits, grouped
 
 
 COLUMNS = [("regulation_id", "規制ID"), ("regulation_title", "規制の見出し"), ("effective", "施行・適用"),
-           ("target", "影響キー"), ("matched", "一致した語"), ("field", "一致した欄"), ("db_line", "DBの行番号"),
+           ("target", "影響キー"), ("detail", "内容"), ("matched", "一致した語"), ("field", "一致した欄"), ("db_line", "DBの行番号"),
            ("code", "コード"), ("material", "原材料名"), ("source", "元の規格書"), ("updated", "最終更新日")]
 
 
-def write_hits(hits, cfg, now, no_keys=()):
+def write_hits(hits, cfg, now, no_keys=(), grouped=()):
     out = Path(cfg["out_dir"])
     out.mkdir(parents=True, exist_ok=True)
     path = out / f"要確認リスト_{cfg['division']}_{now.strftime('%Y%m%d-%H%M')}.csv"
@@ -182,6 +206,10 @@ def write_hits(hits, cfg, now, no_keys=()):
         w.writerow([j for _, j in COLUMNS] + ["確認結果（担当者が記入: 影響あり／なし／要調査）", "確認者", "確認日"])
         for h in hits:
             w.writerow([h[k] for k, _ in COLUMNS] + ["", "", ""])
+        for r, t, n in grouped:
+            row = [r["id"], r.get("title", ""), r.get("effective", ""), t.get("name", ""), t.get("detail", ""), "",
+                   f"アレルゲン欄だけ（{n} 行をまとめた）"]
+            w.writerow(row + [""] * (len(COLUMNS) + 3 - len(row)))
         for r in no_keys:  # 表示の決まりの廃止など、名前で照らせない規制も黙って落とさない
             row = [r["id"], r.get("title", ""), r.get("effective", ""), NO_KEY_NOTE]
             w.writerow(row + [""] * (len(COLUMNS) + 3 - len(row)))
@@ -205,15 +233,16 @@ def main(argv=None):
     now = datetime.now(JST)
     regs = load_regulations(args.days, now)
     _, rows = read_db(cfg)
-    hits = match(regs, rows, load_synonyms())
+    hits, grouped = match(regs, rows, load_synonyms(), load_nots())
     no_keys = [r for r in regs if not r.get("targets")]
     keys = sum(len(r.get("targets") or []) for r in regs)
     hit_lines = len({h["db_line"] for h in hits})
     # 画面と記録には件数だけを出す（原材料名・コード・ファイル名は出さない）
-    print(f"照合（{cfg['division']}）: 規制 {len(regs)} 件・影響キー {keys} 個 × 原材料DB {len(rows)} 行 → 要確認 {len(hits)} 件（{hit_lines} 行）・商品の表示で確認する規制 {len(no_keys)} 件")
-    if args.dry_run or not (hits or no_keys):
+    print(f"照合（{cfg['division']}）: 規制 {len(regs)} 件・影響キー {keys} 個 × 原材料DB {len(rows)} 行 → 要確認 {len(hits)} 件（{hit_lines} 行）・商品の表示で確認する規制 {len(no_keys)} 件"
+          + (f"・アレルゲン欄だけで当たり、1行にまとめた品目 {len(grouped)} 個" if grouped else ""))
+    if args.dry_run or not (hits or no_keys or grouped):
         return 0
-    path = write_hits(hits, cfg, now, no_keys)
+    path = write_hits(hits, cfg, now, no_keys, grouped)
     print(f"要確認リストを出力先に書きました（{path.name}）")
     return 0
 
