@@ -1,8 +1,23 @@
 {
   "category": "policy",
   "label": "政策・法令",
-  "updated_at": "2026-12-28T14:37:48+09:00",
+  "updated_at": "2026-12-28T17:51:34+09:00",
   "items": [
+    {
+      "id": "kantei-214d00d0955696c8",
+      "title": "高市総理は髙階新国務大臣に対して辞令交付を行いました",
+      "link": "https://www.kantei.go.jp/jp/105/actions/202612/28daijin_ninmei.html",
+      "published": "2026-12-28T23:00:00+09:00",
+      "summary": "",
+      "source": "首相官邸",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-28T17:51:34+09:00"
+    },
     {
       "id": "kantei-75e4ca80c9d5bf72",
       "title": "高市内閣この一年",
@@ -32,6 +47,201 @@
       "important_reasons": [],
       "decided_by": "fallback",
       "collected_at": "2026-12-28T14:37:48+09:00"
+    },
+    {
+      "id": "prtimes-7ddac5ae2195322b",
+      "title": "【佐賀市】12月23日に市長記者会見を開催",
+      "link": "https://prtimes.jp/main/html/rd/p/000000272.000055607.html",
+      "published": "2026-12-28T17:15:19+09:00",
+      "summary": "[佐賀市役所] [画像1: https://prcdn.freetls.fastly.net/release_image/55607/272/55607-272-b365e22a761a907d42bd85801dfde32d-3456x2304.jpg?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "policy",
+      "matched_keywords": [
+        "記者会見"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-28T17:51:34+09:00"
+    },
+    {
+      "id": "prtimes-3a3f69b20309de47",
+      "title": "小松島市、企業版ふるさと納税に係る大臣表彰を受賞！",
+      "link": "https://prtimes.jp/main/html/rd/p/000000002.000196832.html",
+      "published": "2026-12-28T17:15:19+09:00",
+      "summary": "[小松島市商工観光課] 徳島県小松島市は、令和8年度地方創生応援税制（企業版ふるさと納税）に係る大臣表彰の「地方公共団体部門」において表彰を受けました。 本市が企業版ふるさと納税を活用して推進する起業創業支援・事業者支...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "policy",
+      "matched_keywords": [
+        "税制"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-28T17:51:34+09:00"
+    },
+    {
+      "id": "fsa-88311d7354059256",
+      "title": "経営強化計画等の変更承認について公表しました。",
+      "link": "https://www.fsa.go.jp/news/r8/ginkou/20261228-2.html",
+      "published": "2026-12-28T17:00:00+09:00",
+      "summary": "",
+      "source": "金融庁",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-28T17:51:34+09:00"
+    },
+    {
+      "id": "fsa-f53e23165781eedf",
+      "title": "共同化措置実施計画の認定について公表しました。",
+      "link": "https://www.fsa.go.jp/news/r8/ginkou/20261228/20261228.html",
+      "published": "2026-12-28T17:00:00+09:00",
+      "summary": "",
+      "source": "金融庁",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-28T17:51:34+09:00"
+    },
+    {
+      "id": "fsa-77336961f1cb1378",
+      "title": "「銀行法施行規則の一部を改正する内閣府令（案）」等について公表しました。",
+      "link": "https://www.fsa.go.jp/news/r8/ginkou/20261228-2/20261228.html",
+      "published": "2026-12-28T17:00:00+09:00",
+      "summary": "",
+      "source": "金融庁",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [
+        "改正",
+        "施行"
+      ],
+      "important": true,
+      "important_reasons": [
+        "施行"
+      ],
+      "decided_by": "rule",
+      "collected_at": "2026-12-28T17:51:34+09:00"
+    },
+    {
+      "id": "digital-97069f17b5c27fc4",
+      "title": "古川大臣記者会見（令和8年12月25日）要旨を掲載しました",
+      "link": "https://www.digital.go.jp/speech/minister-261225-01",
+      "published": "2026-12-28T15:00:00+09:00",
+      "summary": "",
+      "source": "デジタル庁",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [
+        "記者会見"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-28T17:51:34+09:00"
+    },
+    {
+      "id": "digital-b97c69c6357e2c4a",
+      "title": "アナログ規制見直しの取組の「新規法令等のデジタル原則適合性確認等プロセス」の資料を更新しました",
+      "link": "https://www.digital.go.jp/policies/digital-extraordinary-administrative-research-committee",
+      "published": "2026-12-28T15:00:00+09:00",
+      "summary": "",
+      "source": "デジタル庁",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [
+        "規制"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-28T17:51:34+09:00"
+    },
+    {
+      "id": "digital-96493dd7793634d7",
+      "title": "地方公共団体の基幹業務システムの統一・標準化に係るデータ要件・連携要件標準仕様書の改定スケジュール（予定）についての資料を更新しました",
+      "link": "https://www.digital.go.jp/policies/local_governments",
+      "published": "2026-12-28T15:00:00+09:00",
+      "summary": "",
+      "source": "デジタル庁",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-28T17:51:34+09:00"
+    },
+    {
+      "id": "digital-a75ee3d8a0d00021",
+      "title": "公募公告：「国家資格等情報連携・活用システムに係るオンライン決済サービスの提供等業務（令和9年度）」を掲載しました",
+      "link": "https://www.digital.go.jp/procurement/e4eceaf7-275b-4734-a76c-db6cdae1ed47",
+      "published": "2026-12-28T15:00:00+09:00",
+      "summary": "",
+      "source": "デジタル庁",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-28T17:51:34+09:00"
+    },
+    {
+      "id": "mhlw-792b349685b03dc3",
+      "title": "労働基準関係法令違反に係る公表事案",
+      "link": "https://www.mhlw.go.jp/kinkyu/151106.html",
+      "published": "2026-12-28T15:00:00+09:00",
+      "summary": "",
+      "source": "厚生労働省",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-28T17:51:34+09:00"
+    },
+    {
+      "id": "mhlw-5d43f562345b8c55",
+      "title": "医療費の地域差分析",
+      "link": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iryouhoken/database/iryomap/index.html",
+      "published": "2026-12-28T15:00:00+09:00",
+      "summary": "",
+      "source": "厚生労働省",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-28T17:51:34+09:00"
+    },
+    {
+      "id": "caa-63c4c130fbfaaa0c",
+      "title": "機能性表示食品制度届出データベース届出情報の更新 (12月28日)",
+      "link": "https://www.caa.go.jp/notice/entry/048693/",
+      "published": "2026-12-28T15:00:00+09:00",
+      "summary": "機能性表示食品制度届出データベース届出情報の更新 (12月28日)",
+      "source": "消費者庁",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [
+        "制度"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-28T17:51:34+09:00"
     },
     {
       "id": "prtimes-5071b8142e6eb227",
@@ -98,6 +308,21 @@
       "collected_at": "2026-12-28T11:38:52+09:00"
     },
     {
+      "id": "fsa-4615ef9db6098522",
+      "title": "その他,Japan Weeks 2026における講演資料を公表しました。",
+      "link": "https://www.fsa.go.jp/common/conference/danwa/index_kouen.html",
+      "published": "2026-12-28T11:00:00+09:00",
+      "summary": "",
+      "source": "金融庁",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-28T17:51:34+09:00"
+    },
+    {
       "id": "prtimes-acc28da67e838c59",
       "title": "Web制作・保守会社などと連携し、企業のサイト診断を支援。「セキュリティハウンド」がパートナー制度を開始",
       "link": "https://prtimes.jp/main/html/rd/p/000000005.000195256.html",
@@ -113,6 +338,21 @@
       "important_reasons": [],
       "decided_by": "rule",
       "collected_at": "2026-12-28T11:38:52+09:00"
+    },
+    {
+      "id": "fsa-cd974aa2004bab7c",
+      "title": "外国監査法人等の廃業等の届出について公表しました。",
+      "link": "https://www.fsa.go.jp/news/r8/sonota/20261228/20261228.html",
+      "published": "2026-12-28T10:00:00+09:00",
+      "summary": "",
+      "source": "金融庁",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-28T17:51:34+09:00"
     },
     {
       "id": "digital-51fafcf556c5c559",
@@ -661,6 +901,38 @@
       "important_reasons": [],
       "decided_by": "rule",
       "collected_at": "2026-12-25T19:18:47+09:00"
+    },
+    {
+      "id": "fsa-53677684b3ba7949",
+      "title": "その他,金融機関における貸付条件の変更等の状況についてを更新しました。",
+      "link": "https://www.fsa.go.jp/ordinary/tariff202504/kashitsuke/202506.html",
+      "published": "2026-12-25T18:00:00+09:00",
+      "summary": "金融庁では、金融機関における貸付条件の変更等の取組み状況について、月次で取りまとめて公表しています。",
+      "source": "金融庁",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-28T17:51:34+09:00"
+    },
+    {
+      "id": "fsa-7a97e5f4352b65c1",
+      "title": "「経営者保証に関するガイドライン」等の活用実績（令和８年４月～令和８年９月末）について公表しました。",
+      "link": "https://www.fsa.go.jp/news/r8/ginkou/20261225-2/20261225.html",
+      "published": "2026-12-25T18:00:00+09:00",
+      "summary": "",
+      "source": "金融庁",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [
+        "ガイドライン"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-28T17:51:34+09:00"
     },
     {
       "id": "maff-d6582ce40885d9c6",
@@ -8296,184 +8568,6 @@
       "important_reasons": [],
       "decided_by": "rule",
       "collected_at": "2026-12-17T04:26:46+09:00"
-    },
-    {
-      "id": "egov_pcm-995def189a2f17fd",
-      "title": "「行政手続における特定の個人を識別するための番号の利用等に関する法律別表の主務省令で定める事務を定める命令及び行政手続における特定の個人を識別するための番号の利用等に関する法律第十九条第八号に基づく利用特定個人情報の提供に関する命令の一部を改正する命令案」について",
-      "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=290612021&Mode=0",
-      "published": "2026-12-17T00:00:00+09:00",
-      "summary": "案の公示日：2026/12/17 受付締切日時：2027/01/20 23:59 カテゴリー：行政手続 問合せ先（所管省庁・部局名等）：デジタル庁デジタル社会共通機能グループ（TEL）03-4477-6775",
-      "source": "e-Gov パブリックコメント",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [
-        "法律",
-        "改正",
-        "省令"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-17T12:00:04+09:00"
-    },
-    {
-      "id": "egov_pcm-83b5c6adb2549404",
-      "title": "社会福祉法施行令の一部を改正する政令案に関する御意見の募集について",
-      "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260294&Mode=0",
-      "published": "2026-12-17T00:00:00+09:00",
-      "summary": "案の公示日：2026/12/17 受付締切日時：2027/01/15 17:00 カテゴリー：社会福祉 問合せ先（所管省庁・部局名等）：厚生労働省社会・援護局障害保健福祉部障害福祉課",
-      "source": "e-Gov パブリックコメント",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [
-        "改正",
-        "施行",
-        "政令"
-      ],
-      "important": true,
-      "important_reasons": [
-        "施行"
-      ],
-      "decided_by": "rule",
-      "collected_at": "2026-12-18T11:12:05+09:00"
-    },
-    {
-      "id": "egov_pcm-e0a27d3a24b10869",
-      "title": "障害者の日常生活及び社会生活を総合的に支援するための法律に基づく指定障害福祉サービスの事業等の人員、設備及び運営に関する基準等の一部を改正する命令案について",
-      "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260295&Mode=0",
-      "published": "2026-12-17T00:00:00+09:00",
-      "summary": "案の公示日：2026/12/17 受付締切日時：2027/01/15 17:00 カテゴリー：社会福祉 問合せ先（所管省庁・部局名等）：厚生労働省社会・援護局障害保健福祉部障害福祉課",
-      "source": "e-Gov パブリックコメント",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [
-        "法律",
-        "改正"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-18T11:12:05+09:00"
-    },
-    {
-      "id": "egov_pcm-0fd86dd71598a35e",
-      "title": "障害者の日常生活及び社会生活を総合的に支援するための法律に基づく指定障害者支援施設等の人員、設備及び運営に関する基準等の一部を改正する省令案について",
-      "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260296&Mode=0",
-      "published": "2026-12-17T00:00:00+09:00",
-      "summary": "案の公示日：2026/12/17 受付締切日時：2027/01/15 17:00 カテゴリー：社会福祉 問合せ先（所管省庁・部局名等）：厚生労働省社会・援護局障害保健福祉部障害福祉課",
-      "source": "e-Gov パブリックコメント",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [
-        "法律",
-        "改正",
-        "省令"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-18T11:12:05+09:00"
-    },
-    {
-      "id": "egov_pcm-d000ad0bf9c617e3",
-      "title": "児童福祉法に基づく指定通所支援の事業等の人員、設備及び運営に関する基準等の一部を改正する内閣府令案に関する御意見の募集について",
-      "link": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=141000251&Mode=0",
-      "published": "2026-12-17T00:00:00+09:00",
-      "summary": "案の公示日：2026/12/17 受付締切日時：2027/01/15 17:00 カテゴリー：社会福祉 問合せ先（所管省庁・部局名等）：こども家庭庁支援局障害児支援課企画法令係",
-      "source": "e-Gov パブリックコメント",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [
-        "改正"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-18T11:12:05+09:00"
-    },
-    {
-      "id": "meti-5864648db5061d09",
-      "title": "海洋再エネ整備法に基づく促進区域の指定に向けた有望区域等の整理及びグリーンイノベーション基金（大水深等の過酷環境下に対応するための実証事業）の候補区域について",
-      "link": "https://www.meti.go.jp/press/2026/12/20261217001.html",
-      "published": "2026-12-17T00:00:00+09:00",
-      "summary": "",
-      "source": "経済産業省",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "agent",
-      "collected_at": "2026-12-17T16:10:51+09:00"
-    },
-    {
-      "id": "prtimes-c80d3175fe3148c0",
-      "title": "「補助金Manager(R)」、採択後手続きの期限をAIで管理する社内システムを導入。6年間の報告まで見落としを防ぐ体制に",
-      "link": "https://prtimes.jp/main/html/rd/p/000000002.000196623.html",
-      "published": "2026-12-16T19:15:18+09:00",
-      "summary": "[トリプルナイン株式会社] トリプルナイン株式会社（本社：東京都中央区、代表取締役：本藤公彦）は、補助金の採択後手続きを支援する「補助金Manager(R)」（https://hojyokin-manajer.com/）の運営に、手続きの期限をAIで管理する社内シス...",
-      "source": "PR TIMES",
-      "source_kind": "企業発表",
-      "category": "policy",
-      "matched_keywords": [
-        "補助金"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-16T21:08:42+09:00"
-    },
-    {
-      "id": "prtimes-1eae55943e094f12",
-      "title": "松本日本医師会長、医療機関の窮状を説明し、令和９年度予算等における必要な措置をあらためて求める",
-      "link": "https://prtimes.jp/main/html/rd/p/000000292.000128707.html",
-      "published": "2026-12-16T18:40:37+09:00",
-      "summary": "[公益社団法人日本医師会] [画像1: https://prcdn.freetls.fastly.net/release_image/128707/292/128707-292-8fe0a6e9e77a1dd27bf21c2add12d22d-3900x2600.jpg?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bound...",
-      "source": "PR TIMES",
-      "source_kind": "企業発表",
-      "category": "policy",
-      "matched_keywords": [
-        "予算"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-16T21:08:42+09:00"
-    },
-    {
-      "id": "prtimes-6145c75915c3a812",
-      "title": "ハラスメント対策の情報サイト「コンプラガイド」、法改正の“施行後点検”を支援する新企画「施行後チェック」を開始",
-      "link": "https://prtimes.jp/main/html/rd/p/000000003.000196623.html",
-      "published": "2026-12-16T17:40:35+09:00",
-      "summary": "[トリプルナイン株式会社] トリプルナイン株式会社（本社：東京都中央区、代表取締役：本藤公彦）は、企業・官公庁・自治体の人事・総務担当者に向けたハラスメント対策の情報サイト「コンプラガイド」（https://guide.complai.co.jp/）で...",
-      "source": "PR TIMES",
-      "source_kind": "企業発表",
-      "category": "policy",
-      "matched_keywords": [
-        "改正",
-        "施行"
-      ],
-      "important": true,
-      "important_reasons": [
-        "施行"
-      ],
-      "decided_by": "rule",
-      "collected_at": "2026-12-16T18:11:02+09:00"
-    },
-    {
-      "id": "fsa-18f216959a60813e",
-      "title": "国際関係,金融安定理事会による「2026年ノンバンク金融仲介に係るグローバル・モニタリングレポート」について公表しました。",
-      "link": "https://www.fsa.go.jp/inter/fsf/20261216/20261216.html",
-      "published": "2026-12-16T17:00:00+09:00",
-      "summary": "",
-      "source": "金融庁",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "agent",
-      "collected_at": "2026-12-17T12:00:04+09:00"
     },
     {
       "id": "egov_pcm-e030ba9b5ff376f7",

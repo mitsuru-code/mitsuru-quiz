@@ -1,8 +1,40 @@
 {
   "category": "stats",
   "label": "統計・経済指標",
-  "updated_at": "2026-12-28T14:37:48+09:00",
+  "updated_at": "2026-12-28T17:51:34+09:00",
   "items": [
+    {
+      "id": "prtimes-bb8c58e964d3d2fd",
+      "title": "【調査結果】1月11日は「髪について考える日」！「見つけたら気になる髪のポイントランキング」発表！1位は「（？？）が目立つ」（59.0%）！",
+      "link": "https://prtimes.jp/main/html/rd/p/000000137.000016863.html",
+      "published": "2026-12-28T17:40:37+09:00",
+      "summary": "[株式会社Fast Beauty] 全国に約160店舗を展開する「ヘアカラー専門店fufu（運営：株式会社Fast Beauty）」は、1月11日の「髪について考える日」に合わせ、全国の男女（有効回答100件、女性95.0%・40～60代 93.0%）を対象に「髪の印象に...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "stats",
+      "matched_keywords": [
+        "調査結果"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-28T17:51:34+09:00"
+    },
+    {
+      "id": "mof-b728486ec159c5f2",
+      "title": "財務省ウェブサイトにおけるプライバシーポリシーを改定しました。",
+      "link": "https://www.mof.go.jp/about_mof/privacy_policy/index.html",
+      "published": "2026-12-28T17:00:00+09:00",
+      "summary": "",
+      "source": "財務省",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-28T17:51:34+09:00"
+    },
     {
       "id": "prtimes-75e4be53ab2fa9ea",
       "title": "2027年はもっと身近に、もっとお得に不二家のスイーツを。不二家洋菓子店でお得な新企画がスタート",
