@@ -1,35 +1,49 @@
 @echo off
-chcp 65001 >nul
+setlocal
 cd /d "%~dp0"
 
 echo ============================================
-echo   共有フォルダAI検索 を起動します
+echo   Folder Search - starting
 echo ============================================
 
-where python >nul 2>nul
-if errorlevel 1 (
-    echo [エラー] Python が見つかりません。https://www.python.org/ からインストールしてください。
-    pause
-    exit /b 1
-)
+if exist venv\Scripts\python.exe goto install
+echo First run: creating Python environment...
+python -m venv venv
+if errorlevel 1 goto nopython
 
-if not exist venv (
-    echo 初回セットアップ: 仮想環境を作成しています…
-    python -m venv venv
-)
+:install
+echo Checking required packages...
+venv\Scripts\python.exe -m pip install -q --disable-pip-version-check -r requirements.txt
+if errorlevel 1 goto pipfailed
 
-call venv\Scripts\activate.bat
-pip install -q -r requirements.txt
-
-if not exist .env (
-    copy .env.example .env >nul
-    echo.
-    echo [初回設定] .env を作成しました。メモ帳が開くので
-    echo   SEARCH_FOLDER と ANTHROPIC_API_KEY を書き換えて保存してください。
-    notepad .env
-)
-
+if exist .env goto run
+copy .env.example .env >nul
 echo.
-echo ブラウザで http://localhost:5000 を開いてください（Ctrl+C で終了）
-python app.py
+echo Notepad will open. Set SEARCH_FOLDER and ANTHROPIC_API_KEY,
+echo save the file, then come back to this window.
+start "" notepad .env
 pause
+
+:run
+echo.
+echo When "Running on" appears, open http://localhost:5000
+echo Keep this window open. Press Ctrl+C to stop.
+echo.
+venv\Scripts\python.exe app.py
+pause
+exit /b
+
+:nopython
+echo.
+echo [ERROR] Could not create the Python environment.
+echo Install Python from https://www.python.org/downloads/
+echo and check "Add python.exe to PATH" during setup.
+pause
+exit /b 1
+
+:pipfailed
+echo.
+echo [ERROR] Could not install the required packages.
+echo Check your internet connection and run this file again.
+pause
+exit /b 1

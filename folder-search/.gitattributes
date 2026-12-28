@@ -1,0 +1,2 @@
+# keep CRLF as committed (cmd.exe needs it)
+*.bat -text

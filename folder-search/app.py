@@ -11,6 +11,8 @@ Claude API で「どのファイルに何が書いてあるか」を日本語で
 import json
 import os
 import re
+import subprocess
+import sys
 import threading
 import time
 from pathlib import Path
@@ -346,6 +348,38 @@ def api_rescan():
     except FileNotFoundError as e:
         return jsonify({"ok": False, "error": str(e)}), 400
     return jsonify({"ok": True, "file_count": count, "errors": errors})
+
+
+def open_with_default_app(path: Path):
+    if sys.platform == "win32":
+        os.startfile(str(path))
+    else:
+        opener = "open" if sys.platform == "darwin" else "xdg-open"
+        subprocess.run([opener, str(path)], check=True, capture_output=True)
+
+
+@app.post("/api/open")
+def api_open():
+    """根拠ファイルを、このPCの既定のアプリ（Excel/Word等）で開く。"""
+    # 他のWebサイトから勝手にファイルを開かされないよう、自分の画面からの要求だけ受け付ける
+    # （JSON以外は get_json が None を返すため、下の検査で弾かれる）
+    if request.host.rsplit(":", 1)[0] not in ("127.0.0.1", "localhost"):
+        return jsonify({"ok": False, "error": "許可されていないアクセスです"}), 403
+
+    data = request.get_json(silent=True)
+    rel = data.get("path") if isinstance(data, dict) else None
+    # スキャン済みの一覧にあるファイルだけを開く（フォルダ外や対象外の形式は開けない）
+    if not isinstance(rel, str) or rel not in index:
+        return jsonify({"ok": False, "error": "検索対象のファイルではありません"}), 400
+
+    target = Path(SEARCH_FOLDER) / rel
+    if not target.is_file():
+        return jsonify({"ok": False, "error": "ファイルが見つかりません。移動・削除された可能性があるので、再スキャンしてください"}), 404
+    try:
+        open_with_default_app(target)
+    except (OSError, subprocess.CalledProcessError) as e:
+        return jsonify({"ok": False, "error": f"ファイルを開けませんでした: {e}"}), 500
+    return jsonify({"ok": True})
 
 
 @app.post("/api/search")

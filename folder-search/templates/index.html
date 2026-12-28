@@ -44,6 +44,11 @@
   .file-item { border-top: 1px solid var(--border); padding: 10px 0; }
   .file-item:first-child { border-top: none; }
   .file-path { font-weight: 600; font-size: 14px; word-break: break-all; }
+  button.file-link {
+    padding: 0; border-radius: 4px; background: none; color: var(--accent);
+    font: inherit; text-align: left; white-space: normal; word-break: break-all;
+  }
+  button.file-link:hover { text-decoration: underline; }
   .file-score { font-size: 11px; color: var(--muted); margin-left: 6px; }
   .snippet {
     font-size: 12.5px; color: var(--muted); background: var(--accent-soft);
@@ -86,6 +91,7 @@
 
 <script>
 const $ = (id) => document.getElementById(id);
+let lastFiles = [];
 
 function esc(s) {
   const div = document.createElement('div');
@@ -156,9 +162,11 @@ async function search(ev) {
       $('ai-error').hidden = false;
     }
     if (j.files && j.files.length) {
-      $('files').innerHTML = j.files.map(f => `
+      lastFiles = j.files;
+      $('files').innerHTML = lastFiles.map((f, i) => `
         <div class="file-item">
-          <div class="file-path">📄 ${esc(f.path)}<span class="file-score">一致度 ${f.score}</span></div>
+          <div class="file-path"><button type="button" class="file-link" data-index="${i}" title="クリックして開く">📄 ${esc(f.path)}</button><span class="file-score">一致度 ${f.score}</span></div>
+          <div class="notice" role="status" hidden></div>
           ${f.snippets.map(s => `<div class="snippet">${esc(s)}</div>`).join('')}
         </div>`).join('');
       $('files-card').hidden = false;
@@ -172,7 +180,30 @@ async function search(ev) {
   refreshStatus();
 }
 
+async function openFile(ev) {
+  const link = ev.target.closest('.file-link');
+  if (!link) return;
+  const msg = link.closest('.file-item').querySelector('.notice');
+  link.disabled = true;
+  msg.textContent = '開いています…';
+  msg.hidden = false;
+  try {
+    const r = await fetch('/api/open', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ path: lastFiles[Number(link.dataset.index)].path }),
+    });
+    const j = await r.json();
+    if (j.ok) msg.hidden = true;
+    else msg.textContent = '⚠️ ' + j.error;
+  } catch {
+    msg.textContent = '⚠️ サーバーに接続できません。黒い画面が閉じていないか確認してください';
+  }
+  link.disabled = false;
+}
+
 $('search-form').addEventListener('submit', search);
+$('files').addEventListener('click', openFile);
 $('rescan-btn').addEventListener('click', rescan);
 refreshStatus();
 </script>
