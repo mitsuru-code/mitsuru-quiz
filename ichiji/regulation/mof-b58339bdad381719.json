@@ -5,12 +5,12 @@
   "published": "2026-12-18",
   "source": "財務省",
   "stage": "公布",
-  "what": "飲食料品に係る消費税率を 2027-04-01 から2年間、8％から1％に引き下げる法律（令和8年法律第102号）に合わせて、消費税法施行令その他の関係政令・消費税法施行規則・地方税法施行令・地方税法施行規則の適用に必要な事項を定めた政令（令和8年政令第391号）と省令（令和8年総務省・財務省令第5号）。簡易課税制度と中間申告書の記載事項等の特例に必要な事項も定めている。どの飲食料品が対象か（特例対象課税資産の譲渡の範囲）は法律の第2条第1項で決まり、この政省令には書かれていない。",
-  "effective": "2027-04-01（政令・省令とも。一部の規定は公布の日）。引下げの期間は 2027-04-01 から2年間（2029-03-31 まで）",
+  "what": "飲食料品に係る消費税率が、2027-04-01 から 2029-03-31 までの2年間、8％から1％（国・地方合計）に引き下げられる（令和8年法律第102号）。対象の範囲は、2027-03-31 以前に税率8％の対象である飲食料品と同じで、酒類は含まず、外食とケータリング等は10％のまま。一定の定期供給契約や通信販売による販売は、引下げ後も8％。税込価格の表示（総額表示義務）は、カタログや商品パッケージ自体に価格が印字されているなど直ちに対応することが困難な事情があり、誤認防止措置を講じている場合に限り、2027-02-01〜2027-05-31 の間は8％・1％のどちらの税込価格でも表示できる（終わるときの 2029-02-01〜2029-05-31 も同じ）。この記事の政令（令和8年政令第391号）と省令（令和8年総務省・財務省令第5号）は、これに合わせて消費税法施行令その他の関係政令・消費税法施行規則・地方税法施行令・地方税法施行規則の適用に必要な事項を定めたもの。",
+  "effective": "2027-04-01（税率は飲食料品を引き渡す日で判定）。引下げの期間は 2029-03-31 まで。総額表示義務の特例は 2027-02-01〜2027-05-31 と 2029-02-01〜2029-05-31",
   "deadline": "",
   "targets": [],
   "relevance": "中",
-  "relevance_reason": "原材料や食品表示基準の決まりは変わらないが、飲食料品の税込価格の表示を、引下げの始まり（2027-04-01）と終わり（2029-03-31 の後）に見直すことになりうる。価格の表示のしかたは、この政省令には書かれていない",
+  "relevance_reason": "税込価格を商品パッケージや値札に表示している飲食料品は、引下げの始まり（2027-04-01）と、税率が8％に戻る日（2029-04-01）の2回、価格の表示の見直しが要る。原材料や食品表示基準の決まりは変わらないので、原材料では照合できない",
   "evidence": [
     {
       "url": "https://www.mof.go.jp/tax_policy/tax_reform/outline/fy2027/shouhizei_seirei_syourei/index.html",
@@ -31,11 +31,6 @@
       "url": "https://www.mof.go.jp/tax_policy/tax_reform/outline/fy2027/seirei/youkou/391_shouhi.pdf",
       "where": "政令要綱 1ページ 1（第一条関係）",
       "quote": "飲食料品に係る消費税の税率の特例の適用がある場合における消費税法施行令その他の関係政令の適用につき必要な事項を定める。"
-    },
-    {
-      "url": "https://www.mof.go.jp/tax_policy/tax_reform/outline/fy2027/seirei/youkou/391_shouhi.pdf",
-      "where": "政令要綱 1ページ 2（第二条関係）",
-      "quote": "特例対象課税資産の譲渡に係る簡易課税制度に関する特例の適用がある場合における消費税法施行令の適用につき必要な事項を定める。"
     },
     {
       "url": "https://www.mof.go.jp/tax_policy/tax_reform/outline/fy2027/seirei/youkou/391_shouhi.pdf",
@@ -64,34 +59,79 @@
     },
     {
       "url": "https://www.mof.go.jp/tax_policy/tax_reform/outline/fy2027/seirei/joubun/391_shouhi.pdf",
-      "where": "政令の条文 PDF 1ページ 第一条（対象の定義は法律にある）",
-      "quote": "第二条第一項に規定する特例対象課税資産の譲渡をいう。以下この条において同じ。）を行った場合"
-    },
-    {
-      "url": "https://www.mof.go.jp/tax_policy/tax_reform/outline/fy2027/seirei/joubun/391_shouhi.pdf",
       "where": "政令の条文 PDF 8ページ 第一条の表 消費税法施行令第七十条の十第二号の読替え（税込価額の 101分の1 ＝ 税率1％）",
       "quote": "場合には百一分の一とする。"
     },
     {
-      "url": "https://www.mof.go.jp/tax_policy/tax_reform/outline/fy2027/seirei/joubun/391_shouhi.pdf",
-      "where": "政令の条文 PDF 16ページ 附則第一項",
-      "quote": "この政令は、令和九年四月一日から施行する。ただし、次項の規定は、公布の日から施行する。"
+      "url": "https://www.nta.go.jp/taxes/shiraberu/zeimokubetsu/shohi/keigenzeiritsu/pdf/0026008-127_qa.pdf",
+      "where": "国税庁 Q&A（令和8年12月改訂） PDF 7ページ 問1-1",
+      "quote": "令和９年４月１日から令和 11 年３月 31 日までの２年間、飲食料品に係る消費税率が１％（国・地方合計）に引き下げられます。"
+    },
+    {
+      "url": "https://www.nta.go.jp/taxes/shiraberu/zeimokubetsu/shohi/keigenzeiritsu/pdf/0026008-127_qa.pdf",
+      "where": "国税庁 Q&A PDF 8ページ 問1-2（対象の範囲）",
+      "quote": "税率１％の対象とされる「飲食料品」の範囲は、令和９年３月 31 日以前において税率８％の対象である飲食料品の範囲と同様です"
+    },
+    {
+      "url": "https://www.nta.go.jp/taxes/shiraberu/zeimokubetsu/shohi/keigenzeiritsu/pdf/0026008-127_pamphlet.pdf",
+      "where": "国税庁 パンフレット 2ページ 1. 対象品目（酒類）",
+      "quote": "飲食料品とは、食品表示法に規定する食品（酒類を除きます。）をいい、"
+    },
+    {
+      "url": "https://www.nta.go.jp/taxes/shiraberu/zeimokubetsu/shohi/keigenzeiritsu/pdf/0026008-127_pamphlet.pdf",
+      "where": "国税庁 パンフレット 2ページ 用語の説明（外食）",
+      "quote": "おいて、飲食料品を飲食させる役務の提供をいい、税率10％の対象とされます。"
+    },
+    {
+      "url": "https://www.nta.go.jp/taxes/shiraberu/zeimokubetsu/shohi/keigenzeiritsu/pdf/0026008-127_pamphlet.pdf",
+      "where": "国税庁 パンフレット 2ページ 用語の説明（ケータリング等。有料老人ホーム等での提供や学校給食など一定のものは1％）",
+      "quote": "相手方が指定した場所において行う役務を伴う飲食料品の提供をいい、税率10％の対象とされます。"
+    },
+    {
+      "url": "https://www.nta.go.jp/taxes/shiraberu/zeimokubetsu/shohi/keigenzeiritsu/pdf/0026008-127_leaflet.pdf",
+      "where": "国税庁 リーフレット 1ページ 2（経過的な取扱い）",
+      "quote": "一定の定期供給契約や通信販売に基づくものについては、これまでどおり税率８％が適用されます。"
+    },
+    {
+      "url": "https://www.nta.go.jp/taxes/shiraberu/zeimokubetsu/shohi/keigenzeiritsu/pdf/0026008-127_qa.pdf",
+      "where": "国税庁 Q&A PDF 9ページ 問1-3（注）1",
+      "quote": "適用税率の判定は、契約の締結時期や代金の受領時期にかかわらず、事業者の方（売り手）が飲食料品を譲渡する時点（商品を引き渡す時点）で行います。"
+    },
+    {
+      "url": "https://www.nta.go.jp/taxes/shiraberu/zeimokubetsu/shohi/keigenzeiritsu/pdf/0026008-127_qa.pdf",
+      "where": "国税庁 Q&A PDF 39ページ 問3-11 2（8％の税込価格を表示できる期間）",
+      "quote": "令和９年４月１日から同年５月 31 日までの間及び令和 11 年２月１日から同年３月 31 日までの間に行う飲食料品の譲渡に係る商品の価格表示"
+    },
+    {
+      "url": "https://www.nta.go.jp/taxes/shiraberu/zeimokubetsu/shohi/keigenzeiritsu/pdf/0026008-127_qa.pdf",
+      "where": "国税庁 Q&A PDF 39ページ 問3-11 2（条件）",
+      "quote": "誤認防止措置を講じている場合に限り、税率８％による税込価格を表示することができます"
+    },
+    {
+      "url": "https://www.nta.go.jp/taxes/shiraberu/zeimokubetsu/shohi/keigenzeiritsu/pdf/0026008-127_qa.pdf",
+      "where": "国税庁 Q&A PDF 39ページ 問3-11 2（1％の税込価格を表示できる期間）",
+      "quote": "令和９年２月１日から同年３月 31 日までの間及び令和 11 年４月１日から同年５月 31 日までの間に行う飲食料品の譲渡に係る商品の価格表示"
+    },
+    {
+      "url": "https://www.nta.go.jp/taxes/shiraberu/zeimokubetsu/shohi/keigenzeiritsu/pdf/0026008-127_qa.pdf",
+      "where": "国税庁 Q&A PDF 39ページ 問3-11 2（条件）",
+      "quote": "誤認防止措置を講じている場合に限り、税率１％による税込価格を表示することができます"
+    },
+    {
+      "url": "https://www.nta.go.jp/taxes/shiraberu/zeimokubetsu/shohi/keigenzeiritsu/pdf/0026008-127_qa.pdf",
+      "where": "国税庁 Q&A PDF 39ページ 問3-11（注）3（困難な事情の例）",
+      "quote": "「カタログや商品パッケージ自体に価格が印字されている」等の理由から、税率変更時に適切な税率での総額表示が間に合わない場合が該当します。"
+    },
+    {
+      "url": "https://www.nta.go.jp/taxes/shiraberu/zeimokubetsu/shohi/keigenzeiritsu/pdf/0026008-127_qa.pdf",
+      "where": "国税庁 Q&A PDF 14ページ 問1-8（8％に戻る日）",
+      "quote": "令和 11 年４月１日以後に行われる飲食料品の譲渡については、その契約の締結日等にかかわらず、税率８％が適用されます"
     },
     {
       "url": "https://www.maff.go.jp/j/shokusan/syouhizei_hikisage.html",
-      "where": "農林水産省「食品事業者、外食事業者向けの対応について」 本文（税率）",
+      "where": "農林水産省「食品事業者、外食事業者向けの対応について」 本文（8％から1％）",
       "quote": "これにより令和9年4月1日から、飲食料品に係る消費税率が8％から1％に引き下げられます。"
-    },
-    {
-      "url": "https://www.maff.go.jp/j/keiei/tyosei/attach/pdf/norin_gyogyo-2.pdf",
-      "where": "農林水産省「農林漁業者の資金繰り支援」 1ページ 対策のポイント（期間の終わり）",
-      "quote": "税率引下げ期間中（令和９年４月～令和11年３月）は、"
-    },
-    {
-      "url": "https://www.maff.go.jp/j/keiei/tyosei/attach/pdf/norin_gyogyo-3.pdf",
-      "where": "農林水産省「消費税率引下げ対応経営継続給付金」 1ページ 対策のポイント（期間の長さ）",
-      "quote": "令和９年４月１日から２年間の飲食料品に係る消費税率の引下げに伴い、"
     }
   ],
-  "extracted_at": "2026-12-29T00:28+09:00"
+  "extracted_at": "2026-12-29T00:34+09:00"
 }
