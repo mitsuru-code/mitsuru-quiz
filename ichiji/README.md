@@ -17,7 +17,7 @@ RSS・HTML取得（GitHub Actions 毎時）→ 除外語で選別 → キーワ�
 | `data/trivia.json` | 豆知識の題材になりそうな記事の一覧（題材ごとに新しい順。直近60日）。豆知識づくりから読む用 |
 | `latest.json` | 直近1回の実行結果（情報源ごとの成否、今回の新着） |
 | [search/index.html](search/index.html) | 一次情報センター（検索・出典付き質問・Antigravity への指示・相談の回答・状態確認。アプリとしてインストール可）の原本。[ANTIGRAVITY.md](ANTIGRAVITY.md) §14 |
-| [CLOUD_WORKER.md](CLOUD_WORKER.md) | PC が寝ていても動く部分（GitHub Actions とクラウド連携係）と、PC を自動で起こす設定 |
+| [CLOUD_WORKER.md](CLOUD_WORKER.md) | PC が寝ていても動く部分（GitHub Actions とクラウド連携係。連携係は 2026-12-29 から停止中）と、PC を自動で起こす設定 |
 
 ## 7つの分類
 

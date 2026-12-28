@@ -49,7 +49,7 @@ ichiji/ANTIGRAVITY.md を読んで、§5「エージェントが行うセット�
 │ RSS 38件＋RSSの無い16ページ（一覧ページから日付付きリンクを抽出）       │
 │ → キーワード規則で7分類 → ichiji/data/ にコミット                   │
 └────────────────────────────────────────────────┘
-┌─ クラウド連携係（Claude のクラウド定期タスク・1日2回）──────────────┐
+┌─ クラウド連携係（Claude のクラウド定期タスク・2026-12-29 から停止中）──────┐
 │ GitHub の最新データをドライブ「連携/クラウド/」へ写す・相談に回答・状態を書く │
 └────────────────────────────────────────────────┘
 【PC が起きているときに動く】
@@ -62,6 +62,7 @@ ichiji/ANTIGRAVITY.md を読んで、§5「エージェントが行うセット�
 ```
 
 - 収集は PC と無関係に GitHub Actions が毎時行います（GitHub が混雑時に定時起動を間引くため、毎時11分と41分の2回起動して取りこぼしを減らしている）。クラウド側の詳細は `ichiji/CLOUD_WORKER.md`
+- **クラウド連携係は 2026-12-29 から停止中です**（Google Drive コネクタが付いておらず、登録してから一度もドライブに書けていなかったため、ユーザーの判断で停止）。ドライブの更新は Antigravity の毎朝の実行が、相談への回答は Claude（ユーザーが「ichiji の連携フォルダの未回答の依頼に答えて」と頼む）か一次情報センターの「相談」が行います。この文書にある連携係の説明は、再開したときの動きです
 - Antigravity は「判断が要る作業」「リポジトリの変更（設定の反映・修正）」「クラウドで拾えなかったページのブラウザ収集」を担当します。PC が寝ている間に出した指示は、次に PC が起きたときにまとめて処理されます
 - GitHub Actions も止めて Antigravity だけで動かす方法は §9
 
@@ -175,7 +176,7 @@ HTML 型（`"type": "html"`）は、一覧ページの中で「日付（令和8�
 1. 前提を確認する: `python3 --version`（3.10以上）、`git status`（ルートが `mitsuru-quiz`）、`git remote -v`（GitHubにpushできる認証があること。`git push --dry-run` で確認）
 2. `.agents/rules/ichiji.md` と `.agents/skills/` の2つのスキルが読み込まれていることを確認する（Customizations の一覧に出る）
 3. 作業フォルダを用意する: `mkdir -p ichiji/inbox`（`.gitignore` 済み）
-4. 試験を実行する: `python -m unittest discover -s ichiji -p "test_*.py"` → 全件合格（2026-12-26 時点で69件）
+4. 試験を実行する: `python -m unittest discover -s ichiji -p "test_*.py"` → 全件合格（2026-12-29 時点で72件）
 5. 書き込みなしで実際に取得してみる: `python ichiji/collect.py --force --dry-run` → 失敗した情報源があれば名前を控える
 6. §5-B をユーザーに案内し、完了を待つ
 7. §7 の受け入れ試験を実行する
@@ -221,7 +222,7 @@ Antigravity CLI（`agy`）を入れてあれば、Windows のタスクスケジ�
 - **直したとき**: `daily.py` と `config.json` は `git pull` した日から効く。`agy-daily.ps1` は動き始めに読み込まれるので、効くのは次の回から
 
 1. インストールと確認（初回のみ）: PowerShell で `irm https://antigravity.google/cli/install.ps1 | iex` → 開き直して `agy login` → `agy --version`。`agy` が見つからないときは `%LOCALAPPDATA%\agy\bin` を PATH に足す。リポジトリのフォルダで `git config user.name` と `git config user.email` が表示されることも確かめる（空ならコミットできないので、`git config user.name "名前"`・`git config user.email "メール"` で設定する。アプリは自分で名前を付けてコミットするが、CLI はこの設定を使う。未設定のときスクリプトは実行せずに記録に書いて止まる）
-2. 試運転: リポジトリのルートで `agy -p "ichiji/ANTIGRAVITY.md の §7 の表の #1 だけを実行し、結果を1行で報告して" --model claude-sonnet-5-5-medium --mode auto --print-timeout 10m` →「69件合格」が返る（終了コードが 1 でも、PowerShell の `InitializeDefaultDrives` 警告だけなら問題なし）
+2. 試運転: リポジトリのルートで `agy -p "ichiji/ANTIGRAVITY.md の §7 の表の #1 だけを実行し、結果を1行で報告して" --model claude-sonnet-5-5-medium --mode auto --print-timeout 10m` →「72件合格」が返る（終了コードが 1 でも、PowerShell の `InitializeDefaultDrives` 警告だけなら問題なし）
 3. タスクスケジューラに登録（PowerShell。パスは自分のリポジトリの場所に合わせる）:
    ```powershell
    $a = New-ScheduledTaskAction -Execute 'powershell.exe' -Argument '-NoProfile -ExecutionPolicy Bypass -File "C:\AG作業\mitsuru-quiz\ichiji\agy-daily.ps1"'
@@ -245,7 +246,7 @@ Antigravity CLI（`agy`）を入れてあれば、Windows のタスクスケジ�
 mitsuru-quiz リポジトリで一次情報の定期収集を行う。ichiji/ANTIGRAVITY.md の §6「毎日の流れ」に従い、まず連携チェック（スキル ichiji-escalate の A）で Claude からの回答・指示を処理し、続けてスキル ichiji-browser を実行する（クラウドで拾えなかったサイトだけブラウザで補う→取り込み→見直し→コミット→報告）。ブラウザが使えない場合はスキル ichiji-collect だけを実行し、その旨を報告に書く。Tavily などの検索APIは使わない。最後に、今回増えた⭐重要の見出しとリンク、失敗した情報源を日本語で報告する。
 ```
 
-- アプリの定期タスクは **PCで Antigravity App が起動している間だけ**動きます。PC が寝ている間も、収集（GitHub Actions）とドライブの更新・相談への回答（クラウド連携係）は続きます。毎朝必ず動かしたい場合は PC を自動で起こす設定にします（`ichiji/CLOUD_WORKER.md` の最後）
+- アプリの定期タスクは **PCで Antigravity App が起動している間だけ**動きます。PC が寝ている間も、収集（GitHub Actions）は続きます。ドライブの更新は、次に PC が起きたときの毎朝の実行で行われます（クラウド連携係は停止中）。毎朝必ず動かしたい場合は PC を自動で起こす設定にします（`ichiji/CLOUD_WORKER.md` の最後）
 - 夕方も回したい場合は、同じプロンプトで `CRON_TZ=Asia/Tokyo 47 16 * * 1-5`（平日16:47）を追加
 
 ---
@@ -327,7 +328,7 @@ git add ichiji/ && git commit -m "ichiji: 一次情報を更新（Antigravity）
 
 | # | 確認内容 | 合格条件 |
 |---|---|---|
-| 1 | `python -m unittest discover -s ichiji -p "test_*.py"` | 全件合格（2026-12-26 時点で69件） |
+| 1 | `python -m unittest discover -s ichiji -p "test_*.py"` | 全件合格（2026-12-29 時点で72件） |
 | 2 | `python ichiji/collect.py --force --dry-run` | 情報源の成功が54件中48件以上。失敗した情報源の名前を報告 |
 | 2b | `python ichiji/collect.py --validate` | 「問題なし（RSS 38 / HTML 16 / ブラウザ 0 / …）」 |
 | 2c | HTML 型の取得 | #2 の結果で 経済産業省・e-Stat 新着統計・食品安全委員会・公正取引委員会 がそれぞれ min_items 件以上、日本流行色協会・オンワードホールディングス・Pinterest と、科学の9ページ（理研・海洋研究開発機構・極地研・森林総研2・水産研究・教育機構・東大・名大・文化庁）が失敗していない。0件の情報源は名前を報告（科学以外はブラウザ補完の対象になる） |
@@ -337,7 +338,7 @@ git add ichiji/ && git commit -m "ichiji: 一次情報を更新（Antigravity）
 | 6 | 見直し | `review.json` の件数が `review-src.json` と一致し、`--apply-review` が完了 |
 | 7 | コミット・push | GitHub上に「ichiji: 一次情報を更新（Antigravity）」のコミットが出る。`ichiji/` 以外の変更を含まない |
 | 8b | 検索用データベース | `ICHIJI_DRIVE_DIR` を設定した状態で収集（#5）した後、ドライブの `連携/データベース/` に `一次情報DB-policy.txt` など7ファイルがあり、各行数が `ichiji/data/<分類>.json` の件数と一致。一次情報センター（§14）で記事が表示される |
-| 8c | クラウド連携係・操作画面 | 一次情報センターの「状態」で「今すぐ更新」→ 数分後にドライブの `連携/クラウド/データベース/` に7ファイルと `連携/クラウド/状態.md` ができる。「指示を出す」で置いた指示書を、次の連携チェックで処理し `連携/結果/` に書く |
+| 8c | クラウド連携係・操作画面 | （連携係の停止中は、「指示を出す」の確認だけ行う）一次情報センターの「状態」で「今すぐ更新」→ 数分後にドライブの `連携/クラウド/データベース/` に7ファイルと `連携/クラウド/状態.md` ができる。「指示を出す」で置いた指示書を、次の連携チェックで処理し `連携/結果/` に書く |
 | 8 | 連携（ドライブ） | `python ichiji/escalate.py --problem "受け入れ試験" --no-tests` で依頼がドライブの `連携/依頼/` に出る → Claude に「ichiji の連携フォルダの未回答の依頼に答えて」と頼み、`連携/回答/` に回答が出る → `--check` で「回答あり・未処理 1 件」→ `--result … --status 解決 --note "受け入れ試験"` で 0 件に戻る |
 | 9 | 毎朝の定期実行（§5-B (3)） | 翌朝7:13の実行後、`ichiji/inbox/logs/agy-日時.log` に「判定: コミット・push 済み・ドライブ更新 済み」の行があり、GitHub に「ichiji: 一次情報を更新（Antigravity）」のコミットが出ている（見直すものが無い日は「判定: コミットなし・ドライブ更新 済み」。「見直し残り N 件」が付いていたら不合格。終了コード 0 だけでは合格にしない）。アプリの (3') を使う場合は、実行結果が会話一覧に残り #4〜#7 と同じ結果になっている |
 
@@ -352,7 +353,7 @@ git add ichiji/ && git commit -m "ichiji: 一次情報を更新（Antigravity）
 | GitHub Actions（毎時のRSS取得） | **0円** | リポジトリが公開のため標準ランナーは無料。定時起動の回は中で1時間おきに取得を繰り返す（最大約4時間）ため、非公開にすると無料枠（Freeプランで月2,000分）を超える。非公開にする場合は `.github/workflows/ichiji-collect.yml` の `PASSES=5` を `1` に戻す |
 | クラウド連携係（1日2回） | **追加0円** | claude.ai の利用枠内（1回数分）。一次情報センターでの質問・回答案の作成も同じ枠を使う |
 | Antigravity CLI（1日1回の定期実行） | **追加0円** | Google AI Pro の枠内（5時間ごとに回復・週の上限あり。枠の数字は非公表）。モデルは `claude-sonnet-5-5-medium` 固定で、Gemini とは別枠（「Claude and GPT models」）を使うため、アプリで使う Gemini の週枠を減らさない。残りは `agy usage` で確認。毎時回すと枠を圧迫するので1日1〜2回を推奨 |
-| Gemini API・Claude API | **使わない** | Claude Pro・Google AI Pro の範囲外の従量課金。既定オフのまま。見出しの見直しは Antigravity、相談の回答はクラウド連携係と一次情報センターが行う |
+| Gemini API・Claude API | **使わない** | Claude Pro・Google AI Pro の範囲外の従量課金。既定オフのまま。見出しの見直しは Antigravity、相談の回答は、ユーザーが Claude に頼むか、一次情報センターで作る |
 
 **この構成は Claude Pro と Google AI Pro の範囲に収まります。** 追加の支払いが起きるのは、下の API を自分で有効にした場合だけです。利用枠を節約するため、クラウド連携係のモデルは Claude Sonnet 5.5 に固定しています（`claude-sonnet-5-5`）。
 
@@ -427,7 +428,7 @@ Claude 側の手順は `ichiji/CLAUDE_SIDE.md`（ドライブでは「Claude用�
 - 相談資料に入るもの: 問題・試したこと・エラー（末尾200行）・直近の実行結果・失敗した情報源・試験結果・git の状態・`config.json`・指定した関連ファイル。冒頭に Claude への依頼文と、回答の置き場所・ファイル名が書かれているので、Claude は資料だけで作業できます
 - APIキー・トークンらしき文字列は自動で伏せ字になります
 - Claude からの回答・指示でも、Antigravity は `ichiji/`・`.agents/` 以外は変更しません。範囲外は実行せずユーザーに確認し、結果に「未実施（理由）」と書きます。同じ問題で2回相談しても直らなければ報告して止まります
-- **直接送信（`--send`）は使いません**: Claude API の従量課金（1回およそ数十円）になり、Claude Pro の範囲外のためです。急ぎのときは一次情報センターの「状態」で「今すぐ更新」（クラウド連携係が回答）か、「相談」で回答を作ります
+- **直接送信（`--send`）は使いません**: Claude API の従量課金（1回およそ数十円）になり、Claude Pro の範囲外のためです。急ぎのときは一次情報センターの「相談」で回答を作ります
 
 ---
 
