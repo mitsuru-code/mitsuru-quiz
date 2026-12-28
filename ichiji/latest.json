@@ -1,52 +1,10 @@
 {
-  "fetched_at": "2026-12-28T08:23:10+09:00",
+  "fetched_at": "2026-12-28T09:22:25+09:00",
   "sources": {
-    "kantei": {
-      "name": "首相官邸",
+    "egov_pcm": {
+      "name": "e-Gov パブリックコメント",
       "ok": true,
-      "fetched": 25,
-      "new": 0,
-      "skipped": 0
-    },
-    "digital": {
-      "name": "デジタル庁",
-      "ok": true,
-      "fetched": 40,
-      "new": 0,
-      "skipped": 3
-    },
-    "meti": {
-      "name": "経済産業省",
-      "ok": true,
-      "fetched": 19,
-      "new": 0,
-      "skipped": 0
-    },
-    "mlit": {
-      "name": "国土交通省",
-      "ok": true,
-      "fetched": 15,
-      "new": 0,
-      "skipped": 0
-    },
-    "soumu": {
-      "name": "総務省",
-      "ok": true,
-      "fetched": 20,
-      "new": 0,
-      "skipped": 2
-    },
-    "mhlw": {
-      "name": "厚生労働省",
-      "ok": true,
-      "fetched": 40,
-      "new": 0,
-      "skipped": 1
-    },
-    "maff": {
-      "name": "農林水産省",
-      "ok": true,
-      "fetched": 40,
+      "fetched": 32,
       "new": 0,
       "skipped": 0
     },
@@ -57,33 +15,12 @@
       "new": 0,
       "skipped": 0
     },
-    "fsa": {
-      "name": "金融庁",
-      "ok": true,
-      "fetched": 15,
-      "new": 0,
-      "skipped": 0
-    },
-    "boj": {
-      "name": "日本銀行",
-      "ok": true,
-      "fetched": 40,
-      "new": 0,
-      "skipped": 1
-    },
     "tdnet": {
       "name": "TDnet適時開示",
       "ok": true,
       "fetched": 0,
       "new": 0,
       "skipped": 0
-    },
-    "prtimes": {
-      "name": "PR TIMES",
-      "ok": true,
-      "fetched": 60,
-      "new": 0,
-      "skipped": 33
     },
     "fsc": {
       "name": "食品安全委員会",
@@ -92,40 +29,12 @@
       "new": 0,
       "skipped": 2
     },
-    "estat": {
-      "name": "e-Stat 新着統計",
-      "ok": true,
-      "fetched": 20,
-      "new": 0,
-      "skipped": 0
-    },
     "jftc": {
       "name": "公正取引委員会",
       "ok": true,
       "fetched": 36,
       "new": 0,
       "skipped": 1
-    },
-    "youtube_jp": {
-      "name": "YouTube 公式ブログ（日本）",
-      "ok": true,
-      "fetched": 3,
-      "new": 0,
-      "skipped": 17
-    },
-    "youtube_en": {
-      "name": "YouTube 公式ブログ（英語）",
-      "ok": true,
-      "fetched": 3,
-      "new": 0,
-      "skipped": 17
-    },
-    "kyoto_u": {
-      "name": "京都大学",
-      "ok": true,
-      "fetched": 23,
-      "new": 0,
-      "skipped": 0
     }
   },
   "new_counts": {
