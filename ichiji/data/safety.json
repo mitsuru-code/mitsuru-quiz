@@ -1,7 +1,7 @@
 {
   "category": "safety",
   "label": "安全・リスク・行政処分",
-  "updated_at": "2026-12-29T03:20:17+09:00",
+  "updated_at": "2026-12-29T04:58:05+09:00",
   "items": [
     {
       "id": "digital-b881aedd5b271cd8",
@@ -17,6 +17,23 @@
       "important_reasons": [],
       "decided_by": "agent",
       "collected_at": "2026-12-28T20:49:41+09:00"
+    },
+    {
+      "id": "tdnet-4c45ec7eece3f02b",
+      "title": "Ｒ－マリモリート:資産運用会社における事故等の届出書の提出及び監査役の辞任に関するお知らせ",
+      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261228504733.pdf=",
+      "published": "2026-12-28T19:00:00+09:00",
+      "summary": "資産運用会社における事故等の届出書の提出及び監査役の辞任に関するお知らせ",
+      "source": "TDnet適時開示",
+      "source_kind": "決算・開示",
+      "category": "safety",
+      "matched_keywords": [
+        "事故"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-29T04:58:05+09:00"
     },
     {
       "id": "digital-81f667b354160880",

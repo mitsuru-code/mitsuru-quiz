@@ -1,8 +1,25 @@
 {
   "category": "stats",
   "label": "統計・経済指標",
-  "updated_at": "2026-12-29T03:20:17+09:00",
+  "updated_at": "2026-12-29T04:58:05+09:00",
   "items": [
+    {
+      "id": "prtimes-9a7c59c05bda56b4",
+      "title": "葬儀の評価に新しい基準を「故人に何をしてあげられたか」",
+      "link": "https://prtimes.jp/main/html/rd/p/000000002.000161286.html",
+      "published": "2026-12-29T03:10:02+09:00",
+      "summary": "[一般社団法人全国葬技協会] 近年、多死社会の進行に伴い葬儀件数が増加する一方、経済産業省「特定サービス産業動態統計調査」の売上高と取扱件数から算出される葬儀1件あたりの平均単価は、2019年の約134.3万円から2024年には約121.5万円...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "stats",
+      "matched_keywords": [
+        "統計"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-29T04:58:05+09:00"
+    },
     {
       "id": "prtimes-bb8c58e964d3d2fd",
       "title": "【調査結果】1月11日は「髪について考える日」！「見つけたら気になる髪のポイントランキング」発表！1位は「（？？）が目立つ」（59.0%）！",
@@ -51,6 +68,23 @@
       "important_reasons": [],
       "decided_by": "rule",
       "collected_at": "2026-12-28T14:37:48+09:00"
+    },
+    {
+      "id": "tdnet-c38f6ff497cf2198",
+      "title": "Ｅ－ＳＳＧＡ－ＳＩＮ:アジア国債・公債ＥＴＦ（正式名称：ＡＢＦ汎アジア債券インデックス・ファンド）に関する日々の開示事項",
+      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261228504391.pdf=",
+      "published": "2026-12-28T11:40:00+09:00",
+      "summary": "アジア国債・公債ＥＴＦ（正式名称：ＡＢＦ汎アジア債券インデックス・ファンド）に関する日々の開示事項",
+      "source": "TDnet適時開示",
+      "source_kind": "決算・開示",
+      "category": "stats",
+      "matched_keywords": [
+        "国債"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-29T04:58:05+09:00"
     },
     {
       "id": "mof-8dbabab9e658811b",
@@ -153,6 +187,23 @@
       "important_reasons": [],
       "decided_by": "rule",
       "collected_at": "2026-12-28T11:38:52+09:00"
+    },
+    {
+      "id": "tdnet-8d6da06c507cda12",
+      "title": "ｉＦＭＳＣＩ人材設備:「iFreeETF MSCI日本株人材設備投資指数」基準価額と市場価格の重要な乖離に関するお知らせ",
+      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261228504292.pdf=",
+      "published": "2026-12-28T09:20:00+09:00",
+      "summary": "「iFreeETF MSCI日本株人材設備投資指数」基準価額と市場価格の重要な乖離に関するお知らせ",
+      "source": "TDnet適時開示",
+      "source_kind": "決算・開示",
+      "category": "stats",
+      "matched_keywords": [
+        "指数"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-29T04:58:05+09:00"
     },
     {
       "id": "boj-c2bd69952d0dcb10",
