@@ -1,18 +1,11 @@
 {
-  "fetched_at": "2026-12-28T09:22:25+09:00",
+  "fetched_at": "2026-12-28T10:21:38+09:00",
   "sources": {
-    "egov_pcm": {
-      "name": "e-Gov パブリックコメント",
-      "ok": true,
-      "fetched": 32,
-      "new": 0,
-      "skipped": 0
-    },
     "caa": {
       "name": "消費者庁",
       "ok": true,
       "fetched": 20,
-      "new": 0,
+      "new": 2,
       "skipped": 0
     },
     "tdnet": {
@@ -42,9 +35,42 @@
     "product": 0,
     "corporate": 0,
     "stats": 0,
-    "safety": 0,
+    "safety": 2,
     "trend": 0,
     "science": 0
   },
-  "new_items": []
+  "new_items": [
+    {
+      "id": "caa-a2e8e232395bab98",
+      "title": "SNS等で著名人になりすました広告による詐欺にご注意ください",
+      "link": "https://www.caa.go.jp/notice/entry/048696/",
+      "published": "2026-12-28T10:00:00+09:00",
+      "summary": "SNS等で著名人になりすました広告による詐欺にご注意ください",
+      "source": "消費者庁",
+      "source_kind": "政府",
+      "category": "safety",
+      "matched_keywords": [
+        "詐欺"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-28T10:21:38+09:00"
+    },
+    {
+      "id": "caa-71f3bbef911c6b21",
+      "title": "消費者機構日本と株式会社ONE MESSAGE及び泉忠司との間の共通義務確認訴訟に関する判決の確定について",
+      "link": "https://www.caa.go.jp/notice/entry/048602/",
+      "published": "2026-12-28T10:00:00+09:00",
+      "summary": "消費者機構日本と株式会社ONE MESSAGE及び泉忠司との間の共通義務確認訴訟に関する判決の確定について",
+      "source": "消費者庁",
+      "source_kind": "政府",
+      "category": "safety",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-28T10:21:38+09:00"
+    }
+  ]
 }

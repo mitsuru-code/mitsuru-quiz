@@ -1,8 +1,40 @@
 {
   "category": "safety",
   "label": "安全・リスク・行政処分",
-  "updated_at": "2026-12-27T10:40:30+09:00",
+  "updated_at": "2026-12-28T10:21:38+09:00",
   "items": [
+    {
+      "id": "caa-a2e8e232395bab98",
+      "title": "SNS等で著名人になりすました広告による詐欺にご注意ください",
+      "link": "https://www.caa.go.jp/notice/entry/048696/",
+      "published": "2026-12-28T10:00:00+09:00",
+      "summary": "SNS等で著名人になりすました広告による詐欺にご注意ください",
+      "source": "消費者庁",
+      "source_kind": "政府",
+      "category": "safety",
+      "matched_keywords": [
+        "詐欺"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-28T10:21:38+09:00"
+    },
+    {
+      "id": "caa-71f3bbef911c6b21",
+      "title": "消費者機構日本と株式会社ONE MESSAGE及び泉忠司との間の共通義務確認訴訟に関する判決の確定について",
+      "link": "https://www.caa.go.jp/notice/entry/048602/",
+      "published": "2026-12-28T10:00:00+09:00",
+      "summary": "消費者機構日本と株式会社ONE MESSAGE及び泉忠司との間の共通義務確認訴訟に関する判決の確定について",
+      "source": "消費者庁",
+      "source_kind": "政府",
+      "category": "safety",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-28T10:21:38+09:00"
+    },
     {
       "id": "maff-8e8e1d74ccefa782",
       "title": "新潟県阿賀町で発生した高病原性鳥インフルエンザ（国内5例目）に係る移動制限の解除について",
