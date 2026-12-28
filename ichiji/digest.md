@@ -1,6 +1,6 @@
 # 一次情報ダイジェスト
 
-最終更新: 2026-12-28 20:49 JST　／　今回の新着 13 件
+最終更新: 2026-12-29 03:20 JST　／　今回の新着 0 件
 
 政府機関・企業の発表元から直接集めた情報です。⭐は重要（法律の成立・施行、業績修正、M&A、リコール等）。
 
@@ -21,7 +21,7 @@
 - ⭐ 2026-12-15 [「農林水産大臣がその生産又は流通を所管する遺伝子組換え植物に係る第一種使用規程の承認の申請について」の一部改正案についての意見の募集（パブリック・コメント）について](https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=195260087&Mode=0)（e-Gov パブリックコメント）
 - ⭐ 2026-12-15 [「農林水産大臣がその生産又は流通を所管する遺伝子組換え植物に係る第一種使用規程の承認の申請について」の一部改正案についての意見・情報の募集について](https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=550004451&Mode=0)（e-Gov パブリックコメント）
 
-## 政策・法令（新着 5 件／保存 500 件）
+## 政策・法令（新着 0 件／保存 486 件）
 
 **重要**
 
@@ -39,22 +39,22 @@
 **最新**
 
 - 2026-12-29 [高市総理は米国によるキューバへの攻撃等についての会見を行いました](https://www.kantei.go.jp/jp/105/statement/2026/1228kaiken2.html)（首相官邸）
-- 2026-12-29 [高市総理はイスラエル国のガディ・アイゼンコット首相と電話会談を行いました](https://www.kantei.go.jp/jp/105/actions/202612/28tel_kaidan.html)（首相官邸）
-- 2026-12-28 [高市総理は髙階新国務大臣に対して辞令交付を行いました](https://www.kantei.go.jp/jp/105/actions/202612/28daijin_ninmei.html)（首相官邸）
 - 2026-12-28 [高市内閣この一年](https://www.kantei.go.jp/jp/headline/takaichi1nen/index.html)（首相官邸）
 - 2026-12-28 [高市総理は関文部科学大臣の辞任等についての会見を行いました](https://www.kantei.go.jp/jp/105/statement/2026/1228kaiken.html)（首相官邸）
-- 2026-12-28 [マイナポータルの一部機能停止に伴う各種申請・届出等への対応について](https://www.digital.go.jp/press/20261228_01)（デジタル庁）
-- 2026-12-28 [ガバメントソリューションサービスで提供しているファイル共有サービス上のファイルの漏えいの可能性について（続報）](https://www.digital.go.jp/press/2d392f0d-68ee-4c04-af72-9902e8dad315)（デジタル庁）
 - 2026-12-28 [【佐賀市】12月23日に市長記者会見を開催](https://prtimes.jp/main/html/rd/p/000000272.000055607.html)（PR TIMES）
 - 2026-12-28 [小松島市、企業版ふるさと納税に係る大臣表彰を受賞！](https://prtimes.jp/main/html/rd/p/000000002.000196832.html)（PR TIMES）
+- ⭐ 2026-12-28 [「銀行法施行規則の一部を改正する内閣府令（案）」等について公表しました。](https://www.fsa.go.jp/news/r8/ginkou/20261228-2/20261228.html)（金融庁）
 - 2026-12-28 [経営強化計画等の変更承認について公表しました。](https://www.fsa.go.jp/news/r8/ginkou/20261228-2.html)（金融庁）
 - 2026-12-28 [共同化措置実施計画の認定について公表しました。](https://www.fsa.go.jp/news/r8/ginkou/20261228/20261228.html)（金融庁）
-- ⭐ 2026-12-28 [「銀行法施行規則の一部を改正する内閣府令（案）」等について公表しました。](https://www.fsa.go.jp/news/r8/ginkou/20261228-2/20261228.html)（金融庁）
 - 2026-12-28 [第９回 医療扶助・健康管理支援等に関する検討会 議事録](https://www.mhlw.go.jp/stf/newpage_78407.html)（厚生労働省）
 - 2026-12-28 [古川大臣記者会見（令和8年12月25日）要旨を掲載しました](https://www.digital.go.jp/speech/minister-261225-01)（デジタル庁）
 - 2026-12-28 [アナログ規制見直しの取組の「新規法令等のデジタル原則適合性確認等プロセス」の資料を更新しました](https://www.digital.go.jp/policies/digital-extraordinary-administrative-research-committee)（デジタル庁）
+- 2026-12-28 [機能性表示食品制度届出データベース届出情報の更新 (12月28日)](https://www.caa.go.jp/notice/entry/048693/)（消費者庁）
+- 2026-12-28 [地方公共団体の基幹業務システムの統一・標準化に係るデータ要件・連携要件標準仕様書の改定スケジュール（予定）についての資料を更新しました](https://www.digital.go.jp/policies/local_governments)（デジタル庁）
+- 2026-12-28 [「先払い買取現金化」は売買を装った高利貸付けと認定、契約は無効](https://prtimes.jp/main/html/rd/p/000000002.000197155.html)（PR TIMES）
+- 2026-12-28 [設立70周年記念の株主優待制度を導入](https://prtimes.jp/main/html/rd/p/000000004.000186570.html)（PR TIMES）
 
-## 新商品・サービス（新着 4 件／保存 500 件）
+## 新商品・サービス（新着 0 件／保存 500 件）
 
 **重要**
 
@@ -87,7 +87,7 @@
 - 2026-12-28 [OИE、1月9日開催の初ワンマンライブ 一般チケット発売開始！OИE × 後藤真希、新曲コラボ決定！ライブ初披露！](https://prtimes.jp/main/html/rd/p/000000032.000045262.html)（PR TIMES）
 - 2026-12-28 [【キャンプ区画料が1円】橘ふれあい公園キャンプ場、元日1/1（金）9時より「新年福袋キャンペーン2027」を開催。冬キャンプを楽しむ全3弾の数量限定プラン｜千葉・香取](https://prtimes.jp/main/html/rd/p/000000344.000020935.html)（PR TIMES）
 
-## 企業情報（決算・IR）（新着 1 件／保存 1500 件）
+## 企業情報（決算・IR）（新着 0 件／保存 1500 件）
 
 **重要**
 
@@ -120,7 +120,7 @@
 - 2026-12-28 [言葉だけでは伝えきれない医療情報を、写真で残す。モバイル Hippo に「写真」機能を搭載](https://prtimes.jp/main/html/rd/p/000000035.000180183.html)（PR TIMES）
 - 2026-12-28 [ColorSingの人気配信者 あいぽ。の楽曲「夏恋～KAREN～」がTBS系列『ひるおび』1月エンディングテーマに決定！](https://prtimes.jp/main/html/rd/p/000000057.000154558.html)（PR TIMES）
 
-## 統計・経済指標（新着 3 件／保存 465 件）
+## 統計・経済指標（新着 0 件／保存 466 件）
 
 **重要**
 
@@ -138,7 +138,7 @@
 **最新**
 
 - 2026-12-28 [【調査結果】1月11日は「髪について考える日」！「見つけたら気になる髪のポイントランキング」発表！1位は「（？？）が目立つ」（59.0%）！](https://prtimes.jp/main/html/rd/p/000000137.000016863.html)（PR TIMES）
-- 2026-12-28 [財務省ウェブサイトにおけるプライバシーポリシーを改定しました。](https://www.mof.go.jp/about_mof/privacy_policy/index.html)（財務省）
+- 2026-12-28 [医療費の地域差分析](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iryouhoken/database/iryomap/index.html)（厚生労働省）
 - 2026-12-28 [2027年はもっと身近に、もっとお得に不二家のスイーツを。不二家洋菓子店でお得な新企画がスタート](https://prtimes.jp/main/html/rd/p/000000523.000097396.html)（PR TIMES）
 - 2026-12-28 [30年利付国債（1月債）の発行予定額等（令和8年12月28日公表）](https://www.mof.go.jp/jgbs/auction/calendar/yotei/auct20261228b.htm)（財務省）
 - 2026-12-28 [10年利付国債（1月債）の発行予定額等（令和8年12月28日公表）](https://www.mof.go.jp/jgbs/auction/calendar/yotei/auct20261228a.htm)（財務省）
@@ -148,15 +148,17 @@
 - 2026-12-28 [国債の償還予定額（令和9年1月分）](https://www.mof.go.jp/insideLink/20261222150850.html)（財務省）
 - ⭐ 2026-12-28 [金融政策決定会合における主な意見（12月17、18日開催分）](http://www.boj.or.jp/mopo/mpmsche_minu/opinion_2026/opi261218.pdf)（日本銀行）
 - 2026-12-28 [厚生年金保険・国民年金事業統計](https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00450463)（e-Stat 新着統計）
-- 2026-12-28 [厚生年金基金の財政状況等](https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00450741)（e-Stat 新着統計）
-- 2026-12-28 [確定給付企業年金の事業状況等](https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00450748)（e-Stat 新着統計）
-- 2026-12-28 [厚生年金基金資産運用業務報告書](https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00450749)（e-Stat 新着統計）
 - 2026-12-28 [ガス事業生産動態統計調査](https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00551130)（e-Stat 新着統計）
+- 2026-12-28 [戸籍統計](https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00250008)（e-Stat 新着統計）
+- 2026-12-28 [国債の償還予定額](https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00350474)（e-Stat 新着統計）
+- 2026-12-28 [商業動態統計調査](https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00550030)（e-Stat 新着統計）
 
 ## 安全・リスク・行政処分（新着 0 件／保存 179 件）
 
 **重要**
 
+- ⭐ 2026-12-28 [ガバメントソリューションサービスで提供しているファイル共有サービス上のファイルの漏えいの可能性について（続報）](https://www.digital.go.jp/press/2d392f0d-68ee-4c04-af72-9902e8dad315)（デジタル庁）
+- ⭐ 2026-12-28 [労働基準関係法令違反に係る公表事案](https://www.mhlw.go.jp/kinkyu/151106.html)（厚生労働省）
 - ⭐ 2026-12-28 [宮崎県都城市で発生した高病原性鳥インフルエンザ（国内7例目）に係る移動制限の解除について](https://www.maff.go.jp/j/press/syouan/douei/261228.html)（農林水産省）
 - ⭐ 2026-12-27 [新潟県阿賀町で発生した高病原性鳥インフルエンザ（国内5例目）に係る移動制限の解除について](https://www.maff.go.jp/j/press/syouan/douei/261227.html)（農林水産省）
 - ⭐ 2026-12-25 [消費生活用製品の重大製品事故:携帯電話機(スマートフォン)で火災等(12月25日)](https://www.caa.go.jp/notice/entry/048680/)（消費者庁）
@@ -165,18 +167,17 @@
 - ⭐ 2026-12-25 [家庭用冷蔵庫の部品の自主回収のお知らせ（第２報）](https://www.mhlw.go.jp/stf/newpage_78339.html)（厚生労働省）
 - ⭐ 2026-12-25 [埼玉県杉戸町で発生した高病原性鳥インフルエンザ（国内6例目）に係る移動制限の解除について](https://www.maff.go.jp/j/press/syouan/douei/261225.html)（農林水産省）
 - ⭐ 2026-12-25 [遺伝子組換え食品等専門調査会（第283回）の開催について【開催】](https://www.fsc.go.jp/senmon/idensi/annai/idensi_annai_283.html)（食品安全委員会）
-- ⭐ 2026-12-25 [株式会社ポプラ社に対する勧告について](https://www.jftc.go.jp/houdou/pressrelease/2026/dec/261225_poplar.html)（公正取引委員会）
-- ⭐ 2026-12-24 [株式会社ＣＲＯＳＳ ＦＭに対する勧告について](https://www.jftc.go.jp/houdou/pressrelease/2026/dec/261224_cross%20fm.html)（公正取引委員会）
 
 **最新**
 
+- 2026-12-28 [マイナポータルの一部機能停止に伴う各種申請・届出等への対応について](https://www.digital.go.jp/press/20261228_01)（デジタル庁）
+- ⭐ 2026-12-28 [ガバメントソリューションサービスで提供しているファイル共有サービス上のファイルの漏えいの可能性について（続報）](https://www.digital.go.jp/press/2d392f0d-68ee-4c04-af72-9902e8dad315)（デジタル庁）
+- ⭐ 2026-12-28 [労働基準関係法令違反に係る公表事案](https://www.mhlw.go.jp/kinkyu/151106.html)（厚生労働省）
 - 2026-12-28 [SNS等で著名人になりすました広告による詐欺にご注意ください](https://www.caa.go.jp/notice/entry/048696/)（消費者庁）
-- 2026-12-28 [消費者機構日本と株式会社ONE MESSAGE及び泉忠司との間の共通義務確認訴訟に関する判決の確定について](https://www.caa.go.jp/notice/entry/048602/)（消費者庁）
 - ⭐ 2026-12-28 [宮崎県都城市で発生した高病原性鳥インフルエンザ（国内7例目）に係る移動制限の解除について](https://www.maff.go.jp/j/press/syouan/douei/261228.html)（農林水産省）
+- 2026-12-28 [消費者機構日本と株式会社ONE MESSAGE及び泉忠司との間の共通義務確認訴訟に関する判決の確定について](https://www.caa.go.jp/notice/entry/048602/)（消費者庁）
 - 2026-12-28 [SNS等で著名人になりすました広告による詐欺にご注意ください](https://www.digital.go.jp/press/332a5246-3b7c-498f-a099-8e9ef0e2530a)（デジタル庁）
 - 2026-12-28 [SNS等で著名人になりすました広告による詐欺にご注意ください（注意喚起）](https://www.soumu.go.jp/menu_kyotsuu/important/kinkyu02_000690.html)（総務省）
-- 2026-12-28 [同志社大学における「独占禁止法教室」の開催について](https://www.jftc.go.jp/houdou/pressrelease/2026/dec/261228_kinki_soumu2.html)（公正取引委員会）
-- 2026-12-28 [立命館大学における「独占禁止法教室」の開催について](https://www.jftc.go.jp/houdou/pressrelease/2026/dec/261228_kinki_soumu1.html)（公正取引委員会）
 - ⭐ 2026-12-27 [新潟県阿賀町で発生した高病原性鳥インフルエンザ（国内5例目）に係る移動制限の解除について](https://www.maff.go.jp/j/press/syouan/douei/261227.html)（農林水産省）
 - 2026-12-26 [使用済みクリアホルダー回収活動「PRE-LOVED HOLDER」の開始](https://prtimes.jp/main/html/rd/p/000000007.000196235.html)（PR TIMES）
 - 2026-12-25 [財務局 LANにおける不審なアクセスに関する調査の実施について](https://www.mof.go.jp/insideLink/20261225.html)（財務省）
@@ -184,7 +185,6 @@
 - ⭐ 2026-12-25 [ツインガーデン株式会社に対する景品表示法に基づく課徴金納付命令について](https://www.caa.go.jp/notice/entry/048617/)（消費者庁）
 - ⭐ 2026-12-25 [家庭用冷蔵庫の部品の自主回収のお知らせ](https://www.caa.go.jp/notice/entry/048694/)（消費者庁）
 - 2026-12-25 [電気・ガスの契約トラブルなどに気をつけましょう(令和8年12月版)](https://www.caa.go.jp/notice/entry/048673/)（消費者庁）
-- ⭐ 2026-12-25 [家庭用冷蔵庫の部品の自主回収のお知らせ（第２報）](https://www.mhlw.go.jp/stf/newpage_78339.html)（厚生労働省）
 
 ## ファッション・流行（新着 0 件／保存 134 件）
 

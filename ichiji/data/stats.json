@@ -1,7 +1,7 @@
 {
   "category": "stats",
   "label": "統計・経済指標",
-  "updated_at": "2026-12-28T20:49:41+09:00",
+  "updated_at": "2026-12-29T03:20:17+09:00",
   "items": [
     {
       "id": "prtimes-bb8c58e964d3d2fd",
@@ -21,18 +21,18 @@
       "collected_at": "2026-12-28T17:51:34+09:00"
     },
     {
-      "id": "mof-b728486ec159c5f2",
-      "title": "財務省ウェブサイトにおけるプライバシーポリシーを改定しました。",
-      "link": "https://www.mof.go.jp/about_mof/privacy_policy/index.html",
-      "published": "2026-12-28T17:00:00+09:00",
+      "id": "mhlw-5d43f562345b8c55",
+      "title": "医療費の地域差分析",
+      "link": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iryouhoken/database/iryomap/index.html",
+      "published": "2026-12-28T15:00:00+09:00",
       "summary": "",
-      "source": "財務省",
+      "source": "厚生労働省",
       "source_kind": "政府",
       "category": "stats",
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2026-12-28T17:51:34+09:00"
     },
     {
@@ -191,51 +191,6 @@
       "collected_at": "2026-12-28T14:37:48+09:00"
     },
     {
-      "id": "estat-52359aa02111e2a5",
-      "title": "厚生年金基金の財政状況等",
-      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00450741",
-      "published": "2026-12-28T00:00:00+09:00",
-      "summary": "",
-      "source": "e-Stat 新着統計",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-28T14:37:48+09:00"
-    },
-    {
-      "id": "estat-6a0027413f1a1936",
-      "title": "確定給付企業年金の事業状況等",
-      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00450748",
-      "published": "2026-12-28T00:00:00+09:00",
-      "summary": "",
-      "source": "e-Stat 新着統計",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-28T14:37:48+09:00"
-    },
-    {
-      "id": "estat-81da4aa03eb179c9",
-      "title": "厚生年金基金資産運用業務報告書",
-      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00450749",
-      "published": "2026-12-28T00:00:00+09:00",
-      "summary": "",
-      "source": "e-Stat 新着統計",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-28T14:37:48+09:00"
-    },
-    {
       "id": "estat-504147f637562a66",
       "title": "ガス事業生産動態統計調査",
       "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00551130",
@@ -250,21 +205,6 @@
       "important": false,
       "important_reasons": [],
       "decided_by": "rule",
-      "collected_at": "2026-12-28T14:37:48+09:00"
-    },
-    {
-      "id": "estat-71f20c53c924f454",
-      "title": "設備工事業に係る受注高調査",
-      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00600880",
-      "published": "2026-12-28T00:00:00+09:00",
-      "summary": "",
-      "source": "e-Stat 新着統計",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
       "collected_at": "2026-12-28T14:37:48+09:00"
     },
     {
@@ -336,21 +276,6 @@
       "collected_at": "2026-12-28T14:37:48+09:00"
     },
     {
-      "id": "estat-1464db0c513a1bf7",
-      "title": "鉱工業出荷内訳表・総供給表",
-      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00550333",
-      "published": "2026-12-28T00:00:00+09:00",
-      "summary": "",
-      "source": "e-Stat 新着統計",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-28T14:37:48+09:00"
-    },
-    {
       "id": "estat-63a00ae9e84befca",
       "title": "製造工業生産予測指数",
       "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00550350",
@@ -418,6 +343,81 @@
       "collected_at": "2026-12-28T20:49:41+09:00"
     },
     {
+      "id": "estat-52359aa02111e2a5",
+      "title": "厚生年金基金の財政状況等",
+      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00450741",
+      "published": "2026-12-28T00:00:00+09:00",
+      "summary": "",
+      "source": "e-Stat 新着統計",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "agent",
+      "collected_at": "2026-12-28T14:37:48+09:00"
+    },
+    {
+      "id": "estat-6a0027413f1a1936",
+      "title": "確定給付企業年金の事業状況等",
+      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00450748",
+      "published": "2026-12-28T00:00:00+09:00",
+      "summary": "",
+      "source": "e-Stat 新着統計",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "agent",
+      "collected_at": "2026-12-28T14:37:48+09:00"
+    },
+    {
+      "id": "estat-81da4aa03eb179c9",
+      "title": "厚生年金基金資産運用業務報告書",
+      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00450749",
+      "published": "2026-12-28T00:00:00+09:00",
+      "summary": "",
+      "source": "e-Stat 新着統計",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "agent",
+      "collected_at": "2026-12-28T14:37:48+09:00"
+    },
+    {
+      "id": "estat-71f20c53c924f454",
+      "title": "設備工事業に係る受注高調査",
+      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00600880",
+      "published": "2026-12-28T00:00:00+09:00",
+      "summary": "",
+      "source": "e-Stat 新着統計",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "agent",
+      "collected_at": "2026-12-28T14:37:48+09:00"
+    },
+    {
+      "id": "estat-1464db0c513a1bf7",
+      "title": "鉱工業出荷内訳表・総供給表",
+      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00550333",
+      "published": "2026-12-28T00:00:00+09:00",
+      "summary": "",
+      "source": "e-Stat 新着統計",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "agent",
+      "collected_at": "2026-12-28T14:37:48+09:00"
+    },
+    {
       "id": "prtimes-d1eb9b92bef7bafd",
       "title": "博報堂生活総研[来月の消費予報・2027年1月]（消費意欲指数）",
       "link": "https://prtimes.jp/main/html/rd/p/000001289.000008062.html",
@@ -482,6 +482,21 @@
       "important_reasons": [],
       "decided_by": "agent",
       "collected_at": "2026-12-25T19:18:47+09:00"
+    },
+    {
+      "id": "fsa-53677684b3ba7949",
+      "title": "その他,金融機関における貸付条件の変更等の状況についてを更新しました。",
+      "link": "https://www.fsa.go.jp/ordinary/tariff202504/kashitsuke/202506.html",
+      "published": "2026-12-25T18:00:00+09:00",
+      "summary": "金融庁では、金融機関における貸付条件の変更等の取組み状況について、月次で取りまとめて公表しています。",
+      "source": "金融庁",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "agent",
+      "collected_at": "2026-12-28T17:51:34+09:00"
     },
     {
       "id": "maff-2202d992314d78c6",
