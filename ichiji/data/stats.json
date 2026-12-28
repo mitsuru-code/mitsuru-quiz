@@ -1,8 +1,25 @@
 {
   "category": "stats",
   "label": "統計・経済指標",
-  "updated_at": "2026-12-28T11:38:52+09:00",
+  "updated_at": "2026-12-28T14:37:48+09:00",
   "items": [
+    {
+      "id": "prtimes-75e4be53ab2fa9ea",
+      "title": "2027年はもっと身近に、もっとお得に不二家のスイーツを。不二家洋菓子店でお得な新企画がスタート",
+      "link": "https://prtimes.jp/main/html/rd/p/000000523.000097396.html",
+      "published": "2026-12-28T14:00:00+09:00",
+      "summary": "[不二家] ■2027年は不二家に通う楽しみがもっと増える！ お得な新企画がスタート 不二家洋菓子店では、2027年より、年間を通してお得にスイーツをお楽しみいただける新企画がスタートいたします。物価高騰が続く中、誕生日...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "stats",
+      "matched_keywords": [
+        "物価"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-28T14:37:48+09:00"
+    },
     {
       "id": "mof-8dbabab9e658811b",
       "title": "30年利付国債（1月債）の発行予定額等（令和8年12月28日公表）",
@@ -104,6 +121,219 @@
       "important_reasons": [],
       "decided_by": "rule",
       "collected_at": "2026-12-28T11:38:52+09:00"
+    },
+    {
+      "id": "boj-c2bd69952d0dcb10",
+      "title": "金融政策決定会合における主な意見（12月17、18日開催分）",
+      "link": "http://www.boj.or.jp/mopo/mpmsche_minu/opinion_2026/opi261218.pdf",
+      "published": "2026-12-28T08:50:00+09:00",
+      "summary": "",
+      "source": "日本銀行",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "金融政策"
+      ],
+      "important": true,
+      "important_reasons": [
+        "金融政策決定会合"
+      ],
+      "decided_by": "rule",
+      "collected_at": "2026-12-28T14:37:48+09:00"
+    },
+    {
+      "id": "estat-ded48df8c59970a3",
+      "title": "厚生年金保険・国民年金事業統計",
+      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00450463",
+      "published": "2026-12-28T00:00:00+09:00",
+      "summary": "",
+      "source": "e-Stat 新着統計",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "統計"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-28T14:37:48+09:00"
+    },
+    {
+      "id": "estat-52359aa02111e2a5",
+      "title": "厚生年金基金の財政状況等",
+      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00450741",
+      "published": "2026-12-28T00:00:00+09:00",
+      "summary": "",
+      "source": "e-Stat 新着統計",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-28T14:37:48+09:00"
+    },
+    {
+      "id": "estat-6a0027413f1a1936",
+      "title": "確定給付企業年金の事業状況等",
+      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00450748",
+      "published": "2026-12-28T00:00:00+09:00",
+      "summary": "",
+      "source": "e-Stat 新着統計",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-28T14:37:48+09:00"
+    },
+    {
+      "id": "estat-81da4aa03eb179c9",
+      "title": "厚生年金基金資産運用業務報告書",
+      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00450749",
+      "published": "2026-12-28T00:00:00+09:00",
+      "summary": "",
+      "source": "e-Stat 新着統計",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-28T14:37:48+09:00"
+    },
+    {
+      "id": "estat-504147f637562a66",
+      "title": "ガス事業生産動態統計調査",
+      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00551130",
+      "published": "2026-12-28T00:00:00+09:00",
+      "summary": "",
+      "source": "e-Stat 新着統計",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "統計"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-28T14:37:48+09:00"
+    },
+    {
+      "id": "estat-71f20c53c924f454",
+      "title": "設備工事業に係る受注高調査",
+      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00600880",
+      "published": "2026-12-28T00:00:00+09:00",
+      "summary": "",
+      "source": "e-Stat 新着統計",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-28T14:37:48+09:00"
+    },
+    {
+      "id": "estat-ac150bddc9efacc5",
+      "title": "戸籍統計",
+      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00250008",
+      "published": "2026-12-28T00:00:00+09:00",
+      "summary": "",
+      "source": "e-Stat 新着統計",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "統計"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-28T14:37:48+09:00"
+    },
+    {
+      "id": "estat-93ce8ac3ab70af26",
+      "title": "国債の償還予定額",
+      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00350474",
+      "published": "2026-12-28T00:00:00+09:00",
+      "summary": "",
+      "source": "e-Stat 新着統計",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "国債"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-28T14:37:48+09:00"
+    },
+    {
+      "id": "estat-abc650bf2b7a74f3",
+      "title": "商業動態統計調査",
+      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00550030",
+      "published": "2026-12-28T00:00:00+09:00",
+      "summary": "",
+      "source": "e-Stat 新着統計",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "統計"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-28T14:37:48+09:00"
+    },
+    {
+      "id": "estat-2e7e9082924829fa",
+      "title": "鉱工業生産・出荷・在庫指数",
+      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00550300",
+      "published": "2026-12-28T00:00:00+09:00",
+      "summary": "",
+      "source": "e-Stat 新着統計",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "指数"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-28T14:37:48+09:00"
+    },
+    {
+      "id": "estat-1464db0c513a1bf7",
+      "title": "鉱工業出荷内訳表・総供給表",
+      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00550333",
+      "published": "2026-12-28T00:00:00+09:00",
+      "summary": "",
+      "source": "e-Stat 新着統計",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-28T14:37:48+09:00"
+    },
+    {
+      "id": "estat-63a00ae9e84befca",
+      "title": "製造工業生産予測指数",
+      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00550350",
+      "published": "2026-12-28T00:00:00+09:00",
+      "summary": "",
+      "source": "e-Stat 新着統計",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "指数"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-28T14:37:48+09:00"
     },
     {
       "id": "prtimes-d1eb9b92bef7bafd",
@@ -4516,23 +4746,6 @@
       "collected_at": "2026-12-16T04:50:44+09:00"
     },
     {
-      "id": "estat-abc650bf2b7a74f3",
-      "title": "商業動態統計調査",
-      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00550030",
-      "published": "2026-12-15T00:00:00+09:00",
-      "summary": "",
-      "source": "e-Stat 新着統計",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [
-        "統計"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-16T04:50:44+09:00"
-    },
-    {
       "id": "estat-73b082f556d457f4",
       "title": "出入国管理統計",
       "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00250011",
@@ -4732,23 +4945,6 @@
       "important_reasons": [],
       "decided_by": "rule",
       "collected_at": "2026-12-14T05:19:11+09:00"
-    },
-    {
-      "id": "estat-2e7e9082924829fa",
-      "title": "鉱工業生産・出荷・在庫指数",
-      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00550300",
-      "published": "2026-12-14T00:00:00+09:00",
-      "summary": "",
-      "source": "e-Stat 新着統計",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [
-        "指数"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-14T18:09:16+09:00"
     },
     {
       "id": "estat-22e10609c0739f45",

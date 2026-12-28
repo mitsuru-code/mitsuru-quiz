@@ -1,8 +1,87 @@
 {
   "category": "policy",
   "label": "政策・法令",
-  "updated_at": "2026-12-28T11:38:52+09:00",
+  "updated_at": "2026-12-28T14:37:48+09:00",
   "items": [
+    {
+      "id": "kantei-75e4ca80c9d5bf72",
+      "title": "高市内閣この一年",
+      "link": "https://www.kantei.go.jp/jp/headline/takaichi1nen/index.html",
+      "published": "2026-12-28T21:18:00+09:00",
+      "summary": "",
+      "source": "首相官邸",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-28T14:37:48+09:00"
+    },
+    {
+      "id": "kantei-85c3604382a1a24f",
+      "title": "高市総理は関文部科学大臣の辞任等についての会見を行いました",
+      "link": "https://www.kantei.go.jp/jp/105/statement/2026/1228kaiken.html",
+      "published": "2026-12-28T20:30:00+09:00",
+      "summary": "",
+      "source": "首相官邸",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-28T14:37:48+09:00"
+    },
+    {
+      "id": "prtimes-5071b8142e6eb227",
+      "title": "「先払い買取現金化」は売買を装った高利貸付けと認定、契約は無効",
+      "link": "https://prtimes.jp/main/html/rd/p/000000002.000197155.html",
+      "published": "2026-12-28T13:42:08+09:00",
+      "summary": "[柊南天法律事務所] [画像1: https://prcdn.freetls.fastly.net/release_image/197155/2/197155-2-41cfa94d43d92b906a6f1c5c89569757-3500x2333.jpg?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&am...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "policy",
+      "matched_keywords": [
+        "法律"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-28T14:37:48+09:00"
+    },
+    {
+      "id": "prtimes-e70f5fda959bf9a6",
+      "title": "設立70周年記念の株主優待制度を導入",
+      "link": "https://prtimes.jp/main/html/rd/p/000000004.000186570.html",
+      "published": "2026-12-28T13:40:41+09:00",
+      "summary": "[ムラキ株式会社] 「人が好き、車が好き」という想いを込めて、車へのワクワク感、愛着を皆様と分かち合う記念品として、2027年3月末時点で100株以上を保有する株主の皆様にレーシングガレージを再現したオリジナル背景ボード付き...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "policy",
+      "matched_keywords": [
+        "制度"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-28T14:37:48+09:00"
+    },
+    {
+      "id": "mhlw-b755893a90814849",
+      "title": "第４８回がん検診のあり方に関する検討会（議事要旨）",
+      "link": "https://www.mhlw.go.jp/stf/newpage_78424.html",
+      "published": "2026-12-28T12:11:00+09:00",
+      "summary": "",
+      "source": "厚生労働省",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-28T14:37:48+09:00"
+    },
     {
       "id": "mhlw-1797980fa3e7a238",
       "title": "薬剤師免許の申請手続き等について",
@@ -64,6 +143,92 @@
       "important_reasons": [],
       "decided_by": "fallback",
       "collected_at": "2026-12-28T11:38:52+09:00"
+    },
+    {
+      "id": "soumu-97f3d3020e9bc81e",
+      "title": "政治資金規正法に基づく政党でなくなった旨の公表",
+      "link": "https://www.soumu.go.jp/menu_news/s-news/01gyosei17_02000287.html",
+      "published": "2026-12-28T05:00:00+09:00",
+      "summary": "政治資金規正法に基づく政党でなくなった旨の公表",
+      "source": "総務省",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-28T14:37:48+09:00"
+    },
+    {
+      "id": "soumu-13e84fecb519d271",
+      "title": "地方自治法施行令及び市町村の合併の特例に関する法律施行令の一部を改正する政令（案）に対する意見募集",
+      "link": "https://www.soumu.go.jp/menu_news/s-news/01gyosei01_02000383.html",
+      "published": "2026-12-28T05:00:00+09:00",
+      "summary": "地方自治法施行令及び市町村の合併の特例に関する法律施行令の一部を改正する政令（案）に対する意見募集",
+      "source": "総務省",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [
+        "法律",
+        "改正",
+        "施行",
+        "政令",
+        "意見募集"
+      ],
+      "important": true,
+      "important_reasons": [
+        "合併",
+        "施行"
+      ],
+      "decided_by": "rule",
+      "collected_at": "2026-12-28T14:37:48+09:00"
+    },
+    {
+      "id": "soumu-b3025f9a686d8699",
+      "title": "令和8年度特定地域づくり事業推進交付金の交付決定",
+      "link": "https://www.soumu.go.jp/menu_news/s-news/01gyosei08_02000338.html",
+      "published": "2026-12-28T05:00:00+09:00",
+      "summary": "令和8年度特定地域づくり事業推進交付金の交付決定",
+      "source": "総務省",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [
+        "交付金"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-28T14:37:48+09:00"
+    },
+    {
+      "id": "soumu-4ea3fa044423905d",
+      "title": "デジタル混信対策事業を実施する団体の公募",
+      "link": "https://www.soumu.go.jp/menu_news/s-news/01ryutsu08_02000337.html",
+      "published": "2026-12-28T05:00:00+09:00",
+      "summary": "デジタル混信対策事業を実施する団体の公募",
+      "source": "総務省",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-28T14:37:48+09:00"
+    },
+    {
+      "id": "meti-4f70455475afbd91",
+      "title": "新たな「10億宣言」の創設に向けて「中間とりまとめ」を行いました",
+      "link": "https://www.meti.go.jp/press/2026/12/20261228001.html",
+      "published": "2026-12-28T00:00:00+09:00",
+      "summary": "",
+      "source": "経済産業省",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-28T14:37:48+09:00"
     },
     {
       "id": "prtimes-baea40f55e0bf8d7",

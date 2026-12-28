@@ -1,10 +1,59 @@
 {
-  "fetched_at": "2026-12-28T13:38:11+09:00",
+  "fetched_at": "2026-12-28T14:37:48+09:00",
   "sources": {
     "nao": {
       "name": "国立天文台",
       "ok": false,
       "error": "https://www.nao.ac.jp/atom.xml → <urlopen error [Errno 101] Network is unreachable>"
+    },
+    "kantei": {
+      "name": "首相官邸",
+      "ok": true,
+      "fetched": 25,
+      "new": 2,
+      "skipped": 0
+    },
+    "digital": {
+      "name": "デジタル庁",
+      "ok": true,
+      "fetched": 40,
+      "new": 0,
+      "skipped": 3
+    },
+    "meti": {
+      "name": "経済産業省",
+      "ok": true,
+      "fetched": 19,
+      "new": 1,
+      "skipped": 0
+    },
+    "mlit": {
+      "name": "国土交通省",
+      "ok": true,
+      "fetched": 14,
+      "new": 0,
+      "skipped": 0
+    },
+    "soumu": {
+      "name": "総務省",
+      "ok": true,
+      "fetched": 20,
+      "new": 6,
+      "skipped": 5
+    },
+    "mhlw": {
+      "name": "厚生労働省",
+      "ok": true,
+      "fetched": 40,
+      "new": 1,
+      "skipped": 5
+    },
+    "maff": {
+      "name": "農林水産省",
+      "ok": true,
+      "fetched": 40,
+      "new": 0,
+      "skipped": 0
     },
     "caa": {
       "name": "消費者庁",
@@ -13,12 +62,33 @@
       "new": 0,
       "skipped": 0
     },
+    "fsa": {
+      "name": "金融庁",
+      "ok": true,
+      "fetched": 15,
+      "new": 0,
+      "skipped": 0
+    },
+    "boj": {
+      "name": "日本銀行",
+      "ok": true,
+      "fetched": 40,
+      "new": 1,
+      "skipped": 1
+    },
     "tdnet": {
       "name": "TDnet適時開示",
       "ok": true,
       "fetched": 0,
       "new": 0,
       "skipped": 0
+    },
+    "prtimes": {
+      "name": "PR TIMES",
+      "ok": true,
+      "fetched": 60,
+      "new": 32,
+      "skipped": 27
     },
     "fsc": {
       "name": "食品安全委員会",
@@ -27,22 +97,981 @@
       "new": 0,
       "skipped": 2
     },
+    "estat": {
+      "name": "e-Stat 新着統計",
+      "ok": true,
+      "fetched": 20,
+      "new": 12,
+      "skipped": 0
+    },
     "jftc": {
       "name": "公正取引委員会",
       "ok": true,
       "fetched": 36,
       "new": 0,
       "skipped": 1
+    },
+    "youtube_jp": {
+      "name": "YouTube 公式ブログ（日本）",
+      "ok": true,
+      "fetched": 3,
+      "new": 0,
+      "skipped": 17
+    },
+    "youtube_en": {
+      "name": "YouTube 公式ブログ（英語）",
+      "ok": true,
+      "fetched": 3,
+      "new": 0,
+      "skipped": 17
+    },
+    "kyoto_u": {
+      "name": "京都大学",
+      "ok": true,
+      "fetched": 23,
+      "new": 0,
+      "skipped": 0
     }
   },
   "new_counts": {
-    "policy": 0,
-    "product": 0,
-    "corporate": 0,
-    "stats": 0,
+    "policy": 10,
+    "product": 17,
+    "corporate": 14,
+    "stats": 14,
     "safety": 0,
     "trend": 0,
     "science": 0
   },
-  "new_items": []
+  "new_items": [
+    {
+      "id": "kantei-75e4ca80c9d5bf72",
+      "title": "高市内閣この一年",
+      "link": "https://www.kantei.go.jp/jp/headline/takaichi1nen/index.html",
+      "published": "2026-12-28T21:18:00+09:00",
+      "summary": "",
+      "source": "首相官邸",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-28T14:37:48+09:00"
+    },
+    {
+      "id": "kantei-85c3604382a1a24f",
+      "title": "高市総理は関文部科学大臣の辞任等についての会見を行いました",
+      "link": "https://www.kantei.go.jp/jp/105/statement/2026/1228kaiken.html",
+      "published": "2026-12-28T20:30:00+09:00",
+      "summary": "",
+      "source": "首相官邸",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-28T14:37:48+09:00"
+    },
+    {
+      "id": "prtimes-75e4be53ab2fa9ea",
+      "title": "2027年はもっと身近に、もっとお得に不二家のスイーツを。不二家洋菓子店でお得な新企画がスタート",
+      "link": "https://prtimes.jp/main/html/rd/p/000000523.000097396.html",
+      "published": "2026-12-28T14:00:00+09:00",
+      "summary": "[不二家] ■2027年は不二家に通う楽しみがもっと増える！ お得な新企画がスタート 不二家洋菓子店では、2027年より、年間を通してお得にスイーツをお楽しみいただける新企画がスタートいたします。物価高騰が続く中、誕生日...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "stats",
+      "matched_keywords": [
+        "物価"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-28T14:37:48+09:00"
+    },
+    {
+      "id": "prtimes-ab12d1913256785c",
+      "title": "言葉だけでは伝えきれない医療情報を、写真で残す。モバイル Hippo に「写真」機能を搭載",
+      "link": "https://prtimes.jp/main/html/rd/p/000000035.000180183.html",
+      "published": "2026-12-28T14:00:00+09:00",
+      "summary": "[MedTechGroup株式会社] 医療AIと病院AI PMOカンパニー、MedTech Group株式会社（本社：東京都港区、代表取締役社長 前田清貴、以下 MedTech G社）は、医療AIプラットフォーム「AI Hippo」のスマートフォン版「モバイル Hippo」を開発し...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-28T14:37:48+09:00"
+    },
+    {
+      "id": "prtimes-8eb793a76d94f7e4",
+      "title": "ColorSingの人気配信者 あいぽ。の楽曲「夏恋～KAREN～」がTBS系列『ひるおび』1月エンディングテーマに決定！",
+      "link": "https://prtimes.jp/main/html/rd/p/000000057.000154558.html",
+      "published": "2026-12-28T14:00:00+09:00",
+      "summary": "[ColorSing株式会社] 歌特化ライブ配信アプリ「ColorSing（カラーシング）」を運営するColorSing株式会社（東京都渋谷区、代表取締役社長 今井拓自、代表取締役会長 柴田順任 以下、当社）は、当社が運営するライブ配信アプリ「Col...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-28T14:37:48+09:00"
+    },
+    {
+      "id": "prtimes-e1210481f84405de",
+      "title": "五代目風影・我愛羅の誕生日をお祝いする、期間限定のバースデーステイ「NARUTO-ナルト-」シリーズコラボルーム限定我愛羅バースデーコラボドリンク1月19日より提供",
+      "link": "https://prtimes.jp/main/html/rd/p/000000894.000128966.html",
+      "published": "2026-12-28T14:00:00+09:00",
+      "summary": "[株式会社ニジゲンノモリ] [画像1: https://prcdn.freetls.fastly.net/release_image/128966/894/128966-894-5d91bb8dae1f6fe65685b7fb455de2c8-1200x1200.jpg?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bound...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "期間限定",
+        "コラボ"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-28T14:37:48+09:00"
+    },
+    {
+      "id": "prtimes-be52e9169356c88b",
+      "title": "1話～10話 Amazonプライム会員限定、中国ドラマ「明蘭」「独孤伽羅」「賢后伝」のお試し視聴キャンペーンを実施！",
+      "link": "https://prtimes.jp/main/html/rd/p/000000056.000010929.html",
+      "published": "2026-12-28T14:00:00+09:00",
+      "summary": "[株式会社エスピーオー] 株式会社エスピーオー（東京都中央区、代表取締役社長：中田紀廣）は、この度、Prime Videoのサブスクリプション《エンタメ・アジア》で全話見放題配信中の人気ドラマを、まだエンタメ・アジアに加入していなくて...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-28T14:37:48+09:00"
+    },
+    {
+      "id": "prtimes-7eceba9c3e118f39",
+      "title": "【累計発行部数6.5万部を突破】日本最大級・総会員数2.7万人超のコミュニティを運営する起業家・河村真木子による書籍「外資系金融ママがわが子へ伝えたい人生とお金の本質」が台湾で発売",
+      "link": "https://prtimes.jp/main/html/rd/p/000000100.000108253.html",
+      "published": "2026-12-28T14:00:00+09:00",
+      "summary": "[株式会社サニーサイドアップ] [画像1: https://prcdn.freetls.fastly.net/release_image/108253/100/108253-100-4137f834358de61158e950dca27fd794-1748x2481.jpg?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bound...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "発売"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-28T14:37:48+09:00"
+    },
+    {
+      "id": "prtimes-bdb2737542071359",
+      "title": "Amazon 初売り スマイルSALE 参加のお知らせ",
+      "link": "https://prtimes.jp/main/html/rd/p/000000231.000089028.html",
+      "published": "2026-12-28T14:00:00+09:00",
+      "summary": "[Nextorage] Nextorage株式会社(ネクストレージ株式会社、代表取締役：本多 克行、神奈川県川崎市)は、2027年1月3日(日)9:00 ～ 1月7日(木) 23:59に開催される「Amazon初売りスマイルSALE」に参加することをお知らせいたしま...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-28T14:37:48+09:00"
+    },
+    {
+      "id": "prtimes-cf171af02e9f55d8",
+      "title": "無料パチンコ・パチスロアプリ「777Real」はついに6周年！アゲアゲイベント盛りだくさん！",
+      "link": "https://prtimes.jp/main/html/rd/p/000002041.000002703.html",
+      "published": "2026-12-28T14:00:00+09:00",
+      "summary": "[株式会社サミーネットワークス] 株式会社サミーネットワークスが運営するスマートフォン向け無料パチンコ・パチスロアプリ「777Real（スリーセブンリアル）」は、2027年1月7日（木）にサービス開始から6周年を迎えます。 これを記念して、2027...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "サービス開始"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-28T14:37:48+09:00"
+    },
+    {
+      "id": "prtimes-085141a187e4d4ca",
+      "title": "2027年７月期第１四半期 個人投資家向けIRセミナー書き起こし記事及び動画公開のお知らせ",
+      "link": "https://prtimes.jp/main/html/rd/p/000000219.000054138.html",
+      "published": "2026-12-28T14:00:00+09:00",
+      "summary": "[株式会社ランドネット] 最新のテクノロジーと独自のデータベースを活用し、不動産の流通・再生・運用に新たな価値を提供する株式会社ランドネット（本社：東京都豊島区/代表取締役社長：榮 章博、証券コード：2991）は、個人投資家の...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "四半期",
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-28T14:37:48+09:00"
+    },
+    {
+      "id": "prtimes-2c9929d1ee7c4e45",
+      "title": "【LAH】職人技が光る、ハンドメイドチェーンのジュエリーが新登場",
+      "link": "https://prtimes.jp/main/html/rd/p/000000694.000040747.html",
+      "published": "2026-12-28T14:00:00+09:00",
+      "summary": "[株式会社ヴァンドームヤマダ] 「ありのままの自分」が主役、をコンセプトに、年齢を問わず全てのジェンダーにフィットするデザイン性で上質なジュエリーを提案するLAHでは、2027年1月2日(土)よりアーリー スプリング コレクションを展開。ブラ...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "登場",
+        "新登場"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-28T14:37:48+09:00"
+    },
+    {
+      "id": "prtimes-116792605d9d95a1",
+      "title": "株式会社エスケイワード、コーポレートサイトを全面リニューアル",
+      "link": "https://prtimes.jp/main/html/rd/p/000000016.000042917.html",
+      "published": "2026-12-28T14:00:00+09:00",
+      "summary": "[株式会社 エスケイワード] 株式会社エスケイワード（本社：愛知県名古屋市東区、代表取締役社長：沢田圭一）は、2026年12月28日、コーポレートサイトを全面リニューアルしました。 今回のリニューアルでは、お客様とともに想いをかたちにす...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "リニューアル"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-28T14:37:48+09:00"
+    },
+    {
+      "id": "prtimes-f751895ac81b6405",
+      "title": "蓄電所（系統用蓄電池）も売る「待機」の値段、東京は1年で7.56円から2.05円に 北海道なども下がり、関西など3つの地域は上昇",
+      "link": "https://prtimes.jp/main/html/rd/p/000000122.000195288.html",
+      "published": "2026-12-28T14:00:00+09:00",
+      "summary": "[サイエンスエックス株式会社] サイエンスエックス株式会社（東京都中央区、代表取締役 中島晋也）は、蓄電所（系統用蓄電池）も売る「待機」のうち、いちばん速い種類の値段を、1年前と比べました。東京の2026年11月の平均は2.05円で、1年前の...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-28T14:37:48+09:00"
+    },
+    {
+      "id": "prtimes-234bc09e09026e52",
+      "title": "FDA 台湾の旅行会社「ezfly社」と旅客販売代理店契約を締結",
+      "link": "https://prtimes.jp/main/html/rd/p/000000989.000046341.html",
+      "published": "2026-12-28T14:00:00+09:00",
+      "summary": "[FDA] 株式会社フジドリームエアラインズ(略称:FDA、本社:静岡県静岡市、代表取締役社長:本田 俊介)は、台湾の旅行会社「ezfly社」と、Passenger Sales Agreement（旅客販売代理店契約）を締結しました。 本契約は...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-28T14:37:48+09:00"
+    },
+    {
+      "id": "prtimes-40fe791ab481f6f6",
+      "title": "ラグビー選手と一緒に特別列車でJヴィレッジへ！「JR東日本グリーンウォリアーズ東葛」応援ツアーを発売",
+      "link": "https://prtimes.jp/main/html/rd/p/000000514.000082705.html",
+      "published": "2026-12-28T14:00:00+09:00",
+      "summary": "[株式会社JR東日本びゅうツーリズム＆セールス] [画像1: https://prcdn.freetls.fastly.net/release_image/82705/514/82705-514-2f18ab69ac0c201b3c627b34b1be0532-3000x2250.jpg?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bou…",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "発売"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-28T14:37:48+09:00"
+    },
+    {
+      "id": "prtimes-6fc8071120fb86ca",
+      "title": "2027年はドーナツをもっと楽しもう！ 「ペコちゃんmilkyドーナツ」「ペコちゃんmilkyタイム」新春ドーナツおみくじなど新春企画実施／新春向けドーナツは2026年12月30日（水）発売",
+      "link": "https://prtimes.jp/main/html/rd/p/000000522.000097396.html",
+      "published": "2026-12-28T14:00:00+09:00",
+      "summary": "[不二家] ■2027年も不二家のドーナツ専門店＆カフェ業態店でドーナツを楽しもう！ [画像1: https://prcdn.freetls.fastly.net/release_image/97396/522/97396-522-76b6723ff743996...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "発売"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-28T14:37:48+09:00"
+    },
+    {
+      "id": "prtimes-cc9448cb3dfa4f54",
+      "title": "カワサキの新世代の2ストローク・クロスカントリーレーサー「KX327X」発売予定日決定！│2027年2月13日(土)に発売",
+      "link": "https://prtimes.jp/main/html/rd/p/000001026.000028066.html",
+      "published": "2026-12-28T14:00:00+09:00",
+      "summary": "[株式会社カワサキモータースジャパン] 株式会社カワサキモータースジャパン(本社：兵庫県明石市、代表取締役社長：佐伯 健児)は、新型2ストロークモデル「KX327X」を、2027年2月13日(土)に新発売いたします。 https://www.kawasaki-motors.com/ja-jp/...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "新発売",
+        "発売"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-28T14:37:48+09:00"
+    },
+    {
+      "id": "prtimes-73c34bafee7d1335",
+      "title": "大人気アニメ『咲-Saki- 全国編』より、原村和が覚醒した姿「のどっち」のフィギュアが登場。あみあみにて予約受付中。",
+      "link": "https://prtimes.jp/main/html/rd/p/000004082.000025615.html",
+      "published": "2026-12-28T13:50:00+09:00",
+      "summary": "[大網株式会社] [画像1: https://prcdn.freetls.fastly.net/release_image/25615/4082/25615-4082-4d78faa4f9c5b86a85d9ff154edfa276-800x533.jpg?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "登場"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-28T14:37:48+09:00"
+    },
+    {
+      "id": "prtimes-c45ffb9ecee89c02",
+      "title": "パリのポンピドゥー・センターにポスター作品1000点収蔵決定。90歳にして世界からの評価が高まり続ける横尾忠則は、なぜこれほどまでに愛されるのか？『Ｉ(ハート)横尾忠則』Pen2月号は好評発売中！",
+      "link": "https://prtimes.jp/main/html/rd/p/000001143.000011369.html",
+      "published": "2026-12-28T13:49:38+09:00",
+      "summary": "[CEメディアハウス] [画像1: https://prcdn.freetls.fastly.net/release_image/11369/1143/11369-1143-da2f50db65328bfcaec5105d6e92d3cf-2077x2700.jpg?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bound...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "発売"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-28T14:37:48+09:00"
+    },
+    {
+      "id": "prtimes-5ea3b64105dc0f54",
+      "title": "【開始42日で支援総額1億4,000万円突破】「やさしい帝王学」3周年記念クラウドファンディング",
+      "link": "https://prtimes.jp/main/html/rd/p/000000008.000141746.html",
+      "published": "2026-12-28T13:45:21+09:00",
+      "summary": "[株式会社多聞] 株式会社多聞（東京都中央区、代表取締役：島村仗志）がクラウドファンディングサイト「CAMPFIRE」にて実施している「やさしい帝王学」3周年記念プロジェクトが、2026年12月26日（土）、開始から42日目で支援総額...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-28T14:37:48+09:00"
+    },
+    {
+      "id": "prtimes-d30dd3849c383c3c",
+      "title": "『セボンスター』のラッキー宝石を天然宝石で再現！「大人のセボンスター ハートウィングスターペンダント」が宝石専門店KARATZより登場",
+      "link": "https://prtimes.jp/main/html/rd/p/000000095.000068162.html",
+      "published": "2026-12-28T13:45:21+09:00",
+      "summary": "[株式会社KARATZ] [画像1: https://prcdn.freetls.fastly.net/release_image/68162/95/68162-95-e4092edf20041a4db6b2563d678eb810-1200x900.jpg?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "登場"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-28T14:37:48+09:00"
+    },
+    {
+      "id": "prtimes-5071b8142e6eb227",
+      "title": "「先払い買取現金化」は売買を装った高利貸付けと認定、契約は無効",
+      "link": "https://prtimes.jp/main/html/rd/p/000000002.000197155.html",
+      "published": "2026-12-28T13:42:08+09:00",
+      "summary": "[柊南天法律事務所] [画像1: https://prcdn.freetls.fastly.net/release_image/197155/2/197155-2-41cfa94d43d92b906a6f1c5c89569757-3500x2333.jpg?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&am...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "policy",
+      "matched_keywords": [
+        "法律"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-28T14:37:48+09:00"
+    },
+    {
+      "id": "prtimes-8a07baa2b3ff227d",
+      "title": "石川県白山市のふるさと納税返礼品に、GI白山「醸す白山」を含む4つの蔵元の銘酒が楽しめる「お酒定期便」を提供開始",
+      "link": "https://prtimes.jp/main/html/rd/p/000000021.000189931.html",
+      "published": "2026-12-28T13:41:30+09:00",
+      "summary": "[石川県白山市] [画像1: https://prcdn.freetls.fastly.net/release_image/189931/21/189931-21-43bfd9adf9127f0790844262a8a4b44d-2025x2700.jpg?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "提供開始"
+      ],
+      "important": true,
+      "important_reasons": [
+        "提供開始"
+      ],
+      "decided_by": "rule",
+      "collected_at": "2026-12-28T14:37:48+09:00"
+    },
+    {
+      "id": "prtimes-768bb2a3afd4eadf",
+      "title": "【SHIN KOBE HOTEL（新神戸ホテル）】旬の苺とショコラを楽しむ「ストロベリーアフタヌーンティー」が2027年1月4日より期間限定でスタート",
+      "link": "https://prtimes.jp/main/html/rd/p/000000070.000071454.html",
+      "published": "2026-12-28T13:41:07+09:00",
+      "summary": "[株式会社新神戸ホールディング] SHIN KOBE HOTEL (新神戸ホテル)（所在地：兵庫県神戸市中央区北野町1丁目）の4階 ティーラウンジ「ザ・ラウンジ」では、旬の苺とチョコレートをテーマにした「ストロベリーアフタヌーンティー」を、2027年1月4日...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "期間限定"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-28T14:37:48+09:00"
+    },
+    {
+      "id": "prtimes-8492b0aeab7e876d",
+      "title": "Anfini、「ResorTech EXPO 2026 in Okinawa」にてセミナー「日本の AI Waveを沖縄から起こす」を開催",
+      "link": "https://prtimes.jp/main/html/rd/p/000000193.000135002.html",
+      "published": "2026-12-28T13:40:41+09:00",
+      "summary": "[株式会社Anfini] 株式会社Anfini（本社：東京都港区、代表取締役：橋本 純）は、2026年11月19日（木）に沖縄サントリーアリーナで開催された「ResorTech EXPO 2026 in Okinawa」のメインステージにて、セミナー「日本のAI Waveを...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-28T14:37:48+09:00"
+    },
+    {
+      "id": "prtimes-ab20468908c4df66",
+      "title": "松竹梅に、桃の華やぎを。MY ONLY FRAGRANCE、ブランド初の年始限定フレグランス「初 -Ui-」を全国15店舗で販売",
+      "link": "https://prtimes.jp/main/html/rd/p/000000119.000141418.html",
+      "published": "2026-12-28T13:40:41+09:00",
+      "summary": "[株式会社フレグランスプロジェクト] 京都発のオーダーメイドフレグランス専門店「MY ONLY FRAGRANCE（マイ オンリー フレグランス）」を展開する株式会社フレグランスプロジェクト（本社：京都府京都市、代表取締役：和田慎平）は、2027年1月1日（金...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-28T14:37:48+09:00"
+    },
+    {
+      "id": "prtimes-2e6c578286319cbc",
+      "title": "累計５５５万部突破の大人気シリーズとついにコラボ！『アドベンチャーワールドのざんねんないきもの事典』～１２０種 １，６００頭の愛おしいざんねんな世界～２０２７年３月２０日（土）より開催決定！",
+      "link": "https://prtimes.jp/main/html/rd/p/000001239.000040302.html",
+      "published": "2026-12-28T13:40:41+09:00",
+      "summary": "[アドベンチャーワールド] [画像: https://prcdn.freetls.fastly.net/release_image/40302/1239/40302-1239-2fd574c9b89bf0b228fb538074d1728b-843x596.jpg?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&a...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "コラボ"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-28T14:37:48+09:00"
+    },
+    {
+      "id": "prtimes-c430a1494d522211",
+      "title": "【餃子食堂マルケン】餃子で巡る、おいしい食の旅！博多・淡路島・長崎の味わいを楽しむ「餃子EXPO」を1月5日（火）より期間限定開催！",
+      "link": "https://prtimes.jp/main/html/rd/p/000000350.000030130.html",
+      "published": "2026-12-28T13:40:41+09:00",
+      "summary": "[テンポス グループ] 「人・おいしさ・楽しさ」をモットーに、地域密着型の居酒屋チェーンを展開するマルシェ株式会社（本社：大阪市阿倍野区、代表取締役社長：加藤 洋嗣）は、2027年1月5日（火）より、「餃子食堂マルケン」にて期間...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "期間限定"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-28T14:37:48+09:00"
+    },
+    {
+      "id": "prtimes-0f058b06e22afb72",
+      "title": "【CHAVATY嵐山限定】焼きたてスコーン食べ放題＆ティーフリー 京都府産「完熟いちご」が主役の『ストロベリーミューズ・アフタヌーンティー』2027年1月13日（水）より提供開始",
+      "link": "https://prtimes.jp/main/html/rd/p/000000045.000083143.html",
+      "published": "2026-12-28T13:40:41+09:00",
+      "summary": "[株式会社CHAVATY R&C] [画像1: https://prcdn.freetls.fastly.net/release_image/83143/45/83143-45-a3a4af10b960389b63142e484c23eac9-3310x2278.jpg?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&am...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "提供開始"
+      ],
+      "important": true,
+      "important_reasons": [
+        "提供開始"
+      ],
+      "decided_by": "rule",
+      "collected_at": "2026-12-28T14:37:48+09:00"
+    },
+    {
+      "id": "prtimes-e70f5fda959bf9a6",
+      "title": "設立70周年記念の株主優待制度を導入",
+      "link": "https://prtimes.jp/main/html/rd/p/000000004.000186570.html",
+      "published": "2026-12-28T13:40:41+09:00",
+      "summary": "[ムラキ株式会社] 「人が好き、車が好き」という想いを込めて、車へのワクワク感、愛着を皆様と分かち合う記念品として、2027年3月末時点で100株以上を保有する株主の皆様にレーシングガレージを再現したオリジナル背景ボード付き...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "policy",
+      "matched_keywords": [
+        "制度"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-28T14:37:48+09:00"
+    },
+    {
+      "id": "prtimes-f3f84c9c25bb8cce",
+      "title": "TAKMOカープロテクションズ【東京オートサロン2027】出展決定。",
+      "link": "https://prtimes.jp/main/html/rd/p/000000025.000079488.html",
+      "published": "2026-12-28T13:40:41+09:00",
+      "summary": "[株式会社TAKUMIモーターオイル] 株式会社TAKUMIモーターオイル（本社：埼玉県さいたま市、代表取締役：古賀 功）は、ブランド「TAKMO（タクモ）カープロテクションズ」として、2027年1月15日（金）～17日（日）に幕張メッセ（千葉県千葉市美浜...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-28T14:37:48+09:00"
+    },
+    {
+      "id": "prtimes-40159295a86c23d2",
+      "title": "【お正月アレンジ料理】余ったお餅がホワイトソースに！ 小麦粉いらずの簡単グラタンも！クラシル、「切り餅」と「黒豆」を牛乳で “もう一品” にするレシピ4品を公開",
+      "link": "https://prtimes.jp/main/html/rd/p/000000508.000019382.html",
+      "published": "2026-12-28T13:40:41+09:00",
+      "summary": "[クラシル] クラシル株式会社（本社：東京都港区、代表取締役社長：堀江裕介）が運営するレシピ動画プラット フォーム「クラシル」は、冬休みによる給食休止などで牛乳の消費が落ち込みやすい年末年始に、余 りがちなお餅や...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-28T14:37:48+09:00"
+    },
+    {
+      "id": "prtimes-d8ea41f87993b579",
+      "title": "『セガNET麻雀 MJ』映画『劇場版 魔法少女まどか☆マギカ〈ワルプルギスの廻天〉』とのコラボイベント開催！",
+      "link": "https://prtimes.jp/main/html/rd/p/000007949.000005397.html",
+      "published": "2026-12-28T13:40:41+09:00",
+      "summary": "[株式会社セガ] 株式会社セガは、ネットワーク対戦麻雀ゲーム『セガNET麻雀 MJ』（以下、『MJ』）シリーズと、映画『劇場版 魔法少女まどか☆マギカ〈ワルプルギスの廻天〉』とのコラボイベント、“劇場版 魔法少女まどか☆マギカ〈...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "コラボ"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-28T14:37:48+09:00"
+    },
+    {
+      "id": "mhlw-b755893a90814849",
+      "title": "第４８回がん検診のあり方に関する検討会（議事要旨）",
+      "link": "https://www.mhlw.go.jp/stf/newpage_78424.html",
+      "published": "2026-12-28T12:11:00+09:00",
+      "summary": "",
+      "source": "厚生労働省",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-28T14:37:48+09:00"
+    },
+    {
+      "id": "boj-c2bd69952d0dcb10",
+      "title": "金融政策決定会合における主な意見（12月17、18日開催分）",
+      "link": "http://www.boj.or.jp/mopo/mpmsche_minu/opinion_2026/opi261218.pdf",
+      "published": "2026-12-28T08:50:00+09:00",
+      "summary": "",
+      "source": "日本銀行",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "金融政策"
+      ],
+      "important": true,
+      "important_reasons": [
+        "金融政策決定会合"
+      ],
+      "decided_by": "rule",
+      "collected_at": "2026-12-28T14:37:48+09:00"
+    },
+    {
+      "id": "soumu-f8b631b575968714",
+      "title": "政治資金規正法に基づく政治団体の届出事項の異動の届出",
+      "link": "https://www.soumu.go.jp/menu_news/s-news/01gyosei17_02000286.html",
+      "published": "2026-12-28T05:00:00+09:00",
+      "summary": "政治資金規正法に基づく政治団体の届出事項の異動の届出",
+      "source": "総務省",
+      "source_kind": "政府",
+      "category": "corporate",
+      "matched_keywords": [
+        "異動"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-28T14:37:48+09:00"
+    },
+    {
+      "id": "soumu-97f3d3020e9bc81e",
+      "title": "政治資金規正法に基づく政党でなくなった旨の公表",
+      "link": "https://www.soumu.go.jp/menu_news/s-news/01gyosei17_02000287.html",
+      "published": "2026-12-28T05:00:00+09:00",
+      "summary": "政治資金規正法に基づく政党でなくなった旨の公表",
+      "source": "総務省",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-28T14:37:48+09:00"
+    },
+    {
+      "id": "soumu-13e84fecb519d271",
+      "title": "地方自治法施行令及び市町村の合併の特例に関する法律施行令の一部を改正する政令（案）に対する意見募集",
+      "link": "https://www.soumu.go.jp/menu_news/s-news/01gyosei01_02000383.html",
+      "published": "2026-12-28T05:00:00+09:00",
+      "summary": "地方自治法施行令及び市町村の合併の特例に関する法律施行令の一部を改正する政令（案）に対する意見募集",
+      "source": "総務省",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [
+        "法律",
+        "改正",
+        "施行",
+        "政令",
+        "意見募集"
+      ],
+      "important": true,
+      "important_reasons": [
+        "合併",
+        "施行"
+      ],
+      "decided_by": "rule",
+      "collected_at": "2026-12-28T14:37:48+09:00"
+    },
+    {
+      "id": "soumu-76f12725dddb94d4",
+      "title": "政治資金規正法に基づく政治団体の届出事項の異動の届出",
+      "link": "https://www.soumu.go.jp/menu_news/s-news/01gyosei17_02000285.html",
+      "published": "2026-12-28T05:00:00+09:00",
+      "summary": "政治資金規正法に基づく政治団体の届出事項の異動の届出",
+      "source": "総務省",
+      "source_kind": "政府",
+      "category": "corporate",
+      "matched_keywords": [
+        "異動"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-28T14:37:48+09:00"
+    },
+    {
+      "id": "soumu-b3025f9a686d8699",
+      "title": "令和8年度特定地域づくり事業推進交付金の交付決定",
+      "link": "https://www.soumu.go.jp/menu_news/s-news/01gyosei08_02000338.html",
+      "published": "2026-12-28T05:00:00+09:00",
+      "summary": "令和8年度特定地域づくり事業推進交付金の交付決定",
+      "source": "総務省",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [
+        "交付金"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-28T14:37:48+09:00"
+    },
+    {
+      "id": "soumu-4ea3fa044423905d",
+      "title": "デジタル混信対策事業を実施する団体の公募",
+      "link": "https://www.soumu.go.jp/menu_news/s-news/01ryutsu08_02000337.html",
+      "published": "2026-12-28T05:00:00+09:00",
+      "summary": "デジタル混信対策事業を実施する団体の公募",
+      "source": "総務省",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-28T14:37:48+09:00"
+    },
+    {
+      "id": "meti-4f70455475afbd91",
+      "title": "新たな「10億宣言」の創設に向けて「中間とりまとめ」を行いました",
+      "link": "https://www.meti.go.jp/press/2026/12/20261228001.html",
+      "published": "2026-12-28T00:00:00+09:00",
+      "summary": "",
+      "source": "経済産業省",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-28T14:37:48+09:00"
+    },
+    {
+      "id": "estat-ded48df8c59970a3",
+      "title": "厚生年金保険・国民年金事業統計",
+      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00450463",
+      "published": "2026-12-28T00:00:00+09:00",
+      "summary": "",
+      "source": "e-Stat 新着統計",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "統計"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-28T14:37:48+09:00"
+    },
+    {
+      "id": "estat-52359aa02111e2a5",
+      "title": "厚生年金基金の財政状況等",
+      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00450741",
+      "published": "2026-12-28T00:00:00+09:00",
+      "summary": "",
+      "source": "e-Stat 新着統計",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-28T14:37:48+09:00"
+    },
+    {
+      "id": "estat-6a0027413f1a1936",
+      "title": "確定給付企業年金の事業状況等",
+      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00450748",
+      "published": "2026-12-28T00:00:00+09:00",
+      "summary": "",
+      "source": "e-Stat 新着統計",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-28T14:37:48+09:00"
+    },
+    {
+      "id": "estat-81da4aa03eb179c9",
+      "title": "厚生年金基金資産運用業務報告書",
+      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00450749",
+      "published": "2026-12-28T00:00:00+09:00",
+      "summary": "",
+      "source": "e-Stat 新着統計",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-28T14:37:48+09:00"
+    },
+    {
+      "id": "estat-504147f637562a66",
+      "title": "ガス事業生産動態統計調査",
+      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00551130",
+      "published": "2026-12-28T00:00:00+09:00",
+      "summary": "",
+      "source": "e-Stat 新着統計",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "統計"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-28T14:37:48+09:00"
+    },
+    {
+      "id": "estat-71f20c53c924f454",
+      "title": "設備工事業に係る受注高調査",
+      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00600880",
+      "published": "2026-12-28T00:00:00+09:00",
+      "summary": "",
+      "source": "e-Stat 新着統計",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-28T14:37:48+09:00"
+    },
+    {
+      "id": "estat-ac150bddc9efacc5",
+      "title": "戸籍統計",
+      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00250008",
+      "published": "2026-12-28T00:00:00+09:00",
+      "summary": "",
+      "source": "e-Stat 新着統計",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "統計"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-28T14:37:48+09:00"
+    },
+    {
+      "id": "estat-93ce8ac3ab70af26",
+      "title": "国債の償還予定額",
+      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00350474",
+      "published": "2026-12-28T00:00:00+09:00",
+      "summary": "",
+      "source": "e-Stat 新着統計",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "国債"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-28T14:37:48+09:00"
+    },
+    {
+      "id": "estat-abc650bf2b7a74f3",
+      "title": "商業動態統計調査",
+      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00550030",
+      "published": "2026-12-28T00:00:00+09:00",
+      "summary": "",
+      "source": "e-Stat 新着統計",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "統計"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-28T14:37:48+09:00"
+    },
+    {
+      "id": "estat-2e7e9082924829fa",
+      "title": "鉱工業生産・出荷・在庫指数",
+      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00550300",
+      "published": "2026-12-28T00:00:00+09:00",
+      "summary": "",
+      "source": "e-Stat 新着統計",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "指数"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-28T14:37:48+09:00"
+    },
+    {
+      "id": "estat-1464db0c513a1bf7",
+      "title": "鉱工業出荷内訳表・総供給表",
+      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00550333",
+      "published": "2026-12-28T00:00:00+09:00",
+      "summary": "",
+      "source": "e-Stat 新着統計",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-28T14:37:48+09:00"
+    },
+    {
+      "id": "estat-63a00ae9e84befca",
+      "title": "製造工業生産予測指数",
+      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00550350",
+      "published": "2026-12-28T00:00:00+09:00",
+      "summary": "",
+      "source": "e-Stat 新着統計",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "指数"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-28T14:37:48+09:00"
+    }
+  ]
 }
