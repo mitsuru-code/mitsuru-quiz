@@ -1,7 +1,7 @@
 {
   "category": "stats",
   "label": "統計・経済指標",
-  "updated_at": "2026-12-28T17:51:34+09:00",
+  "updated_at": "2026-12-28T20:49:41+09:00",
   "items": [
     {
       "id": "prtimes-bb8c58e964d3d2fd",
@@ -366,6 +366,56 @@
       "important_reasons": [],
       "decided_by": "rule",
       "collected_at": "2026-12-28T14:37:48+09:00"
+    },
+    {
+      "id": "estat-1c3f7db233a6d362",
+      "title": "農業物価統計調査",
+      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00500204",
+      "published": "2026-12-28T00:00:00+09:00",
+      "summary": "",
+      "source": "e-Stat 新着統計",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "統計",
+        "物価"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-28T20:49:41+09:00"
+    },
+    {
+      "id": "estat-b5226206b0711709",
+      "title": "牛乳乳製品統計調査",
+      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00500225",
+      "published": "2026-12-28T00:00:00+09:00",
+      "summary": "",
+      "source": "e-Stat 新着統計",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "統計"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-28T20:49:41+09:00"
+    },
+    {
+      "id": "estat-801be6c0e5e52417",
+      "title": "畜産物流通調査",
+      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00500227",
+      "published": "2026-12-28T00:00:00+09:00",
+      "summary": "",
+      "source": "e-Stat 新着統計",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "agent",
+      "collected_at": "2026-12-28T20:49:41+09:00"
     },
     {
       "id": "prtimes-d1eb9b92bef7bafd",
@@ -1582,23 +1632,6 @@
       "id": "estat-c0f4a49534d30c4a",
       "title": "作物統計調査",
       "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00500215",
-      "published": "2026-12-25T00:00:00+09:00",
-      "summary": "",
-      "source": "e-Stat 新着統計",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [
-        "統計"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-27T00:39:28+09:00"
-    },
-    {
-      "id": "estat-b5226206b0711709",
-      "title": "牛乳乳製品統計調査",
-      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00500225",
       "published": "2026-12-25T00:00:00+09:00",
       "summary": "",
       "source": "e-Stat 新着統計",
@@ -7212,21 +7245,6 @@
       "collected_at": "2026-12-06T11:59:24+09:00"
     },
     {
-      "id": "estat-801be6c0e5e52417",
-      "title": "畜産物流通調査",
-      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00500227",
-      "published": "2026-12-02T00:00:00+09:00",
-      "summary": "",
-      "source": "e-Stat 新着統計",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "agent",
-      "collected_at": "2026-12-06T11:59:24+09:00"
-    },
-    {
       "id": "estat-69ca89a2d6615659",
       "title": "医療経済実態調査（医療機関等調査）",
       "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00450381",
@@ -7470,24 +7488,6 @@
       "matched_keywords": [
         "指数",
         "消費動向"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-06T11:59:24+09:00"
-    },
-    {
-      "id": "estat-1c3f7db233a6d362",
-      "title": "農業物価統計調査",
-      "link": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00500204",
-      "published": "2026-11-30T00:00:00+09:00",
-      "summary": "",
-      "source": "e-Stat 新着統計",
-      "source_kind": "政府",
-      "category": "stats",
-      "matched_keywords": [
-        "統計",
-        "物価"
       ],
       "important": false,
       "important_reasons": [],

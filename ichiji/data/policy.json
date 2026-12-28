@@ -1,8 +1,38 @@
 {
   "category": "policy",
   "label": "政策・法令",
-  "updated_at": "2026-12-28T17:51:34+09:00",
+  "updated_at": "2026-12-28T20:49:41+09:00",
   "items": [
+    {
+      "id": "kantei-7b987dfbfa186616",
+      "title": "高市総理は米国によるキューバへの攻撃等についての会見を行いました",
+      "link": "https://www.kantei.go.jp/jp/105/statement/2026/1228kaiken2.html",
+      "published": "2026-12-29T03:00:00+09:00",
+      "summary": "",
+      "source": "首相官邸",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-28T20:49:41+09:00"
+    },
+    {
+      "id": "kantei-b64b2f8d172b7af4",
+      "title": "高市総理はイスラエル国のガディ・アイゼンコット首相と電話会談を行いました",
+      "link": "https://www.kantei.go.jp/jp/105/actions/202612/28tel_kaidan.html",
+      "published": "2026-12-29T02:30:00+09:00",
+      "summary": "",
+      "source": "首相官邸",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-28T20:49:41+09:00"
+    },
     {
       "id": "kantei-214d00d0955696c8",
       "title": "高市総理は髙階新国務大臣に対して辞令交付を行いました",
@@ -47,6 +77,36 @@
       "important_reasons": [],
       "decided_by": "fallback",
       "collected_at": "2026-12-28T14:37:48+09:00"
+    },
+    {
+      "id": "digital-b881aedd5b271cd8",
+      "title": "マイナポータルの一部機能停止に伴う各種申請・届出等への対応について",
+      "link": "https://www.digital.go.jp/press/20261228_01",
+      "published": "2026-12-28T20:18:52+09:00",
+      "summary": "",
+      "source": "デジタル庁",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-28T20:49:41+09:00"
+    },
+    {
+      "id": "digital-81f667b354160880",
+      "title": "ガバメントソリューションサービスで提供しているファイル共有サービス上のファイルの漏えいの可能性について（続報）",
+      "link": "https://www.digital.go.jp/press/2d392f0d-68ee-4c04-af72-9902e8dad315",
+      "published": "2026-12-28T17:59:41+09:00",
+      "summary": "",
+      "source": "デジタル庁",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-28T20:49:41+09:00"
     },
     {
       "id": "prtimes-7ddac5ae2195322b",
@@ -131,6 +191,21 @@
       ],
       "decided_by": "rule",
       "collected_at": "2026-12-28T17:51:34+09:00"
+    },
+    {
+      "id": "mhlw-d282fa3fce2b8a62",
+      "title": "第９回 医療扶助・健康管理支援等に関する検討会 議事録",
+      "link": "https://www.mhlw.go.jp/stf/newpage_78407.html",
+      "published": "2026-12-28T15:30:00+09:00",
+      "summary": "",
+      "source": "厚生労働省",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-28T20:49:41+09:00"
     },
     {
       "id": "digital-97069f17b5c27fc4",
@@ -8487,87 +8562,6 @@
       "important_reasons": [],
       "decided_by": "rule",
       "collected_at": "2026-12-17T12:00:04+09:00"
-    },
-    {
-      "id": "soumu-fc3dd3341c8c5eaf",
-      "title": "情報通信審議会 電気通信事業政策部会 消費者保護政策委員会（第12回）の開催について",
-      "link": "https://www.soumu.go.jp/main_sosiki/joho_tsusin/policyreports/joho_tsusin/kaisai/02kiban08_04000530.html",
-      "published": "2026-12-17T05:00:00+09:00",
-      "summary": "情報通信審議会 電気通信事業政策部会 消費者保護政策委員会（第12回）の開催について",
-      "source": "総務省",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [
-        "審議会"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-17T16:10:51+09:00"
-    },
-    {
-      "id": "soumu-dfaa0899074e4d97",
-      "title": "令和8年度地方財政審議会（12月4日）議事要旨",
-      "link": "https://www.soumu.go.jp/main_sosiki/singi/chizai/02zaisei02_04001397_00995.html",
-      "published": "2026-12-17T05:00:00+09:00",
-      "summary": "令和8年度地方財政審議会（12月4日）議事要旨",
-      "source": "総務省",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [
-        "審議会"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-17T23:19:26+09:00"
-    },
-    {
-      "id": "soumu-43b72e3be6981119",
-      "title": "陸上に設置するレーダーに関する技術的条件",
-      "link": "https://www.soumu.go.jp/menu_news/s-news/02kiban12_04000439.html",
-      "published": "2026-12-17T05:00:00+09:00",
-      "summary": "陸上に設置するレーダーに関する技術的条件",
-      "source": "総務省",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "agent",
-      "collected_at": "2026-12-17T16:10:51+09:00"
-    },
-    {
-      "id": "soumu-baa7903c33b70b91",
-      "title": "電波資源の拡大に資する新たな研究開発課題の提案募集",
-      "link": "https://www.soumu.go.jp/menu_news/s-news/01kiban09_02000611.html",
-      "published": "2026-12-17T05:00:00+09:00",
-      "summary": "電波資源の拡大に資する新たな研究開発課題の提案募集",
-      "source": "総務省",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "agent",
-      "collected_at": "2026-12-17T16:10:51+09:00"
-    },
-    {
-      "id": "prtimes-165529e5d1750759",
-      "title": "【化粧品ロス削減×ひとり親世帯支援】岩瀬コスファ、『コスメバンクプロジェクト』へ継続参画～社内ボランティア休暇制度を活用し、社員が「2026年秋冬ギフト」の梱包支援を実施～",
-      "link": "https://prtimes.jp/main/html/rd/p/000000029.000149245.html",
-      "published": "2026-12-17T04:10:02+09:00",
-      "summary": "[岩瀬コスファ株式会社] [画像1: https://prcdn.freetls.fastly.net/release_image/149245/29/149245-29-be2f7c48b9256364a6f54d6fde1af283-831x468.jpg?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&am...",
-      "source": "PR TIMES",
-      "source_kind": "企業発表",
-      "category": "policy",
-      "matched_keywords": [
-        "制度"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-17T04:26:46+09:00"
     },
     {
       "id": "egov_pcm-e030ba9b5ff376f7",
