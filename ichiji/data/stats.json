@@ -1,8 +1,110 @@
 {
   "category": "stats",
   "label": "統計・経済指標",
-  "updated_at": "2026-12-27T09:11:45+09:00",
+  "updated_at": "2026-12-28T11:38:52+09:00",
   "items": [
+    {
+      "id": "mof-8dbabab9e658811b",
+      "title": "30年利付国債（1月債）の発行予定額等（令和8年12月28日公表）",
+      "link": "https://www.mof.go.jp/jgbs/auction/calendar/yotei/auct20261228b.htm",
+      "published": "2026-12-28T10:30:00+09:00",
+      "summary": "",
+      "source": "財務省",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "国債"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-28T11:38:52+09:00"
+    },
+    {
+      "id": "mof-eca26a53b9fc7b0a",
+      "title": "10年利付国債（1月債）の発行予定額等（令和8年12月28日公表）",
+      "link": "https://www.mof.go.jp/jgbs/auction/calendar/yotei/auct20261228a.htm",
+      "published": "2026-12-28T10:30:00+09:00",
+      "summary": "",
+      "source": "財務省",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "国債"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-28T11:38:52+09:00"
+    },
+    {
+      "id": "mof-b6c9f0afaec076b1",
+      "title": "国庫短期証券（第1430回）の発行予定額等",
+      "link": "https://www.mof.go.jp/jgbs/auction/calendar/tbill/tbill_auct/auct20261228c.htm",
+      "published": "2026-12-28T10:20:00+09:00",
+      "summary": "",
+      "source": "財務省",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "国庫"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-28T11:38:52+09:00"
+    },
+    {
+      "id": "mof-d4da309ec2b0da99",
+      "title": "国庫短期証券（第1429回）の発行予定額等",
+      "link": "https://www.mof.go.jp/jgbs/auction/calendar/tbill/tbill_auct/auct20261228b.htm",
+      "published": "2026-12-28T10:20:00+09:00",
+      "summary": "",
+      "source": "財務省",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "国庫"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-28T11:38:52+09:00"
+    },
+    {
+      "id": "mof-2aca148511272f91",
+      "title": "国庫短期証券（第1428回）の発行予定額等",
+      "link": "https://www.mof.go.jp/jgbs/auction/calendar/tbill/tbill_auct/auct20261228a.htm",
+      "published": "2026-12-28T10:20:00+09:00",
+      "summary": "",
+      "source": "財務省",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "国庫"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-28T11:38:52+09:00"
+    },
+    {
+      "id": "mof-c4278da8e6a21c1b",
+      "title": "国債の償還予定額（令和9年1月分）",
+      "link": "https://www.mof.go.jp/insideLink/20261222150850.html",
+      "published": "2026-12-28T10:00:00+09:00",
+      "summary": "",
+      "source": "財務省",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "国債"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-28T11:38:52+09:00"
+    },
     {
       "id": "prtimes-d1eb9b92bef7bafd",
       "title": "博報堂生活総研[来月の消費予報・2027年1月]（消費意欲指数）",

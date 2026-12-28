@@ -1,7 +1,7 @@
 {
   "category": "safety",
   "label": "安全・リスク・行政処分",
-  "updated_at": "2026-12-28T10:21:38+09:00",
+  "updated_at": "2026-12-28T11:38:52+09:00",
   "items": [
     {
       "id": "caa-a2e8e232395bab98",
@@ -34,6 +34,90 @@
       "important_reasons": [],
       "decided_by": "fallback",
       "collected_at": "2026-12-28T10:21:38+09:00"
+    },
+    {
+      "id": "maff-12f1db8595aabc9f",
+      "title": "宮崎県都城市で発生した高病原性鳥インフルエンザ（国内7例目）に係る移動制限の解除について",
+      "link": "https://www.maff.go.jp/j/press/syouan/douei/261228.html",
+      "published": "2026-12-28T10:00:00+09:00",
+      "summary": "",
+      "source": "農林水産省",
+      "source_kind": "政府",
+      "category": "safety",
+      "matched_keywords": [
+        "鳥インフルエンザ"
+      ],
+      "important": true,
+      "important_reasons": [
+        "鳥インフルエンザ"
+      ],
+      "decided_by": "rule",
+      "collected_at": "2026-12-28T11:38:52+09:00"
+    },
+    {
+      "id": "digital-f37db04cf12619bd",
+      "title": "SNS等で著名人になりすました広告による詐欺にご注意ください",
+      "link": "https://www.digital.go.jp/press/332a5246-3b7c-498f-a099-8e9ef0e2530a",
+      "published": "2026-12-28T09:55:48+09:00",
+      "summary": "",
+      "source": "デジタル庁",
+      "source_kind": "政府",
+      "category": "safety",
+      "matched_keywords": [
+        "詐欺"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-28T11:38:52+09:00"
+    },
+    {
+      "id": "soumu-01f60d523758370f",
+      "title": "SNS等で著名人になりすました広告による詐欺にご注意ください（注意喚起）",
+      "link": "https://www.soumu.go.jp/menu_kyotsuu/important/kinkyu02_000690.html",
+      "published": "2026-12-28T05:00:00+09:00",
+      "summary": "SNS等で著名人になりすました広告による詐欺にご注意ください（注意喚起）",
+      "source": "総務省",
+      "source_kind": "政府",
+      "category": "safety",
+      "matched_keywords": [
+        "注意喚起",
+        "詐欺"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-28T11:38:52+09:00"
+    },
+    {
+      "id": "jftc-0d3971ebad412996",
+      "title": "同志社大学における「独占禁止法教室」の開催について",
+      "link": "https://www.jftc.go.jp/houdou/pressrelease/2026/dec/261228_kinki_soumu2.html",
+      "published": "2026-12-28T00:00:00+09:00",
+      "summary": "",
+      "source": "公正取引委員会",
+      "source_kind": "政府",
+      "category": "safety",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-28T11:38:52+09:00"
+    },
+    {
+      "id": "jftc-ffc8508772757cd2",
+      "title": "立命館大学における「独占禁止法教室」の開催について",
+      "link": "https://www.jftc.go.jp/houdou/pressrelease/2026/dec/261228_kinki_soumu1.html",
+      "published": "2026-12-28T00:00:00+09:00",
+      "summary": "",
+      "source": "公正取引委員会",
+      "source_kind": "政府",
+      "category": "safety",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-28T11:38:52+09:00"
     },
     {
       "id": "maff-8e8e1d74ccefa782",
