@@ -1,6 +1,6 @@
 # 一次情報ダイジェスト
 
-最終更新: 2026-12-29 22:44 JST　／　今回の新着 6 件
+最終更新: 2026-12-30 03:20 JST　／　今回の新着 0 件
 
 政府機関・企業の発表元から直接集めた情報です。⭐は重要（法律の成立・施行、業績修正、M&A、リコール等）。
 
@@ -19,8 +19,6 @@
 - ⭐ 2026-12-18 [令和９年度及び令和10年度の飲食料品に係る消費税率の臨時的な引下げに関する政省令](https://www.mof.go.jp/tax_policy/tax_reform/outline/fy2027/shouhizei_seirei_syourei/index.html)（財務省）
 - ⭐ 2026-12-18 [「令和7年度特別用途食品(特定保健用食品を除く。)、特定保健用食品及び機能性表示食品に関する買上調査」を掲載しました](https://www.caa.go.jp/notice/entry/048569/)（消費者庁）
 - ⭐ 2026-12-18 [「食品、添加物等の規格基準の一部を改正する告示（案）」（農薬（スルホキサフロル等３品目）の残留基準の改正）に関する御意見の募集について](https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=235110038&Mode=0)（e-Gov パブリックコメント）
-- ⭐ 2026-12-15 [「農林水産大臣がその生産又は流通を所管する遺伝子組換え植物に係る第一種使用規程の承認の申請について」の一部改正案についての意見の募集（パブリック・コメント）について](https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=195260087&Mode=0)（e-Gov パブリックコメント）
-- ⭐ 2026-12-15 [「農林水産大臣がその生産又は流通を所管する遺伝子組換え植物に係る第一種使用規程の承認の申請について」の一部改正案についての意見・情報の募集について](https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=550004451&Mode=0)（e-Gov パブリックコメント）
 
 ## 念のため確認（規制の語に当たらなかった食品系の意見募集 7 件。直近14日）
 
@@ -32,7 +30,7 @@
 - 2026-12-18 [種苗法施行規則の一部を改正する省令案についての意見・情報の募集について](https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=550004452&Mode=0)（e-Gov パブリックコメント）
 - 2026-12-18 [種苗法第二条第七項の規定に基づく重要な形質を定める件の一部を改正する告示案についての意見・情報募集について](https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=550004453&Mode=0)（e-Gov パブリックコメント）
 
-## 政策・法令（新着 1 件／保存 495 件）
+## 政策・法令（新着 0 件／保存 495 件）
 
 **重要**
 
@@ -65,7 +63,7 @@
 - 2026-12-28 [共同化措置実施計画の認定について公表しました。](https://www.fsa.go.jp/news/r8/ginkou/20261228/20261228.html)（金融庁）
 - 2026-12-28 [ミガロＨＤ:新株予約権（税制適格ストック・オプション）の発行内容確定に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261228504652.pdf=)（TDnet適時開示）
 
-## 新商品・サービス（新着 2 件／保存 500 件）
+## 新商品・サービス（新着 0 件／保存 500 件）
 
 **重要**
 
@@ -98,7 +96,7 @@
 - ⭐ 2026-12-29 [にじさんじから「MAIMOTO＆RIKIICHI -Imaginary Day Off-」グッズが登場！2027年1月1日(金・祝)12時より販売開始！](https://prtimes.jp/main/html/rd/p/000001714.000030865.html)（PR TIMES）
 - 2026-12-29 [Amii animaly 「お気に入りのジュエリーに大好きなあの子を」](https://prtimes.jp/main/html/rd/p/000000003.000191635.html)（PR TIMES）
 
-## 企業情報（決算・IR）（新着 3 件／保存 1500 件）
+## 企業情報（決算・IR）（新着 0 件／保存 1500 件）
 
 **重要**
 
