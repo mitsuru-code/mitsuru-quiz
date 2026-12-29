@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-29T13:54:16+09:00",
+  "fetched_at": "2026-12-29T14:53:27+09:00",
   "sources": {
     "egov_pcm": {
       "name": "e-Gov パブリックコメント",
@@ -11,10 +11,66 @@
       "ok": false,
       "error": "https://gallery.intage.co.jp/feed/ → HTTP Error 503: Service Temporarily Unavailable"
     },
+    "kantei": {
+      "name": "首相官邸",
+      "ok": true,
+      "fetched": 25,
+      "new": 0,
+      "skipped": 0
+    },
+    "digital": {
+      "name": "デジタル庁",
+      "ok": true,
+      "fetched": 40,
+      "new": 0,
+      "skipped": 2
+    },
+    "meti": {
+      "name": "経済産業省",
+      "ok": true,
+      "fetched": 19,
+      "new": 0,
+      "skipped": 0
+    },
+    "mlit": {
+      "name": "国土交通省",
+      "ok": true,
+      "fetched": 14,
+      "new": 0,
+      "skipped": 0
+    },
+    "soumu": {
+      "name": "総務省",
+      "ok": true,
+      "fetched": 20,
+      "new": 0,
+      "skipped": 5
+    },
+    "mhlw": {
+      "name": "厚生労働省",
+      "ok": true,
+      "fetched": 40,
+      "new": 0,
+      "skipped": 5
+    },
+    "maff": {
+      "name": "農林水産省",
+      "ok": true,
+      "fetched": 40,
+      "new": 0,
+      "skipped": 0
+    },
     "caa": {
       "name": "消費者庁",
       "ok": true,
       "fetched": 20,
+      "new": 0,
+      "skipped": 0
+    },
+    "fsa": {
+      "name": "金融庁",
+      "ok": true,
+      "fetched": 15,
       "new": 0,
       "skipped": 0
     },
@@ -24,6 +80,13 @@
       "fetched": 0,
       "new": 0,
       "skipped": 0
+    },
+    "prtimes": {
+      "name": "PR TIMES",
+      "ok": true,
+      "fetched": 60,
+      "new": 20,
+      "skipped": 36
     },
     "fsc": {
       "name": "食品安全委員会",
@@ -42,12 +105,363 @@
   },
   "new_counts": {
     "policy": 0,
-    "product": 0,
-    "corporate": 0,
+    "product": 8,
+    "corporate": 12,
     "stats": 0,
     "safety": 0,
     "trend": 0,
     "science": 0
   },
-  "new_items": []
+  "new_items": [
+    {
+      "id": "prtimes-3e362ea0086e1b3f",
+      "title": "クエストリー、独立系アニメプロデュースの先駆者ジェンコと資本業務提携",
+      "link": "https://prtimes.jp/main/html/rd/p/000000021.000115274.html",
+      "published": "2026-12-29T14:40:36+09:00",
+      "summary": "[株式会社クエストリー] エンターテインメント × 金融の株式会社クエストリー（本社：東京都渋谷区、代表取締役：伊部智信、以下「クエストリー」）は2026年12月25日、独立系アニメプロデュース会社の先駆けである株式会社ジェンコ（本社...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "資本業務提携",
+        "業務提携",
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-29T14:53:27+09:00"
+    },
+    {
+      "id": "prtimes-78d94c91da0e83bf",
+      "title": "3D着せ替えゲーム『シャイニングニキ』MRセットコーデ「荊棘の心に捧ぐ」が登場するイベント「籠の中の歌」は2027年1月1日（金）まで！5周年を迎えた2026年をセットコーデとともに振り返る",
+      "link": "https://prtimes.jp/main/html/rd/p/000000063.000046454.html",
+      "published": "2026-12-29T14:40:36+09:00",
+      "summary": "[ニキ株式会社] Papergames（ニキ株式会社）が開発・運営し、全世界で累計1億DLを突破した大人気着せ替えゲーム『シャイニングニキ』において、現在開催中の期間限定イベント「籠の中の歌」が、2027年1月1日（金）23:59をもって...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "登場",
+        "期間限定"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-29T14:53:27+09:00"
+    },
+    {
+      "id": "prtimes-26afc88a4c42bc0c",
+      "title": "BEYOND AGE、子ども食堂・ヤングケアラー支援への貢献で兵庫県より感謝状を受領",
+      "link": "https://prtimes.jp/main/html/rd/p/000000030.000129363.html",
+      "published": "2026-12-29T14:40:36+09:00",
+      "summary": "[株式会社 BEYOND AGE] 株式会社BEYOND AGE（本社：東京都中央区、代表取締役：市原 大和）は、2026年12月22日、兵庫県庁で開催された感謝状贈呈式に出席し、兵庫県より感謝状を拝受しました。 今回の感謝状は、兵庫県が推進する「子ど...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-29T14:53:27+09:00"
+    },
+    {
+      "id": "prtimes-6894fd91e2e17ee4",
+      "title": "「ペット可」から「猫が主役」へ robot home、猫共生型賃貸アパート「apartment neko」第1号を東京都江戸川区に竣工",
+      "link": "https://prtimes.jp/main/html/rd/p/000000418.000004078.html",
+      "published": "2026-12-29T14:40:36+09:00",
+      "summary": "[ロボットホーム ] 株式会社robot home（本社：東京都中央区 / 代表取締役CEO：古木 大咲 / 証券コード：1435、以下、当社）は、猫との暮らしを前提に設計した賃貸アパート「apartment neko」を、東京都江戸川区に竣工しましたので...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-29T14:53:27+09:00"
+    },
+    {
+      "id": "prtimes-90b320e84b032a55",
+      "title": "スマートフォン向けリズムゲーム「D4DJ Groovy Mix」「帝都新春・寿を纏いて」イベント・ガチャ&最大100連無料ガチャ開催決定！",
+      "link": "https://prtimes.jp/main/html/rd/p/000002100.000004237.html",
+      "published": "2026-12-29T14:15:18+09:00",
+      "summary": "[DONUTS] 株式会社DONUTS(東京都渋谷区、代表取締役:西村啓成)は、スマートフォン向けリズムゲーム「D4DJ Groovy Mix」(以下グルミク)にて、イベント・ガチャ「帝都新春・寿を纏いて」を2027年1月1日(金)0:00より開始いた...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-29T14:53:27+09:00"
+    },
+    {
+      "id": "prtimes-53eff0c5ebfab7d3",
+      "title": "少数株ドットコム、創業者・山中裕 読書会「平川克美『株式会社の世界史』を読む」を2月17日に開催",
+      "link": "https://prtimes.jp/main/html/rd/p/000000642.000158730.html",
+      "published": "2026-12-29T14:15:18+09:00",
+      "summary": "[少数株ドットコム株式会社] 非上場企業の株式流動化プラットフォームを運営する少数株ドットコム株式会社（本社：東京都練馬区、代表取締役会長：山中 裕、以下「当社」）は、2027年2月17日17時より、『株式会社の世界史 「病理」と「戦争...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役",
+        "上場"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-29T14:53:27+09:00"
+    },
+    {
+      "id": "prtimes-75c0260e21bad7b2",
+      "title": "1月16日(土)埼玉パナソニックワイルドナイツ戦のイベント追加情報を公開！推しゴリ選手権最終投票ブースや新名物の「おみやげバナナ」も登場！",
+      "link": "https://prtimes.jp/main/html/rd/p/000000073.000151869.html",
+      "published": "2026-12-29T14:15:18+09:00",
+      "summary": "[東京サンゴリアス] 東京サントリーサンゴリアスが2027年1月16日（土）に開催するホストゲーム「NTT JAPAN RUGBY LEAGUE ONE 2026-27 第５節 埼玉パナソニックワイルドナイツ戦 『人に快適を。地球に最適を。』三機工業マッチデー」...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "登場"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-29T14:53:27+09:00"
+    },
+    {
+      "id": "prtimes-018417551603c1a9",
+      "title": "新年の目標を、意志ではなく仕組みで続ける。毎日1分の目標達成アプリ「Turning Point Journey」、アプリだけで始められる新プランを提供開始",
+      "link": "https://prtimes.jp/main/html/rd/p/000000004.000168822.html",
+      "published": "2026-12-29T14:15:18+09:00",
+      "summary": "[株式会社心] [画像1: https://prcdn.freetls.fastly.net/release_image/168822/4/168822-4-4a9e8cb4b6f773c4635eef1f4fbf180b-1380x723.jpg?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "提供開始"
+      ],
+      "important": true,
+      "important_reasons": [
+        "提供開始"
+      ],
+      "decided_by": "rule",
+      "collected_at": "2026-12-29T14:53:27+09:00"
+    },
+    {
+      "id": "prtimes-d85c25a2982afc6d",
+      "title": "「住む」と「泊まる」を、ひとつの建物に robot home、賃貸住宅とアパートメントホテルを組み合わせたハイブリッド型アパートを福岡市に開発",
+      "link": "https://prtimes.jp/main/html/rd/p/000000417.000004078.html",
+      "published": "2026-12-29T14:15:18+09:00",
+      "summary": "[ロボットホーム ] 株式会社robot home（本社：東京都中央区 / 代表取締役CEO：古木 大咲 / 証券コード：1435 以下当社）は、賃貸住宅と宿泊施設を組み合わせたハイブリッド型アパートの第1号物件について、当社グループの株式会社r...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-29T14:53:27+09:00"
+    },
+    {
+      "id": "prtimes-818f65ec8b8b1373",
+      "title": "沖縄・宜野湾「さふぃスパ沖縄」公式サイトをリニューアル！施設情報や利用案内をより分かりやすく｜沖縄 ラグナガーデンホテル",
+      "link": "https://prtimes.jp/main/html/rd/p/000000395.000165726.html",
+      "published": "2026-12-29T14:15:18+09:00",
+      "summary": "[明海グループ株式会社] ラグナガーデンホテル（沖縄県宜野湾市）は、ホテル内のウェルネス施設「さふぃスパ沖縄」の公式サイトを、2026年12月18日（金）にリニューアルいたしました。 今回のリニューアルでは、サウナ・スパ・プールなど...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "リニューアル"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-29T14:53:27+09:00"
+    },
+    {
+      "id": "prtimes-492a18e01fce2e4d",
+      "title": "元日より「2027 宅麺新春お年玉企画 ～旨い門には福来たる～」を開催！",
+      "link": "https://prtimes.jp/main/html/rd/p/000000199.000002430.html",
+      "published": "2026-12-29T14:15:18+09:00",
+      "summary": "[グルメエックス] 国内最大級のラーメン通販サイト「宅麺.com」を運営するグルメエックス株式会社（本社：東京都港区、代表取締役社長 兼 CEO 蓮実 一隆）は、2027年1月1日（金）正午より、「2027 宅麺新春お年玉企画 ～旨い門には...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-29T14:53:27+09:00"
+    },
+    {
+      "id": "prtimes-a1f4f230818b62d7",
+      "title": "連載開始から話題沸騰の『ファーストペンギン・レクイエム』（タダノなつ）、コミックス第1巻が2月9日発売！ 書店購入特典やオリジナルグッズ情報を公開",
+      "link": "https://prtimes.jp/main/html/rd/p/000003528.000047877.html",
+      "published": "2026-12-29T14:15:18+09:00",
+      "summary": "[株式会社新潮社] [画像1: https://prcdn.freetls.fastly.net/release_image/47877/3528/47877-3528-a1c5f012126185464da91d76c0570f0d-1763x2507.jpg?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bound...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "発売"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-29T14:53:27+09:00"
+    },
+    {
+      "id": "prtimes-5b7173f687fd63ea",
+      "title": "にじさんじから「MAIMOTO＆RIKIICHI -Imaginary Day Off-」グッズが登場！2027年1月1日(金・祝)12時より販売開始！",
+      "link": "https://prtimes.jp/main/html/rd/p/000001714.000030865.html",
+      "published": "2026-12-29T14:15:18+09:00",
+      "summary": "[ANYCOLOR株式会社] [画像1: https://prcdn.freetls.fastly.net/release_image/30865/1714/30865-1714-7f29ed4fe73dff20b681030d83253aaf-1920x1080.png?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bound...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "販売開始",
+        "登場"
+      ],
+      "important": true,
+      "important_reasons": [
+        "販売開始"
+      ],
+      "decided_by": "rule",
+      "collected_at": "2026-12-29T14:53:27+09:00"
+    },
+    {
+      "id": "prtimes-e8211754d2e4e764",
+      "title": "いえいろは、北海道中川郡音威子府村と大規模災害時に日本全国から専門職人が駆けつける防災協定を締結。災害時の外装復旧を迅速サポート",
+      "link": "https://prtimes.jp/main/html/rd/p/000000029.000093224.html",
+      "published": "2026-12-29T14:15:18+09:00",
+      "summary": "[いえいろは株式会社] 屋根・外壁工事店とエンドユーザーをつなぐポータルサイト「やねいろは」「かべいろは」を運営する、いえいろは株式会社（本社：岡山県岡山市南区・代表取締役社長：白神 康一郎、以下「いえいろは」）は、北海...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-29T14:53:27+09:00"
+    },
+    {
+      "id": "prtimes-626d9281c74aa7ef",
+      "title": "【協定締結】株式会社BE Messengerと就労支援に関する協定を締結",
+      "link": "https://prtimes.jp/main/html/rd/p/000000118.000116196.html",
+      "published": "2026-12-29T14:15:18+09:00",
+      "summary": "[株式会社アーラリンク] 株式会社アーラリンク（本社：東京都豊島区、代表取締役：高橋翼）は、2026年11月5日、株式会社BE Messenger（本社：東京都豊島区、代表取締役：湯本厚志）と就労支援に関する協定を締結しました。 本協定により...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-29T14:53:27+09:00"
+    },
+    {
+      "id": "prtimes-6d8b1074644d78dc",
+      "title": "Amii animaly 「お気に入りのジュエリーに大好きなあの子を」",
+      "link": "https://prtimes.jp/main/html/rd/p/000000003.000191635.html",
+      "published": "2026-12-29T14:15:18+09:00",
+      "summary": "[株式会社AKI Works] 株式会社AKI Worksは、2026年12月29日、ペットの遺骨を封入できるジュエリーブランド「Amii animaly（アミー アニマリー）」をローンチしました。 Amii animalyは、ジュエリーそのもののデザイン性を大切にしなが...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "ローンチ"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-29T14:53:27+09:00"
+    },
+    {
+      "id": "prtimes-c7088e4584ed83f8",
+      "title": "静岡市で2月開催「全国ご当地鍋まつり SHIZUOKA 2027」、出店者を1月12日（火）まで募集",
+      "link": "https://prtimes.jp/main/html/rd/p/000000253.000101362.html",
+      "published": "2026-12-29T13:45:20+09:00",
+      "summary": "[株式会社nonii] 株式会社nonii（本社：静岡県静岡市葵区、代表取締役：片寄裕介）は、2027年2月12日（金）から14日（日）までの3日間、静岡市葵区の青葉シンボルロードで「全国ご当地鍋まつり SHIZUOKA 2027」を開催します。開催...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-29T14:53:27+09:00"
+    },
+    {
+      "id": "prtimes-baa1577d16f474c0",
+      "title": "【“現場主動”アイデア企画】今年は豪華にリニューアル！ノジマ見附店大抽選会開催！",
+      "link": "https://prtimes.jp/main/html/rd/p/000000140.000163436.html",
+      "published": "2026-12-29T13:40:41+09:00",
+      "summary": "[株式会社ノジマ] 株式会社ノジマ（代表執行役社長・野島廣司、以下「ノジマ」）は、お客様に最も近い現場の従業員がアイデアを出し、行動する「現場主動」の取り組みを推進しており、各店舗で働くスタッフが独自に発案したイベン...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "リニューアル"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-29T14:53:27+09:00"
+    },
+    {
+      "id": "prtimes-85ff4abfb5deb450",
+      "title": "DetonatioN FocusMe 第五人格部門「第五人格 IJL Passions for V ・ 2026 Fall」にてアワード4冠を獲得",
+      "link": "https://prtimes.jp/main/html/rd/p/000000320.000030431.html",
+      "published": "2026-12-29T13:40:41+09:00",
+      "summary": "[株式会社GameWith] 株式会社GameWith（本社：東京都港区、代表取締役社長：今泉 卓也）の子会社である株式会社DetonatioN（本社：東京都港区、代表取締役社長：今泉 卓也）が運営するプロeスポーツチーム「DetonatioN FocusMe」（以...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "子会社",
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-29T14:53:27+09:00"
+    },
+    {
+      "id": "prtimes-8efdc6e11e7af1f2",
+      "title": "冬の松本城プロジェクションマッピングと古民家宿の和懐石を満喫。1泊2日の「松本・里山 E-bikeリトリート ～冬の陣～」を開催しました",
+      "link": "https://prtimes.jp/main/html/rd/p/000000040.000149075.html",
+      "published": "2026-12-29T13:40:41+09:00",
+      "summary": "[株式会社ラクアン] 株式会社ラクアン（本社：山梨県山梨市、代表取締役社長：加賀美 啓）は、長野県松本市を舞台にした1泊2日の着地型ツアー第2弾「松本・里山 E-bikeリトリート ～冬の陣～」を、2026年12月13日（日）・14日（月）...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-29T14:53:27+09:00"
+    }
+  ]
 }
