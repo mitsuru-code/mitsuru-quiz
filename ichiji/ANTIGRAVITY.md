@@ -123,7 +123,8 @@ HTML 型（`"type": "html"`）は、一覧ページの中で「日付（令和8�
 | `ichiji/impact/match.py` | 規制の影響キーと原材料DB（CSV）を PC の中で照らし、要確認リストを出力先に書く（AI モデルを使わない。§6「規制ウォッチ」） | 照合の変更時 |
 | `ichiji/impact/local.json` | 照合の設定（原材料DBと出力先の場所）。**git の対象外**。PC で `match.py --init` を実行して作る | PC で1回 |
 | `ichiji/impact/probe.py` | 規格書（xlsm・xlsx）の見出しの位置を PC の中で数える。値・ファイル名は出さない（次の段階の準備） | 仕様変更時のみ |
-| `ichiji/impact/synonyms.json` | 照合に使う別名の辞書（公開の一般名だけ） | 取りこぼしが出たら |
+| `ichiji/impact/synonyms.json` | 照合に使う言葉の辞書（別の書き方・品目に入る食品名・字は含むが別のもの。公開の一般名だけ） | 取りこぼしや違うものへの当たりが出たら |
+| `ichiji/impact/testset.tsv` | 辞書の試験セット（一般的な原材料名450語と正解の影響キー。実データではない） | 辞書の一般名を足したら |
 | `.github/workflows/ichiji-collect.yml` | GitHub Actions の毎時実行 | §9 で止める場合のみ |
 
 ---
@@ -176,7 +177,7 @@ HTML 型（`"type": "html"`）は、一覧ページの中で「日付（令和8�
 1. 前提を確認する: `python3 --version`（3.10以上）、`git status`（ルートが `mitsuru-quiz`）、`git remote -v`（GitHubにpushできる認証があること。`git push --dry-run` で確認）
 2. `.agents/rules/ichiji.md` と `.agents/skills/` の2つのスキルが読み込まれていることを確認する（Customizations の一覧に出る）
 3. 作業フォルダを用意する: `mkdir -p ichiji/inbox`（`.gitignore` 済み）
-4. 試験を実行する: `python -m unittest discover -s ichiji -p "test_*.py"` → 全件合格（2026-12-29 時点で74件）
+4. 試験を実行する: `python -m unittest discover -s ichiji -p "test_*.py"` → 全件合格（2026-12-29 時点で79件）
 5. 書き込みなしで実際に取得してみる: `python ichiji/collect.py --force --dry-run` → 失敗した情報源があれば名前を控える
 6. §5-B をユーザーに案内し、完了を待つ
 7. §7 の受け入れ試験を実行する
@@ -222,7 +223,7 @@ Antigravity CLI（`agy`）を入れてあれば、Windows のタスクスケジ�
 - **直したとき**: `daily.py` と `config.json` は `git pull` した日から効く。`agy-daily.ps1` は動き始めに読み込まれるので、効くのは次の回から
 
 1. インストールと確認（初回のみ）: PowerShell で `irm https://antigravity.google/cli/install.ps1 | iex` → 開き直して `agy login` → `agy --version`。`agy` が見つからないときは `%LOCALAPPDATA%\agy\bin` を PATH に足す。リポジトリのフォルダで `git config user.name` と `git config user.email` が表示されることも確かめる（空ならコミットできないので、`git config user.name "名前"`・`git config user.email "メール"` で設定する。アプリは自分で名前を付けてコミットするが、CLI はこの設定を使う。未設定のときスクリプトは実行せずに記録に書いて止まる）
-2. 試運転: リポジトリのルートで `agy -p "ichiji/ANTIGRAVITY.md の §7 の表の #1 だけを実行し、結果を1行で報告して" --model claude-sonnet-5-5-medium --mode auto --print-timeout 10m` →「72件合格」が返る（終了コードが 1 でも、PowerShell の `InitializeDefaultDrives` 警告だけなら問題なし）
+2. 試運転: リポジトリのルートで `agy -p "ichiji/ANTIGRAVITY.md の §7 の表の #1 だけを実行し、結果を1行で報告して" --model claude-sonnet-5-5-medium --mode auto --print-timeout 10m` →「79件合格」が返る（終了コードが 1 でも、PowerShell の `InitializeDefaultDrives` 警告だけなら問題なし）
 3. タスクスケジューラに登録（PowerShell。パスは自分のリポジトリの場所に合わせる）:
    ```powershell
    $a = New-ScheduledTaskAction -Execute 'powershell.exe' -Argument '-NoProfile -ExecutionPolicy Bypass -File "C:\AG作業\mitsuru-quiz\ichiji\agy-daily.ps1"'
@@ -305,7 +306,7 @@ git add ichiji/ && git commit -m "ichiji: 一次情報を更新（Antigravity）
 - 自動で拾えなかった発表は `ichiji/regulation_extra.json` に足すと、同じ一覧に入る
 - 自社の規格書・原材料DBとの照合（③）は、PC の中だけで行う別の手順で、結果はリポジトリにもクラウドにも置かない。最初はコンビニ事業（原材料DB）だけを対象にする
 - 照合の設定は、PC で1回 `python ichiji/impact/match.py --init "原材料DB.csv の場所" --out "出力先"` を実行して作る
-- 照合は `python ichiji/impact/match.py`（PC で実行）。文字列の一致だけで行い、AI モデルには渡さない。要確認リストは `local.json` の出力先（W: など）にだけ書き、画面と記録には件数だけ出す。公布・施行済みの規制は、経過措置が終わる日まで毎回使う。出力先がリポジトリの中だと止まる。詳しくは `ichiji/impact/README.md`
+- 照合は `python ichiji/impact/match.py`（PC で実行）。文字列の一致だけで行い、AI モデルには渡さない。要確認リストは `local.json` の出力先（W: など）にだけ書き、画面と記録には件数だけ出す（`--breakdown` を付けると、規制ごと・影響キーごとの件数も出る）。公布・施行済みの規制は、経過措置が終わる日まで毎回使う。出力先がリポジトリの中だと止まる。詳しくは `ichiji/impact/README.md`
 - 要確認リストの「確認結果」は担当者が原本（規格書）を見て記入する。照合は候補を出すだけで、影響の有無は決めない
 
 ### 豆知識の題材（2026-12-26 追加）
@@ -328,7 +329,7 @@ git add ichiji/ && git commit -m "ichiji: 一次情報を更新（Antigravity）
 
 | # | 確認内容 | 合格条件 |
 |---|---|---|
-| 1 | `python -m unittest discover -s ichiji -p "test_*.py"` | 全件合格（2026-12-29 時点で74件） |
+| 1 | `python -m unittest discover -s ichiji -p "test_*.py"` | 全件合格（2026-12-29 時点で79件） |
 | 2 | `python ichiji/collect.py --force --dry-run` | 情報源の成功が54件中48件以上。失敗した情報源の名前を報告 |
 | 2b | `python ichiji/collect.py --validate` | 「問題なし（RSS 38 / HTML 16 / ブラウザ 0 / …）」 |
 | 2c | HTML 型の取得 | #2 の結果で 経済産業省・e-Stat 新着統計・食品安全委員会・公正取引委員会 がそれぞれ min_items 件以上、日本流行色協会・オンワードホールディングス・Pinterest と、科学の9ページ（理研・海洋研究開発機構・極地研・森林総研2・水産研究・教育機構・東大・名大・文化庁）が失敗していない。0件の情報源は名前を報告（科学以外はブラウザ補完の対象になる） |
