@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-29T22:44:54+09:00",
+  "fetched_at": "2026-12-29T23:44:11+09:00",
   "sources": {
     "egov_pcm": {
       "name": "e-Gov パブリックコメント",
@@ -11,66 +11,10 @@
       "ok": false,
       "error": "https://gallery.intage.co.jp/feed/ → HTTP Error 503: Service Temporarily Unavailable"
     },
-    "kantei": {
-      "name": "首相官邸",
-      "ok": true,
-      "fetched": 25,
-      "new": 0,
-      "skipped": 0
-    },
-    "digital": {
-      "name": "デジタル庁",
-      "ok": true,
-      "fetched": 40,
-      "new": 0,
-      "skipped": 2
-    },
-    "meti": {
-      "name": "経済産業省",
-      "ok": true,
-      "fetched": 19,
-      "new": 0,
-      "skipped": 0
-    },
-    "mlit": {
-      "name": "国土交通省",
-      "ok": true,
-      "fetched": 14,
-      "new": 0,
-      "skipped": 0
-    },
-    "soumu": {
-      "name": "総務省",
-      "ok": true,
-      "fetched": 20,
-      "new": 0,
-      "skipped": 5
-    },
-    "mhlw": {
-      "name": "厚生労働省",
-      "ok": true,
-      "fetched": 40,
-      "new": 0,
-      "skipped": 5
-    },
-    "maff": {
-      "name": "農林水産省",
-      "ok": true,
-      "fetched": 40,
-      "new": 0,
-      "skipped": 0
-    },
     "caa": {
       "name": "消費者庁",
       "ok": true,
       "fetched": 20,
-      "new": 0,
-      "skipped": 0
-    },
-    "fsa": {
-      "name": "金融庁",
-      "ok": true,
-      "fetched": 15,
       "new": 0,
       "skipped": 0
     },
@@ -80,13 +24,6 @@
       "fetched": 156,
       "new": 0,
       "skipped": 66
-    },
-    "prtimes": {
-      "name": "PR TIMES",
-      "ok": true,
-      "fetched": 60,
-      "new": 6,
-      "skipped": 36
     },
     "fsc": {
       "name": "食品安全委員会",
@@ -104,117 +41,13 @@
     }
   },
   "new_counts": {
-    "policy": 1,
-    "product": 2,
-    "corporate": 3,
+    "policy": 0,
+    "product": 0,
+    "corporate": 0,
     "stats": 0,
     "safety": 0,
     "trend": 0,
     "science": 0
   },
-  "new_items": [
-    {
-      "id": "prtimes-094da4bc782a70ad",
-      "title": "松山店の移転・リニューアルに関するお知らせ",
-      "link": "https://prtimes.jp/main/html/rd/p/000000310.000022091.html",
-      "published": "2026-12-29T22:10:02+09:00",
-      "summary": "[オーネット] 結婚相談所事業を展開する株式会社オーネット（本社：東京都千代田区、代表取締役社長：小濱直人）は、創業以来46年以上にわたり、多くの会員さまの理想のパートナー探しからご成婚までをサポートしてまいりまし...",
-      "source": "PR TIMES",
-      "source_kind": "企業発表",
-      "category": "product",
-      "matched_keywords": [
-        "リニューアル"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-29T22:44:54+09:00"
-    },
-    {
-      "id": "prtimes-7bcb771c5425a76c",
-      "title": "【名古屋栄三越】完全会員制パフェバー「Remake easy」が「Tea Picknic 2027」に出店！フランスの名店で修行した2人のパティシエによる限定コラボパフェが登場",
-      "link": "https://prtimes.jp/main/html/rd/p/000000148.000108055.html",
-      "published": "2026-12-29T22:10:02+09:00",
-      "summary": "[Remake easy株式会社] [画像1: https://prcdn.freetls.fastly.net/release_image/108055/148/108055-148-b1d3535f4c568b377320fa50320d6576-1080x1350.png?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bound...",
-      "source": "PR TIMES",
-      "source_kind": "企業発表",
-      "category": "product",
-      "matched_keywords": [
-        "登場",
-        "コラボ"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-29T22:44:54+09:00"
-    },
-    {
-      "id": "prtimes-f09f821513f27949",
-      "title": "東京大賞典を4連覇したオメガパフューム。UA日本記録が「東京大賞典の1頭の馬による優勝回数の多さ日本一」に登録",
-      "link": "https://prtimes.jp/main/html/rd/p/000000048.000189798.html",
-      "published": "2026-12-29T22:10:02+09:00",
-      "summary": "[Imperial Nexus株式会社] Imperial Nexus株式会社（代表取締役社長：上野亜揮）が運営するUA日本記録（UA-JAPAN RECORDS）は、2026年12月28日、オメガパフュームを「東京大賞典の1頭の馬による優勝回数の多さ日本一」として、UA日本記録の...",
-      "source": "PR TIMES",
-      "source_kind": "企業発表",
-      "category": "corporate",
-      "matched_keywords": [
-        "代表取締役"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-29T22:44:54+09:00"
-    },
-    {
-      "id": "prtimes-cb32a5a5d0e47967",
-      "title": "事業家集団研究所、藤田勝利氏を迎え「イノベーションと新事業創造」をテーマとしたウェビナーを開催",
-      "link": "https://prtimes.jp/main/html/rd/p/000000003.000185832.html",
-      "published": "2026-12-29T22:10:02+09:00",
-      "summary": "[一般社団法人 事業家集団研究所] 一般社団法人事業家集団研究所（代表理事：田辺由美子）は、2026年12月22日（火）、Manage For Good株式会社代表の藤田勝利氏を講師にお迎えし、オンラインウェビナー「イノベーションと新事業創造 ― 有望な機会...",
-      "source": "PR TIMES",
-      "source_kind": "企業発表",
-      "category": "corporate",
-      "matched_keywords": [
-        "人事"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-29T22:44:54+09:00"
-    },
-    {
-      "id": "prtimes-5b5f4f672f385094",
-      "title": "【12/29より】「決算前に考える！設備投資と補助金の上手な活用法セミナー」の無料配信を開始します！【助成金なう】",
-      "link": "https://prtimes.jp/main/html/rd/p/000002310.000080271.html",
-      "published": "2026-12-29T21:10:02+09:00",
-      "summary": "[株式会社ナビット] [画像: https://prcdn.freetls.fastly.net/release_image/80271/2310/80271-2310-9fd332a6067718d06f7f17cb37ab424d-1280x720.png?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&...",
-      "source": "PR TIMES",
-      "source_kind": "企業発表",
-      "category": "policy",
-      "matched_keywords": [
-        "補助金"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-29T22:44:54+09:00"
-    },
-    {
-      "id": "prtimes-df06820195da9a1f",
-      "title": "新潟の旅行会社LAMBDA・JAPAN、2027年に向けてランドオペレーター事業を強化。行程づくりからガイド、宿泊・バスの手配、当日の運営まで対応",
-      "link": "https://prtimes.jp/main/html/rd/p/000000010.000180040.html",
-      "published": "2026-12-29T21:10:02+09:00",
-      "summary": "[株式会社LAMBDA・JAPAN] 株式会社LAMBDA・JAPAN（所在地：新潟県加茂市、代表取締役：五十嵐巽）は、全国のDMC・旅行会社に向けて、2027年に新潟でのランドオペレーター事業を強化します。旅行業の登録から2年目となる2026年、LAMBDA・JA...",
-      "source": "PR TIMES",
-      "source_kind": "企業発表",
-      "category": "corporate",
-      "matched_keywords": [
-        "代表取締役"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-29T22:44:54+09:00"
-    }
-  ]
+  "new_items": []
 }
