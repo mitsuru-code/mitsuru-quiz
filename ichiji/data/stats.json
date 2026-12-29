@@ -1,8 +1,42 @@
 {
   "category": "stats",
   "label": "統計・経済指標",
-  "updated_at": "2026-12-30T03:20:46+09:00",
+  "updated_at": "2026-12-30T03:45:30+09:00",
   "items": [
+    {
+      "id": "tdnet-90b2c98bb917f4eb",
+      "title": "ゲンキードラッグ:2027年6月期 12月度月次営業速報",
+      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261228504686.pdf=",
+      "published": "2026-12-29T15:30:00+09:00",
+      "summary": "2027年6月期 12月度月次営業速報",
+      "source": "TDnet適時開示",
+      "source_kind": "決算・開示",
+      "category": "stats",
+      "matched_keywords": [
+        "速報"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-30T03:45:30+09:00"
+    },
+    {
+      "id": "tdnet-e217e26ee5921078",
+      "title": "Ｅ－ＳＳＧＡ－ＳＩＮ:アジア国債・公債ＥＴＦ（正式名称：ＡＢＦ汎アジア債券インデックス・ファンド）に関する日々の開示事項",
+      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261229504812.pdf=",
+      "published": "2026-12-29T12:20:00+09:00",
+      "summary": "アジア国債・公債ＥＴＦ（正式名称：ＡＢＦ汎アジア債券インデックス・ファンド）に関する日々の開示事項",
+      "source": "TDnet適時開示",
+      "source_kind": "決算・開示",
+      "category": "stats",
+      "matched_keywords": [
+        "国債"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-30T03:45:30+09:00"
+    },
     {
       "id": "boj-34a7b8b56e72d652",
       "title": "貸出約定平均金利（11月）",

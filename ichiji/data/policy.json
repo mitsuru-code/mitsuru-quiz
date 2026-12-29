@@ -1,7 +1,7 @@
 {
   "category": "policy",
   "label": "政策・法令",
-  "updated_at": "2026-12-29T22:44:54+09:00",
+  "updated_at": "2026-12-30T03:45:30+09:00",
   "items": [
     {
       "id": "prtimes-5b5f4f672f385094",
@@ -36,6 +36,23 @@
       "important_reasons": [],
       "decided_by": "rule",
       "collected_at": "2026-12-29T19:46:33+09:00"
+    },
+    {
+      "id": "tdnet-59c6cdd0099b14f0",
+      "title": "ピックルスＨＤ:株主優待制度の内容決定に関するお知らせ",
+      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261229504797.pdf=",
+      "published": "2026-12-29T15:50:00+09:00",
+      "summary": "株主優待制度の内容決定に関するお知らせ",
+      "source": "TDnet適時開示",
+      "source_kind": "決算・開示",
+      "category": "policy",
+      "matched_keywords": [
+        "制度"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-30T03:45:30+09:00"
     },
     {
       "id": "prtimes-6a88390b79e69727",
