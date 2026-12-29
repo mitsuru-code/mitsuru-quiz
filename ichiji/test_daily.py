@@ -36,7 +36,7 @@ class DailyTest(unittest.TestCase):
         self.put("config.json", CONFIG)
         self.put("latest.json", {"sources": {"estat": {"ok": True}}})
         self.waiting, self.done = list(IDS), {}
-        self.fail_first, self.tests, self.status = [], 0, ""
+        self.fail_first, self.tests, self.status, self.impact = [], 0, "", 0
         self.check = "回答あり・未処理 0 件\n集めたい情報: 変更なし"
         self.calls, self.prompts = [], []
         for target, value in (("ROOT", self.root), ("run", self.run_fake)):
@@ -47,10 +47,16 @@ class DailyTest(unittest.TestCase):
     def put(self, name, data):
         (self.root / "ichiji" / name).write_text(json.dumps(data, ensure_ascii=False), encoding="utf-8")
 
-    def run_fake(self, *cmd, quiet=False):
+    def run_fake(self, *cmd, quiet=False, timeout=None):
         """daily.run の代わり。呼ばれた順番を calls に残す。"""
         out, code = "", 0
-        if cmd[0] == "agy":
+        if cmd[1].endswith("match.py"):
+            self.calls.append("match")
+            self.assertEqual((cmd[2:], timeout), (("--new", "--breakdown", "--unmatched"), 300))
+            if self.impact == "timeout":
+                raise subprocess.TimeoutExpired(cmd, timeout)
+            code = self.impact
+        elif cmd[0] == "agy":
             self.prompts.append(cmd[2])
             out = self.agy.pop(0)
         elif "--review" in cmd:
@@ -168,6 +174,26 @@ class DailyTest(unittest.TestCase):
         self.check = "集めたい情報: 更新あり・未反映  x"
         self.go("済み")
         self.assertEqual(len(self.prompts), 1)
+
+    def test_impact_check_runs_last_and_never_changes_the_result(self):
+        """規制改正の照合: 設定のある PC だけで、見直しのあとに行う。照合の失敗は記録に残し、見直しの結果（終了コード）は変えない。"""
+        self.go(answer(IDS))
+        self.assertNotIn("match", self.calls)
+        (self.root / "ichiji/impact").mkdir()
+        self.put("impact/local.json", {})
+        for self.impact, bad in ((0, False), (1, True), ("timeout", True)):
+            with self.subTest(impact=self.impact):
+                self.done, self.calls, self.prompts = {}, [], []
+                code, out = self.go(answer(IDS))
+                self.assertEqual((code, self.calls), (0, [*PUBLISH, "match"]))
+                self.assertEqual("\n照合できなかった" in out, bad)
+        self.done, self.calls, self.prompts, self.tests, self.impact = {}, [], [], 1, 0
+        self.assertEqual((self.go(answer(IDS))[0], self.calls[-1]), (1, "match"))   # 見直しが途中で止まった日も、照合は行う
+        with mock.patch.object(daily, "waiting", side_effect=SystemExit("[error] 一覧を作れない")):
+            self.calls = []
+            with self.assertRaises(SystemExit):
+                self.go()
+            self.assertEqual(self.calls, ["match"])
 
 
 if __name__ == "__main__":

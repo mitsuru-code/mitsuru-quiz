@@ -120,8 +120,9 @@ HTML 型（`"type": "html"`）は、一覧ページの中で「日付（令和8�
 | `.agents/skills/ichiji-regulation/SKILL.md` | スキル: 規制ウォッチの記事から論点と影響キーを出典付きで抜き出す（§6「規制ウォッチ」） | 手順の変更時 |
 | `ichiji/regulation/<id>.json` | 規制改正の論点と影響キー（公開情報だけ。自社データは書かない） | スキルが書く |
 | `ichiji/regulation_extra.json` | 規制ウォッチに手で足す記事（自動で拾えなかった発表。公開情報だけ） | 取りこぼしが出たら |
-| `ichiji/impact/match.py` | 規制の影響キーと原材料DB（CSV）を PC の中で照らし、要確認リストを出力先に書く（AI モデルを使わない。§6「規制ウォッチ」） | 照合の変更時 |
+| `ichiji/impact/match.py` | 規制の影響キーと原材料DB（CSV）を PC の中で照らし、要確認リストを出力先に書く（AI モデルを使わない。毎朝の実行の最後に自動で流れる。§6「規制ウォッチ」） | 照合の変更時 |
 | `ichiji/impact/local.json` | 照合の設定（原材料DBと出力先の場所）。**git の対象外**。PC で `match.py --init` を実行して作る | PC で1回 |
+| `ichiji/impact/local.state.json` | どの行を要確認リストに出したかの記録（目印だけ）。**git の対象外** | 照合が書く |
 | `ichiji/impact/probe.py` | 規格書（xlsm・xlsx）の見出しの位置を PC の中で数える。値・ファイル名は出さない（次の段階の準備） | 仕様変更時のみ |
 | `ichiji/impact/synonyms.json` | 照合に使う言葉の辞書（別の書き方・品目に入る食品名・字は含むが別のもの。公開の一般名だけ） | 取りこぼしや違うものへの当たりが出たら |
 | `ichiji/impact/testset.tsv` | 辞書の試験セット（一般的な原材料名450語と正解の影響キー。実データではない） | 辞書の一般名を足したら |
@@ -177,7 +178,7 @@ HTML 型（`"type": "html"`）は、一覧ページの中で「日付（令和8�
 1. 前提を確認する: `python3 --version`（3.10以上）、`git status`（ルートが `mitsuru-quiz`）、`git remote -v`（GitHubにpushできる認証があること。`git push --dry-run` で確認）
 2. `.agents/rules/ichiji.md` と `.agents/skills/` の2つのスキルが読み込まれていることを確認する（Customizations の一覧に出る）
 3. 作業フォルダを用意する: `mkdir -p ichiji/inbox`（`.gitignore` 済み）
-4. 試験を実行する: `python -m unittest discover -s ichiji -p "test_*.py"` → 全件合格（2026-12-29 時点で79件）
+4. 試験を実行する: `python -m unittest discover -s ichiji -p "test_*.py"` → 全件合格（2026-12-29 時点で84件）
 5. 書き込みなしで実際に取得してみる: `python ichiji/collect.py --force --dry-run` → 失敗した情報源があれば名前を控える
 6. §5-B をユーザーに案内し、完了を待つ
 7. §7 の受け入れ試験を実行する
@@ -213,7 +214,8 @@ Antigravity CLI（`agy`）を入れてあれば、Windows のタスクスケジ�
 | 2 | 規則で分類できなかった記事と判定の基準を依頼文に載せ、`agy -p`（モデル `claude-sonnet-5-5-medium` 固定）に分類を答えさせる。記事が無い日は頼まない。途中で止まったら、届かなかった分だけを合計3回まで頼み直す | `daily.py` → `agy` |
 | 3 | 届いた判定を反映し、試験に通ったらコミット・push する。GitHub Actions と push がぶつかったら、最新の上でやり直す | `daily.py` |
 | 4 | 連携の未処理か、クラウドで拾えなかったページがある日だけ、その作業を `agy` に頼む（無い日がほとんど） | `daily.py` → `agy` |
-| 5 | 試験、ドライブへの写し（`collect.py --export`）、「判定:」の行の書き込み | `agy-daily.ps1` |
+| 5 | 照合の設定（`ichiji/impact/local.json`）がある PC だけ: 規制の記録と原材料DB を照らし、まだ一覧に出していない行を出力先に書く（§6「規制ウォッチ」）。`agy` には頼まない | `daily.py` → `match.py` |
+| 6 | 試験、ドライブへの写し（`collect.py --export`）、「判定:」の行の書き込み | `agy-daily.ps1` |
 
 - **判定だけを頼む理由**: `agy` の無人実行では、git・通信・`G:` がサンドボックスの中から使えず、許可の無い操作を1つでも求めるとその場で打ち切られる。全部を任せていた 2026-12-20〜24 は、見直しのあった4日のうち3日、それぞれ別の所で止まった
 - **記録**: `ichiji/inbox/logs/` の `agy-日時.log`（全体）と `agy-cli-日時-回数.log`（`agy` 自身の詳細）。30日で消える。全体の記録は毎回、ドライブの `連携/記録/毎朝の実行.md` にもまとめて置く（判定の一覧と直近5回分の全文）
@@ -223,7 +225,7 @@ Antigravity CLI（`agy`）を入れてあれば、Windows のタスクスケジ�
 - **直したとき**: `daily.py` と `config.json` は `git pull` した日から効く。`agy-daily.ps1` は動き始めに読み込まれるので、効くのは次の回から
 
 1. インストールと確認（初回のみ）: PowerShell で `irm https://antigravity.google/cli/install.ps1 | iex` → 開き直して `agy login` → `agy --version`。`agy` が見つからないときは `%LOCALAPPDATA%\agy\bin` を PATH に足す。リポジトリのフォルダで `git config user.name` と `git config user.email` が表示されることも確かめる（空ならコミットできないので、`git config user.name "名前"`・`git config user.email "メール"` で設定する。アプリは自分で名前を付けてコミットするが、CLI はこの設定を使う。未設定のときスクリプトは実行せずに記録に書いて止まる）
-2. 試運転: リポジトリのルートで `agy -p "ichiji/ANTIGRAVITY.md の §7 の表の #1 だけを実行し、結果を1行で報告して" --model claude-sonnet-5-5-medium --mode auto --print-timeout 10m` →「79件合格」が返る（終了コードが 1 でも、PowerShell の `InitializeDefaultDrives` 警告だけなら問題なし）
+2. 試運転: リポジトリのルートで `agy -p "ichiji/ANTIGRAVITY.md の §7 の表の #1 だけを実行し、結果を1行で報告して" --model claude-sonnet-5-5-medium --mode auto --print-timeout 10m` →「84件合格」が返る（終了コードが 1 でも、PowerShell の `InitializeDefaultDrives` 警告だけなら問題なし）
 3. タスクスケジューラに登録（PowerShell。パスは自分のリポジトリの場所に合わせる）:
    ```powershell
    $a = New-ScheduledTaskAction -Execute 'powershell.exe' -Argument '-NoProfile -ExecutionPolicy Bypass -File "C:\AG作業\mitsuru-quiz\ichiji\agy-daily.ps1"'
@@ -232,7 +234,7 @@ Antigravity CLI（`agy`）を入れてあれば、Windows のタスクスケジ�
    Register-ScheduledTask -TaskName 'ichiji-agy-daily' -Action $a -Trigger $t -Settings $s -Description 'ichiji 一次情報の毎朝収集（Antigravity CLI）'
    ```
    - サインインしている間だけ動く（画面ロック中は動く）。スリープ中は起こして動かす（`-WakeToRun`。電源オプションで「スリープ解除タイマーの許可」が有効であること）。電源が切れていた日は、次に起動したときに1回動く（`-StartWhenAvailable`）
-4. その場で1回動かして確かめる: `Start-ScheduledTask -TaskName 'ichiji-agy-daily'` → 数分〜数十分後に `ichiji/inbox/logs/` の最新の記録に報告と「判定:」「終了」の行が出る。記録は UTF-8 なので、PowerShell 5.1 で見るときは `Get-ChildItem ichiji\inbox\logs\agy-2*.log | Sort-Object LastWriteTime | Select-Object -Last 1 | Get-Content -Encoding UTF8 -Tail 40`（`-Encoding UTF8` が無いと文字化けする）。「判定: コミット・push 済み・ドライブ更新 済み」なら合格（「試験 不合格」「ドライブ書き出し 失敗」「見直し残り N 件」が付いたら不合格）。GitHub に「ichiji: 一次情報を更新（Antigravity）」のコミットが出れば合格
+4. その場で1回動かして確かめる: `Start-ScheduledTask -TaskName 'ichiji-agy-daily'` → 数分〜数十分後に `ichiji/inbox/logs/` の最新の記録に報告と「判定:」「終了」の行が出る。記録は UTF-8 なので、PowerShell 5.1 で見るときは `Get-ChildItem ichiji\inbox\logs\agy-2*.log | Sort-Object LastWriteTime | Select-Object -Last 1 | Get-Content -Encoding UTF8 -Tail 40`（`-Encoding UTF8` が無いと文字化けする）。「判定: コミット・push 済み・ドライブ更新 済み」なら合格（「試験 不合格」「ドライブ書き出し 失敗」「見直し残り N 件」が付いたら不合格）。照合の設定がある PC では、続けて「照合 新しい N 件」も付く。「照合 失敗」なら W: の接続を確かめる（次の回にもう一度行う）。GitHub に「ichiji: 一次情報を更新（Antigravity）」のコミットが出れば合格
 5. やめるとき: `Unregister-ScheduledTask -TaskName 'ichiji-agy-daily' -Confirm:$false`
 
 **(3') アプリの定期タスクで動かす（CLI が使えない場合の代替）** — Antigravity App の Scheduled Tasks パネル（またはエージェントとの会話で `/schedule`）。上の (3) を登録済みなら**登録しない**（二重に動く）
@@ -306,7 +308,8 @@ git add ichiji/ && git commit -m "ichiji: 一次情報を更新（Antigravity）
 - 自動で拾えなかった発表は `ichiji/regulation_extra.json` に足すと、同じ一覧に入る
 - 自社の規格書・原材料DBとの照合（③）は、PC の中だけで行う別の手順で、結果はリポジトリにもクラウドにも置かない。最初はコンビニ事業（原材料DB）だけを対象にする
 - 照合の設定は、PC で1回 `python ichiji/impact/match.py --init "原材料DB.csv の場所" --out "出力先"` を実行して作る
-- 照合は `python ichiji/impact/match.py`（PC で実行）。文字列の一致だけで行い、AI モデルには渡さない。要確認リストは `local.json` の出力先（W: など）にだけ書き、画面と記録には件数だけ出す（`--breakdown` を付けると、規制ごと・影響キーごとの件数も出る）。公布・施行済みの規制は、経過措置が終わる日まで毎回使う。出力先がリポジトリの中だと止まる。詳しくは `ichiji/impact/README.md`
+- 照合は毎朝の実行が最後に自動で行い、まだ一覧に出していない行だけを書く（§5-B (3) の表の5）。Antigravity には頼まない（サンドボックスの中からは W: も git も見えず、実データをモデルに渡さないため）。手で動かすときは、ふつうの PowerShell で `python ichiji/impact/match.py`
+- 照合は文字列の一致だけで行い、AI モデルには渡さない。要確認リストは `local.json` の出力先（W: など）にだけ書き、画面と記録には件数だけ出す（`--breakdown` を付けると、規制ごと・影響キーごとの件数も出る）。公布・施行済みの規制は、経過措置が終わる日まで毎回使う。出力先がリポジトリの中だと止まる。詳しくは `ichiji/impact/README.md`
 - 要確認リストの「確認結果」は担当者が原本（規格書）を見て記入する。照合は候補を出すだけで、影響の有無は決めない
 
 ### 豆知識の題材（2026-12-26 追加）
@@ -329,7 +332,7 @@ git add ichiji/ && git commit -m "ichiji: 一次情報を更新（Antigravity）
 
 | # | 確認内容 | 合格条件 |
 |---|---|---|
-| 1 | `python -m unittest discover -s ichiji -p "test_*.py"` | 全件合格（2026-12-29 時点で79件） |
+| 1 | `python -m unittest discover -s ichiji -p "test_*.py"` | 全件合格（2026-12-29 時点で84件） |
 | 2 | `python ichiji/collect.py --force --dry-run` | 情報源の成功が54件中48件以上。失敗した情報源の名前を報告 |
 | 2b | `python ichiji/collect.py --validate` | 「問題なし（RSS 38 / HTML 16 / ブラウザ 0 / …）」 |
 | 2c | HTML 型の取得 | #2 の結果で 経済産業省・e-Stat 新着統計・食品安全委員会・公正取引委員会 がそれぞれ min_items 件以上、日本流行色協会・オンワードホールディングス・Pinterest と、科学の9ページ（理研・海洋研究開発機構・極地研・森林総研2・水産研究・教育機構・東大・名大・文化庁）が失敗していない。0件の情報源は名前を報告（科学以外はブラウザ補完の対象になる） |
@@ -341,7 +344,7 @@ git add ichiji/ && git commit -m "ichiji: 一次情報を更新（Antigravity）
 | 8b | 検索用データベース | `ICHIJI_DRIVE_DIR` を設定した状態で収集（#5）した後、ドライブの `連携/データベース/` に `一次情報DB-policy.txt` など7ファイルがあり、各行数が `ichiji/data/<分類>.json` の件数と一致。一次情報センター（§14）で記事が表示される |
 | 8c | クラウド連携係・操作画面 | （連携係の停止中は、「指示を出す」の確認だけ行う）一次情報センターの「状態」で「今すぐ更新」→ 数分後にドライブの `連携/クラウド/データベース/` に7ファイルと `連携/クラウド/状態.md` ができる。「指示を出す」で置いた指示書を、次の連携チェックで処理し `連携/結果/` に書く |
 | 8 | 連携（ドライブ） | `python ichiji/escalate.py --problem "受け入れ試験" --no-tests` で依頼がドライブの `連携/依頼/` に出る → Claude に「ichiji の連携フォルダの未回答の依頼に答えて」と頼み、`連携/回答/` に回答が出る → `--check` で「回答あり・未処理 1 件」→ `--result … --status 解決 --note "受け入れ試験"` で 0 件に戻る |
-| 9 | 毎朝の定期実行（§5-B (3)） | 翌朝7:13の実行後、`ichiji/inbox/logs/agy-日時.log` に「判定: コミット・push 済み・ドライブ更新 済み」の行があり、GitHub に「ichiji: 一次情報を更新（Antigravity）」のコミットが出ている（見直すものが無い日は「判定: コミットなし・ドライブ更新 済み」。「見直し残り N 件」が付いていたら不合格。終了コード 0 だけでは合格にしない）。アプリの (3') を使う場合は、実行結果が会話一覧に残り #4〜#7 と同じ結果になっている |
+| 9 | 毎朝の定期実行（§5-B (3)） | 翌朝7:13の実行後、`ichiji/inbox/logs/agy-日時.log` に「判定: コミット・push 済み・ドライブ更新 済み」の行があり、GitHub に「ichiji: 一次情報を更新（Antigravity）」のコミットが出ている（見直すものが無い日は「判定: コミットなし・ドライブ更新 済み」。「見直し残り N 件」が付いていたら不合格。終了コード 0 だけでは合格にしない。照合の設定がある PC では「照合 新しい N 件」が続く）。アプリの (3') を使う場合は、実行結果が会話一覧に残り #4〜#7 と同じ結果になっている |
 
 #9 は翌日にしか確認できません（`Start-ScheduledTask -TaskName 'ichiji-agy-daily'` でその場でも確かめられる）。ブラウザで補う作業は見直しのあとに頼むので、定期実行の中でブラウザが動かなくても見直しは終わります。その場合は、ブラウザ収集を朝に手動で「スキル ichiji-browser を実行して」と頼む運用に切り替えます。
 

@@ -10,6 +10,7 @@ import zipfile
 from contextlib import redirect_stdout
 from datetime import datetime
 from pathlib import Path
+from unittest import mock
 
 sys.path.insert(0, str(Path(__file__).resolve().parent / "impact"))
 import match  # noqa: E402
@@ -70,7 +71,7 @@ class ImpactTest(unittest.TestCase):
 
     def by_name(self, target, names, allergen=""):
         """作り物の原材料名のうち、その影響キーに当たったもの。"""
-        rows = [{"line": n, "code": "", "name": x, "allergen": allergen, "source": "", "updated": ""} for n, x in enumerate(names, 2)]
+        rows = [{"line": n, "code": "", "material": x, "allergen": allergen, "source": "", "updated": ""} for n, x in enumerate(names, 2)]
         hits, grouped, _ = match.match([reg("r1", [target])], rows, self.words)
         return [h["material"] for h in hits], [n for _, _, n in grouped]
 
@@ -131,7 +132,7 @@ class ImpactTest(unittest.TestCase):
         lines = (match.HERE / "testset.tsv").read_text(encoding="utf-8").splitlines()
         want = {n: sorted(filter(None, k.split("／"))) for n, _, k in (x.partition("\t") for x in lines if not x.startswith("#"))}
         self.assertEqual((len(want), len([k for k in want.values() if not k])), (450, 66))
-        rows = [{"line": 0, "code": "", "name": n, "allergen": "", "source": "", "updated": ""} for n in want]
+        rows = [{"line": 0, "code": "", "material": n, "allergen": "", "source": "", "updated": ""} for n in want]
         rule = json.loads((match.REGULATION_DIR / "caa-6ffb6f3346807021.json").read_text(encoding="utf-8"))
         got = {n: [] for n in want}
         for h in match.match([rule], rows, self.words)[0]:
@@ -234,6 +235,113 @@ class ImpactTest(unittest.TestCase):
         with open(next(self.out.glob("当たらなかった原材料_コンビニ事業_*.csv")), encoding="utf-8-sig", newline="") as f:
             self.assertEqual([x[1] for x in csv.reader(f)], ["コード", "A002", "A003", "A004", "A005"])
 
+    def daily(self, regs, db=None, *extra, enc="utf-8-sig"):
+        """毎朝の実行と同じ照合。戻り値は (画面の表示, {一覧の名前: [行]})。書いた一覧は、次の回と混ざらないように読んだら消す。"""
+        folder = self.tmp / "reg"
+        shutil.rmtree(folder, ignore_errors=True)
+        folder.mkdir()
+        for r in regs:
+            (folder / f"{r['id']}.json").write_text(json.dumps(r, ensure_ascii=False), encoding="utf-8")
+        if db:
+            with open(self.db, "w", encoding=enc, newline="") as f:
+                csv.writer(f).writerows([DB[0], *db])
+        with mock.patch.object(match, "REGULATION_DIR", folder):
+            out = self.run_main(match, ["--config", str(self.cfg_path), "--new", "--breakdown", "--unmatched", *extra])[1]
+        lists = {}
+        for p in sorted(self.out.glob("*.csv")):
+            with open(p, encoding="utf-8-sig", newline="") as f:
+                head, *rows = csv.reader(f)
+            lists[p.name.split("_")[0] + ("_追加" if p.stem.endswith("_追加") else "")] = [dict(zip(head, r)) for r in rows]
+            p.unlink()
+        return out, lists
+
+    def test_daily_run_lists_each_row_only_once(self):
+        """毎朝の実行: 前に出した行は出し直さない（担当者が書いた確認結果を、写し直さなくてよいように）。新しい行と、中身が変わった行だけを別の一覧に書く。"""
+        soon = {"stage": "公布", "effective": "2099-04-01（予定）"}
+        nut = dict(reg("nut", [{"type": "アレルゲン", "name": "くるみ", "detail": "表示の対象"}]), **soon)
+        label = dict(reg("label", []), **soon)
+        rows = [["0012", "クルミ（刻み）", "1kg", "くるみ", "", "", "", "", "a.xlsm", "2026/01/05"], ["0034", "食塩", "1kg", "なし", "", "", "", "", "b.xlsm", "2026/01/05"]]
+        want = lambda lists, name="要確認リスト_追加": [(x["規制ID"], x["コード"], x["前の一覧との違い"]) for x in lists.get(name, [])]  # noqa: E731
+
+        out, lists = self.daily([nut, label], rows, "--dry-run")
+        self.assertIn("前の一覧に無い行: 2 件（新しい 2・中身が変わった 0）\n", out)
+        self.assertEqual(lists, {})                                       # 試しに流しただけでは、出したことにしない
+        out, lists = self.daily([nut, label])
+        self.assertIn("前の一覧に無い行: 2 件（新しい 2・中身が変わった 0）\n内訳", out)
+        self.assertEqual(want(lists, "要確認リスト"), [("nut", "0012", "新しい"), ("label", "", "新しい")])   # はじめての回は全部
+        self.assertEqual([x["コード"] for x in lists["当たらなかった原材料"]], ["0034"])
+
+        out, lists = self.daily([nut, label])
+        self.assertTrue(out.endswith("前の一覧に無い行: 0 件\n"), out)
+        self.assertEqual(lists, {})
+        excel = [["34", "食塩", "1kg", "なし", "", "", "", "", "b.xlsm", "2026/1/5"], ["12", "クルミ（刻み）", "1kg", "くるみ", "", "", "", "", "a.xlsm", "2026/1/5 0:00"]]
+        reworded = dict(nut, title="見出しを直した", effective="2099-04-01 から（予定）")
+        for same in ((excel, [nut, label]), (rows, [reworded, label])):   # Excel での保存し直し（先頭のゼロ・日付・文字コード・行の順）と、文章の直し
+            out, lists = self.daily(same[1], same[0], enc="cp932")
+            self.assertEqual((out.splitlines()[-1], lists), ("前の一覧に無い行: 0 件", {}))
+
+        more = [*rows, ["0056", "ローストくるみ", "1kg", "くるみ", "", "", "", "", "c.xlsm", "2026/12/30"], ["0078", "砂糖", "1kg", "なし", "", "", "", "", "d.xlsm", "2026/12/30"]]
+        out, lists = self.daily([nut, label], more)
+        self.assertIn("原材料DB 4 行（前回 2 行）", out)
+        self.assertEqual(want(lists), [("nut", "0056", "新しい")])
+        self.assertEqual([x["コード"] for x in lists["当たらなかった原材料_追加"]], ["0078"])
+        self.assertIn("1. 見出しnut｜公布｜次の期日 2099-04-01｜1 件（1 行）", out)
+        self.assertNotIn("見出しlabel", out)                               # 変わりのない規制は、内訳にも出さない
+
+        more[:2] = [[*r[:9], "2026/12/30"] for r in rows]                  # 規格書を取り込み直した原材料は、もう一度見る（当たらない食塩は、名前が同じなので出さない）
+        _, lists = self.daily([nut, label], more)
+        self.assertEqual((want(lists), len(lists)), ([("nut", "0012", "中身が変わった")], 1))
+        for change in ({"effective": "2099-10-01"}, {"stage": "施行"}, {"targets": [dict(nut["targets"][0], detail="推奨から義務へ")]}):   # 期日・段階・内容が変われば、当たった行を全部もう一度
+            nut.update(change)
+            self.assertEqual(want(self.daily([nut, label], more)[1]), [("nut", "0012", "中身が変わった"), ("nut", "0056", "中身が変わった")], change)
+        none = reg("none", [{"type": "アレルゲン", "name": "カシューナッツ"}], published=datetime.now(match.JST).strftime("%Y-%m-%d"))
+        out, lists = self.daily([nut, label, none], more)                  # 1つも当たらない規制も、黙って落とさない
+        self.assertEqual([x["影響キー"] for x in lists["要確認リスト_追加"]], [match.NO_HIT_NOTE])
+        self.assertIn("｜0 件（0 行）", out)
+
+    def test_daily_run_continues_from_a_manual_run(self):
+        """手で全部の一覧を書いたあとの毎朝の実行は、その続きだけを書く。手では書かなかった「当たらなかった原材料」は、まだ出していないので書く。"""
+        nut = reg("nut", [{"type": "アレルゲン", "name": "くるみ"}], published=datetime.now(match.JST).strftime("%Y-%m-%d"))
+        self.assertEqual(len(self.daily([nut])[1]["要確認リスト"]), 1)
+        with mock.patch.object(match, "REGULATION_DIR", self.tmp / "reg"):
+            (self.tmp / "local.state.json").unlink()
+            out = self.run_main(match, ["--config", str(self.cfg_path)])[1]
+        self.assertNotIn("前の一覧", out)
+        (p,) = self.out.glob("*.csv")
+        self.assertIn(",新しい,,,", p.read_text(encoding="utf-8-sig"))
+        p.unlink()
+        _, lists = self.daily([nut])
+        self.assertEqual({k: len(v) for k, v in lists.items()}, {"当たらなかった原材料_追加": 4})
+
+    def test_daily_run_with_duplicated_materials_stays_quiet(self):
+        """同じ原材料が原材料DB に2行（更新日違い）あっても、毎朝「中身が変わった」と出し続けない。"""
+        nut = reg("nut", [{"type": "アレルゲン", "name": "くるみ"}], published=datetime.now(match.JST).strftime("%Y-%m-%d"))
+        twice = [["0012", "クルミ", "", "くるみ", "", "", "", "", "a.xlsm", day] for day in ("2026/01/05", "2026/06/01")]
+        self.assertEqual([len(self.daily([nut], twice)[1].get(k, [])) for k in ("要確認リスト", "要確認リスト_追加", "要確認リスト_追加")], [2, 0, 0])
+
+    def test_failures_say_why_without_real_data_and_are_retried(self):
+        nut = reg("nut", [{"type": "アレルゲン", "name": "くるみ"}], published=datetime.now(match.JST).strftime("%Y-%m-%d"))
+        def stops(**cfg):
+            self.cfg_path.write_text(json.dumps(dict(self.cfg, **cfg), ensure_ascii=False), encoding="utf-8")
+            with self.assertRaises(SystemExit) as e:
+                self.daily([nut])
+            self.assertNotIn(str(self.tmp), str(e.exception))              # 画面と記録に、社内の場所を出さない
+            return str(e.exception)
+        self.assertIn("原材料DB を開けません", stops(db_csv=str(self.tmp / "切れたドライブ" / "原材料DB.csv")))
+        self.assertIn("出力先に書けません", stops(out_dir=str(self.tmp / "切れたドライブ" / "出力")))
+        self.assertFalse((self.tmp / "切れたドライブ").exists())            # 無いフォルダを、上から作らない
+        self.assertIn("原材料DB の列が、設定を作ったときと違います", stops(columns=dict(self.cfg["columns"], allergen=5)))
+        empty = self.tmp / "空.csv"
+        empty.write_text(",".join(DB[0]) + "\n", encoding="utf-8")
+        self.assertIn("原材料の行がありません", stops(db_csv=str(empty)))
+        self.cfg_path.write_text(json.dumps(self.cfg, ensure_ascii=False), encoding="utf-8")
+        self.assertEqual(len(self.daily([nut])[1]["要確認リスト"]), 1)       # 書けなかった行は、次の回に出る
+        (self.tmp / "local.state.json").write_text("{こわれた", encoding="utf-8")
+        self.assertEqual(len(self.daily([nut])[1]["要確認リスト"]), 1)       # 記録が壊れたら、はじめてと同じに全部出す
+        with mock.patch.object(match, "match", side_effect=KeyError("ヒミツの原材料")):
+            with mock.patch.object(sys, "argv", ["match.py", "--config", str(self.cfg_path)]):
+                self.assertRegex(match.cli(), r"^\[error\] 照合が途中で止まりました（KeyError・match.py の \d+ 行目）$")
+
     def run_main(self, module, argv):
         buf = io.StringIO()
         with redirect_stdout(buf):
@@ -252,7 +360,6 @@ class ImpactTest(unittest.TestCase):
         self.assertEqual(code, 0)
         cfg = match.load_config(new)
         self.assertEqual(cfg["columns"], {"code": 4, "name": 2, "allergen": 3, "source": 1, "updated": 5})
-        self.assertEqual(cfg["encoding"], "cp932")
         self.assertIn("原材料DB 5 行", out)
         for secret in ("ZZZ", "X社", "A001", str(self.tmp)):
             self.assertNotIn(secret, out)

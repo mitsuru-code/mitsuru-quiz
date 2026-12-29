@@ -64,8 +64,9 @@ Run-Git "log -1 --oneline"
 $headBefore = (& cmd.exe /c "git rev-parse HEAD") -join ''
 
 Write-Log '--- 本体（ichiji/daily.py） ---'
-Write-Log ((& cmd.exe /c "python ichiji/daily.py --agy ""$agy"" --model $model --log ""$cliLog"" 2>&1") -join "`n")
+$body = (& cmd.exe /c "python ichiji/daily.py --agy ""$agy"" --model $model --log ""$cliLog"" 2>&1") -join "`n"
 $code = $LASTEXITCODE
+Write-Log $body
 Write-Log '--- 実行後の状態 ---'
 Run-Git "status --short"
 Run-Git "log -3 --oneline"
@@ -95,6 +96,8 @@ if ($leftover.Count -gt 0) { $verdict += "・未コミットの変更 $($leftove
 if ($null -eq $pending) { $verdict += '・見直し残り 不明' } elseif ($pending -gt 0) { $verdict += "・見直し残り $pending 件" }
 if ($testCode -ne 0) { $verdict += '・試験 不合格' }
 if ($null -eq $exportCode) { $verdict += '・ドライブ なし' } elseif ($exportCode -ne 0) { $verdict += '・ドライブ書き出し 失敗' } else { $verdict += '・ドライブ更新 済み' }
+# 規制改正の照合（daily.py が最後に行う。設定の無い PC では行われないので、何も付かない）
+if ($body -match '(?m)^照合できなかった') { $verdict += '・照合 失敗' } elseif ($body -match '(?m)^前の一覧に無い行: (\d+) 件') { $verdict += "・照合 新しい $($Matches[1]) 件" }
 Write-Log "判定: $verdict"
 Write-Log "=== 終了 $(Get-Date -Format 'yyyy-MM-dd HH:mm:ss') 終了コード $code ==="
 

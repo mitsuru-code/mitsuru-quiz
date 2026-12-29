@@ -6,6 +6,8 @@ agy（Antigravity CLI）に頼むのは、規則で分類できなかった記�
   2026-12-21 判定は終えたが、サンドボックスの中の git ではコミットできなかった
   2026-12-22 途中経過の文章を書いた所で終わった
   2026-12-24 許可の無いコマンドを使おうとして、その場で打ち切られた
+
+最後に、規制改正の照合（impact/match.py）も行う。agy には頼まない（サンドボックスの中からは W: が見えず、実データをモデルに渡さないため）。
 """
 import argparse
 import json
@@ -22,6 +24,8 @@ GENERATED = (*RESULT, "ichiji/state.json", "ichiji/latest.json")  # 自動で作
 COMMIT_MESSAGE = "ichiji: 一次情報を更新（Antigravity）"
 TRIES = 3             # agy に判定を頼む回数と、push がぶつかったときのやり直しの上限
 MAX_ARTICLES = 20000  # 1回に載せる記事の文字数。Windows で1つの命令に渡せる長さ（約3万2千字）に収める
+IMPACT_CONFIG = "ichiji/impact/local.json"   # 照合の設定。これがある PC だけで照合する
+IMPACT_MINUTES = 5    # 照合を待つ長さ（ふつうは数秒）。つながっていない W: を待ち続けないため
 ANSWER = re.compile(r"[\W\d]*([a-z0-9_]+-[0-9a-f]{16})\W+([a-z]+)(?:\W+(important))?\W*")
 
 REVIEW_PROMPT = """一次情報コレクター（ichiji）の記事の分類を見直す。下の{n}件を判定して、答えだけを書く。
@@ -50,9 +54,9 @@ OTHER_PROMPT = """mitsuru-quiz リポジトリの一次情報の定期作業の�
 最後に、行った作業と結果、コミットのID（無ければ理由）を日本語で報告する。"""
 
 
-def run(*cmd, quiet=False):
+def run(*cmd, quiet=False, timeout=None):
     """コマンドを1つ実行する。コマンドと出力は画面（agy-daily.ps1 の記録）に残す。"""
-    p = subprocess.run(cmd, cwd=ROOT, capture_output=True, text=True, encoding="utf-8", errors="replace")
+    p = subprocess.run(cmd, cwd=ROOT, capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=timeout)
     if not quiet:
         print("> " + " ".join("python" if c == sys.executable else c for c in cmd))
         print((p.stdout + p.stderr).strip())
@@ -154,14 +158,22 @@ def other_work(cfg):
     return todo
 
 
-def main(argv=None):
-    p = argparse.ArgumentParser(description="毎朝の実行の本体（agy-daily.ps1 から呼ぶ）")
-    p.add_argument("--agy", required=True, help="agy の場所")
-    p.add_argument("--model", required=True, help="agy で使うモデル")
-    p.add_argument("--log", required=True, help="agy 自身の詳細な記録の置き場所（後ろに「-1.log」などが付く）")
-    args = p.parse_args(argv)
-    cfg = load("config.json")
+def impact():
+    """規制の記録と原材料DB を照らし、まだ一覧に出していない行だけを出力先に書く（変わりの無い日は何も書かない）。
+    記録には件数と公開情報だけが残る。失敗しても見直しの結果は変えず、次の回にもう一度行う。"""
+    if not (ROOT / IMPACT_CONFIG).exists():
+        return
+    try:
+        done = run(sys.executable, "ichiji/impact/match.py", "--new", "--breakdown", "--unmatched", timeout=IMPACT_MINUTES * 60).returncode == 0
+    except subprocess.TimeoutExpired:
+        print(f"[error] 照合が {IMPACT_MINUTES} 分で終わらないので打ち切った（W: などのドライブの接続を確認）")
+        done = False
+    if not done:
+        print("照合できなかった（次の回にもう一度行う）")   # この行と「前の一覧に無い行」は、agy-daily.ps1 が「判定:」に写す
 
+
+def review(args, cfg):
+    """記事の見直しと、そのほかの agy への依頼。戻り値は終了コード。"""
     for n in range(1, TRIES + 1):
         rows = waiting()
         print(f"見直し待ち {len(rows)} 件")
@@ -177,6 +189,18 @@ def main(argv=None):
     else:
         print("連携の未処理とブラウザ収集の対象は無い")
     return 0
+
+
+def main(argv=None):
+    p = argparse.ArgumentParser(description="毎朝の実行の本体（agy-daily.ps1 から呼ぶ）")
+    p.add_argument("--agy", required=True, help="agy の場所")
+    p.add_argument("--model", required=True, help="agy で使うモデル")
+    p.add_argument("--log", required=True, help="agy 自身の詳細な記録の置き場所（後ろに「-1.log」などが付く）")
+    args = p.parse_args(argv)
+    try:
+        return review(args, load("config.json"))
+    finally:
+        impact()  # 見直しが途中で止まった日も行う
 
 
 if __name__ == "__main__":
