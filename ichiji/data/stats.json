@@ -1,8 +1,23 @@
 {
   "category": "stats",
   "label": "統計・経済指標",
-  "updated_at": "2026-12-29T04:58:05+09:00",
+  "updated_at": "2026-12-29T11:55:02+09:00",
   "items": [
+    {
+      "id": "boj-34a7b8b56e72d652",
+      "title": "貸出約定平均金利（11月）",
+      "link": "http://www.boj.or.jp/statistics/dl/loan/yaku/yaku2611.pdf",
+      "published": "2026-12-29T08:50:00+09:00",
+      "summary": "",
+      "source": "日本銀行",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-29T11:55:02+09:00"
+    },
     {
       "id": "prtimes-9a7c59c05bda56b4",
       "title": "葬儀の評価に新しい基準を「故人に何をしてあげられたか」",
