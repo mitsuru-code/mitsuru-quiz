@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-31T02:31:54+09:00",
+  "fetched_at": "2026-12-31T03:31:08+09:00",
   "sources": {
     "egov_pcm": {
       "name": "e-Gov パブリックコメント",
@@ -11,10 +11,66 @@
       "ok": false,
       "error": "https://gallery.intage.co.jp/feed/ → HTTP Error 503: Service Temporarily Unavailable"
     },
+    "kantei": {
+      "name": "首相官邸",
+      "ok": true,
+      "fetched": 25,
+      "new": 0,
+      "skipped": 0
+    },
+    "digital": {
+      "name": "デジタル庁",
+      "ok": true,
+      "fetched": 40,
+      "new": 0,
+      "skipped": 2
+    },
+    "meti": {
+      "name": "経済産業省",
+      "ok": true,
+      "fetched": 19,
+      "new": 0,
+      "skipped": 0
+    },
+    "mlit": {
+      "name": "国土交通省",
+      "ok": true,
+      "fetched": 14,
+      "new": 0,
+      "skipped": 0
+    },
+    "soumu": {
+      "name": "総務省",
+      "ok": true,
+      "fetched": 20,
+      "new": 0,
+      "skipped": 5
+    },
+    "mhlw": {
+      "name": "厚生労働省",
+      "ok": true,
+      "fetched": 40,
+      "new": 0,
+      "skipped": 5
+    },
+    "maff": {
+      "name": "農林水産省",
+      "ok": true,
+      "fetched": 40,
+      "new": 0,
+      "skipped": 0
+    },
     "caa": {
       "name": "消費者庁",
       "ok": true,
       "fetched": 20,
+      "new": 0,
+      "skipped": 0
+    },
+    "fsa": {
+      "name": "金融庁",
+      "ok": true,
+      "fetched": 15,
       "new": 0,
       "skipped": 0
     },
@@ -24,6 +80,13 @@
       "fetched": 60,
       "new": 0,
       "skipped": 19
+    },
+    "prtimes": {
+      "name": "PR TIMES",
+      "ok": true,
+      "fetched": 60,
+      "new": 2,
+      "skipped": 28
     },
     "fsc": {
       "name": "食品安全委員会",
@@ -43,11 +106,48 @@
   "new_counts": {
     "policy": 0,
     "product": 0,
-    "corporate": 0,
+    "corporate": 2,
     "stats": 0,
     "safety": 0,
     "trend": 0,
     "science": 0
   },
-  "new_items": []
+  "new_items": [
+    {
+      "id": "prtimes-e34c00d9414ee8d1",
+      "title": "少数株ドットコム、創業者・山中裕 読書会「鈴木一功・田中亘『バリュエーションの理論と実務』を読む」を3月10日に開催",
+      "link": "https://prtimes.jp/main/html/rd/p/000000650.000158730.html",
+      "published": "2026-12-31T02:10:02+09:00",
+      "summary": "[少数株ドットコム株式会社] 非上場企業の株式流動化プラットフォームを運営する少数株ドットコム株式会社（本社：東京都練馬区、代表取締役会長：山中 裕、以下「当社」）は、2027年3月10日17時より、『バリュエーションの理論と実務』（鈴...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役",
+        "上場"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-31T03:31:08+09:00"
+    },
+    {
+      "id": "prtimes-6f2acc70d2ec93b1",
+      "title": "少数株ドットコム、創業者・山中裕 読書会「ロビン・ウィグルスワース『TRILLIONS』を読む」を3月8日に開催",
+      "link": "https://prtimes.jp/main/html/rd/p/000000649.000158730.html",
+      "published": "2026-12-31T01:10:02+09:00",
+      "summary": "[少数株ドットコム株式会社] 非上場企業の株式流動化プラットフォームを運営する少数株ドットコム株式会社（本社：東京都練馬区、代表取締役会長：山中 裕、以下「当社」）は、2027年3月8日17時より、『TRILLIONS 〈物語〉インデックス・フ...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役",
+        "上場"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-31T03:31:08+09:00"
+    }
+  ]
 }
