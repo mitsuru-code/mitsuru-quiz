@@ -1,67 +1,115 @@
 {
-  "fetched_at": "2026-12-30T00:43:33+00:00",
-  "now_ms": 1798591413786,
+  "fetched_at": "2026-12-30T07:57:31+00:00",
+  "now_ms": 1798617451473,
   "counts": {
     "Yahoo!ニュース": 8,
     "時事ドットコム": 10,
-    "NHK": 0,
+    "NHK": 7,
     "ITmedia": 12,
     "ナゾロジー": 10
   },
   "candidates": [
     {
-      "doc_id": "yahoo-7557c7d9b9d20de9",
-      "title": "能登地震でビル倒壊 望む原因究明",
+      "doc_id": "yahoo-021063eabcc5abb7",
+      "title": "年末終値6万1060円 年1万円超上昇",
       "source": "Yahoo!ニュース",
-      "link": "https://news.yahoo.co.jp/pickup/6608124"
+      "link": "https://news.yahoo.co.jp/pickup/6608178"
     },
     {
-      "doc_id": "yahoo-76ba256b3fcf5c8e",
-      "title": "中国海警船 一部を南シナ海に融通",
+      "doc_id": "yahoo-ecfa823e435a12eb",
+      "title": "福岡県議と議会事務局の関係 証言",
       "source": "Yahoo!ニュース",
-      "link": "https://news.yahoo.co.jp/pickup/6608130"
+      "link": "https://news.yahoo.co.jp/pickup/6608174"
     },
     {
-      "doc_id": "yahoo-d579925d2d4ede93",
-      "title": "大阪の住宅火災 男女2人死亡確認",
+      "doc_id": "yahoo-77efdcb3e4dd09f7",
+      "title": "北海道で15台絡む事故 路面は圧雪",
       "source": "Yahoo!ニュース",
-      "link": "https://news.yahoo.co.jp/pickup/6608133"
+      "link": "https://news.yahoo.co.jp/pickup/6608169"
     },
     {
-      "doc_id": "yahoo-9383e4af4563ca80",
-      "title": "AI時代のサイバー攻撃 どう備える",
+      "doc_id": "yahoo-54bff13b4d7d65dd",
+      "title": "隣人男性への強盗殺人疑い 再逮捕",
       "source": "Yahoo!ニュース",
-      "link": "https://news.yahoo.co.jp/pickup/6608122"
+      "link": "https://news.yahoo.co.jp/pickup/6608173"
     },
     {
-      "doc_id": "yahoo-610f6249e35629aa",
-      "title": "刃物持った男を警官制圧 男は死亡",
+      "doc_id": "yahoo-ff93cb39ea1e403f",
+      "title": "秋葉原のミルクスタンド 休業へ",
       "source": "Yahoo!ニュース",
-      "link": "https://news.yahoo.co.jp/pickup/6608123"
+      "link": "https://news.yahoo.co.jp/pickup/6608172"
     },
     {
-      "doc_id": "yahoo-ab2162d905bdd9c6",
-      "title": "ダラダラ飲み注意 歯溶かす酸蝕症",
+      "doc_id": "yahoo-dd6b591baae7db55",
+      "title": "ニューイヤー駅伝 黒田朝日は5区",
       "source": "Yahoo!ニュース",
-      "link": "https://news.yahoo.co.jp/pickup/6608126"
+      "link": "https://news.yahoo.co.jp/pickup/6608182"
     },
     {
-      "doc_id": "yahoo-4cb12860093c98e1",
-      "title": "レコ大生放送 ハロプロ2名が欠席",
+      "doc_id": "yahoo-0ebc0d5960b8a241",
+      "title": "たむらけんじ 双子誕生を発表",
       "source": "Yahoo!ニュース",
-      "link": "https://news.yahoo.co.jp/pickup/6608118"
+      "link": "https://news.yahoo.co.jp/pickup/6608163"
     },
     {
-      "doc_id": "yahoo-a523227aa32de4e7",
-      "title": "尚弥の全ベルト返上 会見直前決定",
+      "doc_id": "yahoo-445dd1b620e1373c",
+      "title": "堂本光一 第1子誕生を発表",
       "source": "Yahoo!ニュース",
-      "link": "https://news.yahoo.co.jp/pickup/6608129"
+      "link": "https://news.yahoo.co.jp/pickup/6608171"
     },
     {
-      "doc_id": "jiji-8174589d2897d50d",
-      "title": "日本は「最も重大な脅威」 米キューバ攻撃「一線越えた」―金正恩氏",
+      "doc_id": "jiji-23213a8899b4e924",
+      "title": "金正恩氏、日本は「最も重大な脅威」 米軍のキューバ攻撃「一線越えた」",
       "source": "時事ドットコム",
-      "link": "https://www.jiji.com/jc/article?k=2026123000205&g=pol"
+      "link": "https://www.jiji.com/jc/article?k=2026123000205&g=int"
+    },
+    {
+      "doc_id": "jiji-23239696e0b24601",
+      "title": "宮崎友花が２年ぶり優勝 渡辺勇大、田口真彩組は連覇―全日本バドミントン",
+      "source": "時事ドットコム",
+      "link": "https://www.jiji.com/jc/article?k=2026123000548&g=spo"
+    },
+    {
+      "doc_id": "jiji-432f7b6b7fcde23a",
+      "title": "ＡＩ「ジェミニ」のコード流出 サイバー攻撃で―米グーグル",
+      "source": "時事ドットコム",
+      "link": "https://www.jiji.com/jc/article?k=2026123000340&g=int"
+    },
+    {
+      "doc_id": "jiji-473f6bc1b0046f02",
+      "title": "【独自】譲渡車両に欧州式信号対応案 「Ｅ５系」「Ｅ３系」―印高速鉄道",
+      "source": "時事ドットコム",
+      "link": "https://www.jiji.com/jc/article?k=2026123000578&g=int"
+    },
+    {
+      "doc_id": "jiji-74b2af6db4c6bd2a",
+      "title": "トランプ氏、「忍耐に限り」と警告 米国務長官、キューバ元議長孫と接触",
+      "source": "時事ドットコム",
+      "link": "https://www.jiji.com/jc/article?k=2026123000266&g=int"
+    },
+    {
+      "doc_id": "jiji-86529e8a9a704791",
+      "title": "台湾統一は「望む時期に追求」 中国報告書で分析―米国防総省",
+      "source": "時事ドットコム",
+      "link": "https://www.jiji.com/jc/article?k=2026123000571&g=int"
+    },
+    {
+      "doc_id": "jiji-b8f063662ccbb8bc",
+      "title": "北朝鮮の暗号資産窃取、過去最高額に 「外貨調達の核心的手段」―韓国情報機関",
+      "source": "時事ドットコム",
+      "link": "https://www.jiji.com/jc/article?k=2026123000559&g=int"
+    },
+    {
+      "doc_id": "jiji-181929ed4e518560",
+      "title": "元成城署長らが墓参り 世田谷一家殺害２６年",
+      "source": "時事ドットコム",
+      "link": "https://www.jiji.com/jc/article?k=2026123000584&g=int"
+    },
+    {
+      "doc_id": "jiji-9603e933643d399f",
+      "title": "恒村友香子、ママで復活Ｖ ロス五輪挑戦も視野―レスリング",
+      "source": "時事ドットコム",
+      "link": "https://www.jiji.com/jc/article?k=2026123000556&g=spo"
     },
     {
       "doc_id": "jiji-dc52b53705d39782",
@@ -70,52 +118,64 @@
       "link": "https://www.jiji.com/jc/article?k=2026123000155&g=int"
     },
     {
-      "doc_id": "jiji-95afe39aedf542ef",
-      "title": "金正恩（キム・ジョンウン）氏は移動式ＩＣＢＭが１月から即応態勢に入ると述べた",
-      "source": "時事ドットコム",
-      "link": "https://www.jiji.com/jc/article?k=2026123000204&g=flash"
+      "doc_id": "nhk-7ee58c53f807f965",
+      "title": "東北新幹線 東京～盛岡の上下線で運転見合わせ 異音のため",
+      "source": "NHK",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261230de99495"
     },
     {
-      "doc_id": "jiji-bf2aecfbcff5799f",
-      "title": "ＡＩ株高の恩恵縮小 ２７年の米成長減速か―専門家",
-      "source": "時事ドットコム",
-      "link": "https://www.jiji.com/jc/article?k=2026122900546&g=int"
+      "doc_id": "nhk-d8de663f2e5c9a3b",
+      "title": "株価 6万1000円余でことしの取引終える 年末終値では過去最高",
+      "source": "NHK",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261230de99429"
     },
     {
-      "doc_id": "jiji-86b16708cecb5f8c",
-      "title": "両立なるか「厳格化」と「円滑化」 外国人入国の事前審査、２８年度導入",
-      "source": "時事ドットコム",
-      "link": "https://www.jiji.com/jc/article?k=2026122900534&g=pol"
+      "doc_id": "nhk-e6c7a0eeef7b8ae2",
+      "title": "米大統領 「キューバと日々協議」 詳細明らかにせず情勢不透明",
+      "source": "NHK",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261230de99423"
     },
     {
-      "doc_id": "jiji-dac197a4dd22cf46",
-      "title": "ＮＹ株小幅続落、２５ドル安 長期金利上昇を嫌気",
-      "source": "時事ドットコム",
-      "link": "https://www.jiji.com/jc/article?k=2026123000162&g=int"
+      "doc_id": "nhk-37938e9ca795d73b",
+      "title": "世田谷一家殺害事件 未解決のまま26年 遺族の会が早期解決訴え",
+      "source": "NHK",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261230de99426"
     },
     {
-      "doc_id": "jiji-22dcc681e78be09b",
-      "title": "遺族「解決願うばかり」 悲しみと向き合う集いも―世田谷一家殺害２６年",
-      "source": "時事ドットコム",
-      "link": "https://www.jiji.com/jc/article?k=2026122900544&g=soc"
+      "doc_id": "nhk-22a0f361f6f56fb0",
+      "title": "陸自隊員死亡 元隊員「医師資格持つ自衛隊関係者に相談」",
+      "source": "NHK",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261230de99338"
     },
     {
-      "doc_id": "jiji-a84ca4cdd3c4fe42",
-      "title": "妻子救えず、背負う十字架 真相究明、司法に託す―ビル倒壊の遺族・能登地震",
-      "source": "時事ドットコム",
-      "link": "https://www.jiji.com/jc/article?k=2026122900542&g=soc"
+      "doc_id": "nhk-fd4443469b2effc3",
+      "title": "「ロシアがNATOの結束を乱そうとしている」 ポーランド首相",
+      "source": "NHK",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261230de99386"
     },
     {
-      "doc_id": "jiji-8c954d6ebb2a13c5",
-      "title": "米経済、強まるＡＩ依存 投資失速なら打撃に―規制リスクも",
-      "source": "時事ドットコム",
-      "link": "https://www.jiji.com/jc/article?k=2026122900539&g=int"
+      "doc_id": "nhk-5e71cf0a0e48be68",
+      "title": "ウクライナ軍「2027年はクリミアのロシア軍を徹底的に弱体化」",
+      "source": "NHK",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261230de99398"
     },
     {
-      "doc_id": "jiji-2d6d18753e372286",
-      "title": "アンソロＣＥＯら議会証言へ ２月、安全性巡り―米下院",
-      "source": "時事ドットコム",
-      "link": "https://www.jiji.com/jc/article?k=2026123000158&g=int"
+      "doc_id": "itmedia-ba5dd2ff802c4177",
+      "title": "海賊版より厄介？ ファンがAIで先に作る“アニメの続き”に、業界はどう向き合うか",
+      "source": "ITmedia",
+      "link": "https://www.itmedia.co.jp/news/article/2612/30/2000004475/"
+    },
+    {
+      "doc_id": "itmedia-be4473a4b98eb17e",
+      "title": "パスキー対応103サイトを検証→安全基準を全て満たしたサイトは「ゼロ」 原因はサイト側の実装 独大学が調査",
+      "source": "ITmedia",
+      "link": "https://www.itmedia.co.jp/news/article/2612/30/2000004460/"
+    },
+    {
+      "doc_id": "itmedia-c14fbddebff8e37c",
+      "title": "AIが進化しても残る難題 「リアルタイム翻訳」は会話に合う訳し方を選べるか",
+      "source": "ITmedia",
+      "link": "https://www.itmedia.co.jp/news/article/2612/30/2000004456/"
     },
     {
       "doc_id": "itmedia-b11e992426419eb0",
@@ -172,22 +232,22 @@
       "link": "https://www.itmedia.co.jp/news/article/2612/27/2000004423/"
     },
     {
-      "doc_id": "itmedia-b50d4035ac4b52c8",
-      "title": "海南の家庭用品76社、AIで新分野へ 国のクラスター計画承認 ペット・介護用品に挑む",
-      "source": "ITmedia",
-      "link": "https://www.itmedia.co.jp/news/article/2612/28/2000004457/"
+      "doc_id": "nazology-5a55270a298a3463",
+      "title": "ヒツジの群れがドローンについて餌場へ行くことを覚えた",
+      "source": "ナゾロジー",
+      "link": "https://nazology.kusuguru.co.jp/archives/222126"
     },
     {
-      "doc_id": "itmedia-7243dbad829a586a",
-      "title": "クレディセゾン、不正アクセスで顧客情報が一部漏えいか 「組み込みIDの無効化が完全ではなかった」",
-      "source": "ITmedia",
-      "link": "https://www.itmedia.co.jp/news/article/2612/28/2000004453/"
+      "doc_id": "nazology-a8ae716dc944054b",
+      "title": "小惑星のかけらを手に入れた「3番目の国」が誕生",
+      "source": "ナゾロジー",
+      "link": "https://nazology.kusuguru.co.jp/archives/219165"
     },
     {
-      "doc_id": "itmedia-fcfdabd1d7b17bb0",
-      "title": "イケア、約288万人の会員情報漏えいの可能性 委託先に不正アクセス",
-      "source": "ITmedia",
-      "link": "https://www.itmedia.co.jp/news/article/2612/28/2000004451/"
+      "doc_id": "nazology-1c5c57a3d2bbc990",
+      "title": "マウスもじゃんけんのような駆け引きで相手に読まれない手を選んでいた",
+      "source": "ナゾロジー",
+      "link": "https://nazology.kusuguru.co.jp/archives/222125"
     },
     {
       "doc_id": "nazology-7bd1309386dcf05b",
@@ -230,24 +290,6 @@
       "title": "100年前の予言どおり、電子の波が金属の中に閉じ込められていた",
       "source": "ナゾロジー",
       "link": "https://nazology.kusuguru.co.jp/archives/222119"
-    },
-    {
-      "doc_id": "nazology-b3c7843aa8b87a08",
-      "title": "子ども時代が「先の読めない日々」だった人ほど、大人になって意地悪になりやすい",
-      "source": "ナゾロジー",
-      "link": "https://nazology.kusuguru.co.jp/archives/222124"
-    },
-    {
-      "doc_id": "nazology-17c534aa439b6964",
-      "title": "やせ薬「マンジャロ」を実際に使う人は治験ほどやせないと判明",
-      "source": "ナゾロジー",
-      "link": "https://nazology.kusuguru.co.jp/archives/219065"
-    },
-    {
-      "doc_id": "nazology-843e69a56a9b3c21",
-      "title": "洞窟で夜な夜な飛び回るコウモリの「レイブ」を記録",
-      "source": "ナゾロジー",
-      "link": "https://nazology.kusuguru.co.jp/archives/222122"
     }
   ]
 }
