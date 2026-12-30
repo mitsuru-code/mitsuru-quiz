@@ -731,6 +731,37 @@ class CollectorTest(unittest.TestCase):
             _, _, imp, _ = collect.classify({"title": title}, src[key], cfg)
             self.assertEqual("規制:消費税率" in imp, want, title)
 
+    def test_shipped_config_catches_rice_rule(self):
+        """出荷時の設定で、米穀の省令改正案（2026-12-23の実物）が規制ウォッチに入り、米の流通統計は入らないこと。"""
+        cfg = json.loads((Path(collect.__file__).parent / "config.json").read_text(encoding="utf-8"))
+        self.assertEqual(collect.validate(cfg), [])
+        by_key = {s["key"]: s for s in cfg["sources"]}
+        for key, title, want in [
+            ("egov_pcm", "米穀の出荷販売事業者が遵守すべき事項を定める省令及び米穀等の取引等に係る情報の記録に関する省令の一部を改正する省令案についての意見・情報の募集について", True),
+            ("maff", "令和8年11月の米穀流通の動向（集荷、販売、民間在庫）", False),
+        ]:
+            _, _, imp, _ = collect.classify({"title": title, "summary": ""}, by_key[key], cfg)
+            self.assertEqual("規制:米穀" in imp, want, title)
+
+    def test_second_look_lists_unmarked_food_items(self):
+        """念のため確認: 規制の印が無い食品系の意見募集だけを件名で出し、印は付けず、論点の抜き出しにも回さない。"""
+        cfg = json.loads((Path(collect.__file__).parent / "config.json").read_text(encoding="utf-8"))
+        name = next(s["name"] for s in cfg["sources"] if s["key"] == "egov_pcm")
+
+        def item(n, summary, days=1, source=name, reasons=()):
+            return {"id": f"e-{n}", "title": f"規則の改正案{n}", "link": f"https://example.go.jp/{n}", "source": source, "category": "policy",
+                    "published": (NOW - collect.timedelta(days=days)).isoformat(), "summary": summary, "important_reasons": list(reasons)}
+        store = {"policy": [item(1, "農林水産省農産局"), item(2, "国土交通省航空局"), item(3, "農林水産省", days=20),
+                            item(4, "農林水産省", source="別の発表元"), item(5, "農林水産省", reasons=["規制:添加物"])]}
+        self.assertEqual([it["id"] for it in collect.second_look_items(store, cfg, NOW)], ["e-1"])
+        self.assertIn("## 念のため確認（規制の語に当たらなかった食品系の意見募集 1 件", collect.build_digest(store, cfg, NOW, {}))
+        self.assertEqual(store["policy"][0]["important_reasons"], [])
+        self.assertEqual([r["id"] for r in collect.write_regulation(store, cfg, NOW, 14)], ["e-5"])
+        del cfg["regulation_watch"]["second_look"]
+        self.assertEqual(collect.second_look_items(store, cfg, NOW), [])  # 設定が無ければ出さない
+        cfg["regulation_watch"]["second_look"] = {"sources": ["nai"], "words": []}
+        self.assertEqual(len([e for e in collect.validate(cfg) if "second_look" in e]), 2)
+
     def test_shipped_regulation_extra_is_valid(self):
         """リポジトリに入れてある「手で足す記事」が全件使えること（書き間違いがあると黙って対象から外れるため）。"""
         collect.REGULATION_EXTRA = self.orig["REGULATION_EXTRA"]

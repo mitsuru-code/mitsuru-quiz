@@ -724,6 +724,11 @@ def build_digest(store, cfg, now, run_new):
         lines += ["## 規制ウォッチ（食品の表示・添加物・基準値・消費税率などの制度変更。直近14日）", ""]
         lines += [f"- ⭐ {fmt_line(it)}" for it in reg]
         lines.append("")
+    second = second_look_items(store, cfg, now)
+    if second:
+        lines += [f"## 念のため確認（規制の語に当たらなかった食品系の意見募集 {len(second)} 件。直近14日）", ""]
+        lines += [f"- {fmt_line(it)}" for it in second]
+        lines.append("")
     for key, cat in cfg["categories"].items():
         items = store.get(key, [])
         recent = items[:15]
@@ -799,6 +804,21 @@ def regulation_items(store, now, days=14):
     since = (now - timedelta(days=days)).strftime("%Y-%m-%d")
     out = [it for items in store.values() for it in items
            if is_regulation(it) and ((it.get("published") or it.get("collected_at") or "")[:10] >= since)]
+    return sorted(out, key=sort_key, reverse=True)
+
+
+def second_look_items(store, cfg, now, days=14):
+    """規制の印が付かなかった記事のうち、食品に関わる省庁・部局の意見募集など、人が件名を見ておくもの（新しい順）。
+    語のリストに無い規制の見落としに気づくための欄で、印は付けず、論点の抜き出しにも回さない。"""
+    rw = cfg.get("regulation_watch") or {}
+    sl = rw.get("second_look") or {}
+    names = {s["name"] for s in cfg.get("sources", []) if s.get("key") in sl.get("sources", [])}
+    since = (now - timedelta(days=days)).strftime("%Y-%m-%d")
+    out = [it for items in store.values() for it in items
+           if it.get("source") in names and not is_regulation(it)
+           and (it.get("published") or it.get("collected_at") or "")[:10] >= since
+           and hits(f"{it['title']} {it.get('summary') or ''}", sl.get("words", []))
+           and not hits(it["title"], rw.get("exclude", []))]
     return sorted(out, key=sort_key, reverse=True)
 
 
@@ -1225,6 +1245,14 @@ def validate(cfg):
         for k in rw.get("sources", []):
             if k not in known:
                 errors.append(f"regulation_watch.sources の '{k}' が sources にありません")
+        sl = rw.get("second_look")
+        if sl is not None:
+            words = sl.get("words")
+            if not isinstance(words, list) or not words or not all(isinstance(w, str) and w.strip() for w in words):
+                errors.append("regulation_watch.second_look.words は空でない文字列のリストにする")
+            for k in sl.get("sources", []):
+                if k not in known:
+                    errors.append(f"regulation_watch.second_look.sources の '{k}' が sources にありません")
     tv = cfg.get("trivia")
     if tv is not None:
         known = {s.get("key") for s in cfg.get("sources", [])}

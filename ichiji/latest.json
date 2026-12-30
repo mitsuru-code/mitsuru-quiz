@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-29T15:52:44+09:00",
+  "fetched_at": "2026-12-30T09:28:33+09:00",
   "sources": {
     "egov_pcm": {
       "name": "e-Gov パブリックコメント",
@@ -21,9 +21,9 @@
     "tdnet": {
       "name": "TDnet適時開示",
       "ok": true,
-      "fetched": 156,
+      "fetched": 59,
       "new": 0,
-      "skipped": 66
+      "skipped": 26
     },
     "fsc": {
       "name": "食品安全委員会",

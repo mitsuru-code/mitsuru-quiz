@@ -1,8 +1,59 @@
 {
   "category": "policy",
   "label": "政策・法令",
-  "updated_at": "2026-12-29T11:55:02+09:00",
+  "updated_at": "2026-12-30T03:45:30+09:00",
   "items": [
+    {
+      "id": "prtimes-5b5f4f672f385094",
+      "title": "【12/29より】「決算前に考える！設備投資と補助金の上手な活用法セミナー」の無料配信を開始します！【助成金なう】",
+      "link": "https://prtimes.jp/main/html/rd/p/000002310.000080271.html",
+      "published": "2026-12-29T21:10:02+09:00",
+      "summary": "[株式会社ナビット] [画像: https://prcdn.freetls.fastly.net/release_image/80271/2310/80271-2310-9fd332a6067718d06f7f17cb37ab424d-1280x720.png?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "policy",
+      "matched_keywords": [
+        "補助金"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-29T22:44:54+09:00"
+    },
+    {
+      "id": "prtimes-4b507a66362034c5",
+      "title": "【モクシー東京錦糸町】 環境に配慮した宿泊施設に授与される国際エコラベル「グリーンキー (Green Key)」を2年連続で取得",
+      "link": "https://prtimes.jp/main/html/rd/p/000002995.000011305.html",
+      "published": "2026-12-29T17:40:32+09:00",
+      "summary": "[マリオット・インターナショナル ジャパン] マリオット・インターナショナルが展開するライフスタイルホテルモクシー東京錦糸町（東京都墨田区江東橋3-4-2、総支配人：高田恵）は、世界で最も歴史あるサステナビリティ認証制度のひとつである国際エコラベル...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "policy",
+      "matched_keywords": [
+        "制度"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-29T19:46:33+09:00"
+    },
+    {
+      "id": "tdnet-59c6cdd0099b14f0",
+      "title": "ピックルスＨＤ:株主優待制度の内容決定に関するお知らせ",
+      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261229504797.pdf=",
+      "published": "2026-12-29T15:50:00+09:00",
+      "summary": "株主優待制度の内容決定に関するお知らせ",
+      "source": "TDnet適時開示",
+      "source_kind": "決算・開示",
+      "category": "policy",
+      "matched_keywords": [
+        "制度"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-30T03:45:30+09:00"
+    },
     {
       "id": "prtimes-6a88390b79e69727",
       "title": "災害支援を「善意」から「つながる仕組み」へ。行政・社協・NPO・企業・専門職が一緒に動く「第14回 協働型災害訓練 in 杉戸」（2027年2月5日・6日）の参加者を募集",
@@ -4721,8 +4772,10 @@
         "改正",
         "省令"
       ],
-      "important": false,
-      "important_reasons": [],
+      "important": true,
+      "important_reasons": [
+        "規制:米穀"
+      ],
       "decided_by": "rule",
       "collected_at": "2026-12-24T11:48:31+09:00"
     },
