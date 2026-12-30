@@ -37,6 +37,7 @@ REPO = HERE.parent.parent
 REGULATION_DIR = HERE.parent / "regulation"
 SYNONYMS_PATH = HERE / "synonyms.json"
 LOCAL_CONFIG = HERE / "local.json"
+LOCAL_SYNONYMS = "local.synonyms.json"   # 商品名など公開できない語の辞書。設定ファイルと同じフォルダに置く（git の対象外。無くてもよい）
 JST = timezone(timedelta(hours=9))
 MIN_TERM = 2          # 部分一致に使う語の最短の長さ（「乳」が「乳化剤」に当たるのを防ぐ。1文字の語は、辞書の one_char の字のほかは、欄の区切りごとの完全一致だけで使う）
 SEP = re.compile(r"[\s、,，。・/／:：;；+＋&＆()（）\[\]［］「」]+")
@@ -131,9 +132,18 @@ def init_config(db_pattern, out_dir, path=None):
     return cfg
 
 
-def load_words(path=SYNONYMS_PATH):
-    """照合に使う言葉の辞書。同じものの別の書き方・その品目に入る食品名・字は含むが別のもの・部分一致に使ってよい1文字。"""
+def load_words(path=SYNONYMS_PATH, extra=None):
+    """照合に使う言葉の辞書。同じものの別の書き方・その品目に入る食品名・字は含むが別のもの・部分一致に使ってよい1文字。
+    extra は PC だけに置く辞書（商品名など。あれば、公開の辞書に足す）。"""
     d = json.loads(Path(path).read_text(encoding="utf-8"))
+    if extra and Path(extra).exists():
+        add = json.loads(Path(extra).read_text(encoding="utf-8"))
+        for f in ("groups", "one_char"):
+            d[f] = [*d.get(f, []), *add.get(f, [])]
+        for f in ("members", "not"):
+            both = d.setdefault(f, {})
+            for k, vs in add.get(f, {}).items():
+                both[k] = [*both.get(k, []), *vs]
     groups, label = {}, {}
     for g in d.get("groups", []):
         for t in g:
@@ -343,7 +353,7 @@ def main(argv=None):
     now = datetime.now(JST)
     regs = load_regulations(args.days, now)
     _, db = read_db(cfg)
-    hits, grouped, skipped = match(regs, db, load_words())
+    hits, grouped, skipped = match(regs, db, load_words(extra=config_path(args.config).with_name(LOCAL_SYNONYMS)))
     hit_lines = {h["db_line"] for h in hits}
     rows, rest = list_rows(regs, hits, grouped, skipped), [r for r in db if r["line"] not in hit_lines]
     marks = compare([*rows, *(db if args.unmatched else ())], state.get("marks", {}))

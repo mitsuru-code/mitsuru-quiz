@@ -150,6 +150,23 @@ class ImpactTest(unittest.TestCase):
                 if field == "not" and match.norm(left) in searched and match.norm(left) not in map(match.norm, d["members"]):
                     self.assertEqual([r for r in rights if match.norm(left) not in match.norm(r)], [], left)   # 左の字を含まない除外は効かない
 
+    def test_flour_grades_soba_sauces_and_colors(self):
+        """「小麦粉」と書かれない小麦粉の呼び名に当て、そばつゆ・トマト色素には当てない。"""
+        for name, same, other in (("小麦", ["国内準強力２３", "国内中力", "国外中力", "生パスタ用粉"], ["大麦全粒粉"]),
+                                  ("そば", ["石臼挽き蕎麦粉", "蕎麦用そば粉"], ["肉蕎麦つゆ", "もりそばベース", "蕎麦用だし"]),
+                                  ("トマト", ["トマトピューレー"], ["かまぼこ（トマト色素）"]),
+                                  ("とうがらし", ["赤唐輪切り"], ["ブラックペッパー"])):
+            self.assertEqual(self.by_name({"type": "規格基準", "name": name}, same + other), (same, []), name)
+
+    def test_local_dictionary_is_added(self):
+        """商品名の辞書は、ファイルがあるときだけ足す。公開の辞書の語も残る。"""
+        path = self.tmp / match.LOCAL_SYNONYMS
+        self.assertEqual(match.load_words(extra=path), self.words)
+        path.write_text(json.dumps({"groups": [["小麦", "試験銘柄"]], "not": {"そば": ["試験そば"]}}, ensure_ascii=False), encoding="utf-8")
+        self.words = match.load_words(extra=path)
+        self.assertEqual(self.by_name({"type": "規格基準", "name": "小麦"}, ["試験銘柄Ａ", "強力粉", "砂糖"])[0], ["試験銘柄Ａ", "強力粉"])
+        self.assertEqual(self.by_name({"type": "規格基準", "name": "そば"}, ["そば粉", "試験そば", "焼そば"])[0], ["そば粉"])
+
     def test_crop_limits_list_names_and_group_allergens(self):
         wheat = {"type": "規格基準", "name": "小麦", "detail": "基準値の例"}
         names = ["強力粉", "合わせ調味料", "天ぷら粉"]
