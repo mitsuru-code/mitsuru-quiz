@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-30T19:12:14+09:00",
+  "fetched_at": "2026-12-30T20:11:55+09:00",
   "sources": {
     "egov_pcm": {
       "name": "e-Gov パブリックコメント",
@@ -16,6 +16,55 @@
       "ok": false,
       "error": "https://www.nao.ac.jp/atom.xml → <urlopen error [Errno 101] Network is unreachable>"
     },
+    "kantei": {
+      "name": "首相官邸",
+      "ok": true,
+      "fetched": 25,
+      "new": 1,
+      "skipped": 0
+    },
+    "digital": {
+      "name": "デジタル庁",
+      "ok": true,
+      "fetched": 40,
+      "new": 0,
+      "skipped": 2
+    },
+    "meti": {
+      "name": "経済産業省",
+      "ok": true,
+      "fetched": 19,
+      "new": 0,
+      "skipped": 0
+    },
+    "mlit": {
+      "name": "国土交通省",
+      "ok": true,
+      "fetched": 14,
+      "new": 0,
+      "skipped": 0
+    },
+    "soumu": {
+      "name": "総務省",
+      "ok": true,
+      "fetched": 20,
+      "new": 0,
+      "skipped": 5
+    },
+    "mhlw": {
+      "name": "厚生労働省",
+      "ok": true,
+      "fetched": 40,
+      "new": 0,
+      "skipped": 5
+    },
+    "maff": {
+      "name": "農林水産省",
+      "ok": true,
+      "fetched": 40,
+      "new": 0,
+      "skipped": 0
+    },
     "caa": {
       "name": "消費者庁",
       "ok": true,
@@ -23,12 +72,26 @@
       "new": 0,
       "skipped": 0
     },
+    "fsa": {
+      "name": "金融庁",
+      "ok": true,
+      "fetched": 15,
+      "new": 0,
+      "skipped": 0
+    },
     "tdnet": {
       "name": "TDnet適時開示",
       "ok": true,
-      "fetched": 59,
-      "new": 0,
-      "skipped": 26
+      "fetched": 119,
+      "new": 4,
+      "skipped": 45
+    },
+    "prtimes": {
+      "name": "PR TIMES",
+      "ok": true,
+      "fetched": 60,
+      "new": 6,
+      "skipped": 33
     },
     "fsc": {
       "name": "食品安全委員会",
@@ -43,23 +106,213 @@
       "fetched": 36,
       "new": 0,
       "skipped": 1
-    },
-    "u_tokyo": {
-      "name": "東京大学",
-      "ok": true,
-      "fetched": 17,
-      "new": 0,
-      "skipped": 3
     }
   },
   "new_counts": {
-    "policy": 0,
-    "product": 0,
-    "corporate": 0,
+    "policy": 1,
+    "product": 3,
+    "corporate": 7,
     "stats": 0,
     "safety": 0,
     "trend": 0,
     "science": 0
   },
-  "new_items": []
+  "new_items": [
+    {
+      "id": "kantei-6ab2b87fd9550212",
+      "title": "高市総理は日本取引所グループ大納会に出席しました",
+      "link": "https://www.kantei.go.jp/jp/105/actions/202612/30dainoukai.html",
+      "published": "2026-12-31T00:30:00+09:00",
+      "summary": "",
+      "source": "首相官邸",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-30T20:11:55+09:00"
+    },
+    {
+      "id": "tdnet-47acdaeee189c779",
+      "title": "三井住友:YES BANK Limited株式の追加取得および三井住友銀行のインド拠点との合併を通じた連結子会社化について",
+      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261224502804.pdf=",
+      "published": "2026-12-30T19:15:00+09:00",
+      "summary": "YES BANK Limited株式の追加取得および三井住友銀行のインド拠点との合併を通じた連結子会社化について",
+      "source": "TDnet適時開示",
+      "source_kind": "決算・開示",
+      "category": "corporate",
+      "matched_keywords": [
+        "合併",
+        "子会社"
+      ],
+      "important": true,
+      "important_reasons": [
+        "合併"
+      ],
+      "decided_by": "rule",
+      "collected_at": "2026-12-30T20:11:55+09:00"
+    },
+    {
+      "id": "prtimes-890cf3221f42a5b5",
+      "title": "Koh株式会社、老人ホーム紹介センター「ロイヤル幸せ介護」の新テレビCMを企画・制作。1月4日より関東エリアで放送開始",
+      "link": "https://prtimes.jp/main/html/rd/p/000000002.000197448.html",
+      "published": "2026-12-30T17:15:17+09:00",
+      "summary": "[Koh株式会社] Koh株式会社（本社：東京都渋谷区、代表取締役：貞包みゆき、以下Koh）は、Royals株式会社が運営する老人ホーム紹介センター「ロイヤル幸せ介護」の新テレビCMについて、企画・演出・撮影・編集を担当しました。 ...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-30T20:11:55+09:00"
+    },
+    {
+      "id": "prtimes-dfaf7e4d031a5135",
+      "title": "道後の旅にちょっと贅沢な食事を。創業78年の老舗「すし丸」の道後店が、ネット予約限定「道後の宴」コースを提供開始",
+      "link": "https://prtimes.jp/main/html/rd/p/000000730.000004256.html",
+      "published": "2026-12-30T17:15:17+09:00",
+      "summary": "[三福グループ] 道後温泉本館そばで寿司や愛媛の郷土料理を提供する「日本料理 すし丸 道後店」（愛媛県松山市）は、2026年12月1日から、ネット予約限定の「道後の宴（うたげ）コース」の予約受付を開始しました。お造りや季節の...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "提供開始"
+      ],
+      "important": true,
+      "important_reasons": [
+        "提供開始"
+      ],
+      "decided_by": "rule",
+      "collected_at": "2026-12-30T20:11:55+09:00"
+    },
+    {
+      "id": "prtimes-41ad8ab162fd3157",
+      "title": "PixAI、コミックマーケット109で「世界からの年賀状」を展開――5カ国のクリエイターが描いた年賀状を会場とゆりかもめに掲出",
+      "link": "https://prtimes.jp/main/html/rd/p/000000125.000173726.html",
+      "published": "2026-12-30T17:15:17+09:00",
+      "summary": "[Metanomaly株式会社] AI創作プラットフォーム「PixAI」を運営するMetanomaly株式会社（本社：東京都渋谷区、代表取締役：レイブン・ガオ）は、コミックマーケット109（会期：2026年12月29日（火）～31日（木）、会場：東京ビッグサイ...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-30T20:11:55+09:00"
+    },
+    {
+      "id": "prtimes-572f187644fe6f94",
+      "title": "枕に巻き巻き、枕専用のタオルが福袋に！これで毎日、タオル感触でおやすみいただけます。簡単取り付け、簡単お洗濯、今お使いの枕に使える「枕に巻いて使うピロータオルセット」5色5枚セットが5,500円で発売",
+      "link": "https://prtimes.jp/main/html/rd/p/000000630.000010285.html",
+      "published": "2026-12-30T17:15:17+09:00",
+      "summary": "[まくら株式会社] [画像1: https://prcdn.freetls.fastly.net/release_image/10285/630/10285-630-674d7bb24a527aa4fbae29d03b6ad958-1507x1044.png?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "発売"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-30T20:11:55+09:00"
+    },
+    {
+      "id": "prtimes-d0c3c33b1af76bde",
+      "title": "京都・天橋立の老舗青果卸【宇野青果】が手がける、ブルーベリー×日本茶のノンアルコール飲料『CRAFT JAPANESE TEA ブルーベリー緑茶ティー』公式オンラインショップにて全国販売開始",
+      "link": "https://prtimes.jp/main/html/rd/p/000000002.000197281.html",
+      "published": "2026-12-30T17:15:17+09:00",
+      "summary": "[宇野青果株式会社] [画像1: https://prcdn.freetls.fastly.net/release_image/197281/2/197281-2-2feb86a38bec307362ebc64f38e7e035-2720x1530.jpg?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&am...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "販売開始"
+      ],
+      "important": true,
+      "important_reasons": [
+        "販売開始"
+      ],
+      "decided_by": "rule",
+      "collected_at": "2026-12-30T20:11:55+09:00"
+    },
+    {
+      "id": "prtimes-d8f9125f85c98fe8",
+      "title": "テックマイズ、冷凍・冷蔵倉庫の電気代削減と停電対策を両立する「蓄冷ピークシフト」事業で「TOKYO STARTUP GATEWAY 2026 コンテスト」のTokyo innovation賞を受賞",
+      "link": "https://prtimes.jp/main/html/rd/p/000000006.000190644.html",
+      "published": "2026-12-30T17:15:17+09:00",
+      "summary": "[テックマイズ株式会社] テックマイズ株式会社（本社：東京都品川区、代表取締役社長：新井 信帆、以下「当社」）は、東京都が主催する若手起業家育成プログラム「TOKYO STARTUP GATEWAY 2026 コンテスト」にてファイナリスト（10名）に...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-30T20:11:55+09:00"
+    },
+    {
+      "id": "tdnet-8bda35bd3eedbb96",
+      "title": "ポールＨＤ:投資家のみなさまからのご質問について（2027年１月期 第３四半期決算発表後）",
+      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261225503877.pdf=",
+      "published": "2026-12-30T17:00:00+09:00",
+      "summary": "投資家のみなさまからのご質問について（2027年１月期 第３四半期決算発表後）",
+      "source": "TDnet適時開示",
+      "source_kind": "決算・開示",
+      "category": "corporate",
+      "matched_keywords": [
+        "決算",
+        "四半期"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-30T20:11:55+09:00"
+    },
+    {
+      "id": "tdnet-1649743775481a44",
+      "title": "Ｇ－Ｍ＆Ａロイヤル:主要株主である筆頭株主及び主要株主の異動に関するお知らせ",
+      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261230505006.pdf=",
+      "published": "2026-12-30T17:00:00+09:00",
+      "summary": "主要株主である筆頭株主及び主要株主の異動に関するお知らせ",
+      "source": "TDnet適時開示",
+      "source_kind": "決算・開示",
+      "category": "corporate",
+      "matched_keywords": [
+        "異動"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-30T20:11:55+09:00"
+    },
+    {
+      "id": "tdnet-a4cc3ec1683d1bde",
+      "title": "マツダ:当社システムへの不正アクセスによる個人情報漏えいの可能性に関するお詫びとお知らせ",
+      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261230505055.pdf=",
+      "published": "2026-12-30T17:00:00+09:00",
+      "summary": "当社システムへの不正アクセスによる個人情報漏えいの可能性に関するお詫びとお知らせ",
+      "source": "TDnet適時開示",
+      "source_kind": "決算・開示",
+      "category": "corporate",
+      "matched_keywords": [
+        "お詫び",
+        "不正"
+      ],
+      "important": true,
+      "important_reasons": [
+        "不正"
+      ],
+      "decided_by": "rule",
+      "collected_at": "2026-12-30T20:11:55+09:00"
+    }
+  ]
 }
