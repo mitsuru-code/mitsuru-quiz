@@ -1,8 +1,59 @@
 {
   "category": "stats",
   "label": "統計・経済指標",
-  "updated_at": "2026-12-30T13:26:08+09:00",
+  "updated_at": "2026-12-30T17:11:25+09:00",
   "items": [
+    {
+      "id": "prtimes-546045683eb43db0",
+      "title": "【速報】前年比約20％増！ マイワシ・サバ類の好漁で大幅増加！ 30年ぶりの水揚量日本一へ！鳥取県・境漁港、年間水揚量15万トン突破！",
+      "link": "https://prtimes.jp/main/html/rd/p/000000270.000078201.html",
+      "published": "2026-12-30T16:10:01+09:00",
+      "summary": "[鳥取県] 令和８年１２月２９日、八戸市が、令和８年（２０２６年）の全国主要市場水揚高（速報値）を発表しました。 また、境港市水産商工課及び一般社団法人境港水産振興協会が発表した境漁港の年間水揚量は１５万３，...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "stats",
+      "matched_keywords": [
+        "速報"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-30T17:11:25+09:00"
+    },
+    {
+      "id": "prtimes-1da50f3098f20e5f",
+      "title": "中小企業経営者の8割以上が物価高・コスト高の影響を実感",
+      "link": "https://prtimes.jp/main/html/rd/p/000000194.000025186.html",
+      "published": "2026-12-30T15:40:31+09:00",
+      "summary": "[エヌエヌ生命保険株式会社] 中小企業経営者を対象に2026年8月に実施した調査では、86.8%が直近半年で物価高や各種コスト上昇による経営への影響を感じていると回答しました。また、コスト上昇分を7割程度以上価格に反映できていると回答した...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "stats",
+      "matched_keywords": [
+        "物価"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-30T17:11:25+09:00"
+    },
+    {
+      "id": "tdnet-bf74cae2f9f0fed7",
+      "title": "Ｅ－ＳＳＧＡ－ＳＩＮ:アジア国債・公債ＥＴＦ（正式名称：ＡＢＦ汎アジア債券インデックス・ファンド）に関する日々の開示事項",
+      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261230505032.pdf=",
+      "published": "2026-12-30T12:10:00+09:00",
+      "summary": "アジア国債・公債ＥＴＦ（正式名称：ＡＢＦ汎アジア債券インデックス・ファンド）に関する日々の開示事項",
+      "source": "TDnet適時開示",
+      "source_kind": "決算・開示",
+      "category": "stats",
+      "matched_keywords": [
+        "国債"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-30T17:11:25+09:00"
+    },
     {
       "id": "prtimes-a3697e5dafdcfd9c",
       "title": "【結果速報】キッズ＆ティーンズを輝かせる新たな振付作品コンテストが開催！ 16組の振付師が激突した『Legend Tokyo Youth』、初代王者はTOMOKA！",
@@ -19,6 +70,21 @@
       "important_reasons": [],
       "decided_by": "rule",
       "collected_at": "2026-12-30T13:26:08+09:00"
+    },
+    {
+      "id": "boj-a5ea464ccdc53731",
+      "title": "決済動向（11月）",
+      "link": "http://www.boj.or.jp/statistics/set/kess/release/2026/kess2611.pdf",
+      "published": "2026-12-30T11:00:00+09:00",
+      "summary": "",
+      "source": "日本銀行",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2026-12-30T17:11:25+09:00"
     },
     {
       "id": "prtimes-d2f912081ae960df",
