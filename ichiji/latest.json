@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-30T11:27:33+09:00",
+  "fetched_at": "2026-12-30T12:26:44+09:00",
   "sources": {
     "egov_pcm": {
       "name": "e-Gov パブリックコメント",
@@ -21,9 +21,9 @@
     "tdnet": {
       "name": "TDnet適時開示",
       "ok": true,
-      "fetched": 69,
-      "new": 1,
-      "skipped": 28
+      "fetched": 59,
+      "new": 0,
+      "skipped": 26
     },
     "fsc": {
       "name": "食品安全委員会",
@@ -43,29 +43,11 @@
   "new_counts": {
     "policy": 0,
     "product": 0,
-    "corporate": 1,
+    "corporate": 0,
     "stats": 0,
     "safety": 0,
     "trend": 0,
     "science": 0
   },
-  "new_items": [
-    {
-      "id": "tdnet-3a177b6039e2d80a",
-      "title": "ホーブ:臨時株主総会招集のための基準日設定に関するお知らせ",
-      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261223501186.pdf=",
-      "published": "2026-12-30T11:00:00+09:00",
-      "summary": "臨時株主総会招集のための基準日設定に関するお知らせ",
-      "source": "TDnet適時開示",
-      "source_kind": "決算・開示",
-      "category": "corporate",
-      "matched_keywords": [
-        "株主総会"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-30T11:27:33+09:00"
-    }
-  ]
+  "new_items": []
 }
