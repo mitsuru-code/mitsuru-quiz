@@ -1,0 +1,77 @@
+{
+  "id": "maff-5b511951ba0ee292",
+  "title": "米穀等取扱事業の届出について（食糧法の改正による届出・定期報告）",
+  "link": "https://www.maff.go.jp/j/nousan/kokumotu/kome_todokede.html",
+  "published": "2026-09-30",
+  "source": "農林水産省",
+  "stage": "公布",
+  "what": "年間300玄米トン以上の米穀を扱う出荷・販売の事業者と、米穀を原材料とする飲食料品を加工・製造・調製する事業者（中食・外食を含む）に、新たな届出を求める。届出期間は2026-10-01から2027-04-01まで。加工・製造の規模は、7月から翌年6月までの米穀の買入数量（前年の実績か当年の予定の大きい方）で数え、精米は0.91で割って玄米に換算する。数えるのは丸粒の米の仕入れで、米穀粉や米飯など加工済みの仕入れは除く。300トン以上の事業者には2027年4月以降に定期報告が課される。届出事業者は帳簿を3年間保存する。届出・定期報告・帳簿を履行しない場合は罰則が科せられることがある。",
+  "effective": "2027-04-01（届出期間は 2026-10-01 から 2027-04-01 まで）",
+  "deadline": "",
+  "targets": [],
+  "relevance": "中",
+  "relevance_reason": "米飯・餅・米粉・米こうじなどを自ら加工・製造する場合に、会社全体の米の買入数量で対象かどうかが決まる（原材料名では照らせないため影響キーは無し）",
+  "evidence": [
+    {
+      "url": "https://www.maff.go.jp/j/nousan/kokumotu/attach/pdf/kome_todokede-11.pdf",
+      "where": "1ページ 届出の概要",
+      "quote": "これまでの米穀の出荷又は販売の事業の届出（食糧法第47条）についても、届出事項が追加となるため、改めて届出が必要"
+    },
+    {
+      "url": "https://www.maff.go.jp/j/nousan/kokumotu/attach/pdf/kome_todokede-11.pdf",
+      "where": "1ページ 届出期間",
+      "quote": "令和８年１０月１日（木）～令和９年４月１日（木）"
+    },
+    {
+      "url": "https://www.maff.go.jp/j/nousan/kokumotu/attach/pdf/kome_todokede-11.pdf",
+      "where": "1ページ 規模要件",
+      "quote": "年間３００玄米トン以上"
+    },
+    {
+      "url": "https://www.maff.go.jp/j/nousan/kokumotu/attach/pdf/kome_todokede-4.pdf",
+      "where": "第一条第二項第二号（省令）",
+      "quote": "一年間の米穀の買入予定数量又は当該一年間の前一年間の買入数量のいずれか大きい数量が三百トン"
+    },
+    {
+      "url": "https://www.maff.go.jp/j/nousan/kokumotu/attach/pdf/kome_todokede-1.pdf",
+      "where": "施行令第三条（対象の飲食料品）",
+      "quote": "粒状の米穀であらかじめ加熱による調理その他の調製をしたもの"
+    },
+    {
+      "url": "https://www.maff.go.jp/j/nousan/kokumotu/attach/pdf/kome_todokede-1.pdf",
+      "where": "附則第1項",
+      "quote": "（令和九年四月一日）から施行する"
+    },
+    {
+      "url": "https://www.maff.go.jp/j/nousan/kokumotu/attach/pdf/kome_todokede-22.pdf",
+      "where": "1ページ 問2",
+      "quote": "米穀を加工・炊飯する事業、中食・外食事業、酒造事業です。"
+    },
+    {
+      "url": "https://www.maff.go.jp/j/nousan/kokumotu/attach/pdf/kome_todokede-7.pdf",
+      "where": "2ページ 注２",
+      "quote": "精米については、「精米÷0.91＝玄米」により玄米に換算することとする。"
+    },
+    {
+      "url": "https://www.maff.go.jp/j/nousan/kokumotu/attach/pdf/kome_todokede-10.pdf",
+      "where": "パンフレット 29ページ 加工等事業における買入数量",
+      "quote": "丸粒の米を仕入れた数量。米穀粉や米飯等、加工済みの状態での仕入については除外して算定すること。"
+    },
+    {
+      "url": "https://www.maff.go.jp/j/nousan/kokumotu/attach/pdf/kome_todokede-11.pdf",
+      "where": "5ページ 定期報告の実施について",
+      "quote": "令和９年４月以降、定期報告の義務が措置されます。"
+    },
+    {
+      "url": "https://www.maff.go.jp/j/nousan/kokumotu/attach/pdf/kome_todokede-11.pdf",
+      "where": "1ページ 届出事業者の帳簿",
+      "quote": "届出事業者は、帳簿を備え、必要事項を記載するとともに、３年間保存していただく必要があります。"
+    },
+    {
+      "url": "https://www.maff.go.jp/j/nousan/kokumotu/attach/pdf/kome_todokede-11.pdf",
+      "where": "1ページ 注",
+      "quote": "届出や定期報告、帳簿の備付けを履行いただけない場合は、罰則が科せられることがあります。"
+    }
+  ],
+  "extracted_at": "2026-12-30T09:57+09:00"
+}
