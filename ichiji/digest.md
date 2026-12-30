@@ -1,6 +1,6 @@
 # 一次情報ダイジェスト
 
-最終更新: 2026-12-30 20:11 JST　／　今回の新着 11 件
+最終更新: 2026-12-31 00:32 JST　／　今回の新着 18 件
 
 政府機関・企業の発表元から直接集めた情報です。⭐は重要（法律の成立・施行、業績修正、M&A、リコール等）。
 
@@ -30,7 +30,7 @@
 - 2026-12-18 [種苗法施行規則の一部を改正する省令案についての意見・情報の募集について](https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=550004452&Mode=0)（e-Gov パブリックコメント）
 - 2026-12-18 [種苗法第二条第七項の規定に基づく重要な形質を定める件の一部を改正する告示案についての意見・情報募集について](https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=550004453&Mode=0)（e-Gov パブリックコメント）
 
-## 政策・法令（新着 1 件／保存 497 件）
+## 政策・法令（新着 0 件／保存 497 件）
 
 **重要**
 
@@ -63,7 +63,7 @@
 - ⭐ 2026-12-28 [「銀行法施行規則の一部を改正する内閣府令（案）」等について公表しました。](https://www.fsa.go.jp/news/r8/ginkou/20261228-2/20261228.html)（金融庁）
 - 2026-12-28 [経営強化計画等の変更承認について公表しました。](https://www.fsa.go.jp/news/r8/ginkou/20261228-2.html)（金融庁）
 
-## 新商品・サービス（新着 3 件／保存 500 件）
+## 新商品・サービス（新着 8 件／保存 500 件）
 
 **重要**
 
@@ -80,6 +80,14 @@
 
 **最新**
 
+- 2026-12-31 [にじさんじより新年の幕開けを彩る新グッズが2027年1月1日(金・祝)12時より発売！期間限定で送料負担キャンペーンも同時開催！](https://prtimes.jp/main/html/rd/p/000001724.000030865.html)（PR TIMES）
+- 2026-12-31 [『超RIZIN.6 師走の尾張名古屋下剋上祭り』壁画アーティスト・OVER ALLsとのコラボレーションTシャツ第2弾が登場！桜庭和志・青木真也・桜庭大世、11年の時をつなぐ壁画アートをデザイン](https://prtimes.jp/main/html/rd/p/000004585.000064643.html)（PR TIMES）
+- 2026-12-31 [『七つの大罪：Origin』年末年始を彩る大型アップデート「New Year's Festival」実施！原作屈指の人気キャラ「殲滅状態（アサルトモード）」メリオダスがついに登場！](https://prtimes.jp/main/html/rd/p/000002690.000007736.html)（PR TIMES）
+- 2026-12-31 [新年の『荒野行動』はWコラボ！『進撃の巨人』第9弾＆『東京リベンジャーズ』第5弾が同時開幕！](https://prtimes.jp/main/html/rd/p/000000713.000071247.html)（PR TIMES）
+- 2026-12-31 [二十歳の晴れ姿を祝う「振袖ラベルの記念ワイン」、お祝いの席に寄り添うサプリメント『飲む日のそなえ』とのセットで発売](https://prtimes.jp/main/html/rd/p/000000447.000032120.html)（PR TIMES）
+- 2026-12-31 [【ウェブメタバースを活用したイベントサービス】「ONE STAGE」サービス開始](https://prtimes.jp/main/html/rd/p/000000188.000069992.html)（PR TIMES）
+- 2026-12-30 [ついに優勝決定！最後の人脈が生むお宝に会場騒然 G1制覇馬の貴重な品、NIGO(R)×NIKEコラボの非売品、横川尚隆の私物も登場！ 人脈を最も金に変え、頂点に立つのはどのチーム？予測不能の結末に](https://prtimes.jp/main/html/rd/p/000004588.000064643.html)（PR TIMES）
+- 2026-12-30 [1週間の帰省は、榊の水替え7回分。留守の神棚に、やさしいかみさまの透明な「やさしい榊ミニ アクリル」を発売](https://prtimes.jp/main/html/rd/p/000000041.000007789.html)（PR TIMES）
 - ⭐ 2026-12-30 [道後の旅にちょっと贅沢な食事を。創業78年の老舗「すし丸」の道後店が、ネット予約限定「道後の宴」コースを提供開始](https://prtimes.jp/main/html/rd/p/000000730.000004256.html)（PR TIMES）
 - 2026-12-30 [枕に巻き巻き、枕専用のタオルが福袋に！これで毎日、タオル感触でおやすみいただけます。簡単取り付け、簡単お洗濯、今お使いの枕に使える「枕に巻いて使うピロータオルセット」5色5枚セットが5,500円で発売](https://prtimes.jp/main/html/rd/p/000000630.000010285.html)（PR TIMES）
 - ⭐ 2026-12-30 [京都・天橋立の老舗青果卸【宇野青果】が手がける、ブルーベリー×日本茶のノンアルコール飲料『CRAFT JAPANESE TEA ブルーベリー緑茶ティー』公式オンラインショップにて全国販売開始](https://prtimes.jp/main/html/rd/p/000000002.000197281.html)（PR TIMES）
@@ -87,16 +95,8 @@
 - 2026-12-30 [2027年もSTPRと！めておら・すにすて・とぅるりぷから和装姿のニューイヤーグッズが登場！](https://prtimes.jp/main/html/rd/p/000000881.000059399.html)（PR TIMES）
 - 2026-12-30 [捨てられるはずだった木の切れ端が、だるまに。廃材から生まれた「復活願いだるま」を発売](https://prtimes.jp/main/html/rd/p/000000024.000135441.html)（PR TIMES）
 - 2026-12-30 [アートを纏い、感性で選ぶ服。「NUUUII」2027年春夏コレクション、新作29品番が12月30日より一斉発売](https://prtimes.jp/main/html/rd/p/000000990.000096544.html)（PR TIMES）
-- 2026-12-30 [香りの配信サービス「Aroma Station」が日本橋三越本店に初登場](https://prtimes.jp/main/html/rd/p/000000102.000102146.html)（PR TIMES）
-- 2026-12-30 [Snow Man 佐久間大介が『TickTockTalk♪』に登場！二度目の出演でブレゲ愛を語る。TOKYO FMにて2027年1月3日(日)より3週連続放送](https://prtimes.jp/main/html/rd/p/000000114.000071130.html)（PR TIMES）
-- 2026-12-30 [毎日使う「毎日タオル」を、毎日使える分だけ福袋に！期間限定＆数量限定、「毎日使える超得オーガニックタオルセット」が最大52%OFF、フェイス＆ハンド6枚3,300円から発売。](https://prtimes.jp/main/html/rd/p/000000628.000010285.html)（PR TIMES）
-- 2026-12-30 [TVアニメ『ドラゴンボールZ』より「限界突破！！超（スーパー）ゲーミングマウスパッド」先行受注予約開始！！](https://prtimes.jp/main/html/rd/p/000000038.000077079.html)（PR TIMES）
-- 2026-12-30 [【WILDSWANS×COLLECTORS】コードバンとホースバットストリップを贅沢に使用した「TONGUE」の2027年初売り限定別注モデルが登場](https://prtimes.jp/main/html/rd/p/000000446.000008241.html)（PR TIMES）
-- 2026-12-30 [【入場無料】新春の奈良に全国グルメが大集合！バンビシャス奈良との特別コラボ企画も！「新春！全国うまいもんまつり2027 in 奈良」1月9日・10日開催](https://prtimes.jp/main/html/rd/p/000000017.000057207.html)（PR TIMES）
-- 2026-12-30 [シリコーン素材採用のカラコンブランド【𝐎𝐍𝐄 𝐃𝐎𝐋𝐋.(ワンドール)】から、回らない水光デザインの新シリーズが登場୨୧ イメージモデルはREIRIE 黒宮れいさん](https://prtimes.jp/main/html/rd/p/000000050.000051991.html)（PR TIMES）
-- ⭐ 2026-12-30 [Dify公式パートナーの株式会社アップグレード、「IF Con Tokyo 2026」で講演した「AIファーストBPR」の支援パッケージを提供開始](https://prtimes.jp/main/html/rd/p/000000037.000102486.html)（PR TIMES）
 
-## 企業情報（決算・IR）（新着 7 件／保存 1500 件）
+## 企業情報（決算・IR）（新着 9 件／保存 1500 件）
 
 **重要**
 
@@ -113,23 +113,23 @@
 
 **最新**
 
+- 2026-12-31 [しまむらグループ、2027年新春の初売りを開催！福袋・キャラクター商品・お買い得品など、ワクワクする企画をご用意！](https://prtimes.jp/main/html/rd/p/000000519.000066095.html)（PR TIMES）
+- 2026-12-31 [少数株ドットコム、創業者・山中裕 読書会「コリン・メイヤー『資本主義再興』を読む」を3月5日に開催](https://prtimes.jp/main/html/rd/p/000000648.000158730.html)（PR TIMES）
+- 2026-12-31 [【taskey STUDIO】12月新作マンガ3作品の連載がスタート](https://prtimes.jp/main/html/rd/p/000000214.000012747.html)（PR TIMES）
+- 2026-12-31 [【花小金井駅】パーソナルジムReViNa(レビナ)花小金井店が2027年1月１日(金)オープン！無料体験実施中！](https://prtimes.jp/main/html/rd/p/000000142.000115131.html)（PR TIMES）
+- 2026-12-31 [AI検索対策に必要なデータをまとめて計測する「イチマンAEO計測ツール」の提供を開始](https://prtimes.jp/main/html/rd/p/000000078.000155520.html)（PR TIMES）
+- 2026-12-30 [駅探とハミングバード、ドローン関連サービスの共同展開に向けた業務提携を締結](https://prtimes.jp/main/html/rd/p/000000103.000009579.html)（PR TIMES）
+- 2026-12-30 [【3月3日(水)】セキュア（東証GRT4264）谷口社長を囲む経営者交流会を開催](https://prtimes.jp/main/html/rd/p/000000365.000054393.html)（PR TIMES）
+- 2026-12-30 [少数株ドットコム、創業者・山中裕 読書会「ラゾニック、シン『略奪される企業価値』を読む」を3月3日に開催](https://prtimes.jp/main/html/rd/p/000000647.000158730.html)（PR TIMES）
+- 2026-12-30 [「大みそかは、売場がお祭り！」ビッグリブ小牧店・安城店、12月31日限りの「歳末大市」を開催 年内最後のお値打ち特価](https://prtimes.jp/main/html/rd/p/000000025.000195696.html)（PR TIMES）
 - ⭐ 2026-12-30 [三井住友:YES BANK Limited株式の追加取得および三井住友銀行のインド拠点との合併を通じた連結子会社化について](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261224502804.pdf=)（TDnet適時開示）
 - 2026-12-30 [Koh株式会社、老人ホーム紹介センター「ロイヤル幸せ介護」の新テレビCMを企画・制作。1月4日より関東エリアで放送開始](https://prtimes.jp/main/html/rd/p/000000002.000197448.html)（PR TIMES）
 - 2026-12-30 [PixAI、コミックマーケット109で「世界からの年賀状」を展開――5カ国のクリエイターが描いた年賀状を会場とゆりかもめに掲出](https://prtimes.jp/main/html/rd/p/000000125.000173726.html)（PR TIMES）
 - 2026-12-30 [テックマイズ、冷凍・冷蔵倉庫の電気代削減と停電対策を両立する「蓄冷ピークシフト」事業で「TOKYO STARTUP GATEWAY 2026 コンテスト」のTokyo innovation賞を受賞](https://prtimes.jp/main/html/rd/p/000000006.000190644.html)（PR TIMES）
 - 2026-12-30 [ポールＨＤ:投資家のみなさまからのご質問について（2027年１月期 第３四半期決算発表後）](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261225503877.pdf=)（TDnet適時開示）
 - 2026-12-30 [Ｇ－Ｍ＆Ａロイヤル:主要株主である筆頭株主及び主要株主の異動に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261230505006.pdf=)（TDnet適時開示）
-- ⭐ 2026-12-30 [マツダ:当社システムへの不正アクセスによる個人情報漏えいの可能性に関するお詫びとお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261230505055.pdf=)（TDnet適時開示）
-- 2026-12-30 [経営者コミュニティ「AKEY会」、「令和の虎」主宰・武田塾創業者の林尚弘氏と、全国100店舗以上を展開するJPCスポーツ教室・高木宏昌氏を迎え、東京で経営者交流会を開催](https://prtimes.jp/main/html/rd/p/000000048.000069673.html)（PR TIMES）
-- 2026-12-30 [経営者コミュニティ「AKEY会」、1月6日に東京・新宿で経営者100人規模の大新年会を開催へ](https://prtimes.jp/main/html/rd/p/000000045.000069673.html)（PR TIMES）
-- 2026-12-30 [Ｇ－Ｇ－ＦＡＣ:上場維持基準への適合に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261230504887.pdf=)（TDnet適時開示）
-- ⭐ 2026-12-30 [鎌倉新書:当社子会社への不正アクセスによる個人情報漏えいのおそれに関するお詫びとお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261230505050.pdf=)（TDnet適時開示）
-- 2026-12-30 [キッザニア日本上陸20周年『キッザニア 20th プロジェクト』「チカとビータといっしょに仕事がしたい！」仲良し姉妹の夢を全力応援する特別企画を開催](https://prtimes.jp/main/html/rd/p/000000454.000078157.html)（PR TIMES）
-- 2026-12-30 [【2027年1月1日発足】現場経験ゼロの13店舗オーナーから、M&A・FC選定のプロまで。実店舗を経営する15名の「飲食店経営管理士(R)」による新組織『飲食店経営管理士(R)協会』が誕生](https://prtimes.jp/main/html/rd/p/000000038.000146269.html)（PR TIMES）
-- ⭐ 2026-12-30 [ガイドワイア、英hyperexponentialの買収を完了](https://prtimes.jp/main/html/rd/p/000000016.000183460.html)（PR TIMES）
-- 2026-12-30 [ニュー民藝、静岡発ティーカクテルブランド「ZEN TEA BREW」が手がける『ネオ茶会』でプロモーション支援を受託](https://prtimes.jp/main/html/rd/p/000000013.000190734.html)（PR TIMES）
 
-## 統計・経済指標（新着 0 件／保存 478 件）
+## 統計・経済指標（新着 1 件／保存 479 件）
 
 **重要**
 
@@ -146,6 +146,7 @@
 
 **最新**
 
+- 2026-12-30 [外国為替平衡操作の実施状況(令和8年11月27日～令和8年12月28日)](https://www.mof.go.jp/policy/international_policy/reference/feio/data/monthly/20261230.html)（財務省）
 - 2026-12-30 [【速報】前年比約20％増！ マイワシ・サバ類の好漁で大幅増加！ 30年ぶりの水揚量日本一へ！鳥取県・境漁港、年間水揚量15万トン突破！](https://prtimes.jp/main/html/rd/p/000000270.000078201.html)（PR TIMES）
 - 2026-12-30 [中小企業経営者の8割以上が物価高・コスト高の影響を実感](https://prtimes.jp/main/html/rd/p/000000194.000025186.html)（PR TIMES）
 - 2026-12-30 [Ｅ－ＳＳＧＡ－ＳＩＮ:アジア国債・公債ＥＴＦ（正式名称：ＡＢＦ汎アジア債券インデックス・ファンド）に関する日々の開示事項](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261230505032.pdf=)（TDnet適時開示）
@@ -160,7 +161,6 @@
 - 2026-12-28 [医療費の地域差分析](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iryouhoken/database/iryomap/index.html)（厚生労働省）
 - 2026-12-28 [2027年はもっと身近に、もっとお得に不二家のスイーツを。不二家洋菓子店でお得な新企画がスタート](https://prtimes.jp/main/html/rd/p/000000523.000097396.html)（PR TIMES）
 - 2026-12-28 [Ｅ－ＳＳＧＡ－ＳＩＮ:アジア国債・公債ＥＴＦ（正式名称：ＡＢＦ汎アジア債券インデックス・ファンド）に関する日々の開示事項](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261228504391.pdf=)（TDnet適時開示）
-- 2026-12-28 [30年利付国債（1月債）の発行予定額等（令和8年12月28日公表）](https://www.mof.go.jp/jgbs/auction/calendar/yotei/auct20261228b.htm)（財務省）
 
 ## 安全・リスク・行政処分（新着 0 件／保存 183 件）
 
@@ -228,7 +228,7 @@
 - ⭐ 2026-12-15 [【ヤフー・データソリューション】ネクストトレンド予測2027を公開](https://prtimes.jp/main/html/rd/p/000001878.000129774.html)（LINEヤフー）
 - 2026-12-11 [推し活、健康、物価高 「2026年、売れたものランキング」](https://www.intage.co.jp/gallery/2026ranking/)（インテージ 知るギャラリー）
 
-## 科学・自然・文化（新着 0 件／保存 268 件）
+## 科学・自然・文化（新着 0 件／保存 267 件）
 
 **最新**
 
