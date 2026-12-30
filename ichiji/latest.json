@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-30T10:27:45+09:00",
+  "fetched_at": "2026-12-30T11:27:33+09:00",
   "sources": {
     "egov_pcm": {
       "name": "e-Gov パブリックコメント",
@@ -11,55 +11,6 @@
       "ok": false,
       "error": "https://gallery.intage.co.jp/feed/ → HTTP Error 503: Service Temporarily Unavailable"
     },
-    "kantei": {
-      "name": "首相官邸",
-      "ok": true,
-      "fetched": 25,
-      "new": 0,
-      "skipped": 0
-    },
-    "digital": {
-      "name": "デジタル庁",
-      "ok": true,
-      "fetched": 40,
-      "new": 0,
-      "skipped": 2
-    },
-    "meti": {
-      "name": "経済産業省",
-      "ok": true,
-      "fetched": 19,
-      "new": 0,
-      "skipped": 0
-    },
-    "mlit": {
-      "name": "国土交通省",
-      "ok": true,
-      "fetched": 14,
-      "new": 0,
-      "skipped": 0
-    },
-    "soumu": {
-      "name": "総務省",
-      "ok": true,
-      "fetched": 20,
-      "new": 0,
-      "skipped": 5
-    },
-    "mhlw": {
-      "name": "厚生労働省",
-      "ok": true,
-      "fetched": 40,
-      "new": 0,
-      "skipped": 5
-    },
-    "maff": {
-      "name": "農林水産省",
-      "ok": true,
-      "fetched": 40,
-      "new": 0,
-      "skipped": 0
-    },
     "caa": {
       "name": "消費者庁",
       "ok": true,
@@ -67,47 +18,12 @@
       "new": 0,
       "skipped": 0
     },
-    "fsa": {
-      "name": "金融庁",
-      "ok": true,
-      "fetched": 15,
-      "new": 0,
-      "skipped": 0
-    },
-    "mof": {
-      "name": "財務省",
-      "ok": true,
-      "fetched": 40,
-      "new": 0,
-      "skipped": 7
-    },
-    "boj": {
-      "name": "日本銀行",
-      "ok": true,
-      "fetched": 40,
-      "new": 0,
-      "skipped": 1
-    },
     "tdnet": {
       "name": "TDnet適時開示",
       "ok": true,
-      "fetched": 68,
-      "new": 7,
+      "fetched": 69,
+      "new": 1,
       "skipped": 28
-    },
-    "prtimes": {
-      "name": "PR TIMES",
-      "ok": true,
-      "fetched": 60,
-      "new": 4,
-      "skipped": 38
-    },
-    "stat": {
-      "name": "総務省統計局",
-      "ok": true,
-      "fetched": 14,
-      "new": 0,
-      "skipped": 0
     },
     "fsc": {
       "name": "食品安全委員会",
@@ -116,270 +32,18 @@
       "new": 0,
       "skipped": 2
     },
-    "estat": {
-      "name": "e-Stat 新着統計",
-      "ok": true,
-      "fetched": 20,
-      "new": 0,
-      "skipped": 0
-    },
     "jftc": {
       "name": "公正取引委員会",
       "ok": true,
       "fetched": 36,
       "new": 0,
       "skipped": 1
-    },
-    "jafca": {
-      "name": "日本流行色協会（JAFCA）",
-      "ok": true,
-      "fetched": 2,
-      "new": 0,
-      "skipped": 8
-    },
-    "shibuya109lab": {
-      "name": "SHIBUYA109 lab.",
-      "ok": true,
-      "fetched": 40,
-      "new": 0,
-      "skipped": 187
-    },
-    "world": {
-      "name": "ワールド",
-      "ok": true,
-      "fetched": 24,
-      "new": 0,
-      "skipped": 176
-    },
-    "gu": {
-      "name": "ジーユー（GU）",
-      "ok": true,
-      "fetched": 6,
-      "new": 0,
-      "skipped": 199
-    },
-    "shimamura": {
-      "name": "しまむら",
-      "ok": true,
-      "fetched": 2,
-      "new": 0,
-      "skipped": 198
-    },
-    "yamato": {
-      "name": "きものやまと",
-      "ok": true,
-      "fetched": 40,
-      "new": 0,
-      "skipped": 154
-    },
-    "onward": {
-      "name": "オンワードホールディングス",
-      "ok": true,
-      "fetched": 21,
-      "new": 0,
-      "skipped": 152
-    },
-    "pinterest": {
-      "name": "Pinterest",
-      "ok": true,
-      "fetched": 1,
-      "new": 0,
-      "skipped": 2
-    },
-    "lycorp": {
-      "name": "LINEヤフー",
-      "ok": true,
-      "fetched": 6,
-      "new": 0,
-      "skipped": 194
-    },
-    "mercari": {
-      "name": "メルカリ",
-      "ok": true,
-      "fetched": 24,
-      "new": 0,
-      "skipped": 187
-    },
-    "rakuten": {
-      "name": "楽天グループ",
-      "ok": true,
-      "fetched": 7,
-      "new": 0,
-      "skipped": 194
-    },
-    "mynavi_teens": {
-      "name": "マイナビティーンズラボ",
-      "ok": true,
-      "fetched": 2,
-      "new": 0,
-      "skipped": 198
-    },
-    "amf": {
-      "name": "AMF（JC・JK流行語大賞）",
-      "ok": true,
-      "fetched": 25,
-      "new": 0,
-      "skipped": 29
-    },
-    "lineresearch": {
-      "name": "LINEリサーチ",
-      "ok": true,
-      "fetched": 6,
-      "new": 0,
-      "skipped": 4
-    },
-    "cookpad": {
-      "name": "クックパッド",
-      "ok": true,
-      "fetched": 14,
-      "new": 0,
-      "skipped": 197
-    },
-    "gnavi": {
-      "name": "ぐるなび",
-      "ok": true,
-      "fetched": 8,
-      "new": 0,
-      "skipped": 195
-    },
-    "jaxa": {
-      "name": "JAXA",
-      "ok": true,
-      "fetched": 10,
-      "new": 0,
-      "skipped": 10
-    },
-    "nao": {
-      "name": "国立天文台",
-      "ok": true,
-      "fetched": 9,
-      "new": 0,
-      "skipped": 15
-    },
-    "naro": {
-      "name": "農研機構",
-      "ok": true,
-      "fetched": 13,
-      "new": 0,
-      "skipped": 2
-    },
-    "youtube_jp": {
-      "name": "YouTube 公式ブログ（日本）",
-      "ok": true,
-      "fetched": 3,
-      "new": 0,
-      "skipped": 17
-    },
-    "youtube_en": {
-      "name": "YouTube 公式ブログ（英語）",
-      "ok": true,
-      "fetched": 3,
-      "new": 0,
-      "skipped": 17
-    },
-    "riken": {
-      "name": "理化学研究所",
-      "ok": true,
-      "fetched": 40,
-      "new": 0,
-      "skipped": 0
-    },
-    "jamstec": {
-      "name": "海洋研究開発機構",
-      "ok": true,
-      "fetched": 40,
-      "new": 0,
-      "skipped": 12
-    },
-    "nipr": {
-      "name": "国立極地研究所",
-      "ok": true,
-      "fetched": 3,
-      "new": 0,
-      "skipped": 28
-    },
-    "ffpri": {
-      "name": "森林総合研究所",
-      "ok": true,
-      "fetched": 38,
-      "new": 0,
-      "skipped": 25
-    },
-    "ffpri_press": {
-      "name": "森林総合研究所",
-      "ok": true,
-      "fetched": 40,
-      "new": 0,
-      "skipped": 30
-    },
-    "fra": {
-      "name": "水産研究・教育機構",
-      "ok": true,
-      "fetched": 40,
-      "new": 0,
-      "skipped": 105
-    },
-    "kyoto_u": {
-      "name": "京都大学",
-      "ok": true,
-      "fetched": 23,
-      "new": 0,
-      "skipped": 0
-    },
-    "u_tokyo": {
-      "name": "東京大学",
-      "ok": true,
-      "fetched": 17,
-      "new": 0,
-      "skipped": 3
-    },
-    "nagoya_u": {
-      "name": "名古屋大学",
-      "ok": true,
-      "fetched": 11,
-      "new": 0,
-      "skipped": 0
-    },
-    "bunka": {
-      "name": "文化庁",
-      "ok": true,
-      "fetched": 37,
-      "new": 0,
-      "skipped": 164
-    },
-    "mext": {
-      "name": "文部科学省",
-      "ok": true,
-      "fetched": 0,
-      "new": 0,
-      "skipped": 21
-    },
-    "jst": {
-      "name": "科学技術振興機構",
-      "ok": true,
-      "fetched": 8,
-      "new": 0,
-      "skipped": 1
-    },
-    "scienceportal": {
-      "name": "サイエンスポータル",
-      "ok": true,
-      "fetched": 8,
-      "new": 0,
-      "skipped": 2
-    },
-    "ndl_ca": {
-      "name": "国立国会図書館",
-      "ok": true,
-      "fetched": 20,
-      "new": 0,
-      "skipped": 10
     }
   },
   "new_counts": {
     "policy": 0,
     "product": 0,
-    "corporate": 11,
+    "corporate": 1,
     "stats": 0,
     "safety": 0,
     "trend": 0,
@@ -387,194 +51,21 @@
   },
   "new_items": [
     {
-      "id": "tdnet-03e1e7132740b0e6",
-      "title": "Ｅ－ブラックロック:上場ETF（管理会社：ブラックロック・ジャパン）に関する日々の開示事項",
-      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261230504886.pdf=",
-      "published": "2026-12-30T10:00:00+09:00",
-      "summary": "上場ETF（管理会社：ブラックロック・ジャパン）に関する日々の開示事項",
+      "id": "tdnet-3a177b6039e2d80a",
+      "title": "ホーブ:臨時株主総会招集のための基準日設定に関するお知らせ",
+      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261223501186.pdf=",
+      "published": "2026-12-30T11:00:00+09:00",
+      "summary": "臨時株主総会招集のための基準日設定に関するお知らせ",
       "source": "TDnet適時開示",
       "source_kind": "決算・開示",
       "category": "corporate",
       "matched_keywords": [
-        "上場"
+        "株主総会"
       ],
       "important": false,
       "important_reasons": [],
       "decided_by": "rule",
-      "collected_at": "2026-12-30T10:27:45+09:00"
-    },
-    {
-      "id": "tdnet-87b8d8e77351c796",
-      "title": "Ｅ－シンプレクス:上場ＥＴＦ(管理会社：シンプレクス・アセット・マネジメント)に関する日々の開示事項",
-      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261230504990.pdf=",
-      "published": "2026-12-30T10:00:00+09:00",
-      "summary": "上場ＥＴＦ(管理会社：シンプレクス・アセット・マネジメント)に関する日々の開示事項",
-      "source": "TDnet適時開示",
-      "source_kind": "決算・開示",
-      "category": "corporate",
-      "matched_keywords": [
-        "上場"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-30T10:27:45+09:00"
-    },
-    {
-      "id": "tdnet-8ef40ea785076c08",
-      "title": "Ｅ－ＪＡＭＰＦＭ:上場ETF（管理会社：JAMPファンド・マネジメント）に関する日々の開示事項",
-      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261230504987.pdf=",
-      "published": "2026-12-30T10:00:00+09:00",
-      "summary": "上場ETF（管理会社：JAMPファンド・マネジメント）に関する日々の開示事項",
-      "source": "TDnet適時開示",
-      "source_kind": "決算・開示",
-      "category": "corporate",
-      "matched_keywords": [
-        "上場"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-30T10:27:45+09:00"
-    },
-    {
-      "id": "prtimes-80c34c70242e6995",
-      "title": "《POCHI 2027年新春初荷キャンペーン》今年も福をお届け。POCHIから新春の贈りもの",
-      "link": "https://prtimes.jp/main/html/rd/p/000000373.000011627.html",
-      "published": "2026-12-30T09:40:31+09:00",
-      "summary": "[マーケティングパートナー株式会社] プレミアムドッグフードメーカー「POCHI」（運営：マーケティングパートナー株式会社、本社所在地：東京都新宿区、代表取締役社長：泰地正人、Tel：03-6772-8194、https://www.pochi.co.jp/）は、2027年新春の贈...",
-      "source": "PR TIMES",
-      "source_kind": "企業発表",
-      "category": "corporate",
-      "matched_keywords": [
-        "代表取締役"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-30T10:27:45+09:00"
-    },
-    {
-      "id": "prtimes-14d984c3fc8af953",
-      "title": "劣化度がバラバラの中古電池をどう束ねるのか――トヨタとマツダの「スイープ蓄電システム」実証を読み解くウェビナーを開催",
-      "link": "https://prtimes.jp/main/html/rd/p/000000324.000181124.html",
-      "published": "2026-12-30T09:40:31+09:00",
-      "summary": "[ジャパンブランディング株式会社] 蓄電システムの企画・設計から運営までを手がけるジャパンブランディング株式会社（本店：愛知県犬山市、代表取締役：前田雄吉、以下「当社」）は、GUS Technology（格斯科技）蓄電池の日本総代理店として、再生...",
-      "source": "PR TIMES",
-      "source_kind": "企業発表",
-      "category": "corporate",
-      "matched_keywords": [
-        "代表取締役"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-30T10:27:45+09:00"
-    },
-    {
-      "id": "prtimes-42b1db51b4c8d4d0",
-      "title": "株式会社mijinco設立のお知らせ ― AI駆動型ERP開発・ITコンサルティングを開始",
-      "link": "https://prtimes.jp/main/html/rd/p/000000002.000197038.html",
-      "published": "2026-12-30T09:40:31+09:00",
-      "summary": "[株式会社mijinco] 2026年11月、業務システムの開発・導入を手がけるAI駆動型ERPスタートアップ、株式会社mijinco（本社：福島県双葉郡大熊町、代表取締役：高橋 龍）を設立いたしました。 AIを活用して統合型ERP※の開発コストを削...",
-      "source": "PR TIMES",
-      "source_kind": "企業発表",
-      "category": "corporate",
-      "matched_keywords": [
-        "代表取締役"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-30T10:27:45+09:00"
-    },
-    {
-      "id": "prtimes-833f5d32069dd0a8",
-      "title": "【岡山大学】大学経営の高度化に向け理事の選考・任命制度等の改革を実施～役員にも複線型人事制度を適用へ～",
-      "link": "https://prtimes.jp/main/html/rd/p/000004491.000072793.html",
-      "published": "2026-12-30T09:15:17+09:00",
-      "summary": "[国立大学法人岡山大学] [画像1: https://prcdn.freetls.fastly.net/release_image/72793/4491/72793-4491-d359af0035f33660bd50ad53c7cc63c5-1958x1108.jpg?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bound...",
-      "source": "PR TIMES",
-      "source_kind": "企業発表",
-      "category": "corporate",
-      "matched_keywords": [
-        "役員",
-        "人事"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-30T10:27:45+09:00"
-    },
-    {
-      "id": "tdnet-e4fc7c16750ca9ed",
-      "title": "Ｅ－ＷｉｓｄｏｍＴｒ:上場ETF（管理会社：WisdomTree、外国投資法人：MSL）に関する日々の開示事項",
-      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261230504979.pdf=",
-      "published": "2026-12-30T08:30:00+09:00",
-      "summary": "上場ETF（管理会社：WisdomTree、外国投資法人：MSL）に関する日々の開示事項",
-      "source": "TDnet適時開示",
-      "source_kind": "決算・開示",
-      "category": "corporate",
-      "matched_keywords": [
-        "上場"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-30T10:27:45+09:00"
-    },
-    {
-      "id": "tdnet-d3daeb1e2eac3541",
-      "title": "Ｅ－ＷｉｓｄｏｍＴｒ:上場ETF（管理会社：WisdomTree、外国投資法人：CSL）に関する日々の開示事項",
-      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261230504980.pdf=",
-      "published": "2026-12-30T08:30:00+09:00",
-      "summary": "上場ETF（管理会社：WisdomTree、外国投資法人：CSL）に関する日々の開示事項",
-      "source": "TDnet適時開示",
-      "source_kind": "決算・開示",
-      "category": "corporate",
-      "matched_keywords": [
-        "上場"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-30T10:27:45+09:00"
-    },
-    {
-      "id": "tdnet-dd892b8f6206ef1a",
-      "title": "Ｇ－ＴＯＫＩＵＭ:当社アップロードサイトへの不正アクセスによる情報漏洩に関するお知らせ",
-      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261229504883.pdf=",
-      "published": "2026-12-30T08:30:00+09:00",
-      "summary": "当社アップロードサイトへの不正アクセスによる情報漏洩に関するお知らせ",
-      "source": "TDnet適時開示",
-      "source_kind": "決算・開示",
-      "category": "corporate",
-      "matched_keywords": [
-        "不正"
-      ],
-      "important": true,
-      "important_reasons": [
-        "不正"
-      ],
-      "decided_by": "rule",
-      "collected_at": "2026-12-30T10:27:45+09:00"
-    },
-    {
-      "id": "tdnet-0ba8fc82b10b2c7d",
-      "title": "ＣＶＳベイ:2027年２月期月次業績（速報）に関するお知らせ",
-      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261229504882.pdf=",
-      "published": "2026-12-30T08:00:00+09:00",
-      "summary": "2027年２月期月次業績（速報）に関するお知らせ",
-      "source": "TDnet適時開示",
-      "source_kind": "決算・開示",
-      "category": "corporate",
-      "matched_keywords": [
-        "業績"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-30T10:27:45+09:00"
+      "collected_at": "2026-12-30T11:27:33+09:00"
     }
   ]
 }

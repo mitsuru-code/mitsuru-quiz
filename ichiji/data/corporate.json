@@ -1,8 +1,25 @@
 {
   "category": "corporate",
   "label": "企業情報（決算・IR）",
-  "updated_at": "2026-12-30T10:27:45+09:00",
+  "updated_at": "2026-12-30T11:27:33+09:00",
   "items": [
+    {
+      "id": "tdnet-3a177b6039e2d80a",
+      "title": "ホーブ:臨時株主総会招集のための基準日設定に関するお知らせ",
+      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261223501186.pdf=",
+      "published": "2026-12-30T11:00:00+09:00",
+      "summary": "臨時株主総会招集のための基準日設定に関するお知らせ",
+      "source": "TDnet適時開示",
+      "source_kind": "決算・開示",
+      "category": "corporate",
+      "matched_keywords": [
+        "株主総会"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-30T11:27:33+09:00"
+    },
     {
       "id": "tdnet-03e1e7132740b0e6",
       "title": "Ｅ－ブラックロック:上場ETF（管理会社：ブラックロック・ジャパン）に関する日々の開示事項",
@@ -26484,24 +26501,6 @@
       "matched_keywords": [
         "代表取締役",
         "役員"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-20T00:36:13+09:00"
-    },
-    {
-      "id": "prtimes-a26eda295170b076",
-      "title": "【無料Webセミナー開催】「経理PMI」実務の勘所",
-      "link": "https://prtimes.jp/main/html/rd/p/000000392.000034249.html",
-      "published": "2026-12-19T22:10:02+09:00",
-      "summary": "[株式会社ストライクグループ] M&A仲介の株式会社ストライク（本社：東京都千代田区、代表取締役社長：金田和也 以下「ストライク」）は、株式会社エスネットワークス、株式会社LayerXと共催で、無料Webセミナー「『経理PMI』実務の勘所」...",
-      "source": "PR TIMES",
-      "source_kind": "企業発表",
-      "category": "corporate",
-      "matched_keywords": [
-        "M&A",
-        "代表取締役"
       ],
       "important": false,
       "important_reasons": [],

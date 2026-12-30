@@ -1,6 +1,6 @@
 # 一次情報ダイジェスト
 
-最終更新: 2026-12-30 10:27 JST　／　今回の新着 11 件
+最終更新: 2026-12-30 11:27 JST　／　今回の新着 1 件
 
 政府機関・企業の発表元から直接集めた情報です。⭐は重要（法律の成立・施行、業績修正、M&A、リコール等）。
 
@@ -96,7 +96,7 @@
 - ⭐ 2026-12-29 [新年の目標を、意志ではなく仕組みで続ける。毎日1分の目標達成アプリ「Turning Point Journey」、アプリだけで始められる新プランを提供開始](https://prtimes.jp/main/html/rd/p/000000004.000168822.html)（PR TIMES）
 - 2026-12-29 [沖縄・宜野湾「さふぃスパ沖縄」公式サイトをリニューアル！施設情報や利用案内をより分かりやすく｜沖縄 ラグナガーデンホテル](https://prtimes.jp/main/html/rd/p/000000395.000165726.html)（PR TIMES）
 
-## 企業情報（決算・IR）（新着 11 件／保存 1500 件）
+## 企業情報（決算・IR）（新着 1 件／保存 1500 件）
 
 **重要**
 
@@ -113,6 +113,7 @@
 
 **最新**
 
+- 2026-12-30 [ホーブ:臨時株主総会招集のための基準日設定に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261223501186.pdf=)（TDnet適時開示）
 - 2026-12-30 [Ｅ－ブラックロック:上場ETF（管理会社：ブラックロック・ジャパン）に関する日々の開示事項](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261230504886.pdf=)（TDnet適時開示）
 - 2026-12-30 [Ｅ－シンプレクス:上場ＥＴＦ(管理会社：シンプレクス・アセット・マネジメント)に関する日々の開示事項](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261230504990.pdf=)（TDnet適時開示）
 - 2026-12-30 [Ｅ－ＪＡＭＰＦＭ:上場ETF（管理会社：JAMPファンド・マネジメント）に関する日々の開示事項](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261230504987.pdf=)（TDnet適時開示）
@@ -127,7 +128,6 @@
 - 2026-12-30 [少数株ドットコム、創業者・山中裕 読書会「野口悠紀雄『戦後日本経済史』を読む」を2月15日に開催](https://prtimes.jp/main/html/rd/p/000000641.000158730.html)（PR TIMES）
 - 2026-12-30 [上流職種の単価が上昇中！ IT案件市況動向レポート2026年11月版を公開](https://prtimes.jp/main/html/rd/p/000000238.000031814.html)（PR TIMES）
 - 2026-12-30 [Earth hacks、kotohaと協業し、世界のことばと脱炭素を掛け合わせた体験型企画を展開](https://prtimes.jp/main/html/rd/p/000000180.000122970.html)（PR TIMES）
-- 2026-12-30 [蓄電所（系統用蓄電池）が安く充電できる、電気の値段が0.01円の時間 2026年4月～12月23日は四国で528.5時間、東京で57時間と管区で大きな差](https://prtimes.jp/main/html/rd/p/000000060.000195288.html)（PR TIMES）
 
 ## 統計・経済指標（新着 0 件／保存 473 件）
 
