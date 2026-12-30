@@ -1,6 +1,6 @@
 # 一次情報ダイジェスト
 
-最終更新: 2026-12-30 11:27 JST　／　今回の新着 1 件
+最終更新: 2026-12-30 13:26 JST　／　今回の新着 18 件
 
 政府機関・企業の発表元から直接集めた情報です。⭐は重要（法律の成立・施行、業績修正、M&A、リコール等）。
 
@@ -63,7 +63,7 @@
 - 2026-12-28 [経営強化計画等の変更承認について公表しました。](https://www.fsa.go.jp/news/r8/ginkou/20261228-2.html)（金融庁）
 - 2026-12-28 [共同化措置実施計画の認定について公表しました。](https://www.fsa.go.jp/news/r8/ginkou/20261228/20261228.html)（金融庁）
 
-## 新商品・サービス（新着 0 件／保存 500 件）
+## 新商品・サービス（新着 7 件／保存 500 件）
 
 **重要**
 
@@ -80,6 +80,13 @@
 
 **最新**
 
+- 2026-12-30 [アートを纏い、感性で選ぶ服。「NUUUII」2027年春夏コレクション、新作29品番が12月30日より一斉発売](https://prtimes.jp/main/html/rd/p/000000990.000096544.html)（PR TIMES）
+- 2026-12-30 [香りの配信サービス「Aroma Station」が日本橋三越本店に初登場](https://prtimes.jp/main/html/rd/p/000000102.000102146.html)（PR TIMES）
+- 2026-12-30 [Snow Man 佐久間大介が『TickTockTalk♪』に登場！二度目の出演でブレゲ愛を語る。TOKYO FMにて2027年1月3日(日)より3週連続放送](https://prtimes.jp/main/html/rd/p/000000114.000071130.html)（PR TIMES）
+- 2026-12-30 [毎日使う「毎日タオル」を、毎日使える分だけ福袋に！期間限定＆数量限定、「毎日使える超得オーガニックタオルセット」が最大52%OFF、フェイス＆ハンド6枚3,300円から発売。](https://prtimes.jp/main/html/rd/p/000000628.000010285.html)（PR TIMES）
+- 2026-12-30 [TVアニメ『ドラゴンボールZ』より「限界突破！！超（スーパー）ゲーミングマウスパッド」先行受注予約開始！！](https://prtimes.jp/main/html/rd/p/000000038.000077079.html)（PR TIMES）
+- 2026-12-30 [【WILDSWANS×COLLECTORS】コードバンとホースバットストリップを贅沢に使用した「TONGUE」の2027年初売り限定別注モデルが登場](https://prtimes.jp/main/html/rd/p/000000446.000008241.html)（PR TIMES）
+- 2026-12-30 [【入場無料】新春の奈良に全国グルメが大集合！バンビシャス奈良との特別コラボ企画も！「新春！全国うまいもんまつり2027 in 奈良」1月9日・10日開催](https://prtimes.jp/main/html/rd/p/000000017.000057207.html)（PR TIMES）
 - 2026-12-30 [シリコーン素材採用のカラコンブランド【𝐎𝐍𝐄 𝐃𝐎𝐋𝐋.(ワンドール)】から、回らない水光デザインの新シリーズが登場୨୧ イメージモデルはREIRIE 黒宮れいさん](https://prtimes.jp/main/html/rd/p/000000050.000051991.html)（PR TIMES）
 - ⭐ 2026-12-30 [Dify公式パートナーの株式会社アップグレード、「IF Con Tokyo 2026」で講演した「AIファーストBPR」の支援パッケージを提供開始](https://prtimes.jp/main/html/rd/p/000000037.000102486.html)（PR TIMES）
 - 2026-12-30 [【Yahoo!ほけん】年末年始のスタンププレゼント！ 人気キャラクター「らぶいーず」とコラボした全16種類のLINEスタンプを無料配布](https://prtimes.jp/main/html/rd/p/000000025.000180835.html)（PR TIMES）
@@ -88,15 +95,8 @@
 - 2026-12-29 [【グラッシェル札幌ステラプレイス店】2027年1月2日（土）より、ルタオのアントルメグラッセ専門店が贈る、「パルフェ ジャポネ -抹茶ベリー-」が新登場。](https://prtimes.jp/main/html/rd/p/000001545.000013125.html)（PR TIMES）
 - 2026-12-29 [最大50連無料＆神聖結晶最大30個プレゼント！晴れ着姿の新ユニットも登場する年末年始キャンペーンをDMM GAMES『千年戦争アイギス』シリーズにて開催中！](https://prtimes.jp/main/html/rd/p/000006694.000032953.html)（PR TIMES）
 - 2026-12-29 [『御城プロジェクト:RE』謹賀新年キャンペーン開催！正月衣装の新城娘が登場！ログインで霊珠最大35個＆城娘2体をプレゼント！](https://prtimes.jp/main/html/rd/p/000006696.000032953.html)（PR TIMES）
-- 2026-12-29 [『黒い砂漠MOBILE』新地域「ウルキタ」と神聖等級の原初の装備が登場](https://prtimes.jp/main/html/rd/p/000000573.000040769.html)（PR TIMES）
-- 2026-12-29 [ボークス、「ファレホ スキッドマーカラー」全72色を発売！ 鮮やかな発色と自由な色作りを楽しめる、新しい水性ホビー用塗料](https://prtimes.jp/main/html/rd/p/000000156.000008991.html)（PR TIMES）
-- ⭐ 2026-12-29 [＜FIRME＞iPhone 18 Pro / iPhone 17 Pro 対応 カメラ台座を擦り傷から守る！極薄カメラ周辺保護フィルムを販売開始](https://prtimes.jp/main/html/rd/p/000000172.000140798.html)（PR TIMES）
-- 2026-12-29 [3D着せ替えゲーム『シャイニングニキ』MRセットコーデ「荊棘の心に捧ぐ」が登場するイベント「籠の中の歌」は2027年1月1日（金）まで！5周年を迎えた2026年をセットコーデとともに振り返る](https://prtimes.jp/main/html/rd/p/000000063.000046454.html)（PR TIMES）
-- 2026-12-29 [1月16日(土)埼玉パナソニックワイルドナイツ戦のイベント追加情報を公開！推しゴリ選手権最終投票ブースや新名物の「おみやげバナナ」も登場！](https://prtimes.jp/main/html/rd/p/000000073.000151869.html)（PR TIMES）
-- ⭐ 2026-12-29 [新年の目標を、意志ではなく仕組みで続ける。毎日1分の目標達成アプリ「Turning Point Journey」、アプリだけで始められる新プランを提供開始](https://prtimes.jp/main/html/rd/p/000000004.000168822.html)（PR TIMES）
-- 2026-12-29 [沖縄・宜野湾「さふぃスパ沖縄」公式サイトをリニューアル！施設情報や利用案内をより分かりやすく｜沖縄 ラグナガーデンホテル](https://prtimes.jp/main/html/rd/p/000000395.000165726.html)（PR TIMES）
 
-## 企業情報（決算・IR）（新着 1 件／保存 1500 件）
+## 企業情報（決算・IR）（新着 9 件／保存 1500 件）
 
 **重要**
 
@@ -113,23 +113,23 @@
 
 **最新**
 
+- 2026-12-30 [「ニノックススノーパーク」2026年12月30日（水）より営業開始！新潟市から約60分！金・土曜日は最長22時まで営業](https://prtimes.jp/main/html/rd/p/000000142.000078364.html)（PR TIMES）
+- 2026-12-30 [柴又帝釈天への初詣に、新春のごちそうを。船橋屋が2027年1月1日よりお正月限定ランチを提供](https://prtimes.jp/main/html/rd/p/000000476.000030085.html)（PR TIMES）
+- 2026-12-30 [店舗M&A・店舗売却の相談窓口「店舗売却窓口」を開設 店舗経営者倶楽部の運営会社が事業を開始](https://prtimes.jp/main/html/rd/p/000000300.000161189.html)（PR TIMES）
+- 2026-12-30 [【海浜幕張】蕎麦と喫茶「厨 蒼日」の年越しそばを、ご自宅で。八ヶ岳と尾花沢、2つの産地から選べるそばを12月30日31日の2日間限定で販売](https://prtimes.jp/main/html/rd/p/000000022.000114473.html)（PR TIMES）
+- 2026-12-30 [初詣のひと息に、新年を祝う和の甘味。船橋屋 亀戸天神前本店で2027年1月1日よりお正月限定メニューを提供](https://prtimes.jp/main/html/rd/p/000000477.000030085.html)（PR TIMES）
+- 2026-12-30 [【オイシックス新潟アルビレックスBC】野球チームを好きになる条件1位は「強さ」を抑え「クリーンなイメージ」であることが判明](https://prtimes.jp/main/html/rd/p/000000228.000156814.html)（PR TIMES）
+- 2026-12-30 [AI検索での言及を計測する「ワンコインAEO計測ツール」の提供を開始](https://prtimes.jp/main/html/rd/p/000000077.000155520.html)（PR TIMES）
+- 2026-12-30 [イー・ギャランティ、コミュニティ・バンク京信とのビジネスマッチング契約を締結](https://prtimes.jp/main/html/rd/p/000000056.000047332.html)（PR TIMES）
+- 2026-12-30 [パイフォトニクス、上場後初の決算説明会を地元・浜松で開催 安全分野が増収額の約85％を占める](https://prtimes.jp/main/html/rd/p/000000053.000041665.html)（PR TIMES）
 - 2026-12-30 [ホーブ:臨時株主総会招集のための基準日設定に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261223501186.pdf=)（TDnet適時開示）
 - 2026-12-30 [Ｅ－ブラックロック:上場ETF（管理会社：ブラックロック・ジャパン）に関する日々の開示事項](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261230504886.pdf=)（TDnet適時開示）
 - 2026-12-30 [Ｅ－シンプレクス:上場ＥＴＦ(管理会社：シンプレクス・アセット・マネジメント)に関する日々の開示事項](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261230504990.pdf=)（TDnet適時開示）
 - 2026-12-30 [Ｅ－ＪＡＭＰＦＭ:上場ETF（管理会社：JAMPファンド・マネジメント）に関する日々の開示事項](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261230504987.pdf=)（TDnet適時開示）
 - 2026-12-30 [《POCHI 2027年新春初荷キャンペーン》今年も福をお届け。POCHIから新春の贈りもの](https://prtimes.jp/main/html/rd/p/000000373.000011627.html)（PR TIMES）
 - 2026-12-30 [劣化度がバラバラの中古電池をどう束ねるのか――トヨタとマツダの「スイープ蓄電システム」実証を読み解くウェビナーを開催](https://prtimes.jp/main/html/rd/p/000000324.000181124.html)（PR TIMES）
-- 2026-12-30 [株式会社mijinco設立のお知らせ ― AI駆動型ERP開発・ITコンサルティングを開始](https://prtimes.jp/main/html/rd/p/000000002.000197038.html)（PR TIMES）
-- 2026-12-30 [【岡山大学】大学経営の高度化に向け理事の選考・任命制度等の改革を実施～役員にも複線型人事制度を適用へ～](https://prtimes.jp/main/html/rd/p/000004491.000072793.html)（PR TIMES）
-- 2026-12-30 [Ｅ－ＷｉｓｄｏｍＴｒ:上場ETF（管理会社：WisdomTree、外国投資法人：MSL）に関する日々の開示事項](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261230504979.pdf=)（TDnet適時開示）
-- 2026-12-30 [Ｅ－ＷｉｓｄｏｍＴｒ:上場ETF（管理会社：WisdomTree、外国投資法人：CSL）に関する日々の開示事項](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261230504980.pdf=)（TDnet適時開示）
-- ⭐ 2026-12-30 [Ｇ－ＴＯＫＩＵＭ:当社アップロードサイトへの不正アクセスによる情報漏洩に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261229504883.pdf=)（TDnet適時開示）
-- 2026-12-30 [ＣＶＳベイ:2027年２月期月次業績（速報）に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261229504882.pdf=)（TDnet適時開示）
-- 2026-12-30 [少数株ドットコム、創業者・山中裕 読書会「野口悠紀雄『戦後日本経済史』を読む」を2月15日に開催](https://prtimes.jp/main/html/rd/p/000000641.000158730.html)（PR TIMES）
-- 2026-12-30 [上流職種の単価が上昇中！ IT案件市況動向レポート2026年11月版を公開](https://prtimes.jp/main/html/rd/p/000000238.000031814.html)（PR TIMES）
-- 2026-12-30 [Earth hacks、kotohaと協業し、世界のことばと脱炭素を掛け合わせた体験型企画を展開](https://prtimes.jp/main/html/rd/p/000000180.000122970.html)（PR TIMES）
 
-## 統計・経済指標（新着 0 件／保存 473 件）
+## 統計・経済指標（新着 1 件／保存 474 件）
 
 **重要**
 
@@ -146,6 +146,7 @@
 
 **最新**
 
+- 2026-12-30 [【結果速報】キッズ＆ティーンズを輝かせる新たな振付作品コンテストが開催！ 16組の振付師が激突した『Legend Tokyo Youth』、初代王者はTOMOKA！](https://prtimes.jp/main/html/rd/p/000000016.000046713.html)（PR TIMES）
 - 2026-12-30 [令和８年度 卒業学年向け「日本学生支援機構奨学金返還説明会」でのリモート講演について](https://prtimes.jp/main/html/rd/p/000000125.000116700.html)（PR TIMES）
 - 2026-12-29 [ゲンキードラッグ:2027年6月期 12月度月次営業速報](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261228504686.pdf=)（TDnet適時開示）
 - 2026-12-29 [Ｅ－ＳＳＧＡ－ＳＩＮ:アジア国債・公債ＥＴＦ（正式名称：ＡＢＦ汎アジア債券インデックス・ファンド）に関する日々の開示事項](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261229504812.pdf=)（TDnet適時開示）
@@ -160,9 +161,8 @@
 - 2026-12-28 [国庫短期証券（第1430回）の発行予定額等](https://www.mof.go.jp/jgbs/auction/calendar/tbill/tbill_auct/auct20261228c.htm)（財務省）
 - 2026-12-28 [国庫短期証券（第1429回）の発行予定額等](https://www.mof.go.jp/jgbs/auction/calendar/tbill/tbill_auct/auct20261228b.htm)（財務省）
 - 2026-12-28 [国庫短期証券（第1428回）の発行予定額等](https://www.mof.go.jp/jgbs/auction/calendar/tbill/tbill_auct/auct20261228a.htm)（財務省）
-- 2026-12-28 [国債の償還予定額（令和9年1月分）](https://www.mof.go.jp/insideLink/20261222150850.html)（財務省）
 
-## 安全・リスク・行政処分（新着 0 件／保存 181 件）
+## 安全・リスク・行政処分（新着 1 件／保存 182 件）
 
 **重要**
 
@@ -179,6 +179,7 @@
 
 **最新**
 
+- 2026-12-30 [NordVPNの2026年の振り返り：VPNが総合セキュリティアプリになった1年。](https://prtimes.jp/main/html/rd/p/000000142.000072662.html)（PR TIMES）
 - 2026-12-29 [株式会社エンドレス 不用アクセサリー類回収・寄付のご報告（2026年11月）](https://prtimes.jp/main/html/rd/p/000000934.000061261.html)（PR TIMES）
 - 2026-12-28 [マイナポータルの一部機能停止に伴う各種申請・届出等への対応について](https://www.digital.go.jp/press/20261228_01)（デジタル庁）
 - 2026-12-28 [Ｒ－マリモリート:資産運用会社における事故等の届出書の提出及び監査役の辞任に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261228504733.pdf=)（TDnet適時開示）
@@ -193,7 +194,6 @@
 - 2026-12-26 [使用済みクリアホルダー回収活動「PRE-LOVED HOLDER」の開始](https://prtimes.jp/main/html/rd/p/000000007.000196235.html)（PR TIMES）
 - 2026-12-25 [財務局 LANにおける不審なアクセスに関する調査の実施について](https://www.mof.go.jp/insideLink/20261225.html)（財務省）
 - ⭐ 2026-12-25 [消費生活用製品の重大製品事故:携帯電話機(スマートフォン)で火災等(12月25日)](https://www.caa.go.jp/notice/entry/048680/)（消費者庁）
-- ⭐ 2026-12-25 [ツインガーデン株式会社に対する景品表示法に基づく課徴金納付命令について](https://www.caa.go.jp/notice/entry/048617/)（消費者庁）
 
 ## ファッション・流行（新着 0 件／保存 134 件）
 

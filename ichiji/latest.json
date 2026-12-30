@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-30T12:26:44+09:00",
+  "fetched_at": "2026-12-30T13:26:08+09:00",
   "sources": {
     "egov_pcm": {
       "name": "e-Gov パブリックコメント",
@@ -11,10 +11,66 @@
       "ok": false,
       "error": "https://gallery.intage.co.jp/feed/ → HTTP Error 503: Service Temporarily Unavailable"
     },
+    "kantei": {
+      "name": "首相官邸",
+      "ok": true,
+      "fetched": 25,
+      "new": 0,
+      "skipped": 0
+    },
+    "digital": {
+      "name": "デジタル庁",
+      "ok": true,
+      "fetched": 40,
+      "new": 0,
+      "skipped": 2
+    },
+    "meti": {
+      "name": "経済産業省",
+      "ok": true,
+      "fetched": 19,
+      "new": 0,
+      "skipped": 0
+    },
+    "mlit": {
+      "name": "国土交通省",
+      "ok": true,
+      "fetched": 14,
+      "new": 0,
+      "skipped": 0
+    },
+    "soumu": {
+      "name": "総務省",
+      "ok": true,
+      "fetched": 20,
+      "new": 0,
+      "skipped": 5
+    },
+    "mhlw": {
+      "name": "厚生労働省",
+      "ok": true,
+      "fetched": 40,
+      "new": 0,
+      "skipped": 5
+    },
+    "maff": {
+      "name": "農林水産省",
+      "ok": true,
+      "fetched": 40,
+      "new": 0,
+      "skipped": 0
+    },
     "caa": {
       "name": "消費者庁",
       "ok": true,
       "fetched": 20,
+      "new": 0,
+      "skipped": 0
+    },
+    "fsa": {
+      "name": "金融庁",
+      "ok": true,
+      "fetched": 15,
       "new": 0,
       "skipped": 0
     },
@@ -24,6 +80,13 @@
       "fetched": 59,
       "new": 0,
       "skipped": 26
+    },
+    "prtimes": {
+      "name": "PR TIMES",
+      "ok": true,
+      "fetched": 60,
+      "new": 18,
+      "skipped": 30
     },
     "fsc": {
       "name": "食品安全委員会",
@@ -42,12 +105,324 @@
   },
   "new_counts": {
     "policy": 0,
-    "product": 0,
-    "corporate": 0,
-    "stats": 0,
-    "safety": 0,
+    "product": 7,
+    "corporate": 9,
+    "stats": 1,
+    "safety": 1,
     "trend": 0,
     "science": 0
   },
-  "new_items": []
+  "new_items": [
+    {
+      "id": "prtimes-6cc76d2bfbea887c",
+      "title": "「ニノックススノーパーク」2026年12月30日（水）より営業開始！新潟市から約60分！金・土曜日は最長22時まで営業",
+      "link": "https://prtimes.jp/main/html/rd/p/000000142.000078364.html",
+      "published": "2026-12-30T12:40:32+09:00",
+      "summary": "[株式会社ホスピタリティオペレーションズ] 全国でホテル、旅館、グランピング、スキー場、ゴルフ場、飲食事業、保育園などのホスピタリティ事業を展開する株式会社ホスピタリティオペレーションズ（本社：東京都千代田区、代表取締役：田中章生）が有する...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-30T13:26:08+09:00"
+    },
+    {
+      "id": "prtimes-80820930eae8d8e7",
+      "title": "柴又帝釈天への初詣に、新春のごちそうを。船橋屋が2027年1月1日よりお正月限定ランチを提供",
+      "link": "https://prtimes.jp/main/html/rd/p/000000476.000030085.html",
+      "published": "2026-12-30T12:40:32+09:00",
+      "summary": "[株式会社船橋屋] 株式会社船橋屋（所在地：東京都江東区、代表取締役：神山恭子）は、2027年1月1日（金）より、柴又帝釈天参道店のイートインにて、お正月限定メニュー「新春にゅう麺と焼き鮭いくら丼セット」の提供を開始いたし...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-30T13:26:08+09:00"
+    },
+    {
+      "id": "prtimes-d7bf39ce116508d7",
+      "title": "店舗M&A・店舗売却の相談窓口「店舗売却窓口」を開設 店舗経営者倶楽部の運営会社が事業を開始",
+      "link": "https://prtimes.jp/main/html/rd/p/000000300.000161189.html",
+      "published": "2026-12-30T12:40:32+09:00",
+      "summary": "[店舗情報サービス株式会社] 「店舗経営者倶楽部」を運営する店舗情報サービス株式会社（東京都中央区、代表取締役 繁友健志）は、店舗M&A事業を開始しました。店舗を売りたい方、引き継ぎたい方、閉店を考えている方の相談を「店舗売却...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "M&A",
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-30T13:26:08+09:00"
+    },
+    {
+      "id": "prtimes-caa7929f9a6b0f02",
+      "title": "アートを纏い、感性で選ぶ服。「NUUUII」2027年春夏コレクション、新作29品番が12月30日より一斉発売",
+      "link": "https://prtimes.jp/main/html/rd/p/000000990.000096544.html",
+      "published": "2026-12-30T12:40:32+09:00",
+      "summary": "[株式会社antiqua] [画像1: https://prcdn.freetls.fastly.net/release_image/96544/990/96544-990-23a41dd6d34ee8a1edcfb551928f8b98-1800x1200.jpg?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "発売"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-30T13:26:08+09:00"
+    },
+    {
+      "id": "prtimes-dd42a68fdf17c816",
+      "title": "【海浜幕張】蕎麦と喫茶「厨 蒼日」の年越しそばを、ご自宅で。八ヶ岳と尾花沢、2つの産地から選べるそばを12月30日31日の2日間限定で販売",
+      "link": "https://prtimes.jp/main/html/rd/p/000000022.000114473.html",
+      "published": "2026-12-30T12:40:32+09:00",
+      "summary": "[株式会社GORILLA COMPANY] 株式会社GORILLA COMPANY（代表取締役：奥村雅人）が運営する食の複合施設「つなぐば 幕張ベイパーク」（千葉市美浜区）は、2026年12月30日（水）・31日（木）の2日間、施設内の蕎麦と喫茶「厨 -kuriya- 蒼日（く...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-30T13:26:08+09:00"
+    },
+    {
+      "id": "prtimes-295bb4e520f6ad74",
+      "title": "初詣のひと息に、新年を祝う和の甘味。船橋屋 亀戸天神前本店で2027年1月1日よりお正月限定メニューを提供",
+      "link": "https://prtimes.jp/main/html/rd/p/000000477.000030085.html",
+      "published": "2026-12-30T12:40:32+09:00",
+      "summary": "[株式会社船橋屋] 株式会社船橋屋（所在地：東京都江東区、代表取締役：神山恭子）は、2027年1月1日（金）から1月3日（日）までの3日間、亀戸天神前本店のイートインにて、お正月限定メニューを提供いたします。 看板商品のくず餅...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-30T13:26:08+09:00"
+    },
+    {
+      "id": "prtimes-72301469501a4993",
+      "title": "【オイシックス新潟アルビレックスBC】野球チームを好きになる条件1位は「強さ」を抑え「クリーンなイメージ」であることが判明",
+      "link": "https://prtimes.jp/main/html/rd/p/000000228.000156814.html",
+      "published": "2026-12-30T12:40:32+09:00",
+      "summary": "[オイシックス新潟アルビレックスBC] オイシックス新潟アルビレックス・ベースボール・クラブ（運営会社：株式会社新潟プロ野球団、本社：新潟県新潟市、代表取締役社長：池田 拓史、以下：当球団）は、2026年11月に新潟県内および新潟県外の20～59...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-30T13:26:08+09:00"
+    },
+    {
+      "id": "prtimes-275c6dca6c00fc37",
+      "title": "香りの配信サービス「Aroma Station」が日本橋三越本店に初登場",
+      "link": "https://prtimes.jp/main/html/rd/p/000000102.000102146.html",
+      "published": "2026-12-30T12:15:17+09:00",
+      "summary": "[Horizon株式会社] [画像1: https://prcdn.freetls.fastly.net/release_image/102146/102/102146-102-d13887755472844e5ecbe3746e43554e-1800x1200.png?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bound...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "登場"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-30T13:26:08+09:00"
+    },
+    {
+      "id": "prtimes-25f6d648293c295b",
+      "title": "NordVPNの2026年の振り返り：VPNが総合セキュリティアプリになった1年。",
+      "link": "https://prtimes.jp/main/html/rd/p/000000142.000072662.html",
+      "published": "2026-12-30T12:15:17+09:00",
+      "summary": "[Nordvpn S.A.] 2026年に、NordVPNは、世界最先端のVPN、次世代のウイルス対策(https://nordvpn.com/ja/next-gen-antivirus/)、モニタリングツールの3つを柱とするオールインワンのデジタルセキュリティアプリになりました。詐欺...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "safety",
+      "matched_keywords": [
+        "詐欺"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-30T13:26:08+09:00"
+    },
+    {
+      "id": "prtimes-566113a17923a305",
+      "title": "AI検索での言及を計測する「ワンコインAEO計測ツール」の提供を開始",
+      "link": "https://prtimes.jp/main/html/rd/p/000000077.000155520.html",
+      "published": "2026-12-30T12:15:17+09:00",
+      "summary": "[株式会社ブランディングワークス] 株式会社ブランディングワークス（本社: 千葉県柏市、代表取締役: 根谷泰順、以下「当社」）は、AI検索での自社の言及を計測する「ワンコインAEO計測ツール」の提供を、2026年12月30日に開始しました。料金は、月...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-30T13:26:08+09:00"
+    },
+    {
+      "id": "prtimes-ad8370933cae526c",
+      "title": "イー・ギャランティ、コミュニティ・バンク京信とのビジネスマッチング契約を締結",
+      "link": "https://prtimes.jp/main/html/rd/p/000000056.000047332.html",
+      "published": "2026-12-30T11:40:36+09:00",
+      "summary": "[イー・ギャランティ株式会社] イー・ギャランティ株式会社（本社：東京都港区、代表取締役社長：江藤 公則、以下「当社」）は、コミュニティ・バンク京信（本店：京都市下京区、理事長：榊󠄀田 隆之）と当社サービスの紹介に関してビジネスマッ...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-30T13:26:08+09:00"
+    },
+    {
+      "id": "prtimes-2523f529a35a9b9c",
+      "title": "Snow Man 佐久間大介が『TickTockTalk♪』に登場！二度目の出演でブレゲ愛を語る。TOKYO FMにて2027年1月3日(日)より3週連続放送",
+      "link": "https://prtimes.jp/main/html/rd/p/000000114.000071130.html",
+      "published": "2026-12-30T11:40:36+09:00",
+      "summary": "[BEST ISHIDA] [画像1: https://prcdn.freetls.fastly.net/release_image/71130/114/71130-114-c39c66915da50b5efbf00d47ef83e9e1-2077x2700.jpg?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "登場"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-30T13:26:08+09:00"
+    },
+    {
+      "id": "prtimes-4525b6ace3027508",
+      "title": "毎日使う「毎日タオル」を、毎日使える分だけ福袋に！期間限定＆数量限定、「毎日使える超得オーガニックタオルセット」が最大52%OFF、フェイス＆ハンド6枚3,300円から発売。",
+      "link": "https://prtimes.jp/main/html/rd/p/000000628.000010285.html",
+      "published": "2026-12-30T11:40:36+09:00",
+      "summary": "[まくら株式会社] [画像1: https://prcdn.freetls.fastly.net/release_image/10285/628/10285-628-31b431c9e063e2b355f46ab8cb553e6c-1000x1000.jpg?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "発売",
+        "期間限定",
+        "数量限定"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-30T13:26:08+09:00"
+    },
+    {
+      "id": "prtimes-6a0e6a4a99efb053",
+      "title": "TVアニメ『ドラゴンボールZ』より「限界突破！！超（スーパー）ゲーミングマウスパッド」先行受注予約開始！！",
+      "link": "https://prtimes.jp/main/html/rd/p/000000038.000077079.html",
+      "published": "2026-12-30T11:40:36+09:00",
+      "summary": "[株式会社ベビーフェイズ] [動画: https://www.youtube.com/watch?v=-gE3IbR2PGM ] [画像1: https://prcdn.freetls.fastly.net/release_image/77079/38/77079-38-fb25bdb787dba209ccb88154141c83b1-3900x2925.jpg?width=536&quality…",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "予約開始"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-30T13:26:08+09:00"
+    },
+    {
+      "id": "prtimes-17ef7b08bcb3d94b",
+      "title": "【WILDSWANS×COLLECTORS】コードバンとホースバットストリップを贅沢に使用した「TONGUE」の2027年初売り限定別注モデルが登場",
+      "link": "https://prtimes.jp/main/html/rd/p/000000446.000008241.html",
+      "published": "2026-12-30T11:40:36+09:00",
+      "summary": "[株式会社ヌーヴ・エイ] [画像1: https://prcdn.freetls.fastly.net/release_image/8241/446/8241-446-984b56b1642185c14b2ad56e66e212d2-1000x667.jpg?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "登場"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-30T13:26:08+09:00"
+    },
+    {
+      "id": "prtimes-8de8a6ab149211a2",
+      "title": "パイフォトニクス、上場後初の決算説明会を地元・浜松で開催 安全分野が増収額の約85％を占める",
+      "link": "https://prtimes.jp/main/html/rd/p/000000053.000041665.html",
+      "published": "2026-12-30T11:40:36+09:00",
+      "summary": "[パイフォトニクス] パイフォトニクス株式会社（本社：静岡県浜松市、代表取締役：池田貴裕、証券コード：680A）は、2026年12月26日（土）、地元・浜松市で名古屋証券取引所ネクスト市場への上場後初となる決算説明会を開催しました...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "決算",
+        "代表取締役",
+        "上場"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-30T13:26:08+09:00"
+    },
+    {
+      "id": "prtimes-8c54cd4cde392e2b",
+      "title": "【入場無料】新春の奈良に全国グルメが大集合！バンビシャス奈良との特別コラボ企画も！「新春！全国うまいもんまつり2027 in 奈良」1月9日・10日開催",
+      "link": "https://prtimes.jp/main/html/rd/p/000000017.000057207.html",
+      "published": "2026-12-30T11:40:36+09:00",
+      "summary": "[株式会社創縁舎] 日本の食まつり実行委員会（事務局：株式会社創縁舎）は、2027年1月9日（土）・10日（日）の2日間、奈良市役所前広場（南側広場）にて「新春！全国うまいもんまつり2027 in 奈良」を開催いたします。 全国各地の...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "コラボ"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-30T13:26:08+09:00"
+    },
+    {
+      "id": "prtimes-a3697e5dafdcfd9c",
+      "title": "【結果速報】キッズ＆ティーンズを輝かせる新たな振付作品コンテストが開催！ 16組の振付師が激突した『Legend Tokyo Youth』、初代王者はTOMOKA！",
+      "link": "https://prtimes.jp/main/html/rd/p/000000016.000046713.html",
+      "published": "2026-12-30T11:15:18+09:00",
+      "summary": "[株式会社ジャスト・ビー] [画像1: https://prcdn.freetls.fastly.net/release_image/46713/16/46713-16-a8451cf4c45872ad1d4ceb018e039c5a-3024x2016.jpg?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&am...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "stats",
+      "matched_keywords": [
+        "速報"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-30T13:26:08+09:00"
+    }
+  ]
 }
