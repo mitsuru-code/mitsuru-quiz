@@ -1,6 +1,6 @@
 # 一次情報ダイジェスト
 
-最終更新: 2026-12-30 06:44 JST　／　今回の新着 7 件
+最終更新: 2026-12-30 10:27 JST　／　今回の新着 11 件
 
 政府機関・企業の発表元から直接集めた情報です。⭐は重要（法律の成立・施行、業績修正、M&A、リコール等）。
 
@@ -63,7 +63,7 @@
 - 2026-12-28 [経営強化計画等の変更承認について公表しました。](https://www.fsa.go.jp/news/r8/ginkou/20261228-2.html)（金融庁）
 - 2026-12-28 [共同化措置実施計画の認定について公表しました。](https://www.fsa.go.jp/news/r8/ginkou/20261228/20261228.html)（金融庁）
 
-## 新商品・サービス（新着 2 件／保存 500 件）
+## 新商品・サービス（新着 0 件／保存 500 件）
 
 **重要**
 
@@ -96,10 +96,11 @@
 - ⭐ 2026-12-29 [新年の目標を、意志ではなく仕組みで続ける。毎日1分の目標達成アプリ「Turning Point Journey」、アプリだけで始められる新プランを提供開始](https://prtimes.jp/main/html/rd/p/000000004.000168822.html)（PR TIMES）
 - 2026-12-29 [沖縄・宜野湾「さふぃスパ沖縄」公式サイトをリニューアル！施設情報や利用案内をより分かりやすく｜沖縄 ラグナガーデンホテル](https://prtimes.jp/main/html/rd/p/000000395.000165726.html)（PR TIMES）
 
-## 企業情報（決算・IR）（新着 4 件／保存 1500 件）
+## 企業情報（決算・IR）（新着 11 件／保存 1500 件）
 
 **重要**
 
+- ⭐ 2026-12-30 [Ｇ－ＴＯＫＩＵＭ:当社アップロードサイトへの不正アクセスによる情報漏洩に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261229504883.pdf=)（TDnet適時開示）
 - ⭐ 2026-12-29 [トレファク:当社ECサイトへの不正アクセスによる個人情報漏えいのおそれに関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261229504936.pdf=)（TDnet適時開示）
 - ⭐ 2026-12-29 [ワタミ:株式会社Wisdomによる当社株式に対する公開買付けの結果並びに親会社、その他の関係会社、主要株主である筆頭株主及び主要株主の異動に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261229504872.pdf=)（TDnet適時開示）
 - ⭐ 2026-12-29 [東武住販:当社株式の上場廃止のお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261228504731.pdf=)（TDnet適時開示）
@@ -109,27 +110,26 @@
 - ⭐ 2026-12-28 [ファベル:【速報】不正アクセスによる情報漏えいに関するお知らせとお詫び](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261228504609.pdf=)（TDnet適時開示）
 - ⭐ 2026-12-28 [カカクコム:Kamgras １株式会社による株式会社カカクコム（証券コード：2371）の株券等に対する公開買付けの買付条件等の変更に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261228504697.pdf=)（TDnet適時開示）
 - ⭐ 2026-12-28 [インテリックスＨＤ:不正アクセスによるシステム障害発生のお知らせ（第１報）](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261228504583.pdf=)（TDnet適時開示）
-- ⭐ 2026-12-28 [三洋貿易:（訂正）「代表取締役の異動および役員人事等に関するお知らせ」の一部訂正について](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261228504633.pdf=)（TDnet適時開示）
 
 **最新**
 
+- 2026-12-30 [Ｅ－ブラックロック:上場ETF（管理会社：ブラックロック・ジャパン）に関する日々の開示事項](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261230504886.pdf=)（TDnet適時開示）
+- 2026-12-30 [Ｅ－シンプレクス:上場ＥＴＦ(管理会社：シンプレクス・アセット・マネジメント)に関する日々の開示事項](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261230504990.pdf=)（TDnet適時開示）
+- 2026-12-30 [Ｅ－ＪＡＭＰＦＭ:上場ETF（管理会社：JAMPファンド・マネジメント）に関する日々の開示事項](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261230504987.pdf=)（TDnet適時開示）
+- 2026-12-30 [《POCHI 2027年新春初荷キャンペーン》今年も福をお届け。POCHIから新春の贈りもの](https://prtimes.jp/main/html/rd/p/000000373.000011627.html)（PR TIMES）
+- 2026-12-30 [劣化度がバラバラの中古電池をどう束ねるのか――トヨタとマツダの「スイープ蓄電システム」実証を読み解くウェビナーを開催](https://prtimes.jp/main/html/rd/p/000000324.000181124.html)（PR TIMES）
+- 2026-12-30 [株式会社mijinco設立のお知らせ ― AI駆動型ERP開発・ITコンサルティングを開始](https://prtimes.jp/main/html/rd/p/000000002.000197038.html)（PR TIMES）
+- 2026-12-30 [【岡山大学】大学経営の高度化に向け理事の選考・任命制度等の改革を実施～役員にも複線型人事制度を適用へ～](https://prtimes.jp/main/html/rd/p/000004491.000072793.html)（PR TIMES）
+- 2026-12-30 [Ｅ－ＷｉｓｄｏｍＴｒ:上場ETF（管理会社：WisdomTree、外国投資法人：MSL）に関する日々の開示事項](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261230504979.pdf=)（TDnet適時開示）
+- 2026-12-30 [Ｅ－ＷｉｓｄｏｍＴｒ:上場ETF（管理会社：WisdomTree、外国投資法人：CSL）に関する日々の開示事項](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261230504980.pdf=)（TDnet適時開示）
+- ⭐ 2026-12-30 [Ｇ－ＴＯＫＩＵＭ:当社アップロードサイトへの不正アクセスによる情報漏洩に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261229504883.pdf=)（TDnet適時開示）
+- 2026-12-30 [ＣＶＳベイ:2027年２月期月次業績（速報）に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261229504882.pdf=)（TDnet適時開示）
 - 2026-12-30 [少数株ドットコム、創業者・山中裕 読書会「野口悠紀雄『戦後日本経済史』を読む」を2月15日に開催](https://prtimes.jp/main/html/rd/p/000000641.000158730.html)（PR TIMES）
 - 2026-12-30 [上流職種の単価が上昇中！ IT案件市況動向レポート2026年11月版を公開](https://prtimes.jp/main/html/rd/p/000000238.000031814.html)（PR TIMES）
 - 2026-12-30 [Earth hacks、kotohaと協業し、世界のことばと脱炭素を掛け合わせた体験型企画を展開](https://prtimes.jp/main/html/rd/p/000000180.000122970.html)（PR TIMES）
 - 2026-12-30 [蓄電所（系統用蓄電池）が安く充電できる、電気の値段が0.01円の時間 2026年4月～12月23日は四国で528.5時間、東京で57時間と管区で大きな差](https://prtimes.jp/main/html/rd/p/000000060.000195288.html)（PR TIMES）
-- 2026-12-30 [少数株ドットコム、創業者・山中裕 読書会「田中弥生『税金はどこへ行くのか』を読む」を2月22日に開催](https://prtimes.jp/main/html/rd/p/000000644.000158730.html)（PR TIMES）
-- 2026-12-30 [少数株ドットコム、創業者・山中裕 読書会「板谷敏彦『金融の世界史』を読む」を2月19日に開催](https://prtimes.jp/main/html/rd/p/000000643.000158730.html)（PR TIMES）
-- 2026-12-29 [東京大賞典を4連覇したオメガパフューム。UA日本記録が「東京大賞典の1頭の馬による優勝回数の多さ日本一」に登録](https://prtimes.jp/main/html/rd/p/000000048.000189798.html)（PR TIMES）
-- 2026-12-29 [事業家集団研究所、藤田勝利氏を迎え「イノベーションと新事業創造」をテーマとしたウェビナーを開催](https://prtimes.jp/main/html/rd/p/000000003.000185832.html)（PR TIMES）
-- 2026-12-29 [新潟の旅行会社LAMBDA・JAPAN、2027年に向けてランドオペレーター事業を強化。行程づくりからガイド、宿泊・バスの手配、当日の運営まで対応](https://prtimes.jp/main/html/rd/p/000000010.000180040.html)（PR TIMES）
-- 2026-12-29 [少数株ドットコム、創業者・山中裕 読書会「落合康裕『事業承継の経営学』を読む」を2月3日に開催](https://prtimes.jp/main/html/rd/p/000000637.000158730.html)（PR TIMES）
-- ⭐ 2026-12-29 [トレファク:当社ECサイトへの不正アクセスによる個人情報漏えいのおそれに関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261229504936.pdf=)（TDnet適時開示）
-- 2026-12-29 [ＪＮグループ:（訂正）「2026年11月期 中間決算短信〔日本基準〕（連結）」及び「2026年11月期 第３四半期決算短信〔日本基準〕（連結）」の一部訂正について](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261229504955.pdf=)（TDnet適時開示）
-- 2026-12-29 [「Voicy」チャンネル「ふるコミ 地域活性化宣言」今後の配信スケジュール（12/30～2027/1/20）](https://prtimes.jp/main/html/rd/p/000000134.000058823.html)（PR TIMES）
-- 2026-12-29 [個人情報漏洩に関する改めてのお詫びと、セキュリティ対策完了・確認方法のご案内について](https://prtimes.jp/main/html/rd/p/000000003.000188691.html)（PR TIMES）
-- 2026-12-29 [サロン生まれのシャンプー「つるりんちょ。」×「うめきた温泉 蓮」。新しくなった3タイプを大浴場で試せる「つるりんちょ。の湯」を、大阪・うめきたで7日間開催](https://prtimes.jp/main/html/rd/p/000000027.000168683.html)（PR TIMES）
 
-## 統計・経済指標（新着 1 件／保存 473 件）
+## 統計・経済指標（新着 0 件／保存 473 件）
 
 **重要**
 

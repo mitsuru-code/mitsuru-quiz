@@ -1,8 +1,198 @@
 {
   "category": "corporate",
   "label": "企業情報（決算・IR）",
-  "updated_at": "2026-12-30T06:44:01+09:00",
+  "updated_at": "2026-12-30T10:27:45+09:00",
   "items": [
+    {
+      "id": "tdnet-03e1e7132740b0e6",
+      "title": "Ｅ－ブラックロック:上場ETF（管理会社：ブラックロック・ジャパン）に関する日々の開示事項",
+      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261230504886.pdf=",
+      "published": "2026-12-30T10:00:00+09:00",
+      "summary": "上場ETF（管理会社：ブラックロック・ジャパン）に関する日々の開示事項",
+      "source": "TDnet適時開示",
+      "source_kind": "決算・開示",
+      "category": "corporate",
+      "matched_keywords": [
+        "上場"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-30T10:27:45+09:00"
+    },
+    {
+      "id": "tdnet-87b8d8e77351c796",
+      "title": "Ｅ－シンプレクス:上場ＥＴＦ(管理会社：シンプレクス・アセット・マネジメント)に関する日々の開示事項",
+      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261230504990.pdf=",
+      "published": "2026-12-30T10:00:00+09:00",
+      "summary": "上場ＥＴＦ(管理会社：シンプレクス・アセット・マネジメント)に関する日々の開示事項",
+      "source": "TDnet適時開示",
+      "source_kind": "決算・開示",
+      "category": "corporate",
+      "matched_keywords": [
+        "上場"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-30T10:27:45+09:00"
+    },
+    {
+      "id": "tdnet-8ef40ea785076c08",
+      "title": "Ｅ－ＪＡＭＰＦＭ:上場ETF（管理会社：JAMPファンド・マネジメント）に関する日々の開示事項",
+      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261230504987.pdf=",
+      "published": "2026-12-30T10:00:00+09:00",
+      "summary": "上場ETF（管理会社：JAMPファンド・マネジメント）に関する日々の開示事項",
+      "source": "TDnet適時開示",
+      "source_kind": "決算・開示",
+      "category": "corporate",
+      "matched_keywords": [
+        "上場"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-30T10:27:45+09:00"
+    },
+    {
+      "id": "prtimes-80c34c70242e6995",
+      "title": "《POCHI 2027年新春初荷キャンペーン》今年も福をお届け。POCHIから新春の贈りもの",
+      "link": "https://prtimes.jp/main/html/rd/p/000000373.000011627.html",
+      "published": "2026-12-30T09:40:31+09:00",
+      "summary": "[マーケティングパートナー株式会社] プレミアムドッグフードメーカー「POCHI」（運営：マーケティングパートナー株式会社、本社所在地：東京都新宿区、代表取締役社長：泰地正人、Tel：03-6772-8194、https://www.pochi.co.jp/）は、2027年新春の贈...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-30T10:27:45+09:00"
+    },
+    {
+      "id": "prtimes-14d984c3fc8af953",
+      "title": "劣化度がバラバラの中古電池をどう束ねるのか――トヨタとマツダの「スイープ蓄電システム」実証を読み解くウェビナーを開催",
+      "link": "https://prtimes.jp/main/html/rd/p/000000324.000181124.html",
+      "published": "2026-12-30T09:40:31+09:00",
+      "summary": "[ジャパンブランディング株式会社] 蓄電システムの企画・設計から運営までを手がけるジャパンブランディング株式会社（本店：愛知県犬山市、代表取締役：前田雄吉、以下「当社」）は、GUS Technology（格斯科技）蓄電池の日本総代理店として、再生...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-30T10:27:45+09:00"
+    },
+    {
+      "id": "prtimes-42b1db51b4c8d4d0",
+      "title": "株式会社mijinco設立のお知らせ ― AI駆動型ERP開発・ITコンサルティングを開始",
+      "link": "https://prtimes.jp/main/html/rd/p/000000002.000197038.html",
+      "published": "2026-12-30T09:40:31+09:00",
+      "summary": "[株式会社mijinco] 2026年11月、業務システムの開発・導入を手がけるAI駆動型ERPスタートアップ、株式会社mijinco（本社：福島県双葉郡大熊町、代表取締役：高橋 龍）を設立いたしました。 AIを活用して統合型ERP※の開発コストを削...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-30T10:27:45+09:00"
+    },
+    {
+      "id": "prtimes-833f5d32069dd0a8",
+      "title": "【岡山大学】大学経営の高度化に向け理事の選考・任命制度等の改革を実施～役員にも複線型人事制度を適用へ～",
+      "link": "https://prtimes.jp/main/html/rd/p/000004491.000072793.html",
+      "published": "2026-12-30T09:15:17+09:00",
+      "summary": "[国立大学法人岡山大学] [画像1: https://prcdn.freetls.fastly.net/release_image/72793/4491/72793-4491-d359af0035f33660bd50ad53c7cc63c5-1958x1108.jpg?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bound...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "役員",
+        "人事"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-30T10:27:45+09:00"
+    },
+    {
+      "id": "tdnet-e4fc7c16750ca9ed",
+      "title": "Ｅ－ＷｉｓｄｏｍＴｒ:上場ETF（管理会社：WisdomTree、外国投資法人：MSL）に関する日々の開示事項",
+      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261230504979.pdf=",
+      "published": "2026-12-30T08:30:00+09:00",
+      "summary": "上場ETF（管理会社：WisdomTree、外国投資法人：MSL）に関する日々の開示事項",
+      "source": "TDnet適時開示",
+      "source_kind": "決算・開示",
+      "category": "corporate",
+      "matched_keywords": [
+        "上場"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-30T10:27:45+09:00"
+    },
+    {
+      "id": "tdnet-d3daeb1e2eac3541",
+      "title": "Ｅ－ＷｉｓｄｏｍＴｒ:上場ETF（管理会社：WisdomTree、外国投資法人：CSL）に関する日々の開示事項",
+      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261230504980.pdf=",
+      "published": "2026-12-30T08:30:00+09:00",
+      "summary": "上場ETF（管理会社：WisdomTree、外国投資法人：CSL）に関する日々の開示事項",
+      "source": "TDnet適時開示",
+      "source_kind": "決算・開示",
+      "category": "corporate",
+      "matched_keywords": [
+        "上場"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-30T10:27:45+09:00"
+    },
+    {
+      "id": "tdnet-dd892b8f6206ef1a",
+      "title": "Ｇ－ＴＯＫＩＵＭ:当社アップロードサイトへの不正アクセスによる情報漏洩に関するお知らせ",
+      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261229504883.pdf=",
+      "published": "2026-12-30T08:30:00+09:00",
+      "summary": "当社アップロードサイトへの不正アクセスによる情報漏洩に関するお知らせ",
+      "source": "TDnet適時開示",
+      "source_kind": "決算・開示",
+      "category": "corporate",
+      "matched_keywords": [
+        "不正"
+      ],
+      "important": true,
+      "important_reasons": [
+        "不正"
+      ],
+      "decided_by": "rule",
+      "collected_at": "2026-12-30T10:27:45+09:00"
+    },
+    {
+      "id": "tdnet-0ba8fc82b10b2c7d",
+      "title": "ＣＶＳベイ:2027年２月期月次業績（速報）に関するお知らせ",
+      "link": "https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261229504882.pdf=",
+      "published": "2026-12-30T08:00:00+09:00",
+      "summary": "2027年２月期月次業績（速報）に関するお知らせ",
+      "source": "TDnet適時開示",
+      "source_kind": "決算・開示",
+      "category": "corporate",
+      "matched_keywords": [
+        "業績"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-30T10:27:45+09:00"
+    },
     {
       "id": "prtimes-53ae59eb8d092b41",
       "title": "少数株ドットコム、創業者・山中裕 読書会「野口悠紀雄『戦後日本経済史』を読む」を2月15日に開催",
@@ -26317,196 +26507,6 @@
       "important_reasons": [],
       "decided_by": "rule",
       "collected_at": "2026-12-20T00:36:13+09:00"
-    },
-    {
-      "id": "prtimes-710f8eaf57f367b6",
-      "title": "「D&I AWARD 2026」大賞受賞企業が決定 ― チェンジウェーブグループ取締役・酒井穣が審査員を務めました",
-      "link": "https://prtimes.jp/main/html/rd/p/000000268.000038460.html",
-      "published": "2026-12-19T22:10:02+09:00",
-      "summary": "[株式会社チェンジウェーブグループ] 企業の人事・組織変革やダイバーシティ推進の支援を行う株式会社チェンジウェーブグループ（本社：東京都港区、代表取締役社長 CEO：佐々木裕子）の取締役・酒井穣（さかい じょう）が、株式会社JobRainbow主催の...",
-      "source": "PR TIMES",
-      "source_kind": "企業発表",
-      "category": "corporate",
-      "matched_keywords": [
-        "代表取締役",
-        "人事"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-20T00:36:13+09:00"
-    },
-    {
-      "id": "prtimes-d3184398e8ddd97b",
-      "title": "「iFreeETF 日本債券インデックス（DBI総合）（718A）」上場のお知らせ",
-      "link": "https://prtimes.jp/main/html/rd/p/000000171.000118152.html",
-      "published": "2026-12-19T22:10:02+09:00",
-      "summary": "[大和アセットマネジメント株式会社] 大和アセットマネジメント株式会社（代表取締役社長：佐野径、以下「当社」）は、「iFreeETF 日本債券インデックス（DBI総合）」（証券コード：718A、以下「当ETF」）を新たに設定し、12月18日に東京証券取引所に...",
-      "source": "PR TIMES",
-      "source_kind": "企業発表",
-      "category": "corporate",
-      "matched_keywords": [
-        "代表取締役",
-        "上場"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-20T00:36:13+09:00"
-    },
-    {
-      "id": "prtimes-6c1ed85b0bccfb6d",
-      "title": "みらい創造インベストメンツ、3号ファンドにみずほ証券・アズビルが新たに参画",
-      "link": "https://prtimes.jp/main/html/rd/p/000000076.000048803.html",
-      "published": "2026-12-19T22:10:02+09:00",
-      "summary": "[株式会社みらい創造インベストメンツ] 株式会社みらい創造インベストメンツ（本社：東京都港区、代表取締役社長：岡田祐之、以下「みらい創造インベストメンツ」）は、2025年12月に設立した「みらい創造三号投資事業有限責任組合」（以下「みらい創造3...",
-      "source": "PR TIMES",
-      "source_kind": "企業発表",
-      "category": "corporate",
-      "matched_keywords": [
-        "代表取締役"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-20T00:36:13+09:00"
-    },
-    {
-      "id": "prtimes-929d8e647dc1b139",
-      "title": "高耐久UVコーティング「レッドコートUV」開発のお知らせ",
-      "link": "https://prtimes.jp/main/html/rd/p/000000010.000147704.html",
-      "published": "2026-12-19T22:10:02+09:00",
-      "summary": "[株式会社愛知レジン] 株式会社愛知レジンのグループ会社であるレッドコーティングス株式会社（所在地：愛知県名古屋市、代表取締役：今野 太郎）は、この度工場・物流倉庫などの床面を長期的に保護する高耐久 UVコーティング「レッド...",
-      "source": "PR TIMES",
-      "source_kind": "企業発表",
-      "category": "corporate",
-      "matched_keywords": [
-        "代表取締役"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-20T00:36:13+09:00"
-    },
-    {
-      "id": "prtimes-4dd8892924ad9ca8",
-      "title": "「外貨積立スタート資金プレゼントキャンペーン」実施！",
-      "link": "https://prtimes.jp/main/html/rd/p/000000935.000052387.html",
-      "published": "2026-12-19T21:40:02+09:00",
-      "summary": "[株式会社外為どっとコム] 株式会社外為どっとコム(本社：東京都港区、代表取締役社長：竹内 淳)は、FX積立『らくらくFX積立』におきまして、2026年12月18日（金）より「外貨積立スタート資金プレゼントキャンペーン」を実施します。 [画...",
-      "source": "PR TIMES",
-      "source_kind": "企業発表",
-      "category": "corporate",
-      "matched_keywords": [
-        "代表取締役"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-20T00:36:13+09:00"
-    },
-    {
-      "id": "prtimes-8cafd949087c7a3e",
-      "title": "【能登地震から3年】能登発の防災スタートアップが、12月21日（月）東京都内で事業報告会を開催。災害時／平時に力を発揮する人材の育成・評価事業を開始",
-      "link": "https://prtimes.jp/main/html/rd/p/000000006.000148016.html",
-      "published": "2026-12-19T21:10:02+09:00",
-      "summary": "[株式会社Mutubi] 能登発の防災スタートアップ、株式会社Mutubi（本社：石川県金沢市、代表取締役：加藤愛梨）は、2026年12月21日（月）、東京・天王洲のCreation Camp TENNOZにて事業報告会を開催し、報道関係者の取材を受け付け...",
-      "source": "PR TIMES",
-      "source_kind": "企業発表",
-      "category": "corporate",
-      "matched_keywords": [
-        "代表取締役"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-19T21:31:30+09:00"
-    },
-    {
-      "id": "prtimes-33f33799c944c295",
-      "title": "”30年後の北海道を、今から創る” 未来の人材育成とまちづくりに向け、ULUCUS PARKが業界の垣根を越えた企業共創を始動",
-      "link": "https://prtimes.jp/main/html/rd/p/000000007.000181136.html",
-      "published": "2026-12-19T18:10:02+09:00",
-      "summary": "[株式会社ULUCUS PARK] 30年後、私たちは次の世代にどのような社会を残すことができるのでしょうか。 株式会社ULUCUS PARK（本社・北海道札幌市、代表取締役・赤坂 慧）は、12歳以下の子どもの身体づくりを起点に、教育と地域の産業をつ...",
-      "source": "PR TIMES",
-      "source_kind": "企業発表",
-      "category": "corporate",
-      "matched_keywords": [
-        "代表取締役"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-19T18:32:29+09:00"
-    },
-    {
-      "id": "prtimes-0ee852afed77ff68",
-      "title": "スナックママ育成オンラインスクール「Neo Snack Academy」、受講生の実践の場となる受入店舗の募集を開始！第一弾の1日店長は約14万円の売上を達成",
-      "link": "https://prtimes.jp/main/html/rd/p/000000020.000174512.html",
-      "published": "2026-12-19T18:10:02+09:00",
-      "summary": "[Misfits株式会社] Misfits株式会社（本社：東京都文京区、代表取締役社長：大森寛之）は、「名もなき学び」を創造する社会人教育スタートアップとして、さまざまな教育事業に取り組んでいます。 同社がカリキュラムを監修する、次...",
-      "source": "PR TIMES",
-      "source_kind": "企業発表",
-      "category": "corporate",
-      "matched_keywords": [
-        "代表取締役"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-19T18:32:29+09:00"
-    },
-    {
-      "id": "prtimes-fc14eeb61a46de3d",
-      "title": "【堺整骨院グループ】柔道整復師・鍼灸師を目指す学生を対象に院内見学の受け入れを開始！代表取締役・渡辺 淳一のインタビューが「ビジョン図鑑」に掲載",
-      "link": "https://prtimes.jp/main/html/rd/p/000000363.000045278.html",
-      "published": "2026-12-19T17:15:17+09:00",
-      "summary": "[株式会社 堺整骨院] 株式会社堺整骨院西（本社：福岡県、代表取締役：渡辺 淳一）は、柔道整復師・鍼灸師を目指す学生を対象に、堺整骨院 大橋院での院内見学の受け入れを開始いたしました。 本取り組みでは、学生から専用申込フォ...",
-      "source": "PR TIMES",
-      "source_kind": "企業発表",
-      "category": "corporate",
-      "matched_keywords": [
-        "代表取締役"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-19T18:32:29+09:00"
-    },
-    {
-      "id": "prtimes-5b2d55e7fffd37a0",
-      "title": "ジャパネットグループの2社が長崎市への立地を決定",
-      "link": "https://prtimes.jp/main/html/rd/p/000000800.000016651.html",
-      "published": "2026-12-19T17:10:02+09:00",
-      "summary": "[株式会社 ジャパネットホールディングス] ジャパネットグループでコールセンター運営およびカスタマーサービス業務を担う株式会社ジャパネットコミュニケーションズ（本社：福岡県福岡市／代表取締役社長：菊池美緒）と、システム・AI開発を担う株式会社J...",
-      "source": "PR TIMES",
-      "source_kind": "企業発表",
-      "category": "corporate",
-      "matched_keywords": [
-        "代表取締役"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-19T18:32:29+09:00"
-    },
-    {
-      "id": "prtimes-e5102cad5e90082e",
-      "title": "SO Technologies 、広告運用支援SaaS「ATOM」がChatGPT 広告の配信実績データ取得に対応",
-      "link": "https://prtimes.jp/main/html/rd/p/000000510.000031201.html",
-      "published": "2026-12-19T17:10:02+09:00",
-      "summary": "[ソウルドアウト株式会社] ソウルドアウト株式会社(本社：東京都文京区 代表取締役社長CEO兼CCO：北川 共史)の連結子会社であり、マーケティングテクノロジーの力で地域活性化を推進するSO Technologies株式会社(本社：東京都文京区 代表...",
-      "source": "PR TIMES",
-      "source_kind": "企業発表",
-      "category": "corporate",
-      "matched_keywords": [
-        "子会社",
-        "代表取締役"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-19T18:32:29+09:00"
     }
   ]
 }
