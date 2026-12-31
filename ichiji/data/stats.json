@@ -1,7 +1,7 @@
 {
   "category": "stats",
   "label": "統計・経済指標",
-  "updated_at": "2026-12-31T18:18:14+09:00",
+  "updated_at": "2026-12-31T19:17:31+09:00",
   "items": [
     {
       "id": "soumu-cf65eea1b0f18aad",
@@ -19,6 +19,23 @@
       "important_reasons": [],
       "decided_by": "rule",
       "collected_at": "2026-12-31T18:18:14+09:00"
+    },
+    {
+      "id": "stat-9bff75c70ff02389",
+      "title": "統計トピックスNo.150「未（ひつじ）年生まれ」と「新成人」の人口",
+      "link": "https://www.stat.go.jp/data/jinsui/topics/topi1500.html",
+      "published": "2026-12-31T00:00:00+09:00",
+      "summary": "",
+      "source": "総務省統計局",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "統計"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-31T19:17:31+09:00"
     },
     {
       "id": "mof-b9522ab16c51851d",
