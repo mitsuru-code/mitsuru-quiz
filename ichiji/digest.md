@@ -1,6 +1,6 @@
 # 一次情報ダイジェスト
 
-最終更新: 2026-12-31 21:16 JST　／　今回の新着 3 件
+最終更新: 2027-01-01 02:29 JST　／　今回の新着 3 件
 
 政府機関・企業の発表元から直接集めた情報です。⭐は重要（法律の成立・施行、業績修正、M&A、リコール等）。
 
@@ -30,7 +30,7 @@
 - 2026-12-18 [種苗法施行規則の一部を改正する省令案についての意見・情報の募集について](https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=550004452&Mode=0)（e-Gov パブリックコメント）
 - 2026-12-18 [種苗法第二条第七項の規定に基づく重要な形質を定める件の一部を改正する告示案についての意見・情報募集について](https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=550004453&Mode=0)（e-Gov パブリックコメント）
 
-## 政策・法令（新着 0 件／保存 497 件）
+## 政策・法令（新着 1 件／保存 498 件）
 
 **重要**
 
@@ -47,6 +47,7 @@
 
 **最新**
 
+- 2027-01-01 [高市内閣総理大臣 令和９年 年頭所感](https://www.kantei.go.jp/jp/105/statement/2027/0101nentou.html)（首相官邸）
 - 2026-12-29 [【12/29より】「決算前に考える！設備投資と補助金の上手な活用法セミナー」の無料配信を開始します！【助成金なう】](https://prtimes.jp/main/html/rd/p/000002310.000080271.html)（PR TIMES）
 - 2026-12-29 [【モクシー東京錦糸町】 環境に配慮した宿泊施設に授与される国際エコラベル「グリーンキー (Green Key)」を2年連続で取得](https://prtimes.jp/main/html/rd/p/000002995.000011305.html)（PR TIMES）
 - 2026-12-29 [ピックルスＨＤ:株主優待制度の内容決定に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261229504797.pdf=)（TDnet適時開示）
@@ -61,7 +62,6 @@
 - 2026-12-28 [【佐賀市】12月23日に市長記者会見を開催](https://prtimes.jp/main/html/rd/p/000000272.000055607.html)（PR TIMES）
 - 2026-12-28 [小松島市、企業版ふるさと納税に係る大臣表彰を受賞！](https://prtimes.jp/main/html/rd/p/000000002.000196832.html)（PR TIMES）
 - ⭐ 2026-12-28 [「銀行法施行規則の一部を改正する内閣府令（案）」等について公表しました。](https://www.fsa.go.jp/news/r8/ginkou/20261228-2/20261228.html)（金融庁）
-- 2026-12-28 [経営強化計画等の変更承認について公表しました。](https://www.fsa.go.jp/news/r8/ginkou/20261228-2.html)（金融庁）
 
 ## 新商品・サービス（新着 1 件／保存 500 件）
 
@@ -80,6 +80,7 @@
 
 **最新**
 
+- 2026-12-31 [「LOVEBOAT」から、ストリートスタイルを彩る新作ボディバッグが登場！アイコニックなブランドロゴとメッシュデザインがアクセント。毎日のファッションを自分らしく楽しめる全4カラーを展開。](https://prtimes.jp/main/html/rd/p/000000444.000085881.html)（PR TIMES）
 - ⭐ 2026-12-31 [AI検索対策の計測ツールを自社専用にできる「LLMO計測ツール」のテンプレートを提供開始](https://prtimes.jp/main/html/rd/p/000000079.000155520.html)（PR TIMES）
 - ⭐ 2026-12-31 [《AIO・LLMO対策》AIの回答に自社は出ているか、毎週計測。Luna Tech、AI検索対策サービス「Luna AIO」を提供開始](https://prtimes.jp/main/html/rd/p/000000004.000191364.html)（PR TIMES）
 - ⭐ 2026-12-31 [Googleマップの順位を周辺25地点で計測。Luna Tech、MEO対策を丸投げできる「Luna MEO」を提供開始](https://prtimes.jp/main/html/rd/p/000000003.000191364.html)（PR TIMES）
@@ -94,9 +95,8 @@
 - ⭐ 2026-12-31 [STELLA、Slackから仕事を任せられるパーソナルAIエージェント「ena」を提供開始](https://prtimes.jp/main/html/rd/p/000000004.000192560.html)（PR TIMES）
 - ⭐ 2026-12-31 [「D.baguette by parigot & DIA」看板商品“天白食パン”生地に大山ハムのベーコン×パルメザンチーズを合わせた1月新商品「ベーコンチーズ」を2027年1月3日より発売](https://prtimes.jp/main/html/rd/p/000000231.000063870.html)（PR TIMES）
 - 2026-12-31 [にじさんじより新年の幕開けを彩る新グッズが2027年1月1日(金・祝)12時より発売！期間限定で送料負担キャンペーンも同時開催！](https://prtimes.jp/main/html/rd/p/000001724.000030865.html)（PR TIMES）
-- 2026-12-31 [『超RIZIN.6 師走の尾張名古屋下剋上祭り』壁画アーティスト・OVER ALLsとのコラボレーションTシャツ第2弾が登場！桜庭和志・青木真也・桜庭大世、11年の時をつなぐ壁画アートをデザイン](https://prtimes.jp/main/html/rd/p/000004585.000064643.html)（PR TIMES）
 
-## 企業情報（決算・IR）（新着 2 件／保存 1500 件）
+## 企業情報（決算・IR）（新着 1 件／保存 1500 件）
 
 **重要**
 
@@ -113,6 +113,7 @@
 
 **最新**
 
+- 2026-12-31 [【FlexiSpot】年末年始セールが12月31日スタート！最大50％OFF、おみくじクーポンも実施](https://prtimes.jp/main/html/rd/p/000000299.000027524.html)（PR TIMES）
 - 2026-12-31 [「広告の"その先"まで、つくる」arounds、2027年に組織改編しSNS発信・動画制作へ挑戦 1月1日より相談受付と動画制作の仲間の募集を開始](https://prtimes.jp/main/html/rd/p/000000029.000195696.html)（PR TIMES）
 - 2026-12-31 [「次の経営者、探しています」リブメーカーズ、2027年の行動計画を発表 1月1日から仲間・パートナーとの対話窓口を開設](https://prtimes.jp/main/html/rd/p/000000028.000195696.html)（PR TIMES）
 - ⭐ 2026-12-31 [当社サービスへの不正アクセスに関するお詫びとご報告](https://prtimes.jp/main/html/rd/p/000000094.000161935.html)（PR TIMES）
@@ -127,7 +128,6 @@
 - 2026-12-31 [【朝霞台駅】パーソナルジムReViNa(レビナ)朝霞台店が2027年1月1日(金)オープン！無料体験実施中！](https://prtimes.jp/main/html/rd/p/000000143.000115131.html)（PR TIMES）
 - 2026-12-31 [【西院駅】パーソナルジムReViNa(レビナ)西院店が2027年1月1日(金)オープン！無料体験実施中！](https://prtimes.jp/main/html/rd/p/000000145.000115131.html)（PR TIMES）
 - 2026-12-31 [【井野駅】パーソナルジムReViNa(レビナ)高崎店が2027年1月15日(金)オープン！無料体験実施中！](https://prtimes.jp/main/html/rd/p/000000149.000115131.html)（PR TIMES）
-- 2026-12-31 [【日野駅】パーソナルジムReViNa(レビナ)日野店が2027年1月1日(金)オープン！無料体験実施中！](https://prtimes.jp/main/html/rd/p/000000146.000115131.html)（PR TIMES）
 
 ## 統計・経済指標（新着 0 件／保存 481 件）
 
