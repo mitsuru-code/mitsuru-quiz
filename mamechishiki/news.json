@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-31T11:03:29+00:00",
-  "now_ms": 1798715009945,
+  "fetched_at": "2026-12-31T18:49:46+00:00",
+  "now_ms": 1798742986157,
   "counts": {
     "Yahoo!ニュース": 8,
     "時事ドットコム": 10,
@@ -10,52 +10,64 @@
   },
   "candidates": [
     {
-      "doc_id": "yahoo-de2926a9c2bb1847",
-      "title": "元日は全国的に大荒れ 移動時注意",
+      "doc_id": "yahoo-03f3d28e6d56e26a",
+      "title": "首相が年頭所感 不安を希望に変え",
       "source": "Yahoo!ニュース",
-      "link": "https://news.yahoo.co.jp/pickup/6608318"
+      "link": "https://news.yahoo.co.jp/pickup/6608389"
     },
     {
-      "doc_id": "yahoo-41d0e420ca9315b7",
-      "title": "国連事務総長 後任不在の中で退任",
+      "doc_id": "yahoo-c341605abdd95311",
+      "title": "総裁選 対立候補現れるかが焦点",
       "source": "Yahoo!ニュース",
-      "link": "https://news.yahoo.co.jp/pickup/6608307"
+      "link": "https://news.yahoo.co.jp/pickup/6608382"
     },
     {
-      "doc_id": "yahoo-6c8b79465560ab9a",
-      "title": "JR西 1日と2日で一部運休可能性",
+      "doc_id": "yahoo-68f5fc6ccd6e991f",
+      "title": "元日大雪予報 鉄道フライト情報",
       "source": "Yahoo!ニュース",
-      "link": "https://news.yahoo.co.jp/pickup/6608340"
+      "link": "https://news.yahoo.co.jp/pickup/6608376"
     },
     {
-      "doc_id": "yahoo-889b7557c6ec8a00",
-      "title": "3人死傷事故 車運転の女を逮捕",
+      "doc_id": "yahoo-2524d23ebe693fbe",
+      "title": "キューバ攻撃の根拠 証拠は乏しく",
       "source": "Yahoo!ニュース",
-      "link": "https://news.yahoo.co.jp/pickup/6608341"
+      "link": "https://news.yahoo.co.jp/pickup/6608377"
     },
     {
-      "doc_id": "yahoo-90175e8f9eb27465",
-      "title": "年末宝くじ抽せん ハプニング連発",
+      "doc_id": "yahoo-805a4c4d0d271893",
+      "title": "病院内ユニクロ 想定外のニーズも",
       "source": "Yahoo!ニュース",
-      "link": "https://news.yahoo.co.jp/pickup/6608324"
+      "link": "https://news.yahoo.co.jp/pickup/6608372"
     },
     {
-      "doc_id": "yahoo-5cfde99a975c88c4",
-      "title": "お年玉もらわぬ小学生増加か 背景",
+      "doc_id": "yahoo-aa5166f327ef6993",
+      "title": "井岡が引退表明 これ以上できない",
       "source": "Yahoo!ニュース",
-      "link": "https://news.yahoo.co.jp/pickup/6608338"
+      "link": "https://news.yahoo.co.jp/pickup/6608386"
     },
     {
-      "doc_id": "yahoo-9f40164b11f81127",
-      "title": "「紅白歌合戦」みんなの反応",
+      "doc_id": "yahoo-1d2d5d5e172fd1a0",
+      "title": "紅白歌合戦 心に残ったステージは",
       "source": "Yahoo!ニュース",
-      "link": "https://news.yahoo.co.jp/pickup/6608344"
+      "link": "https://news.yahoo.co.jp/pickup/6608387"
     },
     {
-      "doc_id": "yahoo-427eff12cb3c57b5",
-      "title": "紅白歌合戦 異例の寸劇で始まる",
+      "doc_id": "yahoo-00667a45068de817",
+      "title": "KingGnu 演奏途中で中継打ち切り",
       "source": "Yahoo!ニュース",
-      "link": "https://news.yahoo.co.jp/pickup/6608343"
+      "link": "https://news.yahoo.co.jp/pickup/6608383"
+    },
+    {
+      "doc_id": "jiji-dc24d3313be3fb2d",
+      "title": "衆参議長が年頭の辞",
+      "source": "時事ドットコム",
+      "link": "https://www.jiji.com/jc/article?k=2027010100010&g=pol"
+    },
+    {
+      "doc_id": "jiji-515596c312e41e85",
+      "title": "特命担当相の英語表記を変更",
+      "source": "時事ドットコム",
+      "link": "https://www.jiji.com/jc/article?k=2027010100012&g=pol"
     },
     {
       "doc_id": "jiji-fa490568a4f06049",
@@ -64,58 +76,46 @@
       "link": "https://www.jiji.com/jc/article?k=2026123100116&g=int"
     },
     {
+      "doc_id": "jiji-7346f6870d645fe1",
+      "title": "「確かな実り」目指す 高市首相が年頭所感",
+      "source": "時事ドットコム",
+      "link": "https://www.jiji.com/jc/article?k=2027010100009&g=pol"
+    },
+    {
+      "doc_id": "jiji-99963726ba535079",
+      "title": "レガシー追求、混乱要因に トランプ氏、米朝会談に固執―イラン、キューバに再攻撃も",
+      "source": "時事ドットコム",
+      "link": "https://www.jiji.com/jc/article?k=2026123100329&g=int"
+    },
+    {
+      "doc_id": "jiji-4be4150be7f1fd94",
+      "title": "大規模雪崩で６０人超死亡か インド北部",
+      "source": "時事ドットコム",
+      "link": "https://www.jiji.com/jc/article?k=2026123100442&g=int"
+    },
+    {
       "doc_id": "jiji-dcdc8ce1dcc9ff0c",
       "title": "中国車販売禁止法が成立 米大統領が署名、１５年間",
       "source": "時事ドットコム",
       "link": "https://www.jiji.com/jc/article?k=2026123100332&g=int"
     },
     {
-      "doc_id": "jiji-2c4cad6b142200ef",
-      "title": "全人代、３月５日開幕 中国",
+      "doc_id": "jiji-0f02837740e9f16c",
+      "title": "国連暫定事務総長が就任 正式な後任決まらず越年",
       "source": "時事ドットコム",
-      "link": "https://www.jiji.com/jc/article?k=2026123100376&g=int"
+      "link": "https://www.jiji.com/jc/article?k=2026123100323&g=int"
     },
     {
-      "doc_id": "jiji-0fd5c7aea85fff4b",
-      "title": "精錬銅１５％関税、１日発動 ２８年から３０％―米大統領",
+      "doc_id": "jiji-1522def9492fb6ab",
+      "title": "神村学園など３回戦進出 高校サッカー",
       "source": "時事ドットコム",
-      "link": "https://www.jiji.com/jc/article?k=2026123100351&g=int"
+      "link": "https://www.jiji.com/jc/article?k=2026123100390&g=spo"
     },
     {
-      "doc_id": "jiji-5b5803bc5d6b5478",
-      "title": "北海道は猛吹雪、北陸大雪か 強い冬型、交通障害の恐れ―気象庁・国交省",
+      "doc_id": "jiji-80bc236999ac62e8",
+      "title": "吉良大弥、世界２階級制覇 日本男子最速６戦目、井岡一翔は再起戦飾れず引退―ボクシング",
       "source": "時事ドットコム",
-      "link": "https://www.jiji.com/jc/article?k=2026123100255&g=soc"
-    },
-    {
-      "doc_id": "jiji-d9849629e7d69ba1",
-      "title": "米スペースＸ、アンソロピックＡＩを秘密裏に「蒸留」 報道",
-      "source": "時事ドットコム",
-      "link": "https://www.jiji.com/jc/article?k=2026123100153&g=int"
-    },
-    {
-      "doc_id": "jiji-0cc53462e058e94a",
-      "title": "明桜、初の２勝 高校サッカー",
-      "source": "時事ドットコム",
-      "link": "https://www.jiji.com/jc/article?k=2026123100405&g=spo"
-    },
-    {
-      "doc_id": "jiji-c4a3858b8b33520c",
-      "title": "ＷＢＡフライ級、吉良大弥が２階級制覇に挑戦 井岡一翔は再起戦―ボクシング",
-      "source": "時事ドットコム",
-      "link": "https://www.jiji.com/jc/article?k=2026123100366&g=spo"
-    },
-    {
-      "doc_id": "jiji-a7ba3e6f4d7aa72c",
-      "title": "中国、ＡＩ悪用も摘発対象に 反スパイ法新条例公布",
-      "source": "時事ドットコム",
-      "link": "https://www.jiji.com/jc/article?k=2026123100347&g=int"
-    },
-    {
-      "doc_id": "jiji-0a0e892db7f06218",
-      "title": "鹿島とＧ大阪の名門対決 天皇杯サッカー、６年ぶり元日決勝",
-      "source": "時事ドットコム",
-      "link": "https://www.jiji.com/jc/article?k=2026123000650&g=spo"
+      "link": "https://www.jiji.com/jc/article?k=2026123100447&g=spo"
     },
     {
       "doc_id": "nhk-417e8f0c5257b001",
@@ -124,40 +124,40 @@
       "link": "https://news.web.nhk/newsweb/na/nd-20261231de99563"
     },
     {
-      "doc_id": "nhk-407caab65e7cdd33",
-      "title": "“トランプ大統領がイランへの大規模攻撃再開検討”米メディア",
-      "source": "NHK",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261231de99756"
-    },
-    {
-      "doc_id": "nhk-b141017b1025894c",
-      "title": "大みそか 各地で新年迎える動き 「年越しそば」「おたき上げ」",
-      "source": "NHK",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261231de99661"
-    },
-    {
       "doc_id": "nhk-22ccd888c326c4fd",
       "title": "【緊急発表 詳しく】大雪や猛吹雪 交通に大きな影響のおそれ",
       "source": "NHK",
       "link": "https://news.web.nhk/newsweb/na/nd-20261231de99699"
     },
     {
-      "doc_id": "nhk-8f5d728bc557b8f6",
-      "title": "年末ジャンボ宝くじ 当選番号決まる",
+      "doc_id": "nhk-64d2259702d681dc",
+      "title": "天皇皇后両陛下 ことしも被災地を訪問へ",
       "source": "NHK",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261231de99695"
+      "link": "https://news.web.nhk/newsweb/na/nd-20261231de99736"
+    },
+    {
+      "doc_id": "nhk-40837e7dcbc735be",
+      "title": "高市首相 年頭所感“責任ある積極財政元年”",
+      "source": "NHK",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261231de99731"
+    },
+    {
+      "doc_id": "nhk-407caab65e7cdd33",
+      "title": "“トランプ大統領がイランへの大規模攻撃再開検討”米メディア",
+      "source": "NHK",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261231de99756"
+    },
+    {
+      "doc_id": "nhk-be11682ca99485a2",
+      "title": "カシミール地方のインド直轄地で雪崩 28人死亡60人不明",
+      "source": "NHK",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261231de99786"
     },
     {
       "doc_id": "nhk-76e188917adabd96",
-      "title": "【随時更新】NHK紅白歌合戦 ステージ写真とプレイリストを公開",
+      "title": "NHK紅白歌合戦 ステージ写真とプレイリストで熱演を振り返る",
       "source": "NHK",
       "link": "https://news.web.nhk/newsweb/na/nd-20261231de99618"
-    },
-    {
-      "doc_id": "nhk-f02460b053aaaed5",
-      "title": "秋田 大みそかに無病息災願う「男鹿のナマハゲ」",
-      "source": "NHK",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261231de99781"
     },
     {
       "doc_id": "itmedia-e74fe69e3f95fea7",
@@ -232,6 +232,18 @@
       "link": "https://www.itmedia.co.jp/news/article/2612/28/2000004458/"
     },
     {
+      "doc_id": "nazology-6a622a90379e81f3",
+      "title": "機織りの歴史はいつから？ ほどけやすい布が広まった理由と、弥生の織り機",
+      "source": "ナゾロジー",
+      "link": "https://nazology.kusuguru.co.jp/archives/218559"
+    },
+    {
+      "doc_id": "nazology-917b4810a81b2c2a",
+      "title": "紡錘車とは？ 昔の上着1着の糸に約270時間、その使い方と糸紡ぎの歴史",
+      "source": "ナゾロジー",
+      "link": "https://nazology.kusuguru.co.jp/archives/218551"
+    },
+    {
       "doc_id": "nazology-b45ff241e07d18cb",
       "title": "上空からの地図と見える景色を照らし合わせて居場所を知るロボットが登場",
       "source": "ナゾロジー",
@@ -278,18 +290,6 @@
       "title": "保存食の歴史は「水をうばう」歴史？ 干物・塩ザケ・ジャムが腐りにくい理由",
       "source": "ナゾロジー",
       "link": "https://nazology.kusuguru.co.jp/archives/218509"
-    },
-    {
-      "doc_id": "nazology-bab8075dfe8b8cfd",
-      "title": "製塩の歴史：塩より重い石炭を燃やした？ 縄文の炉からイオン膜まで、燃料を減らす工夫",
-      "source": "ナゾロジー",
-      "link": "https://nazology.kusuguru.co.jp/archives/218944"
-    },
-    {
-      "doc_id": "nazology-b97dadad2eec98b7",
-      "title": "空気やほこりに残る「DNA」で犯行現場にいた人を割り出す研究が進む",
-      "source": "ナゾロジー",
-      "link": "https://nazology.kusuguru.co.jp/archives/219012"
     }
   ]
 }
