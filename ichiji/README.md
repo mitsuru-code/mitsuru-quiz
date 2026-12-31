@@ -89,4 +89,4 @@ GitHub → Actions → **ichiji-collect** → Run workflow。分類を1つ選ぶ
 
 - 取得は見出し・リンク・要約（RSSに含まれる範囲）まで。PDF本文（決算短信の数値など）は読みません
 - GitHubの定時実行は数分〜数時間遅れることがあります
-- 取得に失敗した情報源は `latest.json` の `sources` に `ok: false` で残り、次の回に再試行します。URLが変わった場合は `config.json` を直してください
+- 取得に失敗した情報源は `latest.json` の `sources` に `ok: false` で残り、次の回に再試行します。`error` には、サイトのエラーページの題（「メンテナンスのお知らせ」など）も残ります。URLが変わった場合は `config.json` を直してください

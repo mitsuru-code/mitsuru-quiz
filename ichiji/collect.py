@@ -41,6 +41,7 @@ import json
 import os
 import re
 import sys
+import urllib.error
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
@@ -79,8 +80,24 @@ def http_get(url, timeout=25):
         "User-Agent": UA,
         "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
         "Accept-Language": "ja,en;q=0.5"})
-    with urllib.request.urlopen(req, timeout=timeout) as resp:
-        return resp.read()
+    try:
+        with urllib.request.urlopen(req, timeout=timeout) as resp:
+            return resp.read()
+    except urllib.error.HTTPError as e:  # 「503」だけでは故障か計画停止か分からないので、エラーページの題も記録に残す
+        title = error_page_title(e)
+        if title:
+            e.msg = f"{e.msg}（{title}）"
+        raise
+
+
+def error_page_title(resp):
+    """サイトが返したエラーページの題（「メンテナンスのお知らせ」など）。読めないときや、「403 Forbidden」のように番号だけの題は空"""
+    try:
+        m = re.search(r"<title[^>]*>(.*?)</title>", decode_html(resp.read(20_000)), re.I | re.S)
+    except Exception:  # 理由が読めなくても、元のエラーはそのまま伝える
+        return ""
+    title = clean_text(m.group(1), 30) if m else ""
+    return "" if re.search(r"\b[45]\d\d\b", title) else title
 
 
 def decode_xml(raw):
