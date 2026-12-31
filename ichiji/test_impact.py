@@ -167,6 +167,24 @@ class ImpactTest(unittest.TestCase):
         self.assertEqual(self.by_name({"type": "規格基準", "name": "小麦"}, ["試験銘柄Ａ", "強力粉", "砂糖"])[0], ["試験銘柄Ａ", "強力粉"])
         self.assertEqual(self.by_name({"type": "規格基準", "name": "そば"}, ["そば粉", "試験そば", "焼そば"])[0], ["そば粉"])
 
+    def test_local_dictionary_words_stay_out_of_the_log(self):
+        """PC だけの辞書の語は、出力先の一覧には出し、画面（記録に残る）には件数だけを出す。公開の辞書や規制に書いてある語は隠さない。"""
+        with open(self.db, "a", encoding="utf-8", newline="") as f:
+            csv.writer(f).writerows([["B1", x, "", "", "", "", "", "", "z.xlsm", ""] for x in ("試験銘柄／Ａ 強力粉", "シケン銘柄２号", "国産小麦", "試験ナッツ", "試験木の実")])
+        (self.tmp / match.LOCAL_SYNONYMS).write_text(json.dumps(
+            {"groups": [["試験木の実", "試験ナッツ"]], "members": {"小麦": ["試験銘柄／A", "しけん銘柄", "銘柄2号", "強力粉"]}}, ensure_ascii=False), encoding="utf-8")
+        d = self.tmp / "reg"
+        d.mkdir()
+        targets = [{"type": "規格基準", "name": "小麦"}, {"type": "アレルゲン", "name": "試験木の実", "aliases": ["試験ナッツ"]}]
+        (d / "r1.json").write_text(json.dumps(reg("r1", targets, published=datetime.now(match.JST).strftime("%Y-%m-%d")), ensure_ascii=False), encoding="utf-8")
+        with mock.patch.object(match, "REGULATION_DIR", d):
+            out = self.run_main(match, ["--config", str(self.cfg_path), "--breakdown", "--unmatched"])[1]
+        self.assertIn("   小麦 3［PC だけの辞書の語 2・強力粉 1・小麦 1］\n   試験木の実 2［試験ナッツ 1・試験木の実 1］\n", out)
+        self.assertNotRegex(match.norm(out), "試験銘柄|シケン銘柄")
+        listed = next(self.out.glob("要確認リスト_*.csv")).read_text(encoding="utf-8-sig")
+        for word in ("試験銘柄／A", "しけん銘柄"):
+            self.assertIn(word, listed)
+
     def test_crop_limits_list_names_and_group_allergens(self):
         wheat = {"type": "規格基準", "name": "小麦", "detail": "基準値の例"}
         names = ["強力粉", "合わせ調味料", "天ぷら粉"]

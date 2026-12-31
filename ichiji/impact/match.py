@@ -38,6 +38,7 @@ REGULATION_DIR = HERE.parent / "regulation"
 SYNONYMS_PATH = HERE / "synonyms.json"
 LOCAL_CONFIG = HERE / "local.json"
 LOCAL_SYNONYMS = "local.synonyms.json"   # 商品名など公開できない語の辞書。設定ファイルと同じフォルダに置く（git の対象外。無くてもよい）
+PRIVATE_WORD = "PC だけの辞書の語"   # 商品名などの代わりに、画面と記録に出す書き方
 JST = timezone(timedelta(hours=9))
 MIN_TERM = 2          # 部分一致に使う語の最短の長さ（「乳」が「乳化剤」に当たるのを防ぐ。1文字の語は、辞書の one_char の字のほかは、欄の区切りごとの完全一致だけで使う）
 SEP = re.compile(r"[\s、,，。・/／:：;；+＋&＆()（）\[\]［］「」]+")
@@ -132,12 +133,18 @@ def init_config(db_pattern, out_dir, path=None):
     return cfg
 
 
+def terms_in(d):
+    """辞書に書いてある語（探す語と影響キー）。"""
+    return {norm(t) for ts in [*d.get("groups", []), d.get("members", {}), *d.get("members", {}).values()] for t in ts}
+
+
 def load_words(path=SYNONYMS_PATH, extra=None):
     """照合に使う言葉の辞書。同じものの別の書き方・その品目に入る食品名・字は含むが別のもの・部分一致に使ってよい1文字。
-    extra は PC だけに置く辞書（商品名など。あれば、公開の辞書に足す）。"""
-    d = json.loads(Path(path).read_text(encoding="utf-8"))
+    extra は PC だけに置く辞書（商品名など。あれば、公開の辞書に足す）。そこにしかない語は private に入れ、画面と記録には出さない。"""
+    d, private = json.loads(Path(path).read_text(encoding="utf-8")), set()
     if extra and Path(extra).exists():
         add = json.loads(Path(extra).read_text(encoding="utf-8"))
+        private = terms_in(add) - terms_in(d)
         for f in ("groups", "one_char"):
             d[f] = [*d.get(f, []), *add.get(f, [])]
         for f in ("members", "not"):
@@ -151,7 +158,7 @@ def load_words(path=SYNONYMS_PATH, extra=None):
     for t in [*(t for g in d.get("groups", []) for t in g), *(t for ts in d.get("members", {}).values() for t in ts)]:
         label.setdefault(norm(t), t)   # 一覧に書くときの、ならす前の書き方
     members, nots = ({norm(k): [norm(v) for v in vs] for k, vs in d.get(f, {}).items()} for f in ("members", "not"))
-    return {"groups": groups, "members": members, "not": nots, "one_char": set(map(norm, d.get("one_char", []))), "label": label}
+    return {"groups": groups, "members": members, "not": nots, "one_char": set(map(norm, d.get("one_char", []))), "label": label, "private": private}
 
 
 def next_date(reg, today):
@@ -234,6 +241,7 @@ def match(regs, db_rows, words):
                 skipped.append((r, t))
                 continue
             key_nots = [other for k in sorted(key_names(t)) for other in words["not"].get(k, ())]
+            hidden = words["private"] - key_names(t) - set(map(norm, t.get("aliases", [])))
             for row, (name, allergen) in zip(db_rows, texts):
                 fields = [("原材料名", found(terms, *name, words, key_nots)), ("アレルゲン", found(terms, *allergen, words, key_nots))]
                 if t.get("type") == CROP and fields[1][1] and not fields[0][1]:
@@ -243,7 +251,8 @@ def match(regs, db_rows, words):
                     fields.reverse()
                 field, matched = next((f for f in fields if f[1]), ("", []))
                 if matched:
-                    hits.append({**reg_row(r, t), "matched": "／".join(label.get(w, w) for w in matched), "field": field, "db_line": row["line"], "code": row["code"],
+                    hits.append({**reg_row(r, t), "matched": "／".join(label.get(w, w) for w in matched),
+                                 "shown": list(dict.fromkeys(PRIVATE_WORD if w in hidden else label.get(w, w) for w in matched)), "field": field, "db_line": row["line"], "code": row["code"],
                                  "material": row["material"], "source": row["source"], "updated": row["updated"]})
             if only_allergen:
                 grouped.append((r, t, only_allergen))
@@ -313,7 +322,8 @@ def write_unmatched(rest, cfg, now, suffix=""):
 
 
 def breakdown(regs, rows):
-    """規制ごと・影響キーごとの件数。出すのは規制の見出し・影響キー・辞書の語（どれも公開情報）と件数だけで、原材料DBの中身は出さない。"""
+    """規制ごと・影響キーごとの件数。出すのは規制の見出し・影響キー・公開の辞書の語と件数だけで、原材料DBの中身は出さない。
+    PC だけの辞書の語（商品名など）は、語を出さずに件数だけにする（この表示は記録に残り、ドライブにも写る）。"""
     out = ["内訳（件数だけ。次の期日が近い順。［ ］は当たった語）"]
     for n, r in enumerate(regs, 1):
         own = [x for x in rows if x["regulation_id"] == r["id"]]
@@ -322,7 +332,7 @@ def breakdown(regs, rows):
         title = r.get("title", "")
         out.append(f"{n}. {title if len(title) <= 50 else title[:49] + '…'}｜{r.get('stage') or '段階なし'}｜次の期日 {r.get('next_date') or 'なし'}｜{total}")
         for name, count in Counter(h["target"] for h in mine).most_common():
-            terms = Counter(w for h in mine if h["target"] == name for w in h["matched"].split("／"))
+            terms = Counter(w for h in mine if h["target"] == name for w in h["shown"])
             out.append(f"   {name} {count}［" + "・".join(f"{w} {c}" for w, c in terms.most_common()) + "］")
         for label, names in (("アレルゲン欄だけで当たり、1行にまとめた", [f"{x['target']} {x['lines']} 行" for x in own if "lines" in x]),
                              ("照合していない", [x["target"] for x in own if x.get("field") == NOT_MATCHED_NOTE])):
