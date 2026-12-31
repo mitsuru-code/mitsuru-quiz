@@ -1,7 +1,7 @@
 {
   "category": "policy",
   "label": "政策・法令",
-  "updated_at": "2027-01-01T02:29:17+09:00",
+  "updated_at": "2027-01-01T03:20:28+09:00",
   "items": [
     {
       "id": "kantei-fe38f7a3467f2c6e",
@@ -15,7 +15,7 @@
       "matched_keywords": [],
       "important": false,
       "important_reasons": [],
-      "decided_by": "fallback",
+      "decided_by": "agent",
       "collected_at": "2027-01-01T02:29:17+09:00"
     },
     {
@@ -181,21 +181,6 @@
       "important_reasons": [],
       "decided_by": "agent",
       "collected_at": "2026-12-28T14:37:48+09:00"
-    },
-    {
-      "id": "fsa-2ff36b06aa6e58fc",
-      "title": "年末年始におけるサイバーセキュリティ対策の徹底について公表しました。",
-      "link": "https://www.fsa.go.jp/news/r8/sonota/20261228-2/20261228-2.html",
-      "published": "2026-12-28T18:00:00+09:00",
-      "summary": "",
-      "source": "金融庁",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2026-12-31T18:18:14+09:00"
     },
     {
       "id": "prtimes-7ddac5ae2195322b",
