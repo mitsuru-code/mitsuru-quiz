@@ -2,15 +2,18 @@
 
 見出しは 2026-12-05 に各フィードで実際に配信されていたものを使用（分類の試験セットを兼ねる）。
 """
+import io
 import json
 import os
 import shutil
 import sys
 import tempfile
 import unittest
+import urllib.error
 from argparse import Namespace
 from datetime import datetime, timedelta
 from pathlib import Path
+from unittest import mock
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import collect  # noqa: E402
@@ -641,6 +644,22 @@ class CollectorTest(unittest.TestCase):
             collect.fetch_html_source(src, lambda u: (_ for _ in ()).throw(OSError("HTTP Error 403: Forbidden")), NOW)
         self.assertIn("403", str(cm.exception))
         self.assertFalse((self.tmp / "debug" / "jftc.html").exists())  # 1ページも読めなければ写しは無い
+
+    def test_error_page_title_is_recorded(self):
+        """サイトがエラーページに理由を書いていれば、番号と一緒に残す（インテージの年末年始の計画停止が、記録では「503」だけだった）。"""
+        def reason(page, code=503, msg="Service Temporarily Unavailable"):
+            err = urllib.error.HTTPError("https://example.jp/feed/", code, msg, {}, page)
+            with mock.patch.object(collect.urllib.request, "urlopen", side_effect=err), self.assertRaises(ValueError) as cm:
+                collect.fetch_feed_source({"key": "x", "name": "x", "url": "https://example.jp/feed/"}, collect.http_get, NOW)
+            return str(cm.exception)
+        page = '<html><head><meta charset="UTF-8"><title>\n メンテナンスのお知らせ｜株式会社インテージ</title></head><body>停止期間</body></html>'
+        self.assertEqual(reason(io.BytesIO(page.encode("utf-8"))),
+                         "https://example.jp/feed/ → HTTP Error 503: Service Temporarily Unavailable（メンテナンスのお知らせ｜株式会社インテージ）")
+        plain = "https://example.jp/feed/ → HTTP Error 403: Forbidden"
+        self.assertEqual(reason(io.BytesIO(b"<title>403 Forbidden</title>"), 403, "Forbidden"), plain)  # 番号だけの題は繰り返さない
+        self.assertEqual(reason(io.BytesIO(b""), 403, "Forbidden"), plain)
+        broken = mock.Mock(read=mock.Mock(side_effect=OSError("途中で切れた")))
+        self.assertEqual(reason(broken, 403, "Forbidden"), plain)  # 理由が読めなくても、元のエラーは変えない
 
     def test_regulation_watch_marks_and_lists(self):
         """規制ウォッチ: 対象の官庁の記事で規制の語を含むものだけ⭐にし、一覧に出し、見直しで除外されない。"""
