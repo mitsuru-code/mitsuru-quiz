@@ -1,8 +1,25 @@
 {
   "category": "stats",
   "label": "統計・経済指標",
-  "updated_at": "2026-12-31T03:20:24+09:00",
+  "updated_at": "2026-12-31T18:18:14+09:00",
   "items": [
+    {
+      "id": "soumu-cf65eea1b0f18aad",
+      "title": "統計トピックスNo.150「未（ひつじ）年生まれ」と「新成人」の人口",
+      "link": "https://www.soumu.go.jp/menu_news/s-news/01toukei03_01000144.html",
+      "published": "2026-12-31T05:00:00+09:00",
+      "summary": "統計トピックスNo.150「未（ひつじ）年生まれ」と「新成人」の人口",
+      "source": "総務省",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [
+        "統計"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2026-12-31T18:18:14+09:00"
+    },
     {
       "id": "mof-b9522ab16c51851d",
       "title": "外国為替平衡操作の実施状況(令和8年11月27日～令和8年12月28日)",
