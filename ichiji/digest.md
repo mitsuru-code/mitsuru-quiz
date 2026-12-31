@@ -1,6 +1,6 @@
 # 一次情報ダイジェスト
 
-最終更新: 2027-01-01 03:20 JST　／　今回の新着 0 件
+最終更新: 2027-01-01 05:27 JST　／　今回の新着 2 件
 
 政府機関・企業の発表元から直接集めた情報です。⭐は重要（法律の成立・施行、業績修正、M&A、リコール等）。
 
@@ -30,7 +30,7 @@
 - 2026-12-18 [種苗法施行規則の一部を改正する省令案についての意見・情報の募集について](https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=550004452&Mode=0)（e-Gov パブリックコメント）
 - 2026-12-18 [種苗法第二条第七項の規定に基づく重要な形質を定める件の一部を改正する告示案についての意見・情報募集について](https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=550004453&Mode=0)（e-Gov パブリックコメント）
 
-## 政策・法令（新着 0 件／保存 497 件）
+## 政策・法令（新着 2 件／保存 499 件）
 
 **重要**
 
@@ -48,6 +48,8 @@
 **最新**
 
 - 2027-01-01 [高市内閣総理大臣 令和９年 年頭所感](https://www.kantei.go.jp/jp/105/statement/2027/0101nentou.html)（首相官邸）
+- 2027-01-01 [令和9年統一地方選挙執行予定団体に関する調](https://www.soumu.go.jp/menu_news/s-news/01gyosei15_02000493.html)（総務省）
+- 2027-01-01 [令和9年中における地方公共団体の議会の議員及び長の任期満了に関する調](https://www.soumu.go.jp/menu_news/s-news/01gyosei15_02000491.html)（総務省）
 - 2026-12-29 [【12/29より】「決算前に考える！設備投資と補助金の上手な活用法セミナー」の無料配信を開始します！【助成金なう】](https://prtimes.jp/main/html/rd/p/000002310.000080271.html)（PR TIMES）
 - 2026-12-29 [【モクシー東京錦糸町】 環境に配慮した宿泊施設に授与される国際エコラベル「グリーンキー (Green Key)」を2年連続で取得](https://prtimes.jp/main/html/rd/p/000002995.000011305.html)（PR TIMES）
 - 2026-12-29 [ピックルスＨＤ:株主優待制度の内容決定に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261229504797.pdf=)（TDnet適時開示）
@@ -60,8 +62,6 @@
 - 2026-12-28 [高市総理は関文部科学大臣の辞任等についての会見を行いました](https://www.kantei.go.jp/jp/105/statement/2026/1228kaiken.html)（首相官邸）
 - 2026-12-28 [【佐賀市】12月23日に市長記者会見を開催](https://prtimes.jp/main/html/rd/p/000000272.000055607.html)（PR TIMES）
 - 2026-12-28 [小松島市、企業版ふるさと納税に係る大臣表彰を受賞！](https://prtimes.jp/main/html/rd/p/000000002.000196832.html)（PR TIMES）
-- ⭐ 2026-12-28 [「銀行法施行規則の一部を改正する内閣府令（案）」等について公表しました。](https://www.fsa.go.jp/news/r8/ginkou/20261228-2/20261228.html)（金融庁）
-- 2026-12-28 [経営強化計画等の変更承認について公表しました。](https://www.fsa.go.jp/news/r8/ginkou/20261228-2.html)（金融庁）
 
 ## 新商品・サービス（新着 0 件／保存 500 件）
 
