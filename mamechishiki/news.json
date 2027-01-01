@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2027-01-01T17:29:03+00:00",
-  "now_ms": 1798824543626,
+  "fetched_at": "2027-01-01T23:43:52+00:00",
+  "now_ms": 1798847032484,
   "counts": {
     "Yahoo!ニュース": 8,
     "時事ドットコム": 10,
@@ -10,16 +10,22 @@
   },
   "candidates": [
     {
-      "doc_id": "yahoo-7579304c363d775d",
-      "title": "地震で店燃え「どん底」再起誓う",
+      "doc_id": "yahoo-6ef099979308c5a3",
+      "title": "米イスラエル イラン再攻撃を開始",
       "source": "Yahoo!ニュース",
-      "link": "https://news.yahoo.co.jp/pickup/6608500"
+      "link": "https://news.yahoo.co.jp/pickup/6608513"
     },
     {
-      "doc_id": "yahoo-6ec4e2ba8e9a471b",
-      "title": "日本海側で雪続く 交通の乱れ警戒",
+      "doc_id": "yahoo-47649755acab2e1a",
+      "title": "第103回箱根駅伝 往路を速報",
       "source": "Yahoo!ニュース",
-      "link": "https://news.yahoo.co.jp/pickup/6608498"
+      "link": "https://news.yahoo.co.jp/pickup/6608503"
+    },
+    {
+      "doc_id": "yahoo-aed691d55fb29ee4",
+      "title": "3日にかけ日本海側中心に大雪警戒",
+      "source": "Yahoo!ニュース",
+      "link": "https://news.yahoo.co.jp/pickup/6608509"
     },
     {
       "doc_id": "yahoo-57ca4211d73fb1cb",
@@ -28,34 +34,28 @@
       "link": "https://news.yahoo.co.jp/pickup/6608501"
     },
     {
-      "doc_id": "yahoo-bb2de729843b3cd8",
-      "title": "福岡県議会 海外視察4件報告漏れ",
+      "doc_id": "yahoo-7579304c363d775d",
+      "title": "地震で店燃え「どん底」再起誓う",
       "source": "Yahoo!ニュース",
-      "link": "https://news.yahoo.co.jp/pickup/6608494"
+      "link": "https://news.yahoo.co.jp/pickup/6608500"
     },
     {
-      "doc_id": "yahoo-e2b022601b7b9662",
-      "title": "韓国26年輸出額 初の日本超えか",
+      "doc_id": "yahoo-a1ab85070db10b44",
+      "title": "陸自OB グループ内で過激な言動",
       "source": "Yahoo!ニュース",
-      "link": "https://news.yahoo.co.jp/pickup/6608496"
+      "link": "https://news.yahoo.co.jp/pickup/6608506"
     },
     {
-      "doc_id": "yahoo-47990a3d498fef15",
-      "title": "黒田朝日 強風で「夢消え去った」",
+      "doc_id": "yahoo-bcda95fc6dde8a65",
+      "title": "第103回箱根駅伝 みんなの反応",
       "source": "Yahoo!ニュース",
-      "link": "https://news.yahoo.co.jp/pickup/6608497"
+      "link": "https://news.yahoo.co.jp/pickup/6608505"
     },
     {
-      "doc_id": "yahoo-919c1dfc11428ee9",
-      "title": "元日スクープ減 背景に「値崩れ」",
+      "doc_id": "yahoo-3246f538bcfb2e15",
+      "title": "箱根 異例のスローペースで始まる",
       "source": "Yahoo!ニュース",
-      "link": "https://news.yahoo.co.jp/pickup/6608502"
-    },
-    {
-      "doc_id": "yahoo-b656e7d007db0033",
-      "title": "紅白 原曲歌手「外す」構図目立つ",
-      "source": "Yahoo!ニュース",
-      "link": "https://news.yahoo.co.jp/pickup/6608492"
+      "link": "https://news.yahoo.co.jp/pickup/6608512"
     },
     {
       "doc_id": "jiji-4197d35869bdc467",
@@ -64,22 +64,16 @@
       "link": "https://www.jiji.com/jc/article?k=2027010100334&g=soc"
     },
     {
-      "doc_id": "jiji-8860bd62d437b1c3",
-      "title": "ＧＭＯが２連覇 ５区黒田が首位奪還―全日本実業団駅伝",
+      "doc_id": "jiji-008022e9bb85bd12",
+      "title": "首相動静（１月１日）",
       "source": "時事ドットコム",
-      "link": "https://www.jiji.com/jc/article?k=2027010100264&g=spo"
+      "link": "https://www.jiji.com/jc/article?k=2027010100219&g=pol"
     },
     {
-      "doc_id": "jiji-c36298fd44dae887",
-      "title": "大岩新監督「気が引き締まる」 サッカー日本代表",
+      "doc_id": "jiji-d33452952a9a7e1d",
+      "title": "千枚田「元通りの元気な姿に」 遺族代表の出口さん―能登地震",
       "source": "時事ドットコム",
-      "link": "https://www.jiji.com/jc/article?k=2027010100366&g=spo"
-    },
-    {
-      "doc_id": "jiji-bdf19bb014bc8791",
-      "title": "「カストロ一族は去るだろう」 トランプ氏が見通し―キューバ",
-      "source": "時事ドットコム",
-      "link": "https://www.jiji.com/jc/article?k=2027010100261&g=int"
+      "link": "https://www.jiji.com/jc/article?k=2027010100309&g=soc"
     },
     {
       "doc_id": "jiji-79f9c2d82136168b",
@@ -88,52 +82,52 @@
       "link": "https://www.jiji.com/jc/article?k=2026123100344&g=soc"
     },
     {
-      "doc_id": "jiji-5af7462821209872",
-      "title": "記憶を次代へ、誓い新た 能登地震３年で追悼式―石川",
-      "source": "時事ドットコム",
-      "link": "https://www.jiji.com/jc/article?k=2027010100268&g=soc"
-    },
-    {
       "doc_id": "jiji-5ec296cc208ec45b",
       "title": "インド北部、大規模雪崩の捜索続く ３１人死亡、がれきから男児救出",
       "source": "時事ドットコム",
       "link": "https://www.jiji.com/jc/article?k=2027010100326&g=int"
     },
     {
-      "doc_id": "jiji-a5384ebd45bacfb3",
-      "title": "中国、外国の金融制裁に対抗 賠償請求も、邦銀にリスク",
+      "doc_id": "jiji-c7df6d91978ffc12",
+      "title": "井岡一翔、起伏ある名王者 すがすがしい２度目引退―ボクシング",
       "source": "時事ドットコム",
-      "link": "https://www.jiji.com/jc/article?k=2027010100213&g=int"
+      "link": "https://www.jiji.com/jc/article?k=2027010100319&g=spo"
     },
     {
-      "doc_id": "jiji-6cab5cbf1c5a894d",
-      "title": "Ｇ大阪、ゴール迫れず 通じた守備と見えた課題―天皇杯サッカー",
+      "doc_id": "jiji-13352f562a6082ae",
+      "title": "対カナダ車関税３５％へ 日本メーカーに打撃―米大統領",
       "source": "時事ドットコム",
-      "link": "https://www.jiji.com/jc/article?k=2027010100367&g=spo"
+      "link": "https://www.jiji.com/jc/article?k=2027010100218&g=int"
     },
     {
-      "doc_id": "jiji-e0669236d5d5f100",
-      "title": "鹿島が６度目Ｖ Ｇ大阪とのＰＫ戦制す―天皇杯サッカー",
+      "doc_id": "jiji-0607efc81767aea3",
+      "title": "米イスラエル首脳、イラン情勢協議 英は大使館員退避",
       "source": "時事ドットコム",
-      "link": "https://www.jiji.com/jc/article?k=2027010100304&g=spo"
+      "link": "https://www.jiji.com/jc/article?k=2027010200100&g=int"
     },
     {
-      "doc_id": "nhk-538b5bb70afcd02c",
-      "title": "北日本～西日本の日本海側中心に大雪 猛吹雪も 立往生など警戒",
-      "source": "NHK",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261231de99806"
+      "doc_id": "jiji-76d5d239b3155643",
+      "title": "明治神宮で倒木、５人重軽傷 強風か、初詣客ら下敷き―東京",
+      "source": "時事ドットコム",
+      "link": "https://www.jiji.com/jc/article?k=2027010100321&g=soc"
     },
     {
-      "doc_id": "nhk-75664d7a6d7ac8bb",
-      "title": "【ライブ配信 各地の様子】大雪や非常に強い風 猛吹雪に警戒を",
-      "source": "NHK",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261231de99714"
+      "doc_id": "jiji-a0bd029518b6b482",
+      "title": "高市首相、近く能登訪問 「復旧・復興に全力尽くす」",
+      "source": "時事ドットコム",
+      "link": "https://www.jiji.com/jc/article?k=2027010100227&g=pol"
     },
     {
-      "doc_id": "nhk-72407bbcd3e02aeb",
-      "title": "東北 上越など各新幹線 2日は運転の遅れや取りやめ可能性 JR東",
+      "doc_id": "nhk-e3e11fa1b2698e4a",
+      "title": "「アメリカはイランを攻撃した」トランプ大統領がSNSで表明",
       "source": "NHK",
-      "link": "https://news.web.nhk/newsweb/na/nd-20270101de00041"
+      "link": "https://news.web.nhk/newsweb/na/nd-20270102de00263"
+    },
+    {
+      "doc_id": "nhk-e54f651b29ba5e36",
+      "title": "強い冬型の気圧配置 大雪や猛吹雪のおそれ 交通影響に警戒を",
+      "source": "NHK",
+      "link": "https://news.web.nhk/newsweb/na/nd-20270101de00177"
     },
     {
       "doc_id": "nhk-110603b1440abf13",
@@ -142,22 +136,34 @@
       "link": "https://news.web.nhk/newsweb/na/nd-20270101de00150"
     },
     {
-      "doc_id": "nhk-61093703a46fd2ea",
-      "title": "能登半島地震3年 家族を亡くした遺族ら 各地で花を手向ける",
+      "doc_id": "nhk-75664d7a6d7ac8bb",
+      "title": "【ライブ配信 各地の様子】大雪や非常に強い風 猛吹雪に警戒を",
       "source": "NHK",
-      "link": "https://news.web.nhk/newsweb/na/nd-20270101de99947"
+      "link": "https://news.web.nhk/newsweb/na/nd-20261231de99714"
     },
     {
-      "doc_id": "nhk-f348e2334171d8ae",
-      "title": "トランプ政権 カナダ製自動車の追加関税を35％に引き上げへ",
+      "doc_id": "nhk-c770e686831e7df4",
+      "title": "【交通影響】空の便 一部が欠航 新幹線も運転取りやめ可能性",
       "source": "NHK",
-      "link": "https://news.web.nhk/newsweb/na/nd-20270101de00135"
+      "link": "https://news.web.nhk/newsweb/na/nd-20270102de00222"
     },
     {
-      "doc_id": "nhk-52b337b04d85cb66",
-      "title": "明治神宮で倒木 複数人けが 強風の影響か 前橋では飛来物も",
+      "doc_id": "nhk-e36230dc582a54f3",
+      "title": "“海底に20ｍ段差”能登半島地震や過去地震の活断層か 富山大",
       "source": "NHK",
-      "link": "https://news.web.nhk/newsweb/na/nd-20270101de00045"
+      "link": "https://news.web.nhk/newsweb/na/nd-20270101de00180"
+    },
+    {
+      "doc_id": "nhk-c45e99d8dad2f3f9",
+      "title": "ロシアとウクライナ 年末年始の停戦 双方が違反主張して終了",
+      "source": "NHK",
+      "link": "https://news.web.nhk/newsweb/na/nd-20270102de00205"
+    },
+    {
+      "doc_id": "itmedia-55546e00ed7ae079",
+      "title": "プログラミングも野球も未経験、それでもAIで戦略を立案 「東大野球部」学生アナリスト組織運営の工夫",
+      "source": "ITmedia",
+      "link": "https://www.itmedia.co.jp/news/article/2701/02/2000004289/"
     },
     {
       "doc_id": "itmedia-e74fe69e3f95fea7",
@@ -226,10 +232,16 @@
       "link": "https://www.itmedia.co.jp/news/article/2612/28/2000004469/"
     },
     {
-      "doc_id": "itmedia-d0fa97c81d8a6573",
-      "title": "「AI台頭」加速で「将来仕事を奪われる」不安、20代4割 離職には繋がらず 民間調査",
-      "source": "ITmedia",
-      "link": "https://www.itmedia.co.jp/news/article/2612/28/2000004458/"
+      "doc_id": "nazology-f189664e768797af",
+      "title": "ユタ州で「よろいを着た恐竜」の新種を発見",
+      "source": "ナゾロジー",
+      "link": "https://nazology.kusuguru.co.jp/archives/222329"
+    },
+    {
+      "doc_id": "nazology-be6a58e93a6ee0d2",
+      "title": "脂肪は「やせた過去」を忘れない、リバウンド後は炎症が強くなる",
+      "source": "ナゾロジー",
+      "link": "https://nazology.kusuguru.co.jp/archives/222351"
     },
     {
       "doc_id": "nazology-098250aa18a37962",
@@ -278,18 +290,6 @@
       "title": "マダコは3つの隠れ技を使い分けていたと判明",
       "source": "ナゾロジー",
       "link": "https://nazology.kusuguru.co.jp/archives/221908"
-    },
-    {
-      "doc_id": "nazology-c0c5552a26af2842",
-      "title": "イルカやチンパンジー、ミヤマオウムが出す「楽しい声」が判明",
-      "source": "ナゾロジー",
-      "link": "https://nazology.kusuguru.co.jp/archives/222307"
-    },
-    {
-      "doc_id": "nazology-da83d1100d56587b",
-      "title": "「あれ、何だっけ？」は頭の中でドアをくぐるだけでも起きる",
-      "source": "ナゾロジー",
-      "link": "https://nazology.kusuguru.co.jp/archives/222346"
     }
   ]
 }
