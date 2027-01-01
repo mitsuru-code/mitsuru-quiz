@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2027-01-01T08:49:57+09:00",
+  "fetched_at": "2027-01-01T09:49:55+09:00",
   "sources": {
     "egov_pcm": {
       "name": "e-Gov パブリックコメント",
@@ -11,55 +11,6 @@
       "ok": false,
       "error": "https://www.intage.co.jp/gallery/feed/ → HTTP Error 503: Service Temporarily Unavailable（メンテナンスのお知らせ｜株式会社インテージ）"
     },
-    "kantei": {
-      "name": "首相官邸",
-      "ok": true,
-      "fetched": 25,
-      "new": 0,
-      "skipped": 0
-    },
-    "digital": {
-      "name": "デジタル庁",
-      "ok": true,
-      "fetched": 30,
-      "new": 2,
-      "skipped": 0
-    },
-    "meti": {
-      "name": "経済産業省",
-      "ok": true,
-      "fetched": 19,
-      "new": 0,
-      "skipped": 0
-    },
-    "mlit": {
-      "name": "国土交通省",
-      "ok": true,
-      "fetched": 14,
-      "new": 0,
-      "skipped": 0
-    },
-    "soumu": {
-      "name": "総務省",
-      "ok": true,
-      "fetched": 20,
-      "new": 0,
-      "skipped": 5
-    },
-    "mhlw": {
-      "name": "厚生労働省",
-      "ok": true,
-      "fetched": 40,
-      "new": 0,
-      "skipped": 5
-    },
-    "maff": {
-      "name": "農林水産省",
-      "ok": true,
-      "fetched": 40,
-      "new": 0,
-      "skipped": 0
-    },
     "caa": {
       "name": "消費者庁",
       "ok": true,
@@ -67,45 +18,10 @@
       "new": 0,
       "skipped": 0
     },
-    "fsa": {
-      "name": "金融庁",
-      "ok": true,
-      "fetched": 15,
-      "new": 0,
-      "skipped": 0
-    },
-    "mof": {
-      "name": "財務省",
-      "ok": true,
-      "fetched": 40,
-      "new": 0,
-      "skipped": 7
-    },
-    "boj": {
-      "name": "日本銀行",
-      "ok": true,
-      "fetched": 40,
-      "new": 0,
-      "skipped": 1
-    },
     "tdnet": {
       "name": "TDnet適時開示",
       "ok": true,
       "fetched": 0,
-      "new": 0,
-      "skipped": 0
-    },
-    "prtimes": {
-      "name": "PR TIMES",
-      "ok": true,
-      "fetched": 60,
-      "new": 0,
-      "skipped": 28
-    },
-    "stat": {
-      "name": "総務省統計局",
-      "ok": true,
-      "fetched": 14,
       "new": 0,
       "skipped": 0
     },
@@ -116,268 +32,16 @@
       "new": 0,
       "skipped": 1
     },
-    "estat": {
-      "name": "e-Stat 新着統計",
-      "ok": true,
-      "fetched": 20,
-      "new": 0,
-      "skipped": 0
-    },
     "jftc": {
       "name": "公正取引委員会",
       "ok": true,
       "fetched": 36,
       "new": 0,
       "skipped": 1
-    },
-    "jafca": {
-      "name": "日本流行色協会（JAFCA）",
-      "ok": true,
-      "fetched": 2,
-      "new": 0,
-      "skipped": 8
-    },
-    "shibuya109lab": {
-      "name": "SHIBUYA109 lab.",
-      "ok": true,
-      "fetched": 40,
-      "new": 0,
-      "skipped": 187
-    },
-    "world": {
-      "name": "ワールド",
-      "ok": true,
-      "fetched": 24,
-      "new": 0,
-      "skipped": 176
-    },
-    "gu": {
-      "name": "ジーユー（GU）",
-      "ok": true,
-      "fetched": 6,
-      "new": 0,
-      "skipped": 199
-    },
-    "shimamura": {
-      "name": "しまむら",
-      "ok": true,
-      "fetched": 2,
-      "new": 0,
-      "skipped": 198
-    },
-    "yamato": {
-      "name": "きものやまと",
-      "ok": true,
-      "fetched": 40,
-      "new": 0,
-      "skipped": 154
-    },
-    "onward": {
-      "name": "オンワードホールディングス",
-      "ok": true,
-      "fetched": 0,
-      "new": 0,
-      "skipped": 3
-    },
-    "pinterest": {
-      "name": "Pinterest",
-      "ok": true,
-      "fetched": 1,
-      "new": 0,
-      "skipped": 2
-    },
-    "lycorp": {
-      "name": "LINEヤフー",
-      "ok": true,
-      "fetched": 6,
-      "new": 0,
-      "skipped": 194
-    },
-    "mercari": {
-      "name": "メルカリ",
-      "ok": true,
-      "fetched": 24,
-      "new": 0,
-      "skipped": 187
-    },
-    "rakuten": {
-      "name": "楽天グループ",
-      "ok": true,
-      "fetched": 7,
-      "new": 0,
-      "skipped": 194
-    },
-    "mynavi_teens": {
-      "name": "マイナビティーンズラボ",
-      "ok": true,
-      "fetched": 2,
-      "new": 0,
-      "skipped": 198
-    },
-    "amf": {
-      "name": "AMF（JC・JK流行語大賞）",
-      "ok": true,
-      "fetched": 25,
-      "new": 0,
-      "skipped": 29
-    },
-    "lineresearch": {
-      "name": "LINEリサーチ",
-      "ok": true,
-      "fetched": 6,
-      "new": 0,
-      "skipped": 4
-    },
-    "cookpad": {
-      "name": "クックパッド",
-      "ok": true,
-      "fetched": 14,
-      "new": 0,
-      "skipped": 197
-    },
-    "gnavi": {
-      "name": "ぐるなび",
-      "ok": true,
-      "fetched": 8,
-      "new": 0,
-      "skipped": 195
-    },
-    "jaxa": {
-      "name": "JAXA",
-      "ok": true,
-      "fetched": 10,
-      "new": 0,
-      "skipped": 10
-    },
-    "nao": {
-      "name": "国立天文台",
-      "ok": true,
-      "fetched": 9,
-      "new": 0,
-      "skipped": 15
-    },
-    "naro": {
-      "name": "農研機構",
-      "ok": true,
-      "fetched": 13,
-      "new": 0,
-      "skipped": 2
-    },
-    "youtube_jp": {
-      "name": "YouTube 公式ブログ（日本）",
-      "ok": true,
-      "fetched": 3,
-      "new": 0,
-      "skipped": 17
-    },
-    "youtube_en": {
-      "name": "YouTube 公式ブログ（英語）",
-      "ok": true,
-      "fetched": 3,
-      "new": 0,
-      "skipped": 17
-    },
-    "riken": {
-      "name": "理化学研究所",
-      "ok": true,
-      "fetched": 40,
-      "new": 0,
-      "skipped": 0
-    },
-    "jamstec": {
-      "name": "海洋研究開発機構",
-      "ok": true,
-      "fetched": 40,
-      "new": 0,
-      "skipped": 12
-    },
-    "nipr": {
-      "name": "国立極地研究所",
-      "ok": true,
-      "fetched": 3,
-      "new": 0,
-      "skipped": 28
-    },
-    "ffpri": {
-      "name": "森林総合研究所",
-      "ok": true,
-      "fetched": 38,
-      "new": 0,
-      "skipped": 25
-    },
-    "ffpri_press": {
-      "name": "森林総合研究所",
-      "ok": true,
-      "fetched": 40,
-      "new": 0,
-      "skipped": 30
-    },
-    "fra": {
-      "name": "水産研究・教育機構",
-      "ok": true,
-      "fetched": 40,
-      "new": 0,
-      "skipped": 105
-    },
-    "kyoto_u": {
-      "name": "京都大学",
-      "ok": true,
-      "fetched": 23,
-      "new": 0,
-      "skipped": 0
-    },
-    "u_tokyo": {
-      "name": "東京大学",
-      "ok": true,
-      "fetched": 17,
-      "new": 0,
-      "skipped": 3
-    },
-    "nagoya_u": {
-      "name": "名古屋大学",
-      "ok": true,
-      "fetched": 11,
-      "new": 0,
-      "skipped": 0
-    },
-    "bunka": {
-      "name": "文化庁",
-      "ok": true,
-      "fetched": 37,
-      "new": 0,
-      "skipped": 164
-    },
-    "mext": {
-      "name": "文部科学省",
-      "ok": true,
-      "fetched": 0,
-      "new": 0,
-      "skipped": 21
-    },
-    "jst": {
-      "name": "科学技術振興機構",
-      "ok": true,
-      "fetched": 8,
-      "new": 0,
-      "skipped": 1
-    },
-    "scienceportal": {
-      "name": "サイエンスポータル",
-      "ok": true,
-      "fetched": 8,
-      "new": 0,
-      "skipped": 2
-    },
-    "ndl_ca": {
-      "name": "国立国会図書館",
-      "ok": true,
-      "fetched": 20,
-      "new": 0,
-      "skipped": 10
     }
   },
   "new_counts": {
-    "policy": 2,
+    "policy": 0,
     "product": 0,
     "corporate": 0,
     "stats": 0,
@@ -385,36 +49,5 @@
     "trend": 0,
     "science": 0
   },
-  "new_items": [
-    {
-      "id": "digital-d541a53f5f4807d6",
-      "title": "古川デジタル大臣の2027年 年頭所感を掲載しました",
-      "link": "https://www.digital.go.jp/press/6c805abb-81b4-46e6-bdb6-cf3216dd28e1",
-      "published": "2027-01-01T08:00:50+09:00",
-      "summary": "",
-      "source": "デジタル庁",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2027-01-01T08:49:57+09:00"
-    },
-    {
-      "id": "digital-aa9599aa55e9bb71",
-      "title": "令和9年1月1日付デジタル庁幹部一覧を更新しました",
-      "link": "https://www.digital.go.jp/about/member",
-      "published": "2027-01-01T08:00:42+09:00",
-      "summary": "",
-      "source": "デジタル庁",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2027-01-01T08:49:57+09:00"
-    }
-  ]
+  "new_items": []
 }
