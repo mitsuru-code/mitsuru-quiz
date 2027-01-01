@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2027-01-01T13:44:05+09:00",
+  "fetched_at": "2027-01-01T14:43:16+09:00",
   "sources": {
     "egov_pcm": {
       "name": "e-Gov パブリックコメント",
@@ -11,6 +11,55 @@
       "ok": false,
       "error": "https://www.intage.co.jp/gallery/feed/ → HTTP Error 503: Service Temporarily Unavailable（メンテナンスのお知らせ｜株式会社インテージ）"
     },
+    "kantei": {
+      "name": "首相官邸",
+      "ok": true,
+      "fetched": 25,
+      "new": 0,
+      "skipped": 0
+    },
+    "digital": {
+      "name": "デジタル庁",
+      "ok": true,
+      "fetched": 30,
+      "new": 0,
+      "skipped": 0
+    },
+    "meti": {
+      "name": "経済産業省",
+      "ok": true,
+      "fetched": 19,
+      "new": 0,
+      "skipped": 0
+    },
+    "mlit": {
+      "name": "国土交通省",
+      "ok": true,
+      "fetched": 14,
+      "new": 0,
+      "skipped": 0
+    },
+    "soumu": {
+      "name": "総務省",
+      "ok": true,
+      "fetched": 20,
+      "new": 0,
+      "skipped": 5
+    },
+    "mhlw": {
+      "name": "厚生労働省",
+      "ok": true,
+      "fetched": 40,
+      "new": 0,
+      "skipped": 5
+    },
+    "maff": {
+      "name": "農林水産省",
+      "ok": true,
+      "fetched": 40,
+      "new": 0,
+      "skipped": 0
+    },
     "caa": {
       "name": "消費者庁",
       "ok": true,
@@ -18,10 +67,45 @@
       "new": 0,
       "skipped": 0
     },
+    "fsa": {
+      "name": "金融庁",
+      "ok": true,
+      "fetched": 15,
+      "new": 0,
+      "skipped": 0
+    },
+    "mof": {
+      "name": "財務省",
+      "ok": true,
+      "fetched": 40,
+      "new": 0,
+      "skipped": 7
+    },
+    "boj": {
+      "name": "日本銀行",
+      "ok": true,
+      "fetched": 40,
+      "new": 0,
+      "skipped": 1
+    },
     "tdnet": {
       "name": "TDnet適時開示",
       "ok": true,
       "fetched": 0,
+      "new": 0,
+      "skipped": 0
+    },
+    "prtimes": {
+      "name": "PR TIMES",
+      "ok": true,
+      "fetched": 60,
+      "new": 23,
+      "skipped": 34
+    },
+    "stat": {
+      "name": "総務省統計局",
+      "ok": true,
+      "fetched": 14,
       "new": 0,
       "skipped": 0
     },
@@ -32,22 +116,671 @@
       "new": 0,
       "skipped": 1
     },
+    "estat": {
+      "name": "e-Stat 新着統計",
+      "ok": true,
+      "fetched": 20,
+      "new": 0,
+      "skipped": 0
+    },
     "jftc": {
       "name": "公正取引委員会",
       "ok": true,
       "fetched": 36,
       "new": 0,
       "skipped": 1
+    },
+    "jafca": {
+      "name": "日本流行色協会（JAFCA）",
+      "ok": true,
+      "fetched": 2,
+      "new": 0,
+      "skipped": 8
+    },
+    "shibuya109lab": {
+      "name": "SHIBUYA109 lab.",
+      "ok": true,
+      "fetched": 40,
+      "new": 0,
+      "skipped": 187
+    },
+    "world": {
+      "name": "ワールド",
+      "ok": true,
+      "fetched": 24,
+      "new": 0,
+      "skipped": 176
+    },
+    "gu": {
+      "name": "ジーユー（GU）",
+      "ok": true,
+      "fetched": 6,
+      "new": 0,
+      "skipped": 199
+    },
+    "shimamura": {
+      "name": "しまむら",
+      "ok": true,
+      "fetched": 2,
+      "new": 0,
+      "skipped": 198
+    },
+    "yamato": {
+      "name": "きものやまと",
+      "ok": true,
+      "fetched": 40,
+      "new": 0,
+      "skipped": 154
+    },
+    "onward": {
+      "name": "オンワードホールディングス",
+      "ok": true,
+      "fetched": 0,
+      "new": 0,
+      "skipped": 3
+    },
+    "pinterest": {
+      "name": "Pinterest",
+      "ok": true,
+      "fetched": 1,
+      "new": 0,
+      "skipped": 2
+    },
+    "lycorp": {
+      "name": "LINEヤフー",
+      "ok": true,
+      "fetched": 6,
+      "new": 0,
+      "skipped": 194
+    },
+    "mercari": {
+      "name": "メルカリ",
+      "ok": true,
+      "fetched": 24,
+      "new": 0,
+      "skipped": 187
+    },
+    "rakuten": {
+      "name": "楽天グループ",
+      "ok": true,
+      "fetched": 7,
+      "new": 0,
+      "skipped": 194
+    },
+    "mynavi_teens": {
+      "name": "マイナビティーンズラボ",
+      "ok": true,
+      "fetched": 2,
+      "new": 0,
+      "skipped": 198
+    },
+    "amf": {
+      "name": "AMF（JC・JK流行語大賞）",
+      "ok": true,
+      "fetched": 25,
+      "new": 0,
+      "skipped": 29
+    },
+    "lineresearch": {
+      "name": "LINEリサーチ",
+      "ok": true,
+      "fetched": 6,
+      "new": 0,
+      "skipped": 4
+    },
+    "cookpad": {
+      "name": "クックパッド",
+      "ok": true,
+      "fetched": 14,
+      "new": 0,
+      "skipped": 197
+    },
+    "gnavi": {
+      "name": "ぐるなび",
+      "ok": true,
+      "fetched": 8,
+      "new": 0,
+      "skipped": 195
+    },
+    "jaxa": {
+      "name": "JAXA",
+      "ok": true,
+      "fetched": 10,
+      "new": 0,
+      "skipped": 10
+    },
+    "nao": {
+      "name": "国立天文台",
+      "ok": true,
+      "fetched": 9,
+      "new": 0,
+      "skipped": 15
+    },
+    "naro": {
+      "name": "農研機構",
+      "ok": true,
+      "fetched": 13,
+      "new": 0,
+      "skipped": 2
+    },
+    "youtube_jp": {
+      "name": "YouTube 公式ブログ（日本）",
+      "ok": true,
+      "fetched": 3,
+      "new": 0,
+      "skipped": 17
+    },
+    "youtube_en": {
+      "name": "YouTube 公式ブログ（英語）",
+      "ok": true,
+      "fetched": 3,
+      "new": 0,
+      "skipped": 17
+    },
+    "riken": {
+      "name": "理化学研究所",
+      "ok": true,
+      "fetched": 40,
+      "new": 0,
+      "skipped": 0
+    },
+    "jamstec": {
+      "name": "海洋研究開発機構",
+      "ok": true,
+      "fetched": 40,
+      "new": 0,
+      "skipped": 12
+    },
+    "nipr": {
+      "name": "国立極地研究所",
+      "ok": true,
+      "fetched": 3,
+      "new": 0,
+      "skipped": 28
+    },
+    "ffpri": {
+      "name": "森林総合研究所",
+      "ok": true,
+      "fetched": 38,
+      "new": 0,
+      "skipped": 25
+    },
+    "ffpri_press": {
+      "name": "森林総合研究所",
+      "ok": true,
+      "fetched": 40,
+      "new": 0,
+      "skipped": 30
+    },
+    "fra": {
+      "name": "水産研究・教育機構",
+      "ok": true,
+      "fetched": 40,
+      "new": 0,
+      "skipped": 105
+    },
+    "kyoto_u": {
+      "name": "京都大学",
+      "ok": true,
+      "fetched": 23,
+      "new": 0,
+      "skipped": 0
+    },
+    "u_tokyo": {
+      "name": "東京大学",
+      "ok": true,
+      "fetched": 17,
+      "new": 0,
+      "skipped": 3
+    },
+    "nagoya_u": {
+      "name": "名古屋大学",
+      "ok": true,
+      "fetched": 11,
+      "new": 0,
+      "skipped": 0
+    },
+    "bunka": {
+      "name": "文化庁",
+      "ok": true,
+      "fetched": 37,
+      "new": 0,
+      "skipped": 164
+    },
+    "mext": {
+      "name": "文部科学省",
+      "ok": true,
+      "fetched": 0,
+      "new": 0,
+      "skipped": 21
+    },
+    "jst": {
+      "name": "科学技術振興機構",
+      "ok": true,
+      "fetched": 8,
+      "new": 0,
+      "skipped": 1
+    },
+    "scienceportal": {
+      "name": "サイエンスポータル",
+      "ok": true,
+      "fetched": 8,
+      "new": 0,
+      "skipped": 2
+    },
+    "ndl_ca": {
+      "name": "国立国会図書館",
+      "ok": true,
+      "fetched": 20,
+      "new": 0,
+      "skipped": 10
     }
   },
   "new_counts": {
     "policy": 0,
-    "product": 0,
-    "corporate": 0,
-    "stats": 0,
+    "product": 13,
+    "corporate": 8,
+    "stats": 2,
     "safety": 0,
     "trend": 0,
     "science": 0
   },
-  "new_items": []
+  "new_items": [
+    {
+      "id": "prtimes-a1900216dbcc5657",
+      "title": "探索ホラーが、ボス戦で2ボタンの音ゲーに変わる。『Aiya Desire』をSteamで発売",
+      "link": "https://prtimes.jp/main/html/rd/p/000000003.000176394.html",
+      "published": "2027-01-01T13:40:31+09:00",
+      "summary": "[株式会社VNL Works] [画像1: https://prcdn.freetls.fastly.net/release_image/176394/3/176394-3-0a353e68fbc7b5b4aa9ee1fc5815f57c-1280x720.jpg?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "発売"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2027-01-01T14:43:16+09:00"
+    },
+    {
+      "id": "prtimes-b9e9c33033283b79",
+      "title": "【2027年 年頭所感】ボンディッシュ株式会社 代表取締役社長 上形 秀一郎",
+      "link": "https://prtimes.jp/main/html/rd/p/000000485.000036259.html",
+      "published": "2027-01-01T13:40:31+09:00",
+      "summary": "[ボンディッシュ株式会社] “おいしい一皿で絆をつなぐ”社員食堂・ケータリングの企画運営を行うボンディッシュ株式会社（本社：東京都千代田区、代表取締役社長：上形 秀一郎、以下ボンディッシュ）は、2027年の年頭にあたり、謹んで新年...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2027-01-01T14:43:16+09:00"
+    },
+    {
+      "id": "prtimes-1ac434b5315b788d",
+      "title": "パイフォトニクス、創業から上場までの20年を描いた上場記念漫画『創業から上場へ』全12ページを公開",
+      "link": "https://prtimes.jp/main/html/rd/p/000000055.000041665.html",
+      "published": "2027-01-01T13:40:31+09:00",
+      "summary": "[パイフォトニクス] パイフォトニクス株式会社（本社：静岡県浜松市、代表取締役：池田貴裕）は、名古屋証券取引所ネクスト市場への上場を記念し、漫画『パイフォトニクス 創業から上場へ』（全12ページ）を公開しました。2006年10...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役",
+        "上場"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2027-01-01T14:43:16+09:00"
+    },
+    {
+      "id": "prtimes-4f892058150d23f8",
+      "title": "弥栄AION、顔認証端末「Gatepass」と「GAUSS Web」による遠隔入退室管理システムの構築案を発表 離れた拠点をWebブラウザーから一元管理",
+      "link": "https://prtimes.jp/main/html/rd/p/000000043.000189008.html",
+      "published": "2027-01-01T13:40:31+09:00",
+      "summary": "[弥栄ＡＩＯＮ] 弥栄AION株式会社（YASAKA AION、所在地：東京都中野区）は、近日発売予定の顔認証端末「Gatepass」と既存の顔認証システムFE500等を管理するシステム「GAUSS Web」を連携させ、離れた拠点の入退室を一元管理する...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "発売"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2027-01-01T14:43:16+09:00"
+    },
+    {
+      "id": "prtimes-a0c8544b986ffcfd",
+      "title": "清掃を「コスト」から未来を創る「投資」へ",
+      "link": "https://prtimes.jp/main/html/rd/p/000000268.000068349.html",
+      "published": "2027-01-01T13:40:31+09:00",
+      "summary": "[ケルヒャー ジャパン株式会社] 謹んで新年のご挨拶を申し上げます。旧年中は格別のご高配を賜り、厚く御礼申し上げます。 昨年2026年は、日本の労働人口減少に伴う人手不足や物価高騰、AI技術の進化とその活用の急速な広がりなど、社会や産業の...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "stats",
+      "matched_keywords": [
+        "物価"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2027-01-01T14:43:16+09:00"
+    },
+    {
+      "id": "prtimes-8b165a9c182248e9",
+      "title": "和の家は、もう「高い・古い」ではない。― Make House、畳の居場所と木目の軒天で深い安らぎをつくる「和モダンスタイルのお家 MY GRACE」を1月1日公開",
+      "link": "https://prtimes.jp/main/html/rd/p/000000026.000136146.html",
+      "published": "2027-01-01T13:40:31+09:00",
+      "summary": "[Make House株式会社] BIM設計とAIで住宅業界の生産性向上に取り組むMake House株式会社（本社：福岡県福岡市、代表取締役：眞木健一）は、工務店が自社の商品名で販売できる高性能注文住宅「Sシリーズ」の新商品として、「和モダンス...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "新商品"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2027-01-01T14:43:16+09:00"
+    },
+    {
+      "id": "prtimes-e983420837785d91",
+      "title": "【数量限定】新春初売り！16,000円相当の「下村牛」福袋を10,000円で販売！",
+      "link": "https://prtimes.jp/main/html/rd/p/000000086.000133649.html",
+      "published": "2027-01-01T13:40:31+09:00",
+      "summary": "[株式会社 下村畜産食肉] 株式会社下村畜産食肉（本社：愛知県大府市、代表取締役社長：下村知士）が運営するる「下村牧場直営焼肉店 三代目下村牛」において、2027年1月2日（土）より「2027『下村牛』福袋」を数量限定で販売開始いたしま...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "販売開始",
+        "数量限定"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2027-01-01T14:43:16+09:00"
+    },
+    {
+      "id": "prtimes-8d362155bc019d3f",
+      "title": "＜SUQQU＞GANKIN MASSAGE(TM)専用クリームが、春の訪れを告げるような限定の香りを纏いスペシャルキットとして登場",
+      "link": "https://prtimes.jp/main/html/rd/p/000000546.000014787.html",
+      "published": "2027-01-01T13:40:31+09:00",
+      "summary": "[株式会社エキップ] [画像: https://prcdn.freetls.fastly.net/release_image/14787/546/14787-546-480d7560e90ae435470cab89da17c84e-3900x2924.jpg?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&a...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "登場"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2027-01-01T14:43:16+09:00"
+    },
+    {
+      "id": "prtimes-56458a3a7ad1b1e0",
+      "title": "【Herve Chapelier（エルベシャプリエ）】2027年1月2日発売！新しい一年の幕開けに、ピンクで統一した限定カラーの舟型トートが公式オンラインストアに登場",
+      "link": "https://prtimes.jp/main/html/rd/p/000000058.000167922.html",
+      "published": "2027-01-01T13:40:31+09:00",
+      "summary": "[株式会社サニーサイドアップ] [画像1: https://prcdn.freetls.fastly.net/release_image/167922/58/167922-58-dd7ef7f423cf6202157e6821269df451-1920x1440.jpg?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "発売",
+        "登場"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2027-01-01T14:43:16+09:00"
+    },
+    {
+      "id": "prtimes-71c9a53be4344eba",
+      "title": "突然ですが占ってもいいですか【2027年の運勢】木下レオンが帝王占術で占う、あなたの人生・恋愛・仕事・金運。公式サイトにて、直接鑑定や公式グッズが当たるプレゼントキャンペーンを実施中",
+      "link": "https://prtimes.jp/main/html/rd/p/000001430.000074768.html",
+      "published": "2027-01-01T13:40:31+09:00",
+      "summary": "[株式会社レンサ] 株式会社レンサ（本社：東京都渋谷区、代表取締役：武井哲也）は、2026年12月25日（金）より、運営する公式占いサイト『木下レオンの占い』にて、「2027年の運勢キャンペーン 第二弾」の提供を開始いたしました。...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2027-01-01T14:43:16+09:00"
+    },
+    {
+      "id": "prtimes-1e40c8f3c7806829",
+      "title": "東京大学とネーミングプラン協定を締結 駒場キャンパス教養学部5号館533教室の愛称を「ストライク教室（STRIKE Room）」に決定",
+      "link": "https://prtimes.jp/main/html/rd/p/000000402.000034249.html",
+      "published": "2027-01-01T13:40:31+09:00",
+      "summary": "[株式会社ストライクグループ] 株式会社ストライクグループ(本社所在地：東京都千代田区大手町1丁目2番1号三井物産ビル15階、東証プライム上場、証券コード：6196、以下「ストライクグループ」)は、国立大学法人東京大学が公募した「東京大学駒...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "上場"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2027-01-01T14:43:16+09:00"
+    },
+    {
+      "id": "prtimes-e698d3c97807e8e9",
+      "title": "enish、『五等分の花嫁』 の完全新作ゲーム「五等分の花嫁 クインテットメモリアル」 制作決定！",
+      "link": "https://prtimes.jp/main/html/rd/p/000001127.000012086.html",
+      "published": "2027-01-01T13:40:31+09:00",
+      "summary": "[株式会社enish] 株式会社enish（本社：東京都港区、代表取締役社長：安徳 孝平、以下 enish）は、本日、人気アニメ『五等分の花嫁』の完全新作ゲーム「五等分の花嫁 クインテットメモリアル」の制作決定をお知らせします。あわせ...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2027-01-01T14:43:16+09:00"
+    },
+    {
+      "id": "prtimes-92b3bb44dfa661e4",
+      "title": "ゲームフリークの洗濯ゲーム『雨のちハレ女』×「おもちゃのハローマック」コラボを本日より開催！",
+      "link": "https://prtimes.jp/main/html/rd/p/000000010.000046977.html",
+      "published": "2027-01-01T13:40:31+09:00",
+      "summary": "[株式会社ゲームフリーク] 株式会社ゲームフリーク（本社：東京都千代田区、代表取締役：田尻 智）は、好評配信中のモバイルゲーム『雨のちハレ女』（あめのちはれおんな・iOS / Android向け配信タイトル）において、株式会社チヨダ（本社...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "コラボ"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2027-01-01T14:43:16+09:00"
+    },
+    {
+      "id": "prtimes-39fa9b117ab62924",
+      "title": "『東方幻想エクリプス』正月衣装の霧雨魔理沙が登場！育成イベント「一筆入魂！魔理沙の迎春ドリームアート」開催！",
+      "link": "https://prtimes.jp/main/html/rd/p/000001211.000001290.html",
+      "published": "2027-01-01T13:40:31+09:00",
+      "summary": "[株式会社ケイブ] [画像1: https://prcdn.freetls.fastly.net/release_image/1290/1211/1290-1211-5487b35f89355c4fcd8f5cc37d888370-1280x670.png?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&a...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "登場"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2027-01-01T14:43:16+09:00"
+    },
+    {
+      "id": "prtimes-5f5f4452a1fdc0bc",
+      "title": "VTuber「まにきゅあ」と舟橋村がコラボ！入浴券つきデジタル湯札「推し湯札」をTOKKENで販売",
+      "link": "https://prtimes.jp/main/html/rd/p/000000461.000091165.html",
+      "published": "2027-01-01T13:40:31+09:00",
+      "summary": "[株式会社あるやうむ] [画像1: https://prcdn.freetls.fastly.net/release_image/91165/461/91165-461-2e894a469093c5623fb4d2b95d86a820-1185x667.png?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&a...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "コラボ"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2027-01-01T14:43:16+09:00"
+    },
+    {
+      "id": "prtimes-92628df0500d9a40",
+      "title": "公式パズルゲーム『【推しの子】Puzzle Star』本日より新ピックアップガチャ[謹賀新年2027]アイ開催！アイとアクアが登場",
+      "link": "https://prtimes.jp/main/html/rd/p/000020963.000007006.html",
+      "published": "2027-01-01T13:40:31+09:00",
+      "summary": "[株式会社KADOKAWA] 株式会社KADOKAWA（本社：東京都千代田区、取締役 代表執行役社長 CEO：夏野剛、以下 KADOKAWA）は、TVアニメ『【推しの子】』の公式パズルゲーム『【推しの子】Puzzle Star』（開発：NHN／国内パブリッシング...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "登場"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2027-01-01T14:43:16+09:00"
+    },
+    {
+      "id": "prtimes-f6135eeabaf2b31f",
+      "title": "２０２６年次ボートレースの売上・利用者について（速報）",
+      "link": "https://prtimes.jp/main/html/rd/p/000000233.000157135.html",
+      "published": "2027-01-01T13:40:31+09:00",
+      "summary": "[一般財団法人BOATRACE振興会] 一般財団法人ＢＯＡＴＲＡＣＥ振興会（東京都港区六本木）は、以下の通り２０２６年次のボートレースの売上・利用者を発表しました。 ２０２６年次（２０２６年１月１日～１２月３１日） 総売上 ...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "stats",
+      "matched_keywords": [
+        "速報"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2027-01-01T14:43:16+09:00"
+    },
+    {
+      "id": "prtimes-a7756bc1e009d9e5",
+      "title": "テレビドラマにおける官民連携タイアップをコーディネート 政府機関（日本・タイ）・自治体・民間企業との協賛体制構築を支援し作品価値と地域・企業価値の向上へ",
+      "link": "https://prtimes.jp/main/html/rd/p/000000034.000042314.html",
+      "published": "2027-01-01T13:40:31+09:00",
+      "summary": "[株式会社ディー・エム広告社] 株式会社ディー・エム広告社(所在地：東京都江東区、代表取締役社長：藤本 耕平)は、2026年12月31日22時よりテレビ東京系列で放送された「孤独のグルメ2026大晦日スペシャル 大晦日拝命10周年、邪馬台国からタイ...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2027-01-01T14:43:16+09:00"
+    },
+    {
+      "id": "prtimes-20b2932ffe103353",
+      "title": "本格モバイルレーシングゲーム『レーシングマスター』に、フェラーリが誇る伝説のスーパーカー「Ferrari Enzo」が登場！",
+      "link": "https://prtimes.jp/main/html/rd/p/000000712.000071247.html",
+      "published": "2027-01-01T13:40:31+09:00",
+      "summary": "[NetEase Interactive Entertainment Pte. Ltd] NetEase Gamesが手掛ける本格レーシングゲーム『レーシングマスター』において、本日2027年1月1日（金）より、新たなマシン「Ferrari Enzo」が登場したことをお知らせいたします。さらに、ゲーム内では年末年始を...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "登場"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2027-01-01T14:43:16+09:00"
+    },
+    {
+      "id": "prtimes-73f2d3d867ce62b8",
+      "title": "株式会社ispace 代表取締役 CEO & Founder袴田 武史 2027年 年頭所感",
+      "link": "https://prtimes.jp/main/html/rd/p/000000175.000140640.html",
+      "published": "2027-01-01T13:40:31+09:00",
+      "summary": "[株式会社ispace] 新年あけましておめでとうございます。 2027年の年頭にあたり、謹んで新年のご挨拶を申し上げます。 「月に、新たな経済圏を築く。」 私たちispaceが掲げてきたこの壮大なビジョンは、決して遠い未来の...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2027-01-01T14:43:16+09:00"
+    },
+    {
+      "id": "prtimes-3981eb58896dfb3e",
+      "title": "『AIを育てる仕事術』を出版｜生成AIとともに170ページの実用書を制作",
+      "link": "https://prtimes.jp/main/html/rd/p/000000009.000176066.html",
+      "published": "2027-01-01T13:15:17+09:00",
+      "summary": "[yellow door株式会社] yellow door株式会社は、『AIを育てる仕事術 ― 非エンジニアが、毎日の仕事を任せられるようになるまで』を、Amazonにて紙書籍・Kindle版の両形式で発売しました。 本書は、プログラミングを専門としない経営者が...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "発売"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2027-01-01T14:43:16+09:00"
+    },
+    {
+      "id": "prtimes-2ef1993088e8501d",
+      "title": "【失われた青春を取り戻せ！】男子校出身エンジニアが生成AIで妄想を現実に!? 全ヒロインフルボイス・無料ブラウザ恋愛ゲーム『今年は、きみと、石神井日和』を公開",
+      "link": "https://prtimes.jp/main/html/rd/p/000000220.000004876.html",
+      "published": "2027-01-01T13:15:17+09:00",
+      "summary": "[Mogic] Mogic株式会社（本社：東京都練馬区、代表取締役：山根 陽一、以下 Mogic）は、2027年1月1日（金・祝）に、エンジニア1人×生成AIだけで開発した無料ブラウザ恋愛シミュレーションゲーム『今年は、きみと、石神井...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2027-01-01T14:43:16+09:00"
+    },
+    {
+      "id": "prtimes-28fc30b2321eca86",
+      "title": "成婚率No.1のナレソメが、成婚サポートのノウハウを凝縮した婚活相談特化AI「ナレソメAI」を2027年1月1日に提供開始",
+      "link": "https://prtimes.jp/main/html/rd/p/000000065.000154626.html",
+      "published": "2027-01-01T13:15:17+09:00",
+      "summary": "[ナレソメ] [画像1: https://prcdn.freetls.fastly.net/release_image/154626/65/154626-65-831bdc0c25a3afa06d3696a2db99ad11-1671x941.png?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&a...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "提供開始"
+      ],
+      "important": true,
+      "important_reasons": [
+        "提供開始"
+      ],
+      "decided_by": "rule",
+      "collected_at": "2027-01-01T14:43:16+09:00"
+    }
+  ]
 }

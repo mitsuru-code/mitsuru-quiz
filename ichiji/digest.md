@@ -1,6 +1,6 @@
 # 一次情報ダイジェスト
 
-最終更新: 2027-01-01 11:48 JST　／　今回の新着 26 件
+最終更新: 2027-01-01 14:43 JST　／　今回の新着 23 件
 
 政府機関・企業の発表元から直接集めた情報です。⭐は重要（法律の成立・施行、業績修正、M&A、リコール等）。
 
@@ -30,7 +30,7 @@
 - 2026-12-18 [種苗法施行規則の一部を改正する省令案についての意見・情報の募集について](https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=550004452&Mode=0)（e-Gov パブリックコメント）
 - 2026-12-18 [種苗法第二条第七項の規定に基づく重要な形質を定める件の一部を改正する告示案についての意見・情報募集について](https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=550004453&Mode=0)（e-Gov パブリックコメント）
 
-## 政策・法令（新着 1 件／保存 500 件）
+## 政策・法令（新着 0 件／保存 500 件）
 
 **重要**
 
@@ -63,10 +63,11 @@
 - 2026-12-29 [高市総理は米国によるキューバへの攻撃等についての会見を行いました](https://www.kantei.go.jp/jp/105/statement/2026/1228kaiken2.html)（首相官邸）
 - 2026-12-28 [高市内閣この一年](https://www.kantei.go.jp/jp/headline/takaichi1nen/index.html)（首相官邸）
 
-## 新商品・サービス（新着 11 件／保存 500 件）
+## 新商品・サービス（新着 13 件／保存 500 件）
 
 **重要**
 
+- ⭐ 2027-01-01 [成婚率No.1のナレソメが、成婚サポートのノウハウを凝縮した婚活相談特化AI「ナレソメAI」を2027年1月1日に提供開始](https://prtimes.jp/main/html/rd/p/000000065.000154626.html)（PR TIMES）
 - ⭐ 2027-01-01 [Central AX、社長が社長にAIを教える「社長専属AI研修」を2027年1月に提供開始](https://prtimes.jp/main/html/rd/p/000000008.000188813.html)（PR TIMES）
 - ⭐ 2027-01-01 [OrcaRouter、オープンモデル3,497種を専用GPUで動かせる「OrcaCompute」を提供開始](https://prtimes.jp/main/html/rd/p/000000180.000138449.html)（PR TIMES）
 - ⭐ 2027-01-01 [【初回1GB無料】世界200以上の国・地域に対応する海外旅行向けeSIM「TobeSIM(トビシム)」を提供開始。無制限プラン・返金保証も提供](https://prtimes.jp/main/html/rd/p/000000008.000160022.html)（PR TIMES）
@@ -76,27 +77,26 @@
 - ⭐ 2026-12-31 [GENSHI AI、医療機関・医療システムに特化したセキュリティ診断「MedGuard」を提供開始](https://prtimes.jp/main/html/rd/p/000000022.000184049.html)（PR TIMES）
 - ⭐ 2026-12-31 [STELLA、Slackから仕事を任せられるパーソナルAIエージェント「ena」を提供開始](https://prtimes.jp/main/html/rd/p/000000004.000192560.html)（PR TIMES）
 - ⭐ 2026-12-31 [「D.baguette by parigot & DIA」看板商品“天白食パン”生地に大山ハムのベーコン×パルメザンチーズを合わせた1月新商品「ベーコンチーズ」を2027年1月3日より発売](https://prtimes.jp/main/html/rd/p/000000231.000063870.html)（PR TIMES）
-- ⭐ 2026-12-30 [道後の旅にちょっと贅沢な食事を。創業78年の老舗「すし丸」の道後店が、ネット予約限定「道後の宴」コースを提供開始](https://prtimes.jp/main/html/rd/p/000000730.000004256.html)（PR TIMES）
 
 **最新**
 
+- 2027-01-01 [探索ホラーが、ボス戦で2ボタンの音ゲーに変わる。『Aiya Desire』をSteamで発売](https://prtimes.jp/main/html/rd/p/000000003.000176394.html)（PR TIMES）
+- 2027-01-01 [弥栄AION、顔認証端末「Gatepass」と「GAUSS Web」による遠隔入退室管理システムの構築案を発表 離れた拠点をWebブラウザーから一元管理](https://prtimes.jp/main/html/rd/p/000000043.000189008.html)（PR TIMES）
+- 2027-01-01 [和の家は、もう「高い・古い」ではない。― Make House、畳の居場所と木目の軒天で深い安らぎをつくる「和モダンスタイルのお家 MY GRACE」を1月1日公開](https://prtimes.jp/main/html/rd/p/000000026.000136146.html)（PR TIMES）
+- 2027-01-01 [【数量限定】新春初売り！16,000円相当の「下村牛」福袋を10,000円で販売！](https://prtimes.jp/main/html/rd/p/000000086.000133649.html)（PR TIMES）
+- 2027-01-01 [＜SUQQU＞GANKIN MASSAGE(TM)専用クリームが、春の訪れを告げるような限定の香りを纏いスペシャルキットとして登場](https://prtimes.jp/main/html/rd/p/000000546.000014787.html)（PR TIMES）
+- 2027-01-01 [【Herve Chapelier（エルベシャプリエ）】2027年1月2日発売！新しい一年の幕開けに、ピンクで統一した限定カラーの舟型トートが公式オンラインストアに登場](https://prtimes.jp/main/html/rd/p/000000058.000167922.html)（PR TIMES）
+- 2027-01-01 [ゲームフリークの洗濯ゲーム『雨のちハレ女』×「おもちゃのハローマック」コラボを本日より開催！](https://prtimes.jp/main/html/rd/p/000000010.000046977.html)（PR TIMES）
+- 2027-01-01 [『東方幻想エクリプス』正月衣装の霧雨魔理沙が登場！育成イベント「一筆入魂！魔理沙の迎春ドリームアート」開催！](https://prtimes.jp/main/html/rd/p/000001211.000001290.html)（PR TIMES）
+- 2027-01-01 [VTuber「まにきゅあ」と舟橋村がコラボ！入浴券つきデジタル湯札「推し湯札」をTOKKENで販売](https://prtimes.jp/main/html/rd/p/000000461.000091165.html)（PR TIMES）
+- 2027-01-01 [公式パズルゲーム『【推しの子】Puzzle Star』本日より新ピックアップガチャ［謹賀新年2027］アイ開催！アイとアクアが登場](https://prtimes.jp/main/html/rd/p/000020963.000007006.html)（PR TIMES）
+- 2027-01-01 [本格モバイルレーシングゲーム『レーシングマスター』に、フェラーリが誇る伝説のスーパーカー「Ferrari Enzo」が登場！](https://prtimes.jp/main/html/rd/p/000000712.000071247.html)（PR TIMES）
+- 2027-01-01 [『AIを育てる仕事術』を出版｜生成AIとともに170ページの実用書を制作](https://prtimes.jp/main/html/rd/p/000000009.000176066.html)（PR TIMES）
+- ⭐ 2027-01-01 [成婚率No.1のナレソメが、成婚サポートのノウハウを凝縮した婚活相談特化AI「ナレソメAI」を2027年1月1日に提供開始](https://prtimes.jp/main/html/rd/p/000000065.000154626.html)（PR TIMES）
 - 2027-01-01 [『にゃんこ大戦争』季節限定イベント「年始特別番組」＆期間限定レアガチャ「超極ネコ祭」開催！](https://prtimes.jp/main/html/rd/p/000000822.000036495.html)（PR TIMES）
 - ⭐ 2027-01-01 [Central AX、社長が社長にAIを教える「社長専属AI研修」を2027年1月に提供開始](https://prtimes.jp/main/html/rd/p/000000008.000188813.html)（PR TIMES）
-- ⭐ 2027-01-01 [OrcaRouter、オープンモデル3,497種を専用GPUで動かせる「OrcaCompute」を提供開始](https://prtimes.jp/main/html/rd/p/000000180.000138449.html)（PR TIMES）
-- ⭐ 2027-01-01 [【初回1GB無料】世界200以上の国・地域に対応する海外旅行向けeSIM「TobeSIM(トビシム)」を提供開始。無制限プラン・返金保証も提供](https://prtimes.jp/main/html/rd/p/000000008.000160022.html)（PR TIMES）
-- 2027-01-01 [「REJECT」所属ストリーマー・ろぜっくぴん、YouTubeチャンネル登録者数10万人突破を記念し『ろぜっくぴん 10万人記念グッズ』を期間限定で販売](https://prtimes.jp/main/html/rd/p/000000696.000050979.html)（PR TIMES）
-- 2027-01-01 [「おじいちゃん、おばあちゃんも一緒に沖縄へ」をかなえる 南城市ふるさと納税に介護付き同行サポートが新登場](https://prtimes.jp/main/html/rd/p/000000006.000192353.html)（PR TIMES）
-- 2027-01-01 [【新春セール・約34％OFF】冬の食卓に温かさを。Peranoのフードウォーマーが期間限定8,352円に！](https://prtimes.jp/main/html/rd/p/000000415.000132788.html)（PR TIMES）
-- 2027-01-01 [『ドルフィンウェーブ』より「BIGアクリルスタンド」「ミニおっぱいマウスパッドストラップ」が登場！「FaNeMa」にて受注開始！](https://prtimes.jp/main/html/rd/p/000000490.000046259.html)（PR TIMES）
-- 2027-01-01 [会員制治療院ＲＡＮＤを運営する株式会社アッティ代表・梁燦久（リャンチャング）の著書『がんばらないダイエット』を発売](https://prtimes.jp/main/html/rd/p/000000009.000110472.html)（PR TIMES）
-- 2027-01-01 [TVアニメ『真夜中ハートチューン』より、「抱き枕カバー」「BIGアクリルスタンド」が発売決定！「FaNeMa」にて受注開始！発売記念キャンペーンも開催！](https://prtimes.jp/main/html/rd/p/000000487.000046259.html)（PR TIMES）
-- 2027-01-01 [TVアニメ『ぬきたし THE ANIMATION』より、「抱き枕カバー」が発売決定！「FaNeMa」にて受注開始！発売記念キャンペーンも開催！](https://prtimes.jp/main/html/rd/p/000000488.000046259.html)（PR TIMES）
-- 2026-12-31 [「LOVEBOAT」から、ストリートスタイルを彩る新作ボディバッグが登場！アイコニックなブランドロゴとメッシュデザインがアクセント。毎日のファッションを自分らしく楽しめる全4カラーを展開。](https://prtimes.jp/main/html/rd/p/000000444.000085881.html)（PR TIMES）
-- ⭐ 2026-12-31 [AI検索対策の計測ツールを自社専用にできる「LLMO計測ツール」のテンプレートを提供開始](https://prtimes.jp/main/html/rd/p/000000079.000155520.html)（PR TIMES）
-- ⭐ 2026-12-31 [《AIO・LLMO対策》AIの回答に自社は出ているか、毎週計測。Luna Tech、AI検索対策サービス「Luna AIO」を提供開始](https://prtimes.jp/main/html/rd/p/000000004.000191364.html)（PR TIMES）
-- ⭐ 2026-12-31 [Googleマップの順位を周辺25地点で計測。Luna Tech、MEO対策を丸投げできる「Luna MEO」を提供開始](https://prtimes.jp/main/html/rd/p/000000003.000191364.html)（PR TIMES）
 
-## 企業情報（決算・IR）（新着 14 件／保存 1500 件）
+## 企業情報（決算・IR）（新着 8 件／保存 1500 件）
 
 **重要**
 
@@ -113,6 +113,14 @@
 
 **最新**
 
+- 2027-01-01 [【2027年 年頭所感】ボンディッシュ株式会社 代表取締役社長 上形 秀一郎](https://prtimes.jp/main/html/rd/p/000000485.000036259.html)（PR TIMES）
+- 2027-01-01 [パイフォトニクス、創業から上場までの20年を描いた上場記念漫画『創業から上場へ』全12ページを公開](https://prtimes.jp/main/html/rd/p/000000055.000041665.html)（PR TIMES）
+- 2027-01-01 [突然ですが占ってもいいですか【2027年の運勢】木下レオンが帝王占術で占う、あなたの人生・恋愛・仕事・金運。公式サイトにて、直接鑑定や公式グッズが当たるプレゼントキャンペーンを実施中](https://prtimes.jp/main/html/rd/p/000001430.000074768.html)（PR TIMES）
+- 2027-01-01 [東京大学とネーミングプラン協定を締結 駒場キャンパス教養学部5号館533教室の愛称を「ストライク教室（STRIKE Room）」に決定](https://prtimes.jp/main/html/rd/p/000000402.000034249.html)（PR TIMES）
+- 2027-01-01 [enish、『五等分の花嫁』 の完全新作ゲーム「五等分の花嫁 クインテットメモリアル」 制作決定！](https://prtimes.jp/main/html/rd/p/000001127.000012086.html)（PR TIMES）
+- 2027-01-01 [テレビドラマにおける官民連携タイアップをコーディネート 政府機関（日本・タイ）・自治体・民間企業との協賛体制構築を支援し作品価値と地域・企業価値の向上へ](https://prtimes.jp/main/html/rd/p/000000034.000042314.html)（PR TIMES）
+- 2027-01-01 [株式会社ispace 代表取締役 CEO & Founder袴田 武史 2027年 年頭所感](https://prtimes.jp/main/html/rd/p/000000175.000140640.html)（PR TIMES）
+- 2027-01-01 [【失われた青春を取り戻せ！】男子校出身エンジニアが生成AIで妄想を現実に!? 全ヒロインフルボイス・無料ブラウザ恋愛ゲーム『今年は、きみと、石神井日和』を公開](https://prtimes.jp/main/html/rd/p/000000220.000004876.html)（PR TIMES）
 - 2027-01-01 [桃屋の企業メッセージ「FOOD IS LOVE」新CMが完成！](https://prtimes.jp/main/html/rd/p/000000006.000100941.html)（PR TIMES）
 - 2027-01-01 [ホームサービスマッチング事業を展開する LiPLUSホールディングス、2027年の年頭所感](https://prtimes.jp/main/html/rd/p/000000010.000169695.html)（PR TIMES）
 - 2027-01-01 [「一人の営業ノウハウを、会社みんなの力に」リブメーカーズ、AIを組み込んだ営業ナレッジ共有システムの運用を2027年1月1日に開始](https://prtimes.jp/main/html/rd/p/000000030.000195696.html)（PR TIMES）
@@ -120,16 +128,8 @@
 - 2027-01-01 [キャリアボット、面接練習ができるミニロボットを2027年度に全国の大学キャリアセンターへ提供](https://prtimes.jp/main/html/rd/p/000000054.000077934.html)（PR TIMES）
 - 2027-01-01 [【港南台駅6分】BOTANICAL PILATES(ボタニカルピラティス)港南台店が1/1(金)オープン！無料体験実施中！](https://prtimes.jp/main/html/rd/p/000000011.000174903.html)（PR TIMES）
 - 2027-01-01 [【調布駅2分】BOTANICAL PILATES(ボタニカルピラティス)調布店が1/1(金)オープン！無料体験実施中！](https://prtimes.jp/main/html/rd/p/000000012.000174903.html)（PR TIMES）
-- 2027-01-01 [コレクションも推し活も、飾り方で価値が変わる。日本製ディスプレイシリーズ「ピタミセ」始動](https://prtimes.jp/main/html/rd/p/000000028.000178570.html)（PR TIMES）
-- 2027-01-01 [【台湾情報】台湾半導体産業、2026年生産額50％増の9.76兆元へ──メモリーは3.7倍に急拡大＜ワイズリサーチ最新レポート＞](https://prtimes.jp/main/html/rd/p/000000409.000059899.html)（PR TIMES）
-- 2027-01-01 [【中学受験】過去問で見つかった課題を、プロ講師と個別に解決。「過去問特訓」受講者向けフォローアップキャンペーンを1月より開始](https://prtimes.jp/main/html/rd/p/000000003.000194729.html)（PR TIMES）
-- 2027-01-01 [東京都小平市に「西東京ショールーム」を2027年1月23日オープン！西東京エリアの営業体制を強化！](https://prtimes.jp/main/html/rd/p/000000396.000074598.html)（PR TIMES）
-- 2027-01-01 [【2027年の5大ニュース】オッドロウ、プロ契約に挑むダンスチームを全国公募「DANCE TEAM WANTED」](https://prtimes.jp/main/html/rd/p/000000009.000192062.html)（PR TIMES）
-- 2027-01-01 [MAGMA RESORT × YouTube登録者55万人の「鮨屋のまさる」が共同開発](https://prtimes.jp/main/html/rd/p/000000020.000146978.html)（PR TIMES）
-- 2027-01-01 [営業フリーランス登録者が3ヶ月目で100名突破、働き方の選択肢として関心集まる](https://prtimes.jp/main/html/rd/p/000000005.000196238.html)（PR TIMES）
-- 2026-12-31 [【FlexiSpot】年末年始セールが12月31日スタート！最大50％OFF、おみくじクーポンも実施](https://prtimes.jp/main/html/rd/p/000000299.000027524.html)（PR TIMES）
 
-## 統計・経済指標（新着 0 件／保存 481 件）
+## 統計・経済指標（新着 2 件／保存 483 件）
 
 **重要**
 
@@ -146,6 +146,8 @@
 
 **最新**
 
+- 2027-01-01 [清掃を「コスト」から未来を創る「投資」へ](https://prtimes.jp/main/html/rd/p/000000268.000068349.html)（PR TIMES）
+- 2027-01-01 [２０２６年次ボートレースの売上・利用者について（速報）](https://prtimes.jp/main/html/rd/p/000000233.000157135.html)（PR TIMES）
 - 2026-12-31 [統計トピックスNo.150「未（ひつじ）年生まれ」と「新成人」の人口](https://www.soumu.go.jp/menu_news/s-news/01toukei03_01000144.html)（総務省）
 - 2026-12-31 [統計トピックスNo.150「未（ひつじ）年生まれ」と「新成人」の人口](https://www.stat.go.jp/data/jinsui/topics/topi1500.html)（総務省統計局）
 - 2026-12-30 [外国為替平衡操作の実施状況(令和8年11月27日～令和8年12月28日)](https://www.mof.go.jp/policy/international_policy/reference/feio/data/monthly/20261230.html)（財務省）
@@ -159,8 +161,6 @@
 - 2026-12-29 [Ｅ－ＳＳＧＡ－ＳＩＮ:アジア国債・公債ＥＴＦ（正式名称：ＡＢＦ汎アジア債券インデックス・ファンド）に関する日々の開示事項](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261229504812.pdf=)（TDnet適時開示）
 - 2026-12-29 [貸出約定平均金利（11月）](http://www.boj.or.jp/statistics/dl/loan/yaku/yaku2611.pdf)（日本銀行）
 - 2026-12-29 [葬儀の評価に新しい基準を「故人に何をしてあげられたか」](https://prtimes.jp/main/html/rd/p/000000002.000161286.html)（PR TIMES）
-- 2026-12-28 [【調査結果】1月11日は「髪について考える日」！「見つけたら気になる髪のポイントランキング」発表！1位は「（？？）が目立つ」（59.0%）！](https://prtimes.jp/main/html/rd/p/000000137.000016863.html)（PR TIMES）
-- 2026-12-28 [医療費の地域差分析](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iryouhoken/database/iryomap/index.html)（厚生労働省）
 
 ## 安全・リスク・行政処分（新着 0 件／保存 184 件）
 
