@@ -1,8 +1,25 @@
 {
   "category": "policy",
   "label": "政策・法令",
-  "updated_at": "2027-01-01T08:49:57+09:00",
+  "updated_at": "2027-01-01T11:48:16+09:00",
   "items": [
+    {
+      "id": "prtimes-fd988fe9bd783fca",
+      "title": "AKEY会、新規顧客獲得を希望する60人のうち48人（80％）が予算あり、または効果次第で検討と回答。調査レポートを公開",
+      "link": "https://prtimes.jp/main/html/rd/p/000000066.000069673.html",
+      "published": "2027-01-01T11:15:17+09:00",
+      "summary": "[株式会社AKEY CONSULTING] [画像: https://prcdn.freetls.fastly.net/release_image/69673/66/69673-66-6d31b4cd9685dd5c17071e7bf0108339-1672x941.png?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "policy",
+      "matched_keywords": [
+        "予算"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2027-01-01T11:48:16+09:00"
+    },
     {
       "id": "kantei-fe38f7a3467f2c6e",
       "title": "高市内閣総理大臣 令和９年 年頭所感",
@@ -8565,23 +8582,6 @@
       ],
       "decided_by": "rule",
       "collected_at": "2026-12-17T08:24:21+09:00"
-    },
-    {
-      "id": "soumu-c7852b158001d19d",
-      "title": "情報通信審議会 情報通信技術分科会（第201回）配付資料・議事概要・議事録",
-      "link": "https://www.soumu.go.jp/main_sosiki/joho_tsusin/policyreports/joho_tsusin/bunkakai/02tsushin10_04000743.html",
-      "published": "2026-12-17T05:00:00+09:00",
-      "summary": "情報通信審議会 情報通信技術分科会（第201回）配付資料・議事概要・議事録",
-      "source": "総務省",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [
-        "審議会"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2026-12-17T12:00:04+09:00"
     },
     {
       "id": "egov_pcm-e030ba9b5ff376f7",

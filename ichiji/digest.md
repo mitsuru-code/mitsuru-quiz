@@ -1,6 +1,6 @@
 # 一次情報ダイジェスト
 
-最終更新: 2027-01-01 08:49 JST　／　今回の新着 2 件
+最終更新: 2027-01-01 11:48 JST　／　今回の新着 26 件
 
 政府機関・企業の発表元から直接集めた情報です。⭐は重要（法律の成立・施行、業績修正、M&A、リコール等）。
 
@@ -30,7 +30,7 @@
 - 2026-12-18 [種苗法施行規則の一部を改正する省令案についての意見・情報の募集について](https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=550004452&Mode=0)（e-Gov パブリックコメント）
 - 2026-12-18 [種苗法第二条第七項の規定に基づく重要な形質を定める件の一部を改正する告示案についての意見・情報募集について](https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=550004453&Mode=0)（e-Gov パブリックコメント）
 
-## 政策・法令（新着 2 件／保存 500 件）
+## 政策・法令（新着 1 件／保存 500 件）
 
 **重要**
 
@@ -47,6 +47,7 @@
 
 **最新**
 
+- 2027-01-01 [AKEY会、新規顧客獲得を希望する60人のうち48人（80％）が予算あり、または効果次第で検討と回答。調査レポートを公開](https://prtimes.jp/main/html/rd/p/000000066.000069673.html)（PR TIMES）
 - 2027-01-01 [高市内閣総理大臣 令和９年 年頭所感](https://www.kantei.go.jp/jp/105/statement/2027/0101nentou.html)（首相官邸）
 - 2027-01-01 [古川デジタル大臣の2027年 年頭所感を掲載しました](https://www.digital.go.jp/press/6c805abb-81b4-46e6-bdb6-cf3216dd28e1)（デジタル庁）
 - 2027-01-01 [令和9年1月1日付デジタル庁幹部一覧を更新しました](https://www.digital.go.jp/about/member)（デジタル庁）
@@ -61,12 +62,14 @@
 - 2026-12-29 [『SCS評価制度の★3・★4、取引先から求められる対策水準を満たせるか？』というテーマのウェビナーを開催](https://prtimes.jp/main/html/rd/p/000006316.000054842.html)（PR TIMES）
 - 2026-12-29 [高市総理は米国によるキューバへの攻撃等についての会見を行いました](https://www.kantei.go.jp/jp/105/statement/2026/1228kaiken2.html)（首相官邸）
 - 2026-12-28 [高市内閣この一年](https://www.kantei.go.jp/jp/headline/takaichi1nen/index.html)（首相官邸）
-- 2026-12-28 [高市総理は関文部科学大臣の辞任等についての会見を行いました](https://www.kantei.go.jp/jp/105/statement/2026/1228kaiken.html)（首相官邸）
 
-## 新商品・サービス（新着 0 件／保存 500 件）
+## 新商品・サービス（新着 11 件／保存 500 件）
 
 **重要**
 
+- ⭐ 2027-01-01 [Central AX、社長が社長にAIを教える「社長専属AI研修」を2027年1月に提供開始](https://prtimes.jp/main/html/rd/p/000000008.000188813.html)（PR TIMES）
+- ⭐ 2027-01-01 [OrcaRouter、オープンモデル3,497種を専用GPUで動かせる「OrcaCompute」を提供開始](https://prtimes.jp/main/html/rd/p/000000180.000138449.html)（PR TIMES）
+- ⭐ 2027-01-01 [【初回1GB無料】世界200以上の国・地域に対応する海外旅行向けeSIM「TobeSIM(トビシム)」を提供開始。無制限プラン・返金保証も提供](https://prtimes.jp/main/html/rd/p/000000008.000160022.html)（PR TIMES）
 - ⭐ 2026-12-31 [AI検索対策の計測ツールを自社専用にできる「LLMO計測ツール」のテンプレートを提供開始](https://prtimes.jp/main/html/rd/p/000000079.000155520.html)（PR TIMES）
 - ⭐ 2026-12-31 [《AIO・LLMO対策》AIの回答に自社は出ているか、毎週計測。Luna Tech、AI検索対策サービス「Luna AIO」を提供開始](https://prtimes.jp/main/html/rd/p/000000004.000191364.html)（PR TIMES）
 - ⭐ 2026-12-31 [Googleマップの順位を周辺25地点で計測。Luna Tech、MEO対策を丸投げできる「Luna MEO」を提供開始](https://prtimes.jp/main/html/rd/p/000000003.000191364.html)（PR TIMES）
@@ -74,29 +77,26 @@
 - ⭐ 2026-12-31 [STELLA、Slackから仕事を任せられるパーソナルAIエージェント「ena」を提供開始](https://prtimes.jp/main/html/rd/p/000000004.000192560.html)（PR TIMES）
 - ⭐ 2026-12-31 [「D.baguette by parigot & DIA」看板商品“天白食パン”生地に大山ハムのベーコン×パルメザンチーズを合わせた1月新商品「ベーコンチーズ」を2027年1月3日より発売](https://prtimes.jp/main/html/rd/p/000000231.000063870.html)（PR TIMES）
 - ⭐ 2026-12-30 [道後の旅にちょっと贅沢な食事を。創業78年の老舗「すし丸」の道後店が、ネット予約限定「道後の宴」コースを提供開始](https://prtimes.jp/main/html/rd/p/000000730.000004256.html)（PR TIMES）
-- ⭐ 2026-12-30 [京都・天橋立の老舗青果卸【宇野青果】が手がける、ブルーベリー×日本茶のノンアルコール飲料『CRAFT JAPANESE TEA ブルーベリー緑茶ティー』公式オンラインショップにて全国販売開始](https://prtimes.jp/main/html/rd/p/000000002.000197281.html)（PR TIMES）
-- ⭐ 2026-12-30 [Dify公式パートナーの株式会社アップグレード、「IF Con Tokyo 2026」で講演した「AIファーストBPR」の支援パッケージを提供開始](https://prtimes.jp/main/html/rd/p/000000037.000102486.html)（PR TIMES）
-- ⭐ 2026-12-29 [＜FIRME＞iPhone 18 Pro / iPhone 17 Pro 対応 カメラ台座を擦り傷から守る！極薄カメラ周辺保護フィルムを販売開始](https://prtimes.jp/main/html/rd/p/000000172.000140798.html)（PR TIMES）
 
 **最新**
 
+- 2027-01-01 [『にゃんこ大戦争』季節限定イベント「年始特別番組」＆期間限定レアガチャ「超極ネコ祭」開催！](https://prtimes.jp/main/html/rd/p/000000822.000036495.html)（PR TIMES）
+- ⭐ 2027-01-01 [Central AX、社長が社長にAIを教える「社長専属AI研修」を2027年1月に提供開始](https://prtimes.jp/main/html/rd/p/000000008.000188813.html)（PR TIMES）
+- ⭐ 2027-01-01 [OrcaRouter、オープンモデル3,497種を専用GPUで動かせる「OrcaCompute」を提供開始](https://prtimes.jp/main/html/rd/p/000000180.000138449.html)（PR TIMES）
+- ⭐ 2027-01-01 [【初回1GB無料】世界200以上の国・地域に対応する海外旅行向けeSIM「TobeSIM(トビシム)」を提供開始。無制限プラン・返金保証も提供](https://prtimes.jp/main/html/rd/p/000000008.000160022.html)（PR TIMES）
+- 2027-01-01 [「REJECT」所属ストリーマー・ろぜっくぴん、YouTubeチャンネル登録者数10万人突破を記念し『ろぜっくぴん 10万人記念グッズ』を期間限定で販売](https://prtimes.jp/main/html/rd/p/000000696.000050979.html)（PR TIMES）
+- 2027-01-01 [「おじいちゃん、おばあちゃんも一緒に沖縄へ」をかなえる 南城市ふるさと納税に介護付き同行サポートが新登場](https://prtimes.jp/main/html/rd/p/000000006.000192353.html)（PR TIMES）
+- 2027-01-01 [【新春セール・約34％OFF】冬の食卓に温かさを。Peranoのフードウォーマーが期間限定8,352円に！](https://prtimes.jp/main/html/rd/p/000000415.000132788.html)（PR TIMES）
+- 2027-01-01 [『ドルフィンウェーブ』より「BIGアクリルスタンド」「ミニおっぱいマウスパッドストラップ」が登場！「FaNeMa」にて受注開始！](https://prtimes.jp/main/html/rd/p/000000490.000046259.html)（PR TIMES）
+- 2027-01-01 [会員制治療院ＲＡＮＤを運営する株式会社アッティ代表・梁燦久（リャンチャング）の著書『がんばらないダイエット』を発売](https://prtimes.jp/main/html/rd/p/000000009.000110472.html)（PR TIMES）
+- 2027-01-01 [TVアニメ『真夜中ハートチューン』より、「抱き枕カバー」「BIGアクリルスタンド」が発売決定！「FaNeMa」にて受注開始！発売記念キャンペーンも開催！](https://prtimes.jp/main/html/rd/p/000000487.000046259.html)（PR TIMES）
+- 2027-01-01 [TVアニメ『ぬきたし THE ANIMATION』より、「抱き枕カバー」が発売決定！「FaNeMa」にて受注開始！発売記念キャンペーンも開催！](https://prtimes.jp/main/html/rd/p/000000488.000046259.html)（PR TIMES）
 - 2026-12-31 [「LOVEBOAT」から、ストリートスタイルを彩る新作ボディバッグが登場！アイコニックなブランドロゴとメッシュデザインがアクセント。毎日のファッションを自分らしく楽しめる全4カラーを展開。](https://prtimes.jp/main/html/rd/p/000000444.000085881.html)（PR TIMES）
 - ⭐ 2026-12-31 [AI検索対策の計測ツールを自社専用にできる「LLMO計測ツール」のテンプレートを提供開始](https://prtimes.jp/main/html/rd/p/000000079.000155520.html)（PR TIMES）
 - ⭐ 2026-12-31 [《AIO・LLMO対策》AIの回答に自社は出ているか、毎週計測。Luna Tech、AI検索対策サービス「Luna AIO」を提供開始](https://prtimes.jp/main/html/rd/p/000000004.000191364.html)（PR TIMES）
 - ⭐ 2026-12-31 [Googleマップの順位を周辺25地点で計測。Luna Tech、MEO対策を丸投げできる「Luna MEO」を提供開始](https://prtimes.jp/main/html/rd/p/000000003.000191364.html)（PR TIMES）
-- 2026-12-31 [海外の美術館にも作品が収蔵される「やまなみ工房」のアートが、甲賀市ふるさと納税の返礼品として登場！！](https://prtimes.jp/main/html/rd/p/000000015.000181444.html)（PR TIMES）
-- 2026-12-31 [【兵庫県加古川市】「COSAJI」の夜が生まれ変わる！飲んで食べて語らえる社交場『Bar Dining 9BAN』2027年2月9日(火)リニューアルオープン](https://prtimes.jp/main/html/rd/p/000000040.000146269.html)（PR TIMES）
-- 2026-12-31 [冬休み、クレーンゲームで本物の宝石との出会いを！ クレーンゲーム専門店「エブリデイ」に新景品「ひみつの宝石箱」が12月31日（木）より登場！](https://prtimes.jp/main/html/rd/p/000000442.000024989.html)（PR TIMES）
-- 2026-12-31 [UQIYO、英語ライフスタイルメディア「The Raven Reports」の表紙特集に登場](https://prtimes.jp/main/html/rd/p/000000031.000069490.html)（PR TIMES）
-- 2026-12-31 [【先着10社】月5万円で営業相談し放題「カチトル顧問」モニター募集](https://prtimes.jp/main/html/rd/p/000000008.000193390.html)（PR TIMES）
-- 2026-12-31 [『ありふれた職業で世界最強 リベリオンソウル』×アニメ『この素晴らしい世界に祝福を！』コラボ開催決定！](https://prtimes.jp/main/html/rd/p/000001679.000036635.html)（PR TIMES）
-- 2026-12-31 [【年末年始企画】AIに仕事が奪われる？いや、今こそ「医療資格」が最大の武器になる。現役プロ達が語る『新・AI時代の医療ライター生存戦略』期間限定無料配布！「医療ライター体験レッスン」も開催決定](https://prtimes.jp/main/html/rd/p/000000024.000124207.html)（PR TIMES）
-- ⭐ 2026-12-31 [GENSHI AI、医療機関・医療システムに特化したセキュリティ診断「MedGuard」を提供開始](https://prtimes.jp/main/html/rd/p/000000022.000184049.html)（PR TIMES）
-- ⭐ 2026-12-31 [STELLA、Slackから仕事を任せられるパーソナルAIエージェント「ena」を提供開始](https://prtimes.jp/main/html/rd/p/000000004.000192560.html)（PR TIMES）
-- ⭐ 2026-12-31 [「D.baguette by parigot & DIA」看板商品“天白食パン”生地に大山ハムのベーコン×パルメザンチーズを合わせた1月新商品「ベーコンチーズ」を2027年1月3日より発売](https://prtimes.jp/main/html/rd/p/000000231.000063870.html)（PR TIMES）
-- 2026-12-31 [にじさんじより新年の幕開けを彩る新グッズが2027年1月1日(金・祝)12時より発売！期間限定で送料負担キャンペーンも同時開催！](https://prtimes.jp/main/html/rd/p/000001724.000030865.html)（PR TIMES）
 
-## 企業情報（決算・IR）（新着 0 件／保存 1500 件）
+## 企業情報（決算・IR）（新着 14 件／保存 1500 件）
 
 **重要**
 
@@ -113,21 +113,21 @@
 
 **最新**
 
+- 2027-01-01 [桃屋の企業メッセージ「FOOD IS LOVE」新CMが完成！](https://prtimes.jp/main/html/rd/p/000000006.000100941.html)（PR TIMES）
+- 2027-01-01 [ホームサービスマッチング事業を展開する LiPLUSホールディングス、2027年の年頭所感](https://prtimes.jp/main/html/rd/p/000000010.000169695.html)（PR TIMES）
+- 2027-01-01 [「一人の営業ノウハウを、会社みんなの力に」リブメーカーズ、AIを組み込んだ営業ナレッジ共有システムの運用を2027年1月1日に開始](https://prtimes.jp/main/html/rd/p/000000030.000195696.html)（PR TIMES）
+- 2027-01-01 [キャリアボット、キャリアセンター向けウェビナー「就活3カ月前倒しに、大学はどう備えるか」を開催](https://prtimes.jp/main/html/rd/p/000000055.000077934.html)（PR TIMES）
+- 2027-01-01 [キャリアボット、面接練習ができるミニロボットを2027年度に全国の大学キャリアセンターへ提供](https://prtimes.jp/main/html/rd/p/000000054.000077934.html)（PR TIMES）
+- 2027-01-01 [【港南台駅6分】BOTANICAL PILATES(ボタニカルピラティス)港南台店が1/1(金)オープン！無料体験実施中！](https://prtimes.jp/main/html/rd/p/000000011.000174903.html)（PR TIMES）
+- 2027-01-01 [【調布駅2分】BOTANICAL PILATES(ボタニカルピラティス)調布店が1/1(金)オープン！無料体験実施中！](https://prtimes.jp/main/html/rd/p/000000012.000174903.html)（PR TIMES）
+- 2027-01-01 [コレクションも推し活も、飾り方で価値が変わる。日本製ディスプレイシリーズ「ピタミセ」始動](https://prtimes.jp/main/html/rd/p/000000028.000178570.html)（PR TIMES）
+- 2027-01-01 [【台湾情報】台湾半導体産業、2026年生産額50％増の9.76兆元へ──メモリーは3.7倍に急拡大＜ワイズリサーチ最新レポート＞](https://prtimes.jp/main/html/rd/p/000000409.000059899.html)（PR TIMES）
+- 2027-01-01 [【中学受験】過去問で見つかった課題を、プロ講師と個別に解決。「過去問特訓」受講者向けフォローアップキャンペーンを1月より開始](https://prtimes.jp/main/html/rd/p/000000003.000194729.html)（PR TIMES）
+- 2027-01-01 [東京都小平市に「西東京ショールーム」を2027年1月23日オープン！西東京エリアの営業体制を強化！](https://prtimes.jp/main/html/rd/p/000000396.000074598.html)（PR TIMES）
+- 2027-01-01 [【2027年の5大ニュース】オッドロウ、プロ契約に挑むダンスチームを全国公募「DANCE TEAM WANTED」](https://prtimes.jp/main/html/rd/p/000000009.000192062.html)（PR TIMES）
+- 2027-01-01 [MAGMA RESORT × YouTube登録者55万人の「鮨屋のまさる」が共同開発](https://prtimes.jp/main/html/rd/p/000000020.000146978.html)（PR TIMES）
+- 2027-01-01 [営業フリーランス登録者が3ヶ月目で100名突破、働き方の選択肢として関心集まる](https://prtimes.jp/main/html/rd/p/000000005.000196238.html)（PR TIMES）
 - 2026-12-31 [【FlexiSpot】年末年始セールが12月31日スタート！最大50％OFF、おみくじクーポンも実施](https://prtimes.jp/main/html/rd/p/000000299.000027524.html)（PR TIMES）
-- 2026-12-31 [「広告の"その先"まで、つくる」arounds、2027年に組織改編しSNS発信・動画制作へ挑戦 1月1日より相談受付と動画制作の仲間の募集を開始](https://prtimes.jp/main/html/rd/p/000000029.000195696.html)（PR TIMES）
-- 2026-12-31 [「次の経営者、探しています」リブメーカーズ、2027年の行動計画を発表 1月1日から仲間・パートナーとの対話窓口を開設](https://prtimes.jp/main/html/rd/p/000000028.000195696.html)（PR TIMES）
-- ⭐ 2026-12-31 [当社サービスへの不正アクセスに関するお詫びとご報告](https://prtimes.jp/main/html/rd/p/000000094.000161935.html)（PR TIMES）
-- 2026-12-31 [日本エクスレディア、Amazon.co.jpでLED照明製品の販売を再開](https://prtimes.jp/main/html/rd/p/000000039.000173067.html)（PR TIMES）
-- 2026-12-31 [リナシェンテ、CareTEX広島’27に出展 夢歩・ルネチェアなど5製品を体験](https://prtimes.jp/main/html/rd/p/000000010.000188494.html)（PR TIMES）
-- 2026-12-31 [AKEY会、1月21日に西麻布で佐藤和男氏を囲む経営者会食を開催。エフ・コードグループ参画のBUZZ代表・溝口優也氏とアパリセ代表・葛原大氏の参加決定](https://prtimes.jp/main/html/rd/p/000000054.000069673.html)（PR TIMES）
-- 2026-12-31 [経営者コミュニティ「AKEY会」、日本KFC元CMO・サンマルクカフェ元代表取締役社長の小山典孝氏を迎え、1月18日に東京で15名限定の経営者会食を開催](https://prtimes.jp/main/html/rd/p/000000052.000069673.html)（PR TIMES）
-- 2026-12-31 [大きな1件より同じ規模を各地に――ブルースカイエナジーの系統用蓄電所4拠点運転開始を読み解くウェビナーを開催](https://prtimes.jp/main/html/rd/p/000000326.000181124.html)（PR TIMES）
-- 2026-12-31 [蓄電池を「作るための設備」を誰が作るのか――日立など9社の新会社「スイフトファブエナジーシステムズ」を読み解くウェビナーを開催](https://prtimes.jp/main/html/rd/p/000000325.000181124.html)（PR TIMES）
-- 2026-12-31 [AI創作プラットフォーム「PixAI」、漫画コンテストの受賞作品を発表。PixAIで漫画が読める「漫画コーナー」も開設、受賞作を含む50作品以上を公開予定。漫画制作エージェント「Saki」も同日公開](https://prtimes.jp/main/html/rd/p/000000126.000173726.html)（PR TIMES）
-- 2026-12-31 [【上永谷駅】パーソナルジムReViNa(レビナ)上永谷店が2027年1月1日(金)オープン！無料体験実施中！](https://prtimes.jp/main/html/rd/p/000000144.000115131.html)（PR TIMES）
-- 2026-12-31 [【朝霞台駅】パーソナルジムReViNa(レビナ)朝霞台店が2027年1月1日(金)オープン！無料体験実施中！](https://prtimes.jp/main/html/rd/p/000000143.000115131.html)（PR TIMES）
-- 2026-12-31 [【西院駅】パーソナルジムReViNa(レビナ)西院店が2027年1月1日(金)オープン！無料体験実施中！](https://prtimes.jp/main/html/rd/p/000000145.000115131.html)（PR TIMES）
-- 2026-12-31 [【井野駅】パーソナルジムReViNa(レビナ)高崎店が2027年1月15日(金)オープン！無料体験実施中！](https://prtimes.jp/main/html/rd/p/000000149.000115131.html)（PR TIMES）
 
 ## 統計・経済指標（新着 0 件／保存 481 件）
 
