@@ -1,6 +1,6 @@
 # 一次情報ダイジェスト
 
-最終更新: 2027-01-02 00:39 JST　／　今回の新着 12 件
+最終更新: 2027-01-02 03:20 JST　／　今回の新着 0 件
 
 政府機関・企業の発表元から直接集めた情報です。⭐は重要（法律の成立・施行、業績修正、M&A、リコール等）。
 
@@ -25,7 +25,7 @@
 - 2026-12-23 [健康増進法施行規則の一部を改正する省令案に関する御意見の募集について](https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260314&Mode=0)（e-Gov パブリックコメント）
 - 2026-12-19 [アレルギー疾患対策の推進に関する基本的な指針の一部を改正する件（案）に関する御意見の募集について](https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260308&Mode=0)（e-Gov パブリックコメント）
 
-## 政策・法令（新着 1 件／保存 500 件）
+## 政策・法令（新着 0 件／保存 496 件）
 
 **重要**
 
@@ -45,10 +45,6 @@
 - 2027-01-01 [12月31日（木）放送『Why So Good?』のゲストは、弁護士法人フォルティス法律事務所 代表弁護士・豊田大将氏と株式会社スポーツワークス 代表・小島克典氏！](https://prtimes.jp/main/html/rd/p/000000076.000015257.html)（PR TIMES）
 - 2027-01-01 [AKEY会、新規顧客獲得を希望する60人のうち48人（80％）が予算あり、または効果次第で検討と回答。調査レポートを公開](https://prtimes.jp/main/html/rd/p/000000066.000069673.html)（PR TIMES）
 - 2027-01-01 [高市内閣総理大臣 令和９年 年頭所感](https://www.kantei.go.jp/jp/105/statement/2027/0101nentou.html)（首相官邸）
-- 2027-01-01 [古川デジタル大臣の2027年 年頭所感を掲載しました](https://www.digital.go.jp/press/6c805abb-81b4-46e6-bdb6-cf3216dd28e1)（デジタル庁）
-- 2027-01-01 [令和9年1月1日付デジタル庁幹部一覧を更新しました](https://www.digital.go.jp/about/member)（デジタル庁）
-- 2027-01-01 [令和9年統一地方選挙執行予定団体に関する調](https://www.soumu.go.jp/menu_news/s-news/01gyosei15_02000493.html)（総務省）
-- 2027-01-01 [令和9年中における地方公共団体の議会の議員及び長の任期満了に関する調](https://www.soumu.go.jp/menu_news/s-news/01gyosei15_02000491.html)（総務省）
 - 2026-12-29 [【12/29より】「決算前に考える！設備投資と補助金の上手な活用法セミナー」の無料配信を開始します！【助成金なう】](https://prtimes.jp/main/html/rd/p/000002310.000080271.html)（PR TIMES）
 - 2026-12-29 [【モクシー東京錦糸町】 環境に配慮した宿泊施設に授与される国際エコラベル「グリーンキー (Green Key)」を2年連続で取得](https://prtimes.jp/main/html/rd/p/000002995.000011305.html)（PR TIMES）
 - 2026-12-29 [ピックルスＨＤ:株主優待制度の内容決定に関するお知らせ](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261229504797.pdf=)（TDnet適時開示）
@@ -57,8 +53,12 @@
 - 2026-12-29 [『SCS評価制度×ひとり情シス、EDR導入・運用の壁をどう乗り越える？』というテーマのウェビナーを開催](https://prtimes.jp/main/html/rd/p/000006325.000054842.html)（PR TIMES）
 - 2026-12-29 [『SCS評価制度の★3・★4、取引先から求められる対策水準を満たせるか？』というテーマのウェビナーを開催](https://prtimes.jp/main/html/rd/p/000006316.000054842.html)（PR TIMES）
 - 2026-12-29 [高市総理は米国によるキューバへの攻撃等についての会見を行いました](https://www.kantei.go.jp/jp/105/statement/2026/1228kaiken2.html)（首相官邸）
+- 2026-12-28 [高市内閣この一年](https://www.kantei.go.jp/jp/headline/takaichi1nen/index.html)（首相官邸）
+- 2026-12-28 [高市総理は関文部科学大臣の辞任等についての会見を行いました](https://www.kantei.go.jp/jp/105/statement/2026/1228kaiken.html)（首相官邸）
+- 2026-12-28 [【佐賀市】12月23日に市長記者会見を開催](https://prtimes.jp/main/html/rd/p/000000272.000055607.html)（PR TIMES）
+- 2026-12-28 [小松島市、企業版ふるさと納税に係る大臣表彰を受賞！](https://prtimes.jp/main/html/rd/p/000000002.000196832.html)（PR TIMES）
 
-## 新商品・サービス（新着 4 件／保存 500 件）
+## 新商品・サービス（新着 0 件／保存 500 件）
 
 **重要**
 
@@ -91,7 +91,7 @@
 - 2027-01-01 [『東方幻想エクリプス』正月衣装の霧雨魔理沙が登場！育成イベント「一筆入魂！魔理沙の迎春ドリームアート」開催！](https://prtimes.jp/main/html/rd/p/000001211.000001290.html)（PR TIMES）
 - 2027-01-01 [VTuber「まにきゅあ」と舟橋村がコラボ！入浴券つきデジタル湯札「推し湯札」をTOKKENで販売](https://prtimes.jp/main/html/rd/p/000000461.000091165.html)（PR TIMES）
 
-## 企業情報（決算・IR）（新着 6 件／保存 1500 件）
+## 企業情報（決算・IR）（新着 0 件／保存 1500 件）
 
 **重要**
 
@@ -124,7 +124,7 @@
 - 2027-01-01 [パイフォトニクス、創業から上場までの20年を描いた上場記念漫画『創業から上場へ』全12ページを公開](https://prtimes.jp/main/html/rd/p/000000055.000041665.html)（PR TIMES）
 - 2027-01-01 [突然ですが占ってもいいですか【2027年の運勢】木下レオンが帝王占術で占う、あなたの人生・恋愛・仕事・金運。公式サイトにて、直接鑑定や公式グッズが当たるプレゼントキャンペーンを実施中](https://prtimes.jp/main/html/rd/p/000001430.000074768.html)（PR TIMES）
 
-## 統計・経済指標（新着 0 件／保存 483 件）
+## 統計・経済指標（新着 0 件／保存 485 件）
 
 **重要**
 
@@ -143,6 +143,8 @@
 
 - 2027-01-01 [清掃を「コスト」から未来を創る「投資」へ](https://prtimes.jp/main/html/rd/p/000000268.000068349.html)（PR TIMES）
 - 2027-01-01 [２０２６年次ボートレースの売上・利用者について（速報）](https://prtimes.jp/main/html/rd/p/000000233.000157135.html)（PR TIMES）
+- 2027-01-01 [令和9年統一地方選挙執行予定団体に関する調](https://www.soumu.go.jp/menu_news/s-news/01gyosei15_02000493.html)（総務省）
+- 2027-01-01 [令和9年中における地方公共団体の議会の議員及び長の任期満了に関する調](https://www.soumu.go.jp/menu_news/s-news/01gyosei15_02000491.html)（総務省）
 - 2026-12-31 [統計トピックスNo.150「未（ひつじ）年生まれ」と「新成人」の人口](https://www.soumu.go.jp/menu_news/s-news/01toukei03_01000144.html)（総務省）
 - 2026-12-31 [統計トピックスNo.150「未（ひつじ）年生まれ」と「新成人」の人口](https://www.stat.go.jp/data/jinsui/topics/topi1500.html)（総務省統計局）
 - 2026-12-30 [外国為替平衡操作の実施状況(令和8年11月27日～令和8年12月28日)](https://www.mof.go.jp/policy/international_policy/reference/feio/data/monthly/20261230.html)（財務省）
@@ -154,8 +156,6 @@
 - 2026-12-30 [令和８年度 卒業学年向け「日本学生支援機構奨学金返還説明会」でのリモート講演について](https://prtimes.jp/main/html/rd/p/000000125.000116700.html)（PR TIMES）
 - 2026-12-29 [ゲンキードラッグ:2027年6月期 12月度月次営業速報](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261228504686.pdf=)（TDnet適時開示）
 - 2026-12-29 [Ｅ－ＳＳＧＡ－ＳＩＮ:アジア国債・公債ＥＴＦ（正式名称：ＡＢＦ汎アジア債券インデックス・ファンド）に関する日々の開示事項](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261229504812.pdf=)（TDnet適時開示）
-- 2026-12-29 [貸出約定平均金利（11月）](http://www.boj.or.jp/statistics/dl/loan/yaku/yaku2611.pdf)（日本銀行）
-- 2026-12-29 [葬儀の評価に新しい基準を「故人に何をしてあげられたか」](https://prtimes.jp/main/html/rd/p/000000002.000161286.html)（PR TIMES）
 
 ## 安全・リスク・行政処分（新着 0 件／保存 184 件）
 
@@ -190,7 +190,7 @@
 - ⭐ 2026-12-27 [新潟県阿賀町で発生した高病原性鳥インフルエンザ（国内5例目）に係る移動制限の解除について](https://www.maff.go.jp/j/press/syouan/douei/261227.html)（農林水産省）
 - 2026-12-26 [使用済みクリアホルダー回収活動「PRE-LOVED HOLDER」の開始](https://prtimes.jp/main/html/rd/p/000000007.000196235.html)（PR TIMES）
 
-## ファッション・流行（新着 1 件／保存 135 件）
+## ファッション・流行（新着 0 件／保存 135 件）
 
 **重要**
 

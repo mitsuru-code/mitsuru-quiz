@@ -1,7 +1,7 @@
 {
   "category": "stats",
   "label": "統計・経済指標",
-  "updated_at": "2027-01-01T14:43:16+09:00",
+  "updated_at": "2027-01-02T03:20:29+09:00",
   "items": [
     {
       "id": "prtimes-a0c8544b986ffcfd",
@@ -36,6 +36,36 @@
       "important_reasons": [],
       "decided_by": "rule",
       "collected_at": "2027-01-01T14:43:16+09:00"
+    },
+    {
+      "id": "soumu-3bc30f49355c29ba",
+      "title": "令和9年統一地方選挙執行予定団体に関する調",
+      "link": "https://www.soumu.go.jp/menu_news/s-news/01gyosei15_02000493.html",
+      "published": "2027-01-01T05:00:00+09:00",
+      "summary": "令和9年統一地方選挙執行予定団体に関する調",
+      "source": "総務省",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "agent",
+      "collected_at": "2027-01-01T05:27:30+09:00"
+    },
+    {
+      "id": "soumu-c1f0a641bebc79c4",
+      "title": "令和9年中における地方公共団体の議会の議員及び長の任期満了に関する調",
+      "link": "https://www.soumu.go.jp/menu_news/s-news/01gyosei15_02000491.html",
+      "published": "2027-01-01T05:00:00+09:00",
+      "summary": "令和9年中における地方公共団体の議会の議員及び長の任期満了に関する調",
+      "source": "総務省",
+      "source_kind": "政府",
+      "category": "stats",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "agent",
+      "collected_at": "2027-01-01T05:27:30+09:00"
     },
     {
       "id": "soumu-cf65eea1b0f18aad",
