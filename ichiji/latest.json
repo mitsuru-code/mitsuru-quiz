@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2027-01-01T23:40:19+09:00",
+  "fetched_at": "2027-01-02T00:39:54+09:00",
   "sources": {
     "egov_pcm": {
       "name": "e-Gov パブリックコメント",
@@ -16,10 +16,66 @@
       "ok": false,
       "error": "https://www.nao.ac.jp/atom.xml → <urlopen error [Errno 101] Network is unreachable>"
     },
+    "kantei": {
+      "name": "首相官邸",
+      "ok": true,
+      "fetched": 25,
+      "new": 0,
+      "skipped": 0
+    },
+    "digital": {
+      "name": "デジタル庁",
+      "ok": true,
+      "fetched": 30,
+      "new": 0,
+      "skipped": 0
+    },
+    "meti": {
+      "name": "経済産業省",
+      "ok": true,
+      "fetched": 19,
+      "new": 0,
+      "skipped": 0
+    },
+    "mlit": {
+      "name": "国土交通省",
+      "ok": true,
+      "fetched": 14,
+      "new": 0,
+      "skipped": 0
+    },
+    "soumu": {
+      "name": "総務省",
+      "ok": true,
+      "fetched": 20,
+      "new": 0,
+      "skipped": 5
+    },
+    "mhlw": {
+      "name": "厚生労働省",
+      "ok": true,
+      "fetched": 40,
+      "new": 0,
+      "skipped": 5
+    },
+    "maff": {
+      "name": "農林水産省",
+      "ok": true,
+      "fetched": 40,
+      "new": 0,
+      "skipped": 0
+    },
     "caa": {
       "name": "消費者庁",
       "ok": true,
       "fetched": 20,
+      "new": 0,
+      "skipped": 0
+    },
+    "fsa": {
+      "name": "金融庁",
+      "ok": true,
+      "fetched": 15,
       "new": 0,
       "skipped": 0
     },
@@ -29,6 +85,13 @@
       "fetched": 0,
       "new": 0,
       "skipped": 0
+    },
+    "prtimes": {
+      "name": "PR TIMES",
+      "ok": true,
+      "fetched": 60,
+      "new": 12,
+      "skipped": 31
     },
     "fsc": {
       "name": "食品安全委員会",
@@ -46,13 +109,220 @@
     }
   },
   "new_counts": {
-    "policy": 0,
-    "product": 0,
-    "corporate": 0,
+    "policy": 1,
+    "product": 4,
+    "corporate": 6,
     "stats": 0,
     "safety": 0,
-    "trend": 0,
+    "trend": 1,
     "science": 0
   },
-  "new_items": []
+  "new_items": [
+    {
+      "id": "prtimes-416f8129de36a124",
+      "title": "2027年運勢ランキング｜576位中あなたは何位？水晶玉子が生年月日で鑑定。公式占いサイトにて一般公開中",
+      "link": "https://prtimes.jp/main/html/rd/p/000001422.000074768.html",
+      "published": "2027-01-01T23:10:02+09:00",
+      "summary": "[株式会社レンサ] 株式会社レンサ（本社：東京都渋谷区、代表取締役：武井哲也）は、2027年1月1日（金）より、月額公式占いサイト「水晶玉子◆エレメンタル占星術」にて、「水晶玉子が占う2027年運勢ランキング」を一般向けに提供開...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2027-01-02T00:39:54+09:00"
+    },
+    {
+      "id": "prtimes-e9e1fd99cb9a9d1a",
+      "title": "【ランコム】2027年の幕開けを祝う「ニューイヤー ビューティー フォーチューン」を全国百貨店カウンターにて開催。期間限定：2027年1月1日(金)～1月24日(日)",
+      "link": "https://prtimes.jp/main/html/rd/p/000000352.000012459.html",
+      "published": "2027-01-01T23:10:02+09:00",
+      "summary": "[ランコム] 「ランコム」ニューイヤー ビューティー フォーチューン [画像1: https://prcdn.freetls.fastly.net/release_image/12459/352/12459-352-20f2618d124d0420ea9c4f52b66dac69-1920x1080.jpg?width=536&quality=...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "期間限定"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2027-01-02T00:39:54+09:00"
+    },
+    {
+      "id": "prtimes-10c29adfe990e93d",
+      "title": "【BSフジ『華丸大吉が行く！大人もハマる神授業』1月6日（水）出演記念】「カレー大學総合学部」通学講座を開校につき特別冊子プレゼントキャンペーン開催～2027年の幕開けは、本気で「カレー」を学ぼう！～",
+      "link": "https://prtimes.jp/main/html/rd/p/000000850.000033279.html",
+      "published": "2027-01-01T23:10:02+09:00",
+      "summary": "[株式会社カレー総合研究所] メディアでお馴染みのカレーコンサルティング会社・株式会社カレー総合研究所（本社：東京都渋谷区、代表取締役：井上岳久）は、カレーを総合的かつ体系的に学びながらマーケティングの実践理論まで習得できる「...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2027-01-02T00:39:54+09:00"
+    },
+    {
+      "id": "prtimes-07f723dd8fc1244e",
+      "title": "「事業者」になるか「地主」になるか――北陸電力グループの系統用蓄電池への2つの関わり方を読み解くウェビナーを開催",
+      "link": "https://prtimes.jp/main/html/rd/p/000000328.000181124.html",
+      "published": "2027-01-01T23:10:02+09:00",
+      "summary": "[ジャパンブランディング株式会社] 蓄電システムの企画・設計から運営までを手がけるジャパンブランディング株式会社（本店：愛知県犬山市、代表取締役：前田雄吉、以下「当社」）は、GUS Technology（格斯科技）蓄電池の日本総代理店として、再生...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2027-01-02T00:39:54+09:00"
+    },
+    {
+      "id": "prtimes-2b2664390dede92d",
+      "title": "12月31日（木）放送『Why So Good?』のゲストは、弁護士法人フォルティス法律事務所 代表弁護士・豊田大将氏と株式会社スポーツワークス 代表・小島克典氏！",
+      "link": "https://prtimes.jp/main/html/rd/p/000000076.000015257.html",
+      "published": "2027-01-01T23:10:02+09:00",
+      "summary": "[まぐまぐ] [画像: https://prcdn.freetls.fastly.net/release_image/15257/76/15257-76-f9d8ead09dc079e868dfa090651d844d-3840x2160.jpg?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "policy",
+      "matched_keywords": [
+        "法律"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2027-01-02T00:39:54+09:00"
+    },
+    {
+      "id": "prtimes-7c5f725d33142e44",
+      "title": "選挙の情勢調査「センキョスコープ」、選挙ポスターやビラの制作を開始。調査で分かったことを、そのまま原稿に",
+      "link": "https://prtimes.jp/main/html/rd/p/000000002.000195678.html",
+      "published": "2027-01-01T23:10:02+09:00",
+      "summary": "[株式会社まちのもり] 株式会社まちのもり(奈良県宇陀市、代表取締役:勝井太郎)は、2026年12月28日、選挙の情勢調査・認知度調査サービス「センキョスコープ」で、選挙ポスターやビラなどのデザイン・制作の受付を始めました。電話調査...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2027-01-02T00:39:54+09:00"
+    },
+    {
+      "id": "prtimes-8bb2b0b84abe6c34",
+      "title": "中小企業・実店舗のWeb集客を「作り直す前に」整理。株式会社Lover、手作業で現在地と伸びしろを可視化する『0円 HP・集客簡易診断』を提供開始",
+      "link": "https://prtimes.jp/main/html/rd/p/000000017.000166296.html",
+      "published": "2027-01-01T22:40:02+09:00",
+      "summary": "[株式会社Lover] Web制作および集客支援を手がける株式会社Lover（本社：東京都江戸川区、代表取締役：塙 愛斗）は、中小企業・店舗事業者様向けに、現在のホームページやWeb集客の課題を無料で可視化する「0円 HP・集客簡易診断...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "提供開始"
+      ],
+      "important": true,
+      "important_reasons": [
+        "提供開始"
+      ],
+      "decided_by": "rule",
+      "collected_at": "2027-01-02T00:39:54+09:00"
+    },
+    {
+      "id": "prtimes-db051c952f12f51d",
+      "title": "【2027年1月号】俳優として活躍する伊原六花さんが『PLACOLE＆DRESSY』のカバーモデルとして登場！",
+      "link": "https://prtimes.jp/main/html/rd/p/000001213.000021126.html",
+      "published": "2027-01-01T22:10:02+09:00",
+      "summary": "[冒険社プラコレ] 「PLACOLE & DRESSY」ブランドを展開する、冒険社プラコレ(本社：神奈川県鎌倉市、代表取締役CEO：武藤功樹)は、ウェディングドレスをもっと身近に楽しんで欲しいと考え「ウェディングドレスに憧れるすべての...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "登場"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2027-01-02T00:39:54+09:00"
+    },
+    {
+      "id": "prtimes-8a8a915fc9091175",
+      "title": "中古車情報メディア『カーセンサー』新CM GLAYの名曲『誘惑』MVをオマージュ 菜々緒さん＆ロバート秋山さんが本家さながらのロックパフォーマンスHISASHIさん愛用のギターもCMに登場！",
+      "link": "https://prtimes.jp/main/html/rd/p/000003295.000011414.html",
+      "published": "2027-01-01T22:10:02+09:00",
+      "summary": "[株式会社リクルート] 株式会社リクルート（本社：東京都千代田区、代表取締役社長：牛田 圭一）が企画・制作する中古車情報メディア『カーセンサー』は、新CMのTV放映・Web配信を2027年1月1日（金）より順次開始することをお知らせい...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "登場"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2027-01-02T00:39:54+09:00"
+    },
+    {
+      "id": "prtimes-1158ab43803f3170",
+      "title": "[住まいサーフィン]資産性の保たれやすいマンションがわかる首都圏エリア別「沖式儲かる確率上位マンションランキング」2027年1月版公表",
+      "link": "https://prtimes.jp/main/html/rd/p/000000366.000007875.html",
+      "published": "2027-01-01T22:10:02+09:00",
+      "summary": "[スタイルアクト株式会社] 不動産ビッグデータでビジネス展開するスタイルアクト株式会社（東京都中央区・代表取締役：沖有人）は、首都圏のマンションのうち、資産性の保たれやすさを確率で示した指数「沖式儲かる確率」のエリア別上位マ...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2027-01-02T00:39:54+09:00"
+    },
+    {
+      "id": "prtimes-5fb66f0ffb0c6163",
+      "title": "2027年 読売広告社 代表取締役社長 年頭所感 「裂古破今」を胸に、新たな価値を生み出す一年へ",
+      "link": "https://prtimes.jp/main/html/rd/p/000000188.000006104.html",
+      "published": "2027-01-01T22:10:02+09:00",
+      "summary": "[YOMIKO] 新年、あけましておめでとうございます。 2027年の新春を迎えるにあたり、ご挨拶を申し上げます。 2026年は、各地で自然災害が相次ぎ、私たちの暮らしや社会への影響を改めて考える一年となりました。被災された...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2027-01-02T00:39:54+09:00"
+    },
+    {
+      "id": "prtimes-eeb93aaadb629e4e",
+      "title": "ロフテー、今年の漢字「祥」を早くも発表 ～書道家・武田双雲氏による書で、新年の幕開け～",
+      "link": "https://prtimes.jp/main/html/rd/p/000000057.000021054.html",
+      "published": "2027-01-01T22:10:02+09:00",
+      "summary": "[LOFTY（エアウィーヴ グループ）] ロフテー株式会社（東京都千代田区、代表取締役社長：吉川正、以下「ロフテー」）は、2027年を迎えるにあたり、国内外で活躍する書道家・武田双雲氏に新年を祝う書「祥（しょう）」を揮毫いただきました。 [画...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "trend",
+      "matched_keywords": [
+        "今年の漢字"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2027-01-02T00:39:54+09:00"
+    }
+  ]
 }
