@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2027-01-01T16:42:15+09:00",
+  "fetched_at": "2027-01-01T21:40:28+09:00",
   "sources": {
     "egov_pcm": {
       "name": "e-Gov パブリックコメント",
@@ -11,6 +11,60 @@
       "ok": false,
       "error": "https://www.intage.co.jp/gallery/feed/ → HTTP Error 503: Service Temporarily Unavailable（メンテナンスのお知らせ｜株式会社インテージ）"
     },
+    "nao": {
+      "name": "国立天文台",
+      "ok": false,
+      "error": "https://www.nao.ac.jp/atom.xml → <urlopen error [Errno 101] Network is unreachable>"
+    },
+    "kantei": {
+      "name": "首相官邸",
+      "ok": true,
+      "fetched": 25,
+      "new": 0,
+      "skipped": 0
+    },
+    "digital": {
+      "name": "デジタル庁",
+      "ok": true,
+      "fetched": 30,
+      "new": 0,
+      "skipped": 0
+    },
+    "meti": {
+      "name": "経済産業省",
+      "ok": true,
+      "fetched": 19,
+      "new": 0,
+      "skipped": 0
+    },
+    "mlit": {
+      "name": "国土交通省",
+      "ok": true,
+      "fetched": 14,
+      "new": 0,
+      "skipped": 0
+    },
+    "soumu": {
+      "name": "総務省",
+      "ok": true,
+      "fetched": 20,
+      "new": 0,
+      "skipped": 5
+    },
+    "mhlw": {
+      "name": "厚生労働省",
+      "ok": true,
+      "fetched": 40,
+      "new": 0,
+      "skipped": 5
+    },
+    "maff": {
+      "name": "農林水産省",
+      "ok": true,
+      "fetched": 40,
+      "new": 0,
+      "skipped": 0
+    },
     "caa": {
       "name": "消費者庁",
       "ok": true,
@@ -18,10 +72,45 @@
       "new": 0,
       "skipped": 0
     },
+    "fsa": {
+      "name": "金融庁",
+      "ok": true,
+      "fetched": 15,
+      "new": 0,
+      "skipped": 0
+    },
+    "mof": {
+      "name": "財務省",
+      "ok": true,
+      "fetched": 40,
+      "new": 0,
+      "skipped": 7
+    },
+    "boj": {
+      "name": "日本銀行",
+      "ok": true,
+      "fetched": 40,
+      "new": 0,
+      "skipped": 1
+    },
     "tdnet": {
       "name": "TDnet適時開示",
       "ok": true,
       "fetched": 0,
+      "new": 0,
+      "skipped": 0
+    },
+    "prtimes": {
+      "name": "PR TIMES",
+      "ok": true,
+      "fetched": 60,
+      "new": 8,
+      "skipped": 37
+    },
+    "stat": {
+      "name": "総務省統計局",
+      "ok": true,
+      "fetched": 14,
       "new": 0,
       "skipped": 0
     },
@@ -32,22 +121,404 @@
       "new": 0,
       "skipped": 1
     },
+    "estat": {
+      "name": "e-Stat 新着統計",
+      "ok": true,
+      "fetched": 20,
+      "new": 0,
+      "skipped": 0
+    },
     "jftc": {
       "name": "公正取引委員会",
       "ok": true,
       "fetched": 36,
       "new": 0,
       "skipped": 1
+    },
+    "jafca": {
+      "name": "日本流行色協会（JAFCA）",
+      "ok": true,
+      "fetched": 2,
+      "new": 0,
+      "skipped": 8
+    },
+    "shibuya109lab": {
+      "name": "SHIBUYA109 lab.",
+      "ok": true,
+      "fetched": 40,
+      "new": 0,
+      "skipped": 187
+    },
+    "world": {
+      "name": "ワールド",
+      "ok": true,
+      "fetched": 24,
+      "new": 0,
+      "skipped": 176
+    },
+    "gu": {
+      "name": "ジーユー（GU）",
+      "ok": true,
+      "fetched": 6,
+      "new": 0,
+      "skipped": 199
+    },
+    "shimamura": {
+      "name": "しまむら",
+      "ok": true,
+      "fetched": 2,
+      "new": 0,
+      "skipped": 198
+    },
+    "yamato": {
+      "name": "きものやまと",
+      "ok": true,
+      "fetched": 40,
+      "new": 0,
+      "skipped": 154
+    },
+    "onward": {
+      "name": "オンワードホールディングス",
+      "ok": true,
+      "fetched": 0,
+      "new": 0,
+      "skipped": 3
+    },
+    "pinterest": {
+      "name": "Pinterest",
+      "ok": true,
+      "fetched": 1,
+      "new": 0,
+      "skipped": 2
+    },
+    "lycorp": {
+      "name": "LINEヤフー",
+      "ok": true,
+      "fetched": 6,
+      "new": 0,
+      "skipped": 194
+    },
+    "mercari": {
+      "name": "メルカリ",
+      "ok": true,
+      "fetched": 24,
+      "new": 0,
+      "skipped": 187
+    },
+    "rakuten": {
+      "name": "楽天グループ",
+      "ok": true,
+      "fetched": 7,
+      "new": 0,
+      "skipped": 194
+    },
+    "mynavi_teens": {
+      "name": "マイナビティーンズラボ",
+      "ok": true,
+      "fetched": 2,
+      "new": 0,
+      "skipped": 198
+    },
+    "amf": {
+      "name": "AMF（JC・JK流行語大賞）",
+      "ok": true,
+      "fetched": 25,
+      "new": 0,
+      "skipped": 29
+    },
+    "lineresearch": {
+      "name": "LINEリサーチ",
+      "ok": true,
+      "fetched": 6,
+      "new": 0,
+      "skipped": 4
+    },
+    "cookpad": {
+      "name": "クックパッド",
+      "ok": true,
+      "fetched": 14,
+      "new": 0,
+      "skipped": 197
+    },
+    "gnavi": {
+      "name": "ぐるなび",
+      "ok": true,
+      "fetched": 8,
+      "new": 0,
+      "skipped": 195
+    },
+    "jaxa": {
+      "name": "JAXA",
+      "ok": true,
+      "fetched": 10,
+      "new": 0,
+      "skipped": 10
+    },
+    "naro": {
+      "name": "農研機構",
+      "ok": true,
+      "fetched": 13,
+      "new": 0,
+      "skipped": 2
+    },
+    "youtube_jp": {
+      "name": "YouTube 公式ブログ（日本）",
+      "ok": true,
+      "fetched": 3,
+      "new": 0,
+      "skipped": 17
+    },
+    "youtube_en": {
+      "name": "YouTube 公式ブログ（英語）",
+      "ok": true,
+      "fetched": 3,
+      "new": 0,
+      "skipped": 17
+    },
+    "riken": {
+      "name": "理化学研究所",
+      "ok": true,
+      "fetched": 40,
+      "new": 0,
+      "skipped": 0
+    },
+    "jamstec": {
+      "name": "海洋研究開発機構",
+      "ok": true,
+      "fetched": 40,
+      "new": 0,
+      "skipped": 12
+    },
+    "nipr": {
+      "name": "国立極地研究所",
+      "ok": true,
+      "fetched": 3,
+      "new": 0,
+      "skipped": 28
+    },
+    "ffpri": {
+      "name": "森林総合研究所",
+      "ok": true,
+      "fetched": 38,
+      "new": 0,
+      "skipped": 25
+    },
+    "ffpri_press": {
+      "name": "森林総合研究所",
+      "ok": true,
+      "fetched": 40,
+      "new": 0,
+      "skipped": 30
+    },
+    "fra": {
+      "name": "水産研究・教育機構",
+      "ok": true,
+      "fetched": 40,
+      "new": 0,
+      "skipped": 105
+    },
+    "kyoto_u": {
+      "name": "京都大学",
+      "ok": true,
+      "fetched": 23,
+      "new": 0,
+      "skipped": 0
+    },
+    "u_tokyo": {
+      "name": "東京大学",
+      "ok": true,
+      "fetched": 17,
+      "new": 0,
+      "skipped": 3
+    },
+    "nagoya_u": {
+      "name": "名古屋大学",
+      "ok": true,
+      "fetched": 11,
+      "new": 0,
+      "skipped": 0
+    },
+    "bunka": {
+      "name": "文化庁",
+      "ok": true,
+      "fetched": 37,
+      "new": 0,
+      "skipped": 164
+    },
+    "mext": {
+      "name": "文部科学省",
+      "ok": true,
+      "fetched": 0,
+      "new": 0,
+      "skipped": 21
+    },
+    "jst": {
+      "name": "科学技術振興機構",
+      "ok": true,
+      "fetched": 8,
+      "new": 0,
+      "skipped": 1
+    },
+    "scienceportal": {
+      "name": "サイエンスポータル",
+      "ok": true,
+      "fetched": 8,
+      "new": 0,
+      "skipped": 2
+    },
+    "ndl_ca": {
+      "name": "国立国会図書館",
+      "ok": true,
+      "fetched": 20,
+      "new": 0,
+      "skipped": 10
     }
   },
   "new_counts": {
     "policy": 0,
-    "product": 0,
-    "corporate": 0,
+    "product": 2,
+    "corporate": 6,
     "stats": 0,
     "safety": 0,
     "trend": 0,
     "science": 0
   },
-  "new_items": []
+  "new_items": [
+    {
+      "id": "prtimes-1262692f9405ece4",
+      "title": "絶好調の雑誌『sabra』が元日から配信。表紙＆巻頭は三田悠貴！ レジェンド・瀬戸早妃が13年ぶり復活。山田あい、澄田綾乃ら豪華グラビア総勢11名が登場！",
+      "link": "https://prtimes.jp/main/html/rd/p/000004042.000013640.html",
+      "published": "2027-01-01T21:10:02+09:00",
+      "summary": "[株式会社小学館] [画像1: https://prcdn.freetls.fastly.net/release_image/13640/4042/13640-4042-e692bc1d8a85b4ed8011e4eaab3d3346-1001x1419.jpg?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bound...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "登場"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2027-01-01T21:40:28+09:00"
+    },
+    {
+      "id": "prtimes-3f8038c709497a19",
+      "title": "みらいワークス 2027年 年頭所感 ～変化が加速する時代こそ、挑戦の好機。プロフェッショナル人材と企業をつなぎ、伴走し、未来を創る～",
+      "link": "https://prtimes.jp/main/html/rd/p/000000573.000016557.html",
+      "published": "2027-01-01T21:10:02+09:00",
+      "summary": "[株式会社みらいワークス] 株式会社みらいワークス（本社：東京都港区、代表取締役社長 岡本 祥治、以下「当社」）は、2027年の年頭にあたり、以下により謹んで新年のごあいさつを申し上げます。 [画像: https://prcdn.freetls.fastly.net/...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2027-01-01T21:40:28+09:00"
+    },
+    {
+      "id": "prtimes-73cdbe13ac1c92d9",
+      "title": "「合わない」がない「枕」の福袋。診断してから作るオーダーメイド枕ギフトに今治タオル、バスソルト、ピローバッグまで詰めた「THE PILLOW 福袋 豪華5点セット」を5セット限定発売",
+      "link": "https://prtimes.jp/main/html/rd/p/000000626.000010285.html",
+      "published": "2027-01-01T20:40:02+09:00",
+      "summary": "[まくら株式会社] [画像1: https://prcdn.freetls.fastly.net/release_image/10285/626/10285-626-ffdd2fffccfcc4cd81c777a253b237e2-1300x900.png?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&a...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "product",
+      "matched_keywords": [
+        "発売"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2027-01-01T21:40:28+09:00"
+    },
+    {
+      "id": "prtimes-aeb313be5d72ef18",
+      "title": "「WE MOVE ONWARD」オンワードグループ創業100周年を記念し、新たなコーポレートスローガンを制定 1月４日（月）に特設サイト公開",
+      "link": "https://prtimes.jp/main/html/rd/p/000000315.000033942.html",
+      "published": "2027-01-01T20:10:02+09:00",
+      "summary": "[株式会社オンワードホールディングス] 2027年、株式会社オンワードホールディングス（本社：東京都中央区 代表取締役社長：保元 道宣）は、創業100周年を迎えます。「WE MOVE ONWARD」という新たなコーポレートスローガンのもと、1月4日（月）に特設...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2027-01-01T21:40:28+09:00"
+    },
+    {
+      "id": "prtimes-804718c39590cb6f",
+      "title": "アクティオ設立60周年 オリジナルロゴを制作",
+      "link": "https://prtimes.jp/main/html/rd/p/000000395.000057111.html",
+      "published": "2027-01-01T18:10:02+09:00",
+      "summary": "[株式会社アクティオ] 総合建設機械レンタルの株式会社アクティオ(本社：東京都中央区日本橋、代表取締役社長兼COO：小沼直人、以下アクティオ)は、2027年に設立60周年を迎えるにあたり、オリジナルロゴを制作しました。 60周年ロ...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2027-01-01T21:40:28+09:00"
+    },
+    {
+      "id": "prtimes-ac764c71e8528c91",
+      "title": "Casticart、間も無く登録アーティスト1,000名突破 2027年元旦から4日間限定でアーティスト登録の受付を特別開放",
+      "link": "https://prtimes.jp/main/html/rd/p/000000238.000094653.html",
+      "published": "2027-01-01T18:10:02+09:00",
+      "summary": "[株式会社タクティカート] 株式会社タクティカート（東京都港区赤坂／代表取締役CEO 稲垣悠一郎）が運営する、アーティストのための活動プラットフォーム「Casticart（キャスティカート）」は、登録アーティストがまもなく1,000名を突破す...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2027-01-01T21:40:28+09:00"
+    },
+    {
+      "id": "prtimes-637aa3097f03ba61",
+      "title": "糸を一本引くと「今年の一字」が出てくる、新年の特設サイト「撚る」を公開 二本の毛糸がひつじを描きます",
+      "link": "https://prtimes.jp/main/html/rd/p/000000013.000193729.html",
+      "published": "2027-01-01T18:10:02+09:00",
+      "summary": "[フロレンティナ株式会社] フロレンティナ株式会社（本社：東京都渋谷区、代表取締役CEO：嵐 保憲）とグループ会社のアメリア・テクノロジー株式会社（本社：東京都港区、代表取締役CEO：嵐 保憲）は、2027年の新年のご挨拶の特設サイト「...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2027-01-01T21:40:28+09:00"
+    },
+    {
+      "id": "prtimes-ea88c9f0c714ec6a",
+      "title": "「お年玉1,000円で、社長になれる？」肌着のヤマダ、子どもの\"稼ぐ力\"を育てる教育事業部を2027年1月1日スタート",
+      "link": "https://prtimes.jp/main/html/rd/p/000000027.000195696.html",
+      "published": "2027-01-01T18:10:02+09:00",
+      "summary": "[リブメーカーズ株式会社] リブメーカーズグループの株式会社ヤマダ（本社：愛知県小牧市、代表取締役：佐藤修滉）は、2027年1月1日、子どもの\"稼ぐ力\"と\"人間力\"を育てる「エデュケーション事業部」をスタートします。1月1日は事業部とし...",
+      "source": "PR TIMES",
+      "source_kind": "企業発表",
+      "category": "corporate",
+      "matched_keywords": [
+        "代表取締役"
+      ],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "rule",
+      "collected_at": "2027-01-01T21:40:28+09:00"
+    }
+  ]
 }
