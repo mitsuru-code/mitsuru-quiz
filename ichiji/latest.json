@@ -1,64 +1,20 @@
 {
-  "fetched_at": "2027-01-02T20:25:55+09:00",
+  "fetched_at": "2027-01-02T21:25:10+09:00",
   "sources": {
     "egov_pcm": {
       "name": "e-Gov パブリックコメント",
       "ok": false,
       "error": "https://public-comment.e-gov.go.jp/rss/pcm_list.xml → HTTP Error 403: Forbidden（アクセスがブロックされています｜e-Gov）"
     },
+    "tdnet": {
+      "name": "TDnet適時開示",
+      "ok": false,
+      "error": "https://webapi.yanoshin.jp/webapi/tdnet/list/today.rss?limit=3000 → <urlopen error _ssl.c:994: The handshake operation timed out>"
+    },
     "intage": {
       "name": "インテージ 知るギャラリー",
       "ok": false,
       "error": "https://www.intage.co.jp/gallery/feed/ → HTTP Error 503: Service Temporarily Unavailable（メンテナンスのお知らせ｜株式会社インテージ）"
-    },
-    "kantei": {
-      "name": "首相官邸",
-      "ok": true,
-      "fetched": 25,
-      "new": 1,
-      "skipped": 0
-    },
-    "digital": {
-      "name": "デジタル庁",
-      "ok": true,
-      "fetched": 30,
-      "new": 0,
-      "skipped": 0
-    },
-    "meti": {
-      "name": "経済産業省",
-      "ok": true,
-      "fetched": 19,
-      "new": 0,
-      "skipped": 0
-    },
-    "mlit": {
-      "name": "国土交通省",
-      "ok": true,
-      "fetched": 14,
-      "new": 0,
-      "skipped": 0
-    },
-    "soumu": {
-      "name": "総務省",
-      "ok": true,
-      "fetched": 20,
-      "new": 0,
-      "skipped": 5
-    },
-    "mhlw": {
-      "name": "厚生労働省",
-      "ok": true,
-      "fetched": 40,
-      "new": 0,
-      "skipped": 5
-    },
-    "maff": {
-      "name": "農林水産省",
-      "ok": true,
-      "fetched": 40,
-      "new": 0,
-      "skipped": 0
     },
     "caa": {
       "name": "消費者庁",
@@ -66,27 +22,6 @@
       "fetched": 20,
       "new": 0,
       "skipped": 0
-    },
-    "fsa": {
-      "name": "金融庁",
-      "ok": true,
-      "fetched": 15,
-      "new": 0,
-      "skipped": 0
-    },
-    "tdnet": {
-      "name": "TDnet適時開示",
-      "ok": true,
-      "fetched": 0,
-      "new": 0,
-      "skipped": 0
-    },
-    "prtimes": {
-      "name": "PR TIMES",
-      "ok": true,
-      "fetched": 60,
-      "new": 0,
-      "skipped": 28
     },
     "fsc": {
       "name": "食品安全委員会",
@@ -104,7 +39,7 @@
     }
   },
   "new_counts": {
-    "policy": 1,
+    "policy": 0,
     "product": 0,
     "corporate": 0,
     "stats": 0,
@@ -112,21 +47,5 @@
     "trend": 0,
     "science": 0
   },
-  "new_items": [
-    {
-      "id": "kantei-0c9c5705c97365ae",
-      "title": "高市総理はイラン情勢についての会見を行いました",
-      "link": "https://www.kantei.go.jp/jp/105/statement/2027/0102kaiken.html",
-      "published": "2027-01-03T01:58:00+09:00",
-      "summary": "",
-      "source": "首相官邸",
-      "source_kind": "政府",
-      "category": "policy",
-      "matched_keywords": [],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "fallback",
-      "collected_at": "2027-01-02T20:25:55+09:00"
-    }
-  ]
+  "new_items": []
 }
