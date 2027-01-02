@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2027-01-02T19:26:45+09:00",
+  "fetched_at": "2027-01-02T20:25:55+09:00",
   "sources": {
     "egov_pcm": {
       "name": "e-Gov パブリックコメント",
@@ -11,10 +11,66 @@
       "ok": false,
       "error": "https://www.intage.co.jp/gallery/feed/ → HTTP Error 503: Service Temporarily Unavailable（メンテナンスのお知らせ｜株式会社インテージ）"
     },
+    "kantei": {
+      "name": "首相官邸",
+      "ok": true,
+      "fetched": 25,
+      "new": 1,
+      "skipped": 0
+    },
+    "digital": {
+      "name": "デジタル庁",
+      "ok": true,
+      "fetched": 30,
+      "new": 0,
+      "skipped": 0
+    },
+    "meti": {
+      "name": "経済産業省",
+      "ok": true,
+      "fetched": 19,
+      "new": 0,
+      "skipped": 0
+    },
+    "mlit": {
+      "name": "国土交通省",
+      "ok": true,
+      "fetched": 14,
+      "new": 0,
+      "skipped": 0
+    },
+    "soumu": {
+      "name": "総務省",
+      "ok": true,
+      "fetched": 20,
+      "new": 0,
+      "skipped": 5
+    },
+    "mhlw": {
+      "name": "厚生労働省",
+      "ok": true,
+      "fetched": 40,
+      "new": 0,
+      "skipped": 5
+    },
+    "maff": {
+      "name": "農林水産省",
+      "ok": true,
+      "fetched": 40,
+      "new": 0,
+      "skipped": 0
+    },
     "caa": {
       "name": "消費者庁",
       "ok": true,
       "fetched": 20,
+      "new": 0,
+      "skipped": 0
+    },
+    "fsa": {
+      "name": "金融庁",
+      "ok": true,
+      "fetched": 15,
       "new": 0,
       "skipped": 0
     },
@@ -24,6 +80,13 @@
       "fetched": 0,
       "new": 0,
       "skipped": 0
+    },
+    "prtimes": {
+      "name": "PR TIMES",
+      "ok": true,
+      "fetched": 60,
+      "new": 0,
+      "skipped": 28
     },
     "fsc": {
       "name": "食品安全委員会",
@@ -41,7 +104,7 @@
     }
   },
   "new_counts": {
-    "policy": 0,
+    "policy": 1,
     "product": 0,
     "corporate": 0,
     "stats": 0,
@@ -49,5 +112,21 @@
     "trend": 0,
     "science": 0
   },
-  "new_items": []
+  "new_items": [
+    {
+      "id": "kantei-0c9c5705c97365ae",
+      "title": "高市総理はイラン情勢についての会見を行いました",
+      "link": "https://www.kantei.go.jp/jp/105/statement/2027/0102kaiken.html",
+      "published": "2027-01-03T01:58:00+09:00",
+      "summary": "",
+      "source": "首相官邸",
+      "source_kind": "政府",
+      "category": "policy",
+      "matched_keywords": [],
+      "important": false,
+      "important_reasons": [],
+      "decided_by": "fallback",
+      "collected_at": "2027-01-02T20:25:55+09:00"
+    }
+  ]
 }
