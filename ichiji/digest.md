@@ -1,6 +1,6 @@
 # 一次情報ダイジェスト
 
-最終更新: 2027-01-02 11:35 JST　／　今回の新着 20 件
+最終更新: 2027-01-02 14:35 JST　／　今回の新着 20 件
 
 政府機関・企業の発表元から直接集めた情報です。⭐は重要（法律の成立・施行、業績修正、M&A、リコール等）。
 
@@ -25,7 +25,7 @@
 - 2026-12-23 [健康増進法施行規則の一部を改正する省令案に関する御意見の募集について](https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260314&Mode=0)（e-Gov パブリックコメント）
 - 2026-12-19 [アレルギー疾患対策の推進に関する基本的な指針の一部を改正する件（案）に関する御意見の募集について](https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260308&Mode=0)（e-Gov パブリックコメント）
 
-## 政策・法令（新着 0 件／保存 496 件）
+## 政策・法令（新着 1 件／保存 497 件）
 
 **重要**
 
@@ -42,6 +42,7 @@
 
 **最新**
 
+- 2027-01-02 [「申請すればもらえるお金」を、誰もが見つけられる社会へ。補助金・給付金の情報サイト『にっぽんのオカネ』を公開](https://prtimes.jp/main/html/rd/p/000000002.000110466.html)（PR TIMES）
 - 2027-01-01 [12月31日（木）放送『Why So Good?』のゲストは、弁護士法人フォルティス法律事務所 代表弁護士・豊田大将氏と株式会社スポーツワークス 代表・小島克典氏！](https://prtimes.jp/main/html/rd/p/000000076.000015257.html)（PR TIMES）
 - 2027-01-01 [AKEY会、新規顧客獲得を希望する60人のうち48人（80％）が予算あり、または効果次第で検討と回答。調査レポートを公開](https://prtimes.jp/main/html/rd/p/000000066.000069673.html)（PR TIMES）
 - 2027-01-01 [高市内閣総理大臣 令和９年 年頭所感](https://www.kantei.go.jp/jp/105/statement/2027/0101nentou.html)（首相官邸）
@@ -56,12 +57,12 @@
 - 2026-12-28 [高市内閣この一年](https://www.kantei.go.jp/jp/headline/takaichi1nen/index.html)（首相官邸）
 - 2026-12-28 [高市総理は関文部科学大臣の辞任等についての会見を行いました](https://www.kantei.go.jp/jp/105/statement/2026/1228kaiken.html)（首相官邸）
 - 2026-12-28 [【佐賀市】12月23日に市長記者会見を開催](https://prtimes.jp/main/html/rd/p/000000272.000055607.html)（PR TIMES）
-- 2026-12-28 [小松島市、企業版ふるさと納税に係る大臣表彰を受賞！](https://prtimes.jp/main/html/rd/p/000000002.000196832.html)（PR TIMES）
 
 ## 新商品・サービス（新着 10 件／保存 500 件）
 
 **重要**
 
+- ⭐ 2027-01-02 [「新年あけましておめでとうございます」が「新年明けまして御目出度御座候」に。今の言葉を2通りの古文に変える無料の「古文変換ツール」を、Uravationが提供開始](https://prtimes.jp/main/html/rd/p/000000347.000137731.html)（PR TIMES）
 - ⭐ 2027-01-01 [中小企業・実店舗のWeb集客を「作り直す前に」整理。株式会社Lover、手作業で現在地と伸びしろを可視化する『0円 HP・集客簡易診断』を提供開始](https://prtimes.jp/main/html/rd/p/000000017.000166296.html)（PR TIMES）
 - ⭐ 2027-01-01 [成婚率No.1のナレソメが、成婚サポートのノウハウを凝縮した婚活相談特化AI「ナレソメAI」を2027年1月1日に提供開始](https://prtimes.jp/main/html/rd/p/000000065.000154626.html)（PR TIMES）
 - ⭐ 2027-01-01 [Central AX、社長が社長にAIを教える「社長専属AI研修」を2027年1月に提供開始](https://prtimes.jp/main/html/rd/p/000000008.000188813.html)（PR TIMES）
@@ -71,27 +72,26 @@
 - ⭐ 2026-12-31 [《AIO・LLMO対策》AIの回答に自社は出ているか、毎週計測。Luna Tech、AI検索対策サービス「Luna AIO」を提供開始](https://prtimes.jp/main/html/rd/p/000000004.000191364.html)（PR TIMES）
 - ⭐ 2026-12-31 [Googleマップの順位を周辺25地点で計測。Luna Tech、MEO対策を丸投げできる「Luna MEO」を提供開始](https://prtimes.jp/main/html/rd/p/000000003.000191364.html)（PR TIMES）
 - ⭐ 2026-12-31 [GENSHI AI、医療機関・医療システムに特化したセキュリティ診断「MedGuard」を提供開始](https://prtimes.jp/main/html/rd/p/000000022.000184049.html)（PR TIMES）
-- ⭐ 2026-12-31 [STELLA、Slackから仕事を任せられるパーソナルAIエージェント「ena」を提供開始](https://prtimes.jp/main/html/rd/p/000000004.000192560.html)（PR TIMES）
 
 **最新**
 
+- 2027-01-02 [昨年話題のEVバン「Kia PV5」の試乗も楽しめる「新春初売りフェア」を開催。宿泊やグルメを楽しむギフトが当たる抽選会も！3列シート・7人乗りが新登場【Kia PBV 東名横浜】](https://prtimes.jp/main/html/rd/p/000000149.000107958.html)（PR TIMES）
+- 2027-01-02 [2027年の運勢ランキング｜81位中、あなたは何位？Love Me Doが数秘術で鑑定。「2027年の運勢ランキング」を公式サイトにて一般公開中](https://prtimes.jp/main/html/rd/p/000001427.000074768.html)（PR TIMES）
+- 2027-01-02 [『ソニックランブル パーティ』本日より「ソニックプライムイベント」開催！パラレルワールドを駆け巡る『ソニックプライム』の世界が再び登場！](https://prtimes.jp/main/html/rd/p/000007963.000005397.html)（PR TIMES）
+- 2027-01-02 [新作放送直前！TVアニメ「BanG Dream! It's MyGO!!!!!」「BanG Dream! Ave Mujica」全26話を1月2日(土)よりYouTubeにて期間限定で一挙無料公開！](https://prtimes.jp/main/html/rd/p/000009976.000014827.html)（PR TIMES）
+- ⭐ 2027-01-02 [「新年あけましておめでとうございます」が「新年明けまして御目出度御座候」に。今の言葉を2通りの古文に変える無料の「古文変換ツール」を、Uravationが提供開始](https://prtimes.jp/main/html/rd/p/000000347.000137731.html)（PR TIMES）
+- 2027-01-02 [正月の『芸能人格付けチェック』タイアップ企画 番組内で浜田さんが作った料理を再現した商品を数量限定発売！](https://prtimes.jp/main/html/rd/p/000001453.000155396.html)（PR TIMES）
+- 2027-01-02 [【新春の縁起もの】飲み終えたら、水引がお守りになるお茶。愛媛の水引と新宮茶のギフト「福結び茶」、1月2日に銀座ロフトで発売](https://prtimes.jp/main/html/rd/p/000000041.000154610.html)（PR TIMES）
+- 2027-01-02 [頭文字Dのハチロクから“1億円超え”のGT-R50まで。AUTOartの1/18名車5台を、東京オートサロン2027で数量限定販売](https://prtimes.jp/main/html/rd/p/000001628.000040971.html)（PR TIMES）
+- 2027-01-02 [推しの生誕祭に誕生日トレカをコンビニで印刷！推しの写真と推し色でデコれる「お誕生日フレーム＆スタンプ」が『推写フレーム』に登場！](https://prtimes.jp/main/html/rd/p/000000384.000027316.html)（PR TIMES）
+- 2027-01-02 [【神戸開港160年記念】船1隻まるごと貸切160万円の福袋が登場！最大約46％OFF「THE KOBE DINING CRUISE 福袋2027」1/31まで販売](https://prtimes.jp/main/html/rd/p/000000140.000080690.html)（PR TIMES）
 - 2027-01-02 [神戸壺中天が期間限定プランを提供！1月31日までの早期予約で特別料理にグレードアップ](https://prtimes.jp/main/html/rd/p/000000389.000165726.html)（PR TIMES）
 - 2027-01-02 [春の味覚を楽しむ「春咲き中華フェア」を2027年2月限定で開催｜神戸壺中天](https://prtimes.jp/main/html/rd/p/000000382.000165726.html)（PR TIMES）
 - 2027-01-02 [【第1話無料公開】「シャーロック・ホームズ」と「CSI：科学捜査班」が融合したともいわれるミステリードラマ『刑事マードックの捜査ファイル』第1話をYouTubeで期間限定無料公開！](https://prtimes.jp/main/html/rd/p/000000614.000084776.html)（PR TIMES）
 - 2027-01-02 [DMM GAMESによる3D放置RPG『宝石姫Reincarnation』新宝石姫オリハルコン(明星)登場！](https://prtimes.jp/main/html/rd/p/000006699.000032953.html)（PR TIMES）
 - 2027-01-02 [『神姫PROJECT』にて、新神姫「アステリア」が登場！無料ガチャが当たる「プレゼントルーレット」など新春キャンペーンも開催！](https://prtimes.jp/main/html/rd/p/000006702.000032953.html)（PR TIMES）
-- 2027-01-02 [『ウィズジェネレーション』にて新スタイル、アイドル衣装の「ウィロウ（CV：加隈 亜衣）」が登場！](https://prtimes.jp/main/html/rd/p/000002135.000004473.html)（PR TIMES）
-- 2027-01-02 [究極のシンプル。手のひらサイズのモダンな神鏡「かみさまの神鏡【 真白 】」を発売。素焼きの陶器のような、やさしい白。](https://prtimes.jp/main/html/rd/p/000000021.000135441.html)（PR TIMES）
-- 2027-01-02 [新春に“生まれ変わる”――『シュガードール』に新規ガチャが登場](https://prtimes.jp/main/html/rd/p/000000069.000176908.html)（PR TIMES）
-- 2027-01-02 [【MLB】ストリート×くすみカラーが今っぽい！ロサンゼルス・ドジャースの「フロントメッシュ バックパック」全4色が新登場](https://prtimes.jp/main/html/rd/p/000000443.000085881.html)（PR TIMES）
-- 2027-01-02 [「グリッドマンユニバース」のバースデーグッズ企画「グリッドマンユニバース uniBirthday」第２弾「新条アカネ」が発売！！](https://prtimes.jp/main/html/rd/p/000000041.000136573.html)（PR TIMES）
-- 2027-01-01 [【ランコム】2027年の幕開けを祝う「ニューイヤー ビューティー フォーチューン」を全国百貨店カウンターにて開催。期間限定：2027年1月1日(金)～1月24日(日)](https://prtimes.jp/main/html/rd/p/000000352.000012459.html)（PR TIMES）
-- ⭐ 2027-01-01 [中小企業・実店舗のWeb集客を「作り直す前に」整理。株式会社Lover、手作業で現在地と伸びしろを可視化する『0円 HP・集客簡易診断』を提供開始](https://prtimes.jp/main/html/rd/p/000000017.000166296.html)（PR TIMES）
-- 2027-01-01 [【2027年1月号】俳優として活躍する伊原六花さんが『PLACOLE＆DRESSY』のカバーモデルとして登場！](https://prtimes.jp/main/html/rd/p/000001213.000021126.html)（PR TIMES）
-- 2027-01-01 [中古車情報メディア『カーセンサー』新CM GLAYの名曲『誘惑』MVをオマージュ 菜々緒さん＆ロバート秋山さんが本家さながらのロックパフォーマンスHISASHIさん愛用のギターもCMに登場！](https://prtimes.jp/main/html/rd/p/000003295.000011414.html)（PR TIMES）
-- 2027-01-01 [絶好調の雑誌『sabra』が元日から配信。表紙＆巻頭は三田悠貴！ レジェンド・瀬戸早妃が13年ぶり復活。山田あい、澄田綾乃ら豪華グラビア総勢11名が登場！](https://prtimes.jp/main/html/rd/p/000004042.000013640.html)（PR TIMES）
 
-## 企業情報（決算・IR）（新着 10 件／保存 1500 件）
+## 企業情報（決算・IR）（新着 6 件／保存 1500 件）
 
 **重要**
 
@@ -108,6 +108,12 @@
 
 **最新**
 
+- 2027-01-02 [『超時空要塞マクロス』の美樹本晴彦氏が、PixAI公式キャラクター「ミオ」の年賀状を描き下ろし――直筆サイン色紙が当たるXキャンペーンを1月11日まで開催](https://prtimes.jp/main/html/rd/p/000000128.000173726.html)（PR TIMES）
+- 2027-01-02 [映像制作ソリューションの世界展開へ、テレポートがMiniMax H3のグローバル利用ライセンスを取得](https://prtimes.jp/main/html/rd/p/000000013.000157986.html)（PR TIMES）
+- 2027-01-02 [【2月17日(水)】Photosynth（東証GRT4379）河瀬社長を囲む経営者交流会を開催](https://prtimes.jp/main/html/rd/p/000000367.000054393.html)（PR TIMES）
+- 2027-01-02 [2027年の運勢｜シークエンスはやともが視抜く、あなたの総合運、仕事運、恋愛運。公式サイトにて、開運お守り画像がもらえるキャンペーンを実施中](https://prtimes.jp/main/html/rd/p/000001426.000074768.html)（PR TIMES）
+- 2027-01-02 [第77回NHK紅白歌合戦 視聴者が最もくぎづけになった歌手によるパフォーマンスシーンは？](https://prtimes.jp/main/html/rd/p/000000244.000051361.html)（PR TIMES）
+- 2027-01-02 [「Edel Chef 鉄板焼チーズインハンバーグ(100g)」がMBS/TBS系『サタプラ』下半期サタデミー賞にて第1位を獲得！](https://prtimes.jp/main/html/rd/p/000000013.000127790.html)（PR TIMES）
 - 2027-01-02 [2027年、名古屋をデラ熱く！ 女子3人制プロバスケ「NAGOYA DERRAZE.EXE」、1月2日より東海テレビでTVCM放映開始！！](https://prtimes.jp/main/html/rd/p/000000004.000197548.html)（PR TIMES）
 - 2027-01-02 [「Bitfan」にて、韓国出身の5人組グループ・STCのオフィシャルサイト兼ファンクラブをオープン！](https://prtimes.jp/main/html/rd/p/000001724.000017372.html)（PR TIMES）
 - 2027-01-02 [「Bitfan」にて、4人組アイドルグループ・天空のシラバスのオフィシャルサイトおよびファンクラブをオープン！](https://prtimes.jp/main/html/rd/p/000001725.000017372.html)（PR TIMES）
@@ -117,14 +123,8 @@
 - 2027-01-02 [2027年の運勢｜彌彌告がホロスコープで占う、あなたの全体運。公式占いサイト「ホロスコープ｜彌彌告の占い」にて、サイン入り最新書籍が当たる『2027年の運勢キャンペーン-第二弾-』を実施中](https://prtimes.jp/main/html/rd/p/000001424.000074768.html)（PR TIMES）
 - 2027-01-02 [カフェトーク、登録韓国語講師数が350名を突破！](https://prtimes.jp/main/html/rd/p/000000944.000007081.html)（PR TIMES）
 - 2027-01-02 [【セキュリティ診断の結果を、自社で回すための資料3点を公開】診断が示す「次の四半期にやること」は標準タスク30件から回答で選ばれ、追加で製品を買う必要があるのは4件](https://prtimes.jp/main/html/rd/p/000000022.000187370.html)（PR TIMES）
-- 2027-01-02 [2027年、世界情勢を読み解く教養を身につける！ 大人が知っておきたい歴史記事100本超が2か月無料で読み放題](https://prtimes.jp/main/html/rd/p/000001379.000060318.html)（PR TIMES）
-- 2027-01-01 [2027年運勢ランキング｜576位中あなたは何位？水晶玉子が生年月日で鑑定。公式占いサイトにて一般公開中](https://prtimes.jp/main/html/rd/p/000001422.000074768.html)（PR TIMES）
-- 2027-01-01 [【BSフジ『華丸大吉が行く！大人もハマる神授業』1月6日（水）出演記念】「カレー大學総合学部」通学講座を開校につき特別冊子プレゼントキャンペーン開催～2027年の幕開けは、本気で「カレー」を学ぼう！～](https://prtimes.jp/main/html/rd/p/000000850.000033279.html)（PR TIMES）
-- 2027-01-01 [「事業者」になるか「地主」になるか――北陸電力グループの系統用蓄電池への2つの関わり方を読み解くウェビナーを開催](https://prtimes.jp/main/html/rd/p/000000328.000181124.html)（PR TIMES）
-- 2027-01-01 [選挙の情勢調査「センキョスコープ」、選挙ポスターやビラの制作を開始。調査で分かったことを、そのまま原稿に](https://prtimes.jp/main/html/rd/p/000000002.000195678.html)（PR TIMES）
-- 2027-01-01 [［住まいサーフィン］資産性の保たれやすいマンションがわかる首都圏エリア別「沖式儲かる確率上位マンションランキング」2027年1月版公表](https://prtimes.jp/main/html/rd/p/000000366.000007875.html)（PR TIMES）
 
-## 統計・経済指標（新着 0 件／保存 485 件）
+## 統計・経済指標（新着 2 件／保存 487 件）
 
 **重要**
 
@@ -141,6 +141,8 @@
 
 **最新**
 
+- 2027-01-02 [「道の駅」運営、6割が増収 物価高で「産直」人気、観光需要も追い風に](https://prtimes.jp/main/html/rd/p/000001536.000043465.html)（PR TIMES）
+- 2027-01-02 [物価高のいま、小学生25人が「ラーメンの原価」と向き合った全12回の授業で、原価計算から試食・プレゼンまで試行錯誤を重ねた一杯 。](https://prtimes.jp/main/html/rd/p/000000016.000167482.html)（PR TIMES）
 - 2027-01-01 [清掃を「コスト」から未来を創る「投資」へ](https://prtimes.jp/main/html/rd/p/000000268.000068349.html)（PR TIMES）
 - 2027-01-01 [２０２６年次ボートレースの売上・利用者について（速報）](https://prtimes.jp/main/html/rd/p/000000233.000157135.html)（PR TIMES）
 - 2027-01-01 [令和9年統一地方選挙執行予定団体に関する調](https://www.soumu.go.jp/menu_news/s-news/01gyosei15_02000493.html)（総務省）
@@ -154,13 +156,12 @@
 - 2026-12-30 [【結果速報】キッズ＆ティーンズを輝かせる新たな振付作品コンテストが開催！ 16組の振付師が激突した『Legend Tokyo Youth』、初代王者はTOMOKA！](https://prtimes.jp/main/html/rd/p/000000016.000046713.html)（PR TIMES）
 - 2026-12-30 [決済動向（11月）](http://www.boj.or.jp/statistics/set/kess/release/2026/kess2611.pdf)（日本銀行）
 - 2026-12-30 [令和８年度 卒業学年向け「日本学生支援機構奨学金返還説明会」でのリモート講演について](https://prtimes.jp/main/html/rd/p/000000125.000116700.html)（PR TIMES）
-- 2026-12-29 [ゲンキードラッグ:2027年6月期 12月度月次営業速報](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261228504686.pdf=)（TDnet適時開示）
-- 2026-12-29 [Ｅ－ＳＳＧＡ－ＳＩＮ:アジア国債・公債ＥＴＦ（正式名称：ＡＢＦ汎アジア債券インデックス・ファンド）に関する日々の開示事項](https://webapi.yanoshin.jp/rd.php?https%3A%2F%2Fwww.release.tdnet.info%2Finbs%2F140120261229504812.pdf=)（TDnet適時開示）
 
-## 安全・リスク・行政処分（新着 0 件／保存 184 件）
+## 安全・リスク・行政処分（新着 1 件／保存 185 件）
 
 **重要**
 
+- ⭐ 2027-01-02 [青森県における高病原性鳥インフルエンザの疑似患畜の確認（国内8例目）及び「農林水産省鳥インフルエンザ防疫対策本部」の持ち回り開催について](https://www.maff.go.jp/j/press/syouan/douei/270102.html)（農林水産省）
 - ⭐ 2026-12-28 [ガバメントソリューションサービスで提供しているファイル共有サービス上のファイルの漏えいの可能性について（続報）](https://www.digital.go.jp/press/2d392f0d-68ee-4c04-af72-9902e8dad315)（デジタル庁）
 - ⭐ 2026-12-28 [労働基準関係法令違反に係る公表事案](https://www.mhlw.go.jp/kinkyu/151106.html)（厚生労働省）
 - ⭐ 2026-12-28 [宮崎県都城市で発生した高病原性鳥インフルエンザ（国内7例目）に係る移動制限の解除について](https://www.maff.go.jp/j/press/syouan/douei/261228.html)（農林水産省）
@@ -170,10 +171,10 @@
 - ⭐ 2026-12-25 [家庭用冷蔵庫の部品の自主回収のお知らせ](https://www.caa.go.jp/notice/entry/048694/)（消費者庁）
 - ⭐ 2026-12-25 [家庭用冷蔵庫の部品の自主回収のお知らせ（第２報）](https://www.mhlw.go.jp/stf/newpage_78339.html)（厚生労働省）
 - ⭐ 2026-12-25 [埼玉県杉戸町で発生した高病原性鳥インフルエンザ（国内6例目）に係る移動制限の解除について](https://www.maff.go.jp/j/press/syouan/douei/261225.html)（農林水産省）
-- ⭐ 2026-12-25 [遺伝子組換え食品等専門調査会（第283回）の開催について【開催】](https://www.fsc.go.jp/senmon/idensi/annai/idensi_annai_283.html)（食品安全委員会）
 
 **最新**
 
+- ⭐ 2027-01-02 [青森県における高病原性鳥インフルエンザの疑似患畜の確認（国内8例目）及び「農林水産省鳥インフルエンザ防疫対策本部」の持ち回り開催について](https://www.maff.go.jp/j/press/syouan/douei/270102.html)（農林水産省）
 - 2026-12-30 [【岡山大学】愛媛大学において地域中核・特色ある研究大学の取り組み「中四国・播磨HeReNet」の回収（フェーズ1）を開始](https://prtimes.jp/main/html/rd/p/000004497.000072793.html)（PR TIMES）
 - 2026-12-30 [NordVPNの2026年の振り返り：VPNが総合セキュリティアプリになった1年。](https://prtimes.jp/main/html/rd/p/000000142.000072662.html)（PR TIMES）
 - 2026-12-29 [株式会社エンドレス 不用アクセサリー類回収・寄付のご報告（2026年11月）](https://prtimes.jp/main/html/rd/p/000000934.000061261.html)（PR TIMES）
@@ -188,7 +189,6 @@
 - 2026-12-28 [SNS等で著名人になりすました広告による詐欺にご注意ください](https://www.digital.go.jp/press/332a5246-3b7c-498f-a099-8e9ef0e2530a)（デジタル庁）
 - 2026-12-28 [SNS等で著名人になりすました広告による詐欺にご注意ください（注意喚起）](https://www.soumu.go.jp/menu_kyotsuu/important/kinkyu02_000690.html)（総務省）
 - ⭐ 2026-12-27 [新潟県阿賀町で発生した高病原性鳥インフルエンザ（国内5例目）に係る移動制限の解除について](https://www.maff.go.jp/j/press/syouan/douei/261227.html)（農林水産省）
-- 2026-12-26 [使用済みクリアホルダー回収活動「PRE-LOVED HOLDER」の開始](https://prtimes.jp/main/html/rd/p/000000007.000196235.html)（PR TIMES）
 
 ## ファッション・流行（新着 0 件／保存 135 件）
 
