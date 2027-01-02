@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2027-01-02T14:35:03+09:00",
+  "fetched_at": "2027-01-02T17:27:28+09:00",
   "sources": {
     "egov_pcm": {
       "name": "e-Gov パブリックコメント",
@@ -10,11 +10,6 @@
       "name": "インテージ 知るギャラリー",
       "ok": false,
       "error": "https://www.intage.co.jp/gallery/feed/ → HTTP Error 503: Service Temporarily Unavailable（メンテナンスのお知らせ｜株式会社インテージ）"
-    },
-    "nao": {
-      "name": "国立天文台",
-      "ok": false,
-      "error": "https://www.nao.ac.jp/atom.xml → <urlopen error [Errno 101] Network is unreachable>"
     },
     "kantei": {
       "name": "首相官邸",
@@ -62,7 +57,7 @@
       "name": "農林水産省",
       "ok": true,
       "fetched": 40,
-      "new": 1,
+      "new": 0,
       "skipped": 0
     },
     "caa": {
@@ -79,6 +74,20 @@
       "new": 0,
       "skipped": 0
     },
+    "mof": {
+      "name": "財務省",
+      "ok": true,
+      "fetched": 40,
+      "new": 0,
+      "skipped": 7
+    },
+    "boj": {
+      "name": "日本銀行",
+      "ok": true,
+      "fetched": 40,
+      "new": 0,
+      "skipped": 1
+    },
     "tdnet": {
       "name": "TDnet適時開示",
       "ok": true,
@@ -90,8 +99,15 @@
       "name": "PR TIMES",
       "ok": true,
       "fetched": 60,
-      "new": 19,
-      "skipped": 31
+      "new": 0,
+      "skipped": 28
+    },
+    "stat": {
+      "name": "総務省統計局",
+      "ok": true,
+      "fetched": 14,
+      "new": 0,
+      "skipped": 0
     },
     "fsc": {
       "name": "食品安全委員会",
@@ -100,374 +116,274 @@
       "new": 0,
       "skipped": 1
     },
+    "estat": {
+      "name": "e-Stat 新着統計",
+      "ok": true,
+      "fetched": 20,
+      "new": 0,
+      "skipped": 0
+    },
     "jftc": {
       "name": "公正取引委員会",
       "ok": true,
       "fetched": 36,
       "new": 0,
       "skipped": 1
+    },
+    "jafca": {
+      "name": "日本流行色協会（JAFCA）",
+      "ok": true,
+      "fetched": 2,
+      "new": 0,
+      "skipped": 8
+    },
+    "shibuya109lab": {
+      "name": "SHIBUYA109 lab.",
+      "ok": true,
+      "fetched": 40,
+      "new": 0,
+      "skipped": 187
+    },
+    "world": {
+      "name": "ワールド",
+      "ok": true,
+      "fetched": 24,
+      "new": 0,
+      "skipped": 176
+    },
+    "gu": {
+      "name": "ジーユー（GU）",
+      "ok": true,
+      "fetched": 6,
+      "new": 0,
+      "skipped": 199
+    },
+    "shimamura": {
+      "name": "しまむら",
+      "ok": true,
+      "fetched": 2,
+      "new": 0,
+      "skipped": 198
+    },
+    "yamato": {
+      "name": "きものやまと",
+      "ok": true,
+      "fetched": 40,
+      "new": 0,
+      "skipped": 154
+    },
+    "onward": {
+      "name": "オンワードホールディングス",
+      "ok": true,
+      "fetched": 0,
+      "new": 0,
+      "skipped": 3
+    },
+    "pinterest": {
+      "name": "Pinterest",
+      "ok": true,
+      "fetched": 1,
+      "new": 0,
+      "skipped": 2
+    },
+    "lycorp": {
+      "name": "LINEヤフー",
+      "ok": true,
+      "fetched": 6,
+      "new": 0,
+      "skipped": 194
+    },
+    "mercari": {
+      "name": "メルカリ",
+      "ok": true,
+      "fetched": 24,
+      "new": 0,
+      "skipped": 187
+    },
+    "rakuten": {
+      "name": "楽天グループ",
+      "ok": true,
+      "fetched": 7,
+      "new": 0,
+      "skipped": 194
+    },
+    "mynavi_teens": {
+      "name": "マイナビティーンズラボ",
+      "ok": true,
+      "fetched": 2,
+      "new": 0,
+      "skipped": 198
+    },
+    "amf": {
+      "name": "AMF（JC・JK流行語大賞）",
+      "ok": true,
+      "fetched": 25,
+      "new": 0,
+      "skipped": 29
+    },
+    "lineresearch": {
+      "name": "LINEリサーチ",
+      "ok": true,
+      "fetched": 6,
+      "new": 0,
+      "skipped": 4
+    },
+    "cookpad": {
+      "name": "クックパッド",
+      "ok": true,
+      "fetched": 14,
+      "new": 0,
+      "skipped": 197
+    },
+    "gnavi": {
+      "name": "ぐるなび",
+      "ok": true,
+      "fetched": 8,
+      "new": 0,
+      "skipped": 195
+    },
+    "jaxa": {
+      "name": "JAXA",
+      "ok": true,
+      "fetched": 10,
+      "new": 0,
+      "skipped": 10
+    },
+    "nao": {
+      "name": "国立天文台",
+      "ok": true,
+      "fetched": 9,
+      "new": 0,
+      "skipped": 15
+    },
+    "naro": {
+      "name": "農研機構",
+      "ok": true,
+      "fetched": 13,
+      "new": 0,
+      "skipped": 2
+    },
+    "youtube_jp": {
+      "name": "YouTube 公式ブログ（日本）",
+      "ok": true,
+      "fetched": 3,
+      "new": 0,
+      "skipped": 17
+    },
+    "youtube_en": {
+      "name": "YouTube 公式ブログ（英語）",
+      "ok": true,
+      "fetched": 3,
+      "new": 0,
+      "skipped": 17
+    },
+    "riken": {
+      "name": "理化学研究所",
+      "ok": true,
+      "fetched": 40,
+      "new": 0,
+      "skipped": 0
+    },
+    "jamstec": {
+      "name": "海洋研究開発機構",
+      "ok": true,
+      "fetched": 40,
+      "new": 0,
+      "skipped": 12
+    },
+    "nipr": {
+      "name": "国立極地研究所",
+      "ok": true,
+      "fetched": 3,
+      "new": 0,
+      "skipped": 28
+    },
+    "ffpri": {
+      "name": "森林総合研究所",
+      "ok": true,
+      "fetched": 38,
+      "new": 0,
+      "skipped": 25
+    },
+    "ffpri_press": {
+      "name": "森林総合研究所",
+      "ok": true,
+      "fetched": 40,
+      "new": 0,
+      "skipped": 30
+    },
+    "fra": {
+      "name": "水産研究・教育機構",
+      "ok": true,
+      "fetched": 40,
+      "new": 0,
+      "skipped": 105
+    },
+    "kyoto_u": {
+      "name": "京都大学",
+      "ok": true,
+      "fetched": 23,
+      "new": 0,
+      "skipped": 0
+    },
+    "u_tokyo": {
+      "name": "東京大学",
+      "ok": true,
+      "fetched": 17,
+      "new": 0,
+      "skipped": 3
+    },
+    "nagoya_u": {
+      "name": "名古屋大学",
+      "ok": true,
+      "fetched": 11,
+      "new": 0,
+      "skipped": 0
+    },
+    "bunka": {
+      "name": "文化庁",
+      "ok": true,
+      "fetched": 37,
+      "new": 0,
+      "skipped": 164
+    },
+    "mext": {
+      "name": "文部科学省",
+      "ok": true,
+      "fetched": 0,
+      "new": 0,
+      "skipped": 21
+    },
+    "jst": {
+      "name": "科学技術振興機構",
+      "ok": true,
+      "fetched": 8,
+      "new": 0,
+      "skipped": 1
+    },
+    "scienceportal": {
+      "name": "サイエンスポータル",
+      "ok": true,
+      "fetched": 8,
+      "new": 0,
+      "skipped": 2
+    },
+    "ndl_ca": {
+      "name": "国立国会図書館",
+      "ok": true,
+      "fetched": 20,
+      "new": 0,
+      "skipped": 10
     }
   },
   "new_counts": {
-    "policy": 1,
-    "product": 10,
-    "corporate": 6,
-    "stats": 2,
-    "safety": 1,
+    "policy": 0,
+    "product": 0,
+    "corporate": 0,
+    "stats": 0,
+    "safety": 0,
     "trend": 0,
     "science": 0
   },
-  "new_items": [
-    {
-      "id": "prtimes-6d600974ff37ddf2",
-      "title": "昨年話題のEVバン「Kia PV5」の試乗も楽しめる「新春初売りフェア」を開催。宿泊やグルメを楽しむギフトが当たる抽選会も！3列シート・7人乗りが新登場【Kia PBV 東名横浜】",
-      "link": "https://prtimes.jp/main/html/rd/p/000000149.000107958.html",
-      "published": "2027-01-02T13:15:16+09:00",
-      "summary": "[株式会社トイファクトリー] 来場＆試乗でガチャポン抽選会にチャレンジ！ [画像1: https://prcdn.freetls.fastly.net/release_image/107958/149/107958-149-54cfddd915ce40a08ef21ba8f44cd6ad-1440x87...",
-      "source": "PR TIMES",
-      "source_kind": "企業発表",
-      "category": "product",
-      "matched_keywords": [
-        "登場",
-        "新登場"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2027-01-02T14:35:03+09:00"
-    },
-    {
-      "id": "prtimes-01be8bded759aa0a",
-      "title": "2027年の運勢ランキング｜81位中、あなたは何位？Love Me Doが数秘術で鑑定。「2027年の運勢ランキング」を公式サイトにて一般公開中",
-      "link": "https://prtimes.jp/main/html/rd/p/000001427.000074768.html",
-      "published": "2027-01-02T13:15:16+09:00",
-      "summary": "[株式会社レンサ] 株式会社レンサ（本社：東京都渋谷区、代表取締役：武井哲也）は、2027年1月2日（土）より、運営する公式占いサイト『Love Me Do◆数秘術』にて「Love Me Doが占う2027年の運勢ランキング」を一般向けに提供開始い...",
-      "source": "PR TIMES",
-      "source_kind": "企業発表",
-      "category": "product",
-      "matched_keywords": [
-        "提供開始"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2027-01-02T14:35:03+09:00"
-    },
-    {
-      "id": "prtimes-4cd1fc7610f3edc9",
-      "title": "『ソニックランブル パーティ』本日より「ソニックプライムイベント」開催！パラレルワールドを駆け巡る『ソニックプライム』の世界が再び登場！",
-      "link": "https://prtimes.jp/main/html/rd/p/000007963.000005397.html",
-      "published": "2027-01-02T12:40:41+09:00",
-      "summary": "[株式会社セガ] [画像1: https://prcdn.freetls.fastly.net/release_image/5397/7963/5397-7963-2dbae58d26048eb887ecda9b6a347ed0-1920x1080.jpg?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&...",
-      "source": "PR TIMES",
-      "source_kind": "企業発表",
-      "category": "product",
-      "matched_keywords": [
-        "登場"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2027-01-02T14:35:03+09:00"
-    },
-    {
-      "id": "prtimes-7086a86458c03385",
-      "title": "「道の駅」運営、6割が増収 物価高で「産直」人気、観光需要も追い風に",
-      "link": "https://prtimes.jp/main/html/rd/p/000001536.000043465.html",
-      "published": "2027-01-02T12:40:41+09:00",
-      "summary": "[株式会社帝国データバンク] [画像: https://prtimes.jp/i/43465/1536/resize/d43465-1536-796592-pixta_141574916-0.jpg ] 株式会社帝国データバンクは、全国の「道の駅」運営企業について調査・分析を行った。 SUMMARY 2026年1...",
-      "source": "PR TIMES",
-      "source_kind": "企業発表",
-      "category": "stats",
-      "matched_keywords": [
-        "物価"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2027-01-02T14:35:03+09:00"
-    },
-    {
-      "id": "prtimes-221723e2ed924578",
-      "title": "『超時空要塞マクロス』の美樹本晴彦氏が、PixAI公式キャラクター「ミオ」の年賀状を描き下ろし――直筆サイン色紙が当たるXキャンペーンを1月11日まで開催",
-      "link": "https://prtimes.jp/main/html/rd/p/000000128.000173726.html",
-      "published": "2027-01-02T12:40:41+09:00",
-      "summary": "[Metanomaly株式会社] AI創作プラットフォーム「PixAI」を運営するMetanomaly株式会社（本社：東京都渋谷区、代表取締役：レイブン・ガオ）は、『超時空要塞マクロス』『機動戦士ガンダム0080 ポケットの中の戦争』のキャラクターデザ...",
-      "source": "PR TIMES",
-      "source_kind": "企業発表",
-      "category": "corporate",
-      "matched_keywords": [
-        "代表取締役"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2027-01-02T14:35:03+09:00"
-    },
-    {
-      "id": "prtimes-fc563e9c8c1273a6",
-      "title": "新作放送直前！TVアニメ「BanG Dream! It's MyGO!!!!!」「BanG Dream! Ave Mujica」全26話を1月2日(土)よりYouTubeにて期間限定で一挙無料公開！",
-      "link": "https://prtimes.jp/main/html/rd/p/000009976.000014827.html",
-      "published": "2027-01-02T12:40:41+09:00",
-      "summary": "[株式会社ブシロード] 株式会社ブシロード（本社：東京都中野区 代表取締役社長：根本雄貴）は、本日2027年1月2日(土)より、TVアニメ「BanG Dream! It's MyGO!!!!!」と「BanG Dream! Ave Mujica」の全26話を、YouTube「バンドリちゃん...",
-      "source": "PR TIMES",
-      "source_kind": "企業発表",
-      "category": "product",
-      "matched_keywords": [
-        "期間限定"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2027-01-02T14:35:03+09:00"
-    },
-    {
-      "id": "maff-20f86ffe1984ad25",
-      "title": "青森県における高病原性鳥インフルエンザの疑似患畜の確認（国内8例目）及び「農林水産省鳥インフルエンザ防疫対策本部」の持ち回り開催について",
-      "link": "https://www.maff.go.jp/j/press/syouan/douei/270102.html",
-      "published": "2027-01-02T12:00:00+09:00",
-      "summary": "",
-      "source": "農林水産省",
-      "source_kind": "政府",
-      "category": "safety",
-      "matched_keywords": [
-        "鳥インフルエンザ",
-        "疑似患畜"
-      ],
-      "important": true,
-      "important_reasons": [
-        "疑似患畜",
-        "鳥インフルエンザ"
-      ],
-      "decided_by": "rule",
-      "collected_at": "2027-01-02T14:35:03+09:00"
-    },
-    {
-      "id": "prtimes-dd3ae9035521b033",
-      "title": "映像制作ソリューションの世界展開へ、テレポートがMiniMax H3のグローバル利用ライセンスを取得",
-      "link": "https://prtimes.jp/main/html/rd/p/000000013.000157986.html",
-      "published": "2027-01-02T11:40:31+09:00",
-      "summary": "[テレポート株式会社] テレポート株式会社（代表取締役：平野友康）は、2027年1月1日、中国・上海のAI企業MiniMaxから、動画生成AI「MiniMax H3」のグローバル利用ライセンスを取得しました。 MiniMax H3の一般公開ライセンスでは...",
-      "source": "PR TIMES",
-      "source_kind": "企業発表",
-      "category": "corporate",
-      "matched_keywords": [
-        "代表取締役"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2027-01-02T14:35:03+09:00"
-    },
-    {
-      "id": "prtimes-96d008ead6ee4f3f",
-      "title": "「新年あけましておめでとうございます」が「新年明けまして御目出度御座候」に。今の言葉を2通りの古文に変える無料の「古文変換ツール」を、Uravationが提供開始",
-      "link": "https://prtimes.jp/main/html/rd/p/000000347.000137731.html",
-      "published": "2027-01-02T11:40:31+09:00",
-      "summary": "[株式会社Uravation] [画像1: https://prcdn.freetls.fastly.net/release_image/137731/347/137731-347-8b27ae941abef052690d40701dc6964c-1920x1080.png?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bound...",
-      "source": "PR TIMES",
-      "source_kind": "企業発表",
-      "category": "product",
-      "matched_keywords": [
-        "提供開始"
-      ],
-      "important": true,
-      "important_reasons": [
-        "提供開始"
-      ],
-      "decided_by": "rule",
-      "collected_at": "2027-01-02T14:35:03+09:00"
-    },
-    {
-      "id": "prtimes-dc4cd08b5714d371",
-      "title": "正月の『芸能人格付けチェック』タイアップ企画 番組内で浜田さんが作った料理を再現した商品を数量限定発売！",
-      "link": "https://prtimes.jp/main/html/rd/p/000001453.000155396.html",
-      "published": "2027-01-02T11:40:31+09:00",
-      "summary": "[株式会社セブン‐イレブン・ジャパン] [画像1: https://prcdn.freetls.fastly.net/release_image/155396/1453/155396-1453-abbab989b6522143879d3f71e07ad79d-1200x800.jpg?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=boun.…",
-      "source": "PR TIMES",
-      "source_kind": "企業発表",
-      "category": "product",
-      "matched_keywords": [
-        "発売",
-        "数量限定"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2027-01-02T14:35:03+09:00"
-    },
-    {
-      "id": "prtimes-ae42bd6f77ef9052",
-      "title": "物価高のいま、小学生25人が「ラーメンの原価」と向き合った全12回の授業で、原価計算から試食・プレゼンまで試行錯誤を重ねた一杯 。",
-      "link": "https://prtimes.jp/main/html/rd/p/000000016.000167482.html",
-      "published": "2027-01-02T11:40:31+09:00",
-      "summary": "[有限会社天辺ダッシュカンパニー] [画像1: https://prcdn.freetls.fastly.net/release_image/167482/16/167482-16-5298d49a4a471fe9530883cbdf0865ff-1500x1081.png?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&...",
-      "source": "PR TIMES",
-      "source_kind": "企業発表",
-      "category": "stats",
-      "matched_keywords": [
-        "物価"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2027-01-02T14:35:03+09:00"
-    },
-    {
-      "id": "prtimes-308b74e313f18a66",
-      "title": "【2月17日(水)】Photosynth（東証GRT4379）河瀬社長を囲む経営者交流会を開催",
-      "link": "https://prtimes.jp/main/html/rd/p/000000367.000054393.html",
-      "published": "2027-01-02T11:40:31+09:00",
-      "summary": "[IR Robotics] 株式会社IR Robotics（本社：東京都千代田区、代表取締役：金 成柱、HP：https://ir-robotics.co.jp/）は、自社が運営する上場企業社長インタビューYouTube「IPOとM&Aどっちにする? TV」にて株式会社Photosyn...",
-      "source": "PR TIMES",
-      "source_kind": "企業発表",
-      "category": "corporate",
-      "matched_keywords": [
-        "M&A",
-        "代表取締役",
-        "上場"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2027-01-02T14:35:03+09:00"
-    },
-    {
-      "id": "prtimes-e3b7c3c8b7bbc6c1",
-      "title": "【新春の縁起もの】飲み終えたら、水引がお守りになるお茶。愛媛の水引と新宮茶のギフト「福結び茶」、1月2日に銀座ロフトで発売",
-      "link": "https://prtimes.jp/main/html/rd/p/000000041.000154610.html",
-      "published": "2027-01-02T11:40:31+09:00",
-      "summary": "[株式会社エースクリエイティブ] 「ユーモアで世界を変える！」をミッションに掲げる株式会社エースクリエイティブ（本社：愛媛県松山市、代表取締役：秋山 真哉）は、愛媛県の大西水引・大西茶園とともに、新宮茶のティーバッグを本物の水引で結...",
-      "source": "PR TIMES",
-      "source_kind": "企業発表",
-      "category": "product",
-      "matched_keywords": [
-        "発売"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2027-01-02T14:35:03+09:00"
-    },
-    {
-      "id": "prtimes-0a2eb03ad3db342d",
-      "title": "「申請すればもらえるお金」を、誰もが見つけられる社会へ。補助金・給付金の情報サイト『にっぽんのオカネ』を公開",
-      "link": "https://prtimes.jp/main/html/rd/p/000000002.000110466.html",
-      "published": "2027-01-02T11:40:31+09:00",
-      "summary": "[KateJapan LLC] 合同会社KateJapan（KateJapan LLC、本社：大阪市中央区、代表：萩野浩崇）は、補助金・給付金の情報サイト『にっぽんのオカネ』（https://hojokin-ichiran.jp/）を公開しました。 国や自治体の支援制度は数多く...",
-      "source": "PR TIMES",
-      "source_kind": "企業発表",
-      "category": "policy",
-      "matched_keywords": [
-        "補助金",
-        "制度"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2027-01-02T14:35:03+09:00"
-    },
-    {
-      "id": "prtimes-f867b71eb68f2fbd",
-      "title": "2027年の運勢｜シークエンスはやともが視抜く、あなたの総合運、仕事運、恋愛運。公式サイトにて、開運お守り画像がもらえるキャンペーンを実施中",
-      "link": "https://prtimes.jp/main/html/rd/p/000001426.000074768.html",
-      "published": "2027-01-02T11:40:31+09:00",
-      "summary": "[株式会社レンサ] 株式会社レンサ（本社：東京都渋谷区、代表取締役：武井哲也）は、2026年12月25日（金)より、運営する公式占いサイト『シークエンスはやともの占い』にて、「2027年の運勢キャンペーン」の提供を開始いたしました...",
-      "source": "PR TIMES",
-      "source_kind": "企業発表",
-      "category": "corporate",
-      "matched_keywords": [
-        "代表取締役"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2027-01-02T14:35:03+09:00"
-    },
-    {
-      "id": "prtimes-83ad70de97d89021",
-      "title": "頭文字Dのハチロクから“1億円超え”のGT-R50まで。AUTOartの1/18名車5台を、東京オートサロン2027で数量限定販売",
-      "link": "https://prtimes.jp/main/html/rd/p/000001628.000040971.html",
-      "published": "2027-01-02T11:40:31+09:00",
-      "summary": "[株式会社フェイス] [画像1: https://prcdn.freetls.fastly.net/release_image/40971/1628/40971-1628-438b7ade301846d170f0486235451887-924x660.jpg?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&...",
-      "source": "PR TIMES",
-      "source_kind": "企業発表",
-      "category": "product",
-      "matched_keywords": [
-        "数量限定"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2027-01-02T14:35:03+09:00"
-    },
-    {
-      "id": "prtimes-faedd7486aed5781",
-      "title": "推しの生誕祭に誕生日トレカをコンビニで印刷！推しの写真と推し色でデコれる「お誕生日フレーム＆スタンプ」が『推写フレーム』に登場！",
-      "link": "https://prtimes.jp/main/html/rd/p/000000384.000027316.html",
-      "published": "2027-01-02T11:40:31+09:00",
-      "summary": "[株式会社サムライソード] [画像1: https://prcdn.freetls.fastly.net/release_image/27316/384/27316-384-a8be70209cb2cea068342b3071e1a3ee-3900x3120.png?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&...",
-      "source": "PR TIMES",
-      "source_kind": "企業発表",
-      "category": "product",
-      "matched_keywords": [
-        "登場"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2027-01-02T14:35:03+09:00"
-    },
-    {
-      "id": "prtimes-50876434ee2ea271",
-      "title": "第77回NHK紅白歌合戦 視聴者が最もくぎづけになった歌手によるパフォーマンスシーンは？",
-      "link": "https://prtimes.jp/main/html/rd/p/000000244.000051361.html",
-      "published": "2027-01-02T11:40:31+09:00",
-      "summary": "[REVISIO株式会社] ご家庭に人体認識技術を搭載した機器を設置し、テレビスクリーンへの「アテンション（注視）」を測るREVISIO（リビジオ）株式会社（本社：東京都千代田区、代表取締役社長 郡谷康士、以下REVISIO）は、2026年12...",
-      "source": "PR TIMES",
-      "source_kind": "企業発表",
-      "category": "corporate",
-      "matched_keywords": [
-        "代表取締役"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2027-01-02T14:35:03+09:00"
-    },
-    {
-      "id": "prtimes-d43633006cb66a50",
-      "title": "「Edel Chef 鉄板焼チーズインハンバーグ(100g)」がMBS/TBS系『サタプラ』下半期サタデミー賞にて第1位を獲得！",
-      "link": "https://prtimes.jp/main/html/rd/p/000000013.000127790.html",
-      "published": "2027-01-02T11:15:18+09:00",
-      "summary": "[株式会社シロッコさがえ] 日東ベストグループ 株式会社シロッコさがえ（本社：山形県寒河江市、代表取締役社長：佐藤光義）は、当社が販売する「Edel Chef 鉄板焼チーズインハンバーグ(100g)」が、MBS/TBS系全国ネット『サタプラ』（毎週...",
-      "source": "PR TIMES",
-      "source_kind": "企業発表",
-      "category": "corporate",
-      "matched_keywords": [
-        "代表取締役"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2027-01-02T14:35:03+09:00"
-    },
-    {
-      "id": "prtimes-f007e2ea12efd455",
-      "title": "【神戸開港160年記念】船1隻まるごと貸切160万円の福袋が登場！最大約46％OFF「THE KOBE DINING CRUISE 福袋2027」1/31まで販売",
-      "link": "https://prtimes.jp/main/html/rd/p/000000140.000080690.html",
-      "published": "2027-01-02T11:15:18+09:00",
-      "summary": "[シルバーバックスプリンシパル・グループ] [画像1: https://prcdn.freetls.fastly.net/release_image/80690/140/80690-140-e740a53c1624d54fa6a401863b23987c-1150x738.jpg?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&…",
-      "source": "PR TIMES",
-      "source_kind": "企業発表",
-      "category": "product",
-      "matched_keywords": [
-        "登場"
-      ],
-      "important": false,
-      "important_reasons": [],
-      "decided_by": "rule",
-      "collected_at": "2027-01-02T14:35:03+09:00"
-    }
-  ]
+  "new_items": []
 }
